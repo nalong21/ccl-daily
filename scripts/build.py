@@ -113,6 +113,7 @@ def load_bible():
         t = f[3]
         if k == 0: t = '<span class="omit">[In the WEB these verses stand at Romans 14:24–26.]</span> ' + t
         rom[16].append([f[0] + 1, 'p', 1 if k == 0 else 0, t])
+    rom[14] = [f for f in rom[14] if f[0] < 24]  # KJV versification: 14 ends at v23
     return bible
 
 # ---------------------------------------------------------------- citations
