@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Covenant Coherence Lectionary — Daily Readings</title>
+<meta name="description" content="Morning and Evening Prayer readings for each day of the Covenant Coherence Lectionary, with the text of the World English Bible (Updated).">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M7 1h2v4h4v2H9v8H7V7H3V5h4z' fill='%237a2e2e'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="masthead">
+  <p class="series"><a href="./">Covenant Coherence Lectionary</a></p>
+  <p class="sub">Daily Readings</p>
+</header>
+<nav class="datebar" aria-label="Choose a day">
+  <button id="prev" type="button" aria-label="Previous day">‹</button>
+  <label class="picker"><span class="sr">Date</span><input type="date" id="date"></label>
+  <button id="next" type="button" aria-label="Next day">›</button>
+  <button id="today" type="button" class="today">Today</button>
+</nav>
+<div class="tabs" role="tablist">
+  <a role="tab" id="tab-morning" href="#" data-office="morning">Morning Prayer</a>
+  <a role="tab" id="tab-evening" href="#" data-office="evening">Evening Prayer</a>
+</div>
+<main id="main" aria-live="polite"><p class="quiet">Loading…</p></main>
+<footer>
+  <p>Scripture: World English Bible (Updated), public domain, from <a href="https://ebible.org/find/details.php?id=engwebu">eBible.org</a>. Verse numbering follows the lectionary’s references; part-verses (a, b) are shown as whole verses.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

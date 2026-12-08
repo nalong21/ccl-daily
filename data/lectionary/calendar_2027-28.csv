@@ -1,0 +1,55 @@
+week_idx,sunday_date,week_id,week_name,season,flex,feast_propers_in_window,hebrew_or_computed_dates_in_this_Sun-Sat_week,mon_sat_course_zone,dates_note
+1,2027-09-26,TRU,Trumpets (Tishrei turn),Tishrei,,Trumpets,Trumpets (Tishri 1) 2027-10-02,A pre-Lent,Trumpets: optional weekday office on the real date
+2,2027-10-03,ATO,Day of Atonement,Tishrei,,Atonement,,A pre-Lent,
+3,2027-10-10,BTH,Booths / Tabernacles,Tishrei,,Booths,Atonement (Tishri 10) 2027-10-11; Booths (Tishri 15) 2027-10-16,A pre-Lent,Atonement: optional weekday office on the real date; Booths: optional weekday office on the real date
+4,2027-10-17,KGD1,Kingdom 1,Kingdom/Harvest,flex,,Booths eighth day (Tishri 22) 2027-10-23,A pre-Lent,Booths eighth day: end of the real Booths week (optional office days 2-8)
+5,2027-10-24,KGD2,Kingdom 2,Kingdom/Harvest,flex,,,A pre-Lent,
+6,2027-10-31,KGD3,Kingdom 3,Kingdom/Harvest,flex,,,A pre-Lent,
+7,2027-11-07,KGD4,Kingdom 4,Kingdom/Harvest,flex,,,A pre-Lent,
+8,2027-11-14,KGD5,Kingdom 5 - Thanksgiving,Kingdom/Harvest,flex,Thanksgiving,,A pre-Lent,
+9,2027-11-21,CTK,Christ the King,Kingdom/Harvest,,Christ the King,Thanksgiving Day (US) 2027-11-25,A pre-Lent,Thanksgiving Day: optional Thanksgiving Day set
+10,2027-11-28,ADV1,Advent 1,Advent,,,,A pre-Lent,
+11,2027-12-05,ADV2,Advent 2,Advent,,,,A pre-Lent,
+12,2027-12-12,ADV3,Advent 3,Advent,,,Dedication (Dec 15) 2027-12-15,A pre-Lent,"Dedication: stand-alone optional feast day, fixed Dec 15 every year (eve Dec 14); if Dec 15 is a Sunday the optional office moves to Mon Dec 16"
+13,2027-12-19,ADV4,Advent 4,Advent,,,Christmas Day 2027-12-25,A pre-Lent,
+14,2027-12-26,NAT,Nativity / Christmas 1,Christmas,,Nativity (Tabernacles fulfilled),,A pre-Lent,
+15,2028-01-02,EPI,Epiphany,Epiphany,,Epiphany,Epiphany (Jan 6) 2028-01-06,A pre-Lent,
+16,2028-01-09,BAP,Baptism of the Lord,Epiphany,,,,A pre-Lent,
+17,2028-01-16,LGT1,Light 1,Epiphany/Light,flex,,,A pre-Lent,
+18,2028-01-23,LGT2,Light 2,Epiphany/Light,flex,,,A pre-Lent,
+19,2028-01-30,LGT3,Light 3,Epiphany/Light,flex,,,A pre-Lent,
+20,2028-02-06,LGT4,Light 4,Epiphany/Light,flex,,,A pre-Lent,
+21,2028-02-13,LGT5,Light 5,Epiphany/Light,flex,,,A pre-Lent,
+22,2028-02-20,LGT6,Light 6,Epiphany/Light,flex,,,A pre-Lent,
+23,2028-02-27,TRF,Transfiguration,Epiphany/Light,,,Ash Wednesday 2028-03-01,A pre-Lent/L Lent,
+24,2028-03-05,LNT1,Lent 1,Lent,,,,L Lent,
+25,2028-03-12,LNT2,Lent 2,Lent,,,Purim (Adar 14) 2028-03-12,L Lent,"Purim: optional feast-day proper, no Sunday"
+26,2028-03-19,LNT3,Lent 3,Lent,,,,L Lent,
+27,2028-03-26,LNT4,Lent 4,Lent,,,,L Lent,
+28,2028-04-02,LNT5,Lent 5,Lent,,,,L Lent,
+29,2028-04-09,PAL,Palm / Passion Sunday,Holy Week,,Passover begins (Holy Week),Passover (Nisan 15) 2028-04-11,L Lent,Passover: optional weekday office on the real date
+30,2028-04-16,EAS,Easter (Firstfruits),Easter,,Firstfruits,Easter (Gregorian) 2028-04-16,E Eastertide,
+31,2028-04-23,EAS2,Easter 2,Easter,,,,E Eastertide,
+32,2028-04-30,EAS3,Easter 3,Easter,,,,E Eastertide,
+33,2028-05-07,EAS4,Easter 4,Easter,,,,E Eastertide,
+34,2028-05-14,EAS5,Easter 5,Easter,,,,E Eastertide,
+35,2028-05-21,EAS6,Easter 6,Easter,,,Ascension 2028-05-25,E Eastertide,
+36,2028-05-28,EAS7,Easter 7,Easter,,,Weeks/Shavuot (Sivan 6) 2028-05-31,E Eastertide,Weeks/Shavuot: optional weekday office on the real date
+37,2028-06-04,PEN,Pentecost (Weeks),Pentecost,,Weeks / Shavuot,,S Pentecost-Elul,
+38,2028-06-11,TRI,Trinity,Pentecost,,,,S Pentecost-Elul,
+39,2028-06-18,ORD1,After Pentecost 1,Ordinary/Growing,flex,,,S Pentecost-Elul,
+40,2028-06-25,ORD2,After Pentecost 2,Ordinary/Growing,flex,,,S Pentecost-Elul,
+41,2028-07-02,ORD3,After Pentecost 3,Ordinary/Growing,flex,,,S Pentecost-Elul,
+42,2028-07-09,ORD4,After Pentecost 4,Ordinary/Growing,flex,,,S Pentecost-Elul,
+43,2028-07-16,ORD5,After Pentecost 5,Ordinary/Growing,flex,,,S Pentecost-Elul,
+44,2028-07-23,ORD6,After Pentecost 6,Ordinary/Growing,flex,,,S Pentecost-Elul,
+45,2028-07-30,ORD7,After Pentecost 7,Ordinary/Growing,flex,,,S Pentecost-Elul,
+46,2028-08-06,ORD8,After Pentecost 8,Ordinary/Growing,flex,,,S Pentecost-Elul,
+47,2028-08-13,ORD9,After Pentecost 9,Ordinary/Growing,flex,,,S Pentecost-Elul,
+48,2028-08-20,ORD10,After Pentecost 10,Ordinary/Growing,flex,,,S Pentecost-Elul,
+49,2028-08-27,ELU1,Elul 1,Elul,,Elul (repentance),,S Pentecost-Elul,
+50,2028-09-03,ELU2,Elul 2,Elul,,Elul (repentance),,S Pentecost-Elul,
+51,2028-09-10,ELU3,Elul 3,Elul,,Elul (repentance),,S Pentecost-Elul,
+52,2028-09-17,ELU4,Elul 4,Elul,,Elul (repentance),,S Pentecost-Elul,
+
+"# Instance: year starts Sun 2027-09-26 (first Sunday on/after Sept 21, 2027); CCL Year 2 (RCL Year C from Advent); next year starts 2028-09-24; Easter 2028-04-16; 52 weeks."
