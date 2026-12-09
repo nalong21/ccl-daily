@@ -82,4 +82,4 @@ To pick up new lectionary data, copy the updated CSVs into `data/lectionary/` an
 (non-zero exit) if any citation does not resolve; see `reports/coverage.txt`. Then commit and redeploy
 (the site is the static `site/` folder).
 
-Last build: 5,209 / 5,209 (including the Saturday Vespers sets; unique readings are the same 4,554 as before) citations resolved (100%) across 1,092 days.
+Last build: 5,209 / 5,209 (including the Saturday Vespers sets; unique readings are the same 4,554 as before), citations resolved (100%) across 1,092 days.
