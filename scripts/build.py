@@ -173,7 +173,7 @@ def render(frags, bid, force=False):
         for i, (v, style, nb, t) in enumerate(sel):
             if i == 0 or nb or not blocks: blocks.append([style, []])
             num = ''
-            if v != lastv and v > 0: num = f'<sup class="v">{v}</sup>'
+            if v != lastv and v > 0: num = f'<sup class="v">{v}</sup>\u00a0'
             lastv = v
             blocks[-1][1].append(num + t.strip())
         for style, parts in blocks:
