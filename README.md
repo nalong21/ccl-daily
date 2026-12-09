@@ -37,7 +37,13 @@ How the CSV columns are shown, following the dailies' own rules (“How to read 
 
 * **Sunday:** the Principal Service set (the `morning` cell, including its psalm or canticle). The
   Principal Service runs “Saturday evening into Sunday”, so the Evening tab on a Sunday repeats the set
-  with a note, and Saturday's Evening tab links to the coming Sunday's set.
+  with a note. On **Saturdays** the Evening tab offers two options (added 2026-12-09 at Nate's request):
+  - **Evening Prayer** (default): on ordinary Saturdays, the day's psalm and proverb (the dailies' table column is
+    headed "Psalm · Proverbs (morning and evening)"), with a note that the lectionary appoints no evening office on
+    Saturday and that the echo is read in the morning. On Holy Saturday, the Great Vigil from the `evening` column.
+  - **Principal Service (Vespers)**: the coming Sunday's Principal Service set, shown in full with text.
+    On the last Saturday of the dated cycle (2029-09-22) that is Year 1's Trumpets set, named by the row's
+    echo target `Y1TRU`.
 * **Morning (Mon–Sat):** the course reading (or the feast's own office on Christmas, Epiphany, Ash Wednesday,
   Ascension), the day's psalm and the day's proverb. On Saturday the echo is read in the morning.
 * **Evening (Mon–Fri):** the echo reading (with its link phrase), then the same psalm and proverb again.
@@ -76,4 +82,4 @@ To pick up new lectionary data, copy the updated CSVs into `data/lectionary/` an
 (non-zero exit) if any citation does not resolve; see `reports/coverage.txt`. Then commit and redeploy
 (the site is the static `site/` folder).
 
-Last build: 4,554 / 4,554 citations resolved (100%) across 1,092 days.
+Last build: 5,209 / 5,209 (including the Saturday Vespers sets; unique readings are the same 4,554 as before) citations resolved (100%) across 1,092 days.

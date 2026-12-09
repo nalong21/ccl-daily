@@ -303,9 +303,29 @@ def main():
             if not evening: evening = []
         day['morning'] = morning
         day['evening'] = evening
-        if wd == 'Sat' and not r['evening']:
-            nxt = byd.get((dt.date.fromisoformat(date) + dt.timedelta(days=1)).isoformat())
-            if nxt: day['next_sunday'] = {'date': nxt['date'], 'title': nxt['feast_or_office'].replace('☩ ', '')}
+        if wd == 'Sat':
+            if evening:
+                day['evening_prayer'] = evening          # Holy Saturday: the Great Vigil (evening column)
+                day['evening_prayer_source'] = 'evening'
+            else:
+                day['evening_prayer'] = [{'heading': 'The Psalm', **psalm}, {'heading': 'Proverbs', **prov}]
+                day['evening_prayer_source'] = 'psalm_proverbs'
+            ves = None
+            nd = (dt.date.fromisoformat(date) + dt.timedelta(days=1)).isoformat()
+            nxt = byd.get(nd)
+            if nxt is None:
+                # last Saturday of the dated cycle: echo_target names the coming Sunday set (e.g. Y1TRU)
+                m = re.match(r'Y(\d)(.+)', r['echo_target'] or '')
+                if m:
+                    nxt = next((x for x in rows if x['_year'] == int(m.group(1)) and x['weekday'] == 'Sun' and x['sunday_set'] == m.group(2)), None)
+                    ves = {'source_date': nxt['date'], 'dated_next_day': False} if nxt else None
+            else:
+                ves = {'source_date': nd, 'dated_next_day': True}
+            if nxt is not None:
+                ps = parse_field(bible, nxt['morning'], W + ' vespers')
+                ves.update({'title': nxt['feast_or_office'].replace('☩ ', ''),
+                            'parts': [{'heading': 'The Principal Service', **ps}]})
+            day['vespers'] = ves
         if r['optional_notes']:
             day['optional'] = {'note': r['optional_notes'], 'offices': optional_readings(bible, r['optional_notes'], W)}
         json.dump(day, open(os.path.join(OUT, 'days', date + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
