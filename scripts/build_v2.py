@@ -252,6 +252,17 @@ def main():
             if r['proverb']: parts.append({'heading': 'Proverbs', 'readings': cell_readings(bible, r['proverb'], W + ' proverb')})
             return parts
 
+        def ordered(first, second, r, echo=None):
+            """Nate 2026-12-10: First Testament, first psalm, New Testament (Epistle/Gospel), second psalm or canticle, Proverbs.
+            The echo stays right after the New Testament reading, where it was."""
+            pp = psalm_parts(r)                      # [psalm1?, psalm2?, proverb?] in that order
+            i = 0
+            p1 = []
+            if r['psalm1']: p1 = [pp[0]]; i = 1
+            p2 = [pp[i]] if r['psalm2'] else []
+            prov = [x for x in pp if x['heading'] == 'Proverbs']
+            return [x for x in (first, *p1, second, echo, *p2, *prov) if x]
+
         if wd in ('Sat', 'Sun'):
             r = offs['DAY']
             if wd == 'Sun':
@@ -276,8 +287,8 @@ def main():
                 if nxt: nset = set_of(nxt['DAY']['_year'], nxt['DAY']['week']); ncode = nxt['DAY']['week']   # Sunday may fall in the next year
                 else: ncode = target; nset = set_of(y, target)     # last Saturday of the year: 'NEXT:TRU'
                 day['orientation'] = 'Preparing for ' + (clean(nset['title']) if nset else title_of(y, target))
-                ep = [{'heading': 'Epistle' if False else 'First Testament', 'readings': cell_readings(bible, r['ot'], W + ' ot')},
-                      {'heading': 'Epistle', 'readings': cell_readings(bible, r['nt'], W + ' nt')}] + psalm_parts(r)
+                ep = ordered({'heading': 'First Testament', 'readings': cell_readings(bible, r['ot'], W + ' ot')},
+                             {'heading': 'Epistle', 'readings': cell_readings(bible, r['nt'], W + ' nt')}, r)
                 day['offices'] = {'morning': {'title': 'Readings for the Day',
                                   'note': 'Saturday carries the First Testament and Epistle of the coming Principal Service. The whole set is read together at Vespers on Saturday evening or on Sunday morning.',
                                   'parts': ep}}
@@ -303,13 +314,12 @@ def main():
                 oth = 'First Testament'; nth = 'New Testament'
                 if kind.startswith('feast proper'): nth = 'Epistle'
                 if kind.startswith('feast Gospel'): nth = 'Gospel'
-                parts.append({'heading': oth, 'readings': cell_readings(bible, r['ot'], W + f' {o} ot')})
-                parts.append({'heading': nth, 'readings': cell_readings(bible, r['nt'], W + f' {o} nt')})
+                e = None
                 if r['echo_verse']:
                     e = {'heading': 'Echo', 'readings': cell_readings(bible, r['echo_verse'], W + f' {o} echo')}
                     e['link'] = 'echoing ' + short(title_of(y, target))
-                    parts.append(e)
-                parts += psalm_parts(r)
+                parts = ordered({'heading': oth, 'readings': cell_readings(bible, r['ot'], W + f' {o} ot')},
+                                {'heading': nth, 'readings': cell_readings(bible, r['nt'], W + f' {o} nt')}, r, e)
                 note = None
                 if r['note']:
                     m = re.match(r'displaced First Testament of (\w+) \(ledger\): (.*)', r['note'])
