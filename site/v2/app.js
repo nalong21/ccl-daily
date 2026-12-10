@@ -71,17 +71,28 @@
       '<p class="quiet"><a href="' + url(state.date < idx.first ? idx.first : idx.last, state.office) + '" data-date="' + (state.date < idx.first ? idx.first : idx.last) + '">Go to the ' + (state.date < idx.first ? 'first' : 'last') + ' day</a></p>';
   }
 
+  function setTabLabels(day) {
+    // an office may name its own tab (Sunday evening is Compline); otherwise the default labels
+    ['morning', 'evening'].forEach(function (k) {
+      var o = day && day.offices && day.offices[k];
+      $('tab-' + k).textContent = (o && o.tab) ? o.tab : (k === 'morning' ? 'Morning Prayer' : 'Evening Prayer');
+    });
+    var eo = day && day.offices && day.offices.evening;
+    if (eo && eo.tab && state.office === 'evening') document.title = eo.tab + ' · ' + longDate(state.date) + ' — CCL (Draft v2)';
+  }
+
   function show() {
     $('date').value = state.date;
     ['morning', 'evening'].forEach(function (o) {
       var t = $('tab-' + o); t.setAttribute('aria-selected', String(o === state.office)); t.href = url(state.date, o);
     });
+    setTabLabels(null);
     document.title = (state.office === 'morning' ? 'Morning' : 'Evening') + ' Prayer · ' + longDate(state.date) + ' — CCL (Draft v2)';
     if (!idx) return;
     if (state.date < idx.first || state.date > idx.last) return outOfRange();
     var want = state.date;
     fetch('data/days/' + want + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (day) { if (want === state.date) { render(day); } })
+      .then(function (day) { if (want === state.date) { render(day); setTabLabels(day); } })
       .catch(function () { $('main').innerHTML = '<p class="quiet">The readings could not be loaded. Please try again.</p>'; });
   }
 

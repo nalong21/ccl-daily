@@ -31,7 +31,7 @@ Isaiah 25:6–9 *(a feast of fat things for all people; he will swallow up death
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Nov 1 | Psalm 34:1–10, 22 · Matthew 8:5–13<br>*Pss* Psalm 32; Psalm 145 · *Prov* Proverbs 5:7–10 | (the Principal Service set, split for personal reading) |
+| Sun Nov 1 | Psalm 34:1–10, 22 · Matthew 8:5–13<br>*Pss* Psalm 32; Psalm 145 · *Prov* Proverbs 5:7–10 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 31:1–6; Luke 2:29–32 |
 | Mon Nov 2 | Exodus 7:20–8:10 · Mark 10:17–27 · *echo* Luke 16:22–23<br>*Pss* Psalm 33:1–11; Psalm 78:42–51 · *Prov* Proverbs 5:11–14 | Isaiah 13:6–16 · Hebrews 11:31–12:2<br>*Pss* Psalm 31:1–9; Psalm 137 · *Prov* Proverbs 5:11–14 |
 | Tue Nov 3 | Exodus 8:11–24 · Mark 10:28–39<br>*Pss* Psalm 33:12–22; Psalm 107:33–43 · *Prov* Proverbs 5:15–18 | Isaiah 13:17–14:2 · Hebrews 12:3–13<br>*Pss* Psalm 31:10–17; Psalm 73:10–18 · *Prov* Proverbs 5:15–18 |
 | Wed Nov 4 | Exodus 8:25–9:7 · Mark 10:40–52 · *echo* Hebrews 10:27–29<br>*Pss* Psalm 34:1–11; Psalm 62 · *Prov* Proverbs 5:19–20 | Isaiah 14:3–11 · Hebrews 12:14–24 · *echo* 2 Corinthians 5:8–10<br>*Pss* Psalm 31:18–24; Psalm 48 · *Prov* Proverbs 5:19–20 |

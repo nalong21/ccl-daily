@@ -25,7 +25,7 @@ Daniel 7:13–14 *(all people, nations, and languages should serve him)* · Psal
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun May 2 | Psalm 66:8–20 · John 14:15–21<br>*Pss* Psalm 32; Psalm 116 · *Prov* Proverbs 20:26–28 | (the Principal Service set, split for personal reading) |
+| Sun May 2 | Psalm 66:8–20 · John 14:15–21<br>*Pss* Psalm 32; Psalm 116 · *Prov* Proverbs 20:26–28 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 134; Luke 2:29–32 |
 | Mon May 3 | Numbers 2:18–3:2 · John 9:17–34<br>*Pss* Psalm 33:1–11; Psalm 80 · *Prov* Proverbs 20:29–30 | Hosea 5:13–6:3 · Acts 8:9–23<br>*Pss* Psalm 94:1–12; Psalm 30 · *Prov* Proverbs 20:29–30 |
 | Tue May 4 | Numbers 3:3–21 · John 9:35–10:10<br>*Pss* Psalm 33:12–22; Psalm 100 · *Prov* Proverbs 21:1–2 | Hosea 6:4–11 · Acts 8:24–34 · *echo* John 4:22–24<br>*Pss* Psalm 94:13–23; Psalm 44:9–17 · *Prov* Proverbs 21:1–2 |
 | Wed May 5 | Numbers 3:22–37 · John 10:11–30 · *echo* Matthew 28:18–19<br>*Pss* Psalm 34:1–11; Psalm 1 · *Prov* Proverbs 21:3–5 | Hosea 7:1–10 · Acts 8:35–9:4 · *echo* Acts 10:38–42<br>*Pss* Psalm 95; Psalm 10 · *Prov* Proverbs 21:3–5 |

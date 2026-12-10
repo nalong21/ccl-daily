@@ -67,7 +67,7 @@ Included beyond Leviticus 23: Epiphany and Ascension (fixed sets), Christmas, Ch
 - Pentecost: Psalm 104:24–34, 35b · Epistle Acts 2:1–21.
 
 ## The Psalter at the feasts (v2)
-- The Psalter course (Psalm 119 excepted) runs three times a year; the Morning and Evening streams never share a psalm on a day. The second psalm or canticle carries the Temple psalm of the day (every sixth week), three Psalm 119 weeks (stanza 22 on a Sunday: the Monday after Booths, after the Baptism, after Easter 7 so that it ends on Pentecost), seasonal canticles (Song of Zechariah (Benedictus) and Song of Mary (Magnificat) in Advent, Song of Simeon (Nunc Dimittis) in Christmastide, the Song of Moses in Easter week), the Hallel at Evening Prayer in Holy Week, Psalm 51 on Lent Fridays, Psalm 145 on ordinary Sundays and Psalm 103 in Thanksgiving week.
+- The Psalter course (Psalm 119 excepted) runs three times a year; the Morning and Evening streams never share a psalm on a day. The second psalm or canticle carries the Temple psalm of the day (every sixth week), three Psalm 119 weeks (stanza 22 on a Sunday: the Monday after Booths, after the Baptism, after Easter 7 so that it ends on Pentecost), seasonal canticles: Song of Zechariah (Benedictus) and Song of Mary (Magnificat) in Advent; Song of Simeon (Nunc Dimittis) in Christmastide; the Song of Moses in Easter week, the Hallel at Evening Prayer in Holy Week, Psalm 51 on Lent Fridays, Psalm 145 on ordinary Sundays and Psalm 103 in Thanksgiving week.
 - Proverbs: one thought-group a day, the same at both offices.
 
 ## Decisions of 2026-12-08 (Nate), still standing

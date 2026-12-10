@@ -204,7 +204,10 @@ def main():
     for y, fn in YEARS:
         for r in csv.DictReader(open(os.path.join(V2, fn), encoding='utf-8')):
             r['_year'] = y; rows.append(r)
-    rows.sort(key=lambda r: (r['date'], {'MP': 0, 'DAY': 0, 'EP': 1}[r['office']]))
+    ORDER = {'MP': 0, 'DAY': 0, 'EP': 1, 'COMPLINE': 2}
+    unknown = sorted({r['office'] for r in rows} - set(ORDER))
+    assert not unknown, ('unknown office values in the v2 CSV', unknown)
+    rows.sort(key=lambda r: (r['date'], ORDER[r['office']]))
     dates = sorted({r['date'] for r in rows})
     d0 = dt.date.fromisoformat(dates[0])
     for i, d in enumerate(dates): assert d == (d0 + dt.timedelta(days=i)).isoformat(), ('gap', d)
@@ -258,10 +261,15 @@ def main():
                 for key, head in (('OT', 'First Testament'), ('PS', 'Psalm'), ('EP', 'Epistle'), ('GOS', 'Gospel')):
                     if s['slots'].get(key): ps.append({'heading': head, 'readings': slot_readings(bible, s['slots'][key], f'{W} set {week_code} {key}')})
                 day['offices'] = {
-                    'morning': {'title': 'The Principal Service', 'parts': ps + [{'heading': 'Psalms and Proverbs of the Day', 'sub': True}] + psalm_parts(r)},
-                    'evening': {'title': 'The Principal Service',
-                                'note': 'Sunday has a single set of readings for the day: the Principal Service, which begins on Saturday evening. No separate Sunday Evening Prayer is appointed.',
-                                'parts': ps}}
+                    'morning': {'title': 'The Principal Service', 'parts': ps + [{'heading': 'Psalms and Proverbs of the Day', 'sub': True}] + psalm_parts(r)}}
+                c = offs.get('COMPLINE')
+                assert c, ('Sunday without a Compline row', date)
+                cp = []
+                if c['ot']: cp.append({'heading': 'First Testament', 'readings': cell_readings(bible, c['ot'], W + ' compline ot')})
+                if c['nt']: cp.append({'heading': 'New Testament', 'readings': cell_readings(bible, c['nt'], W + ' compline nt')})
+                cp += psalm_parts(c)
+                # the 'tied to the Principal Service (n cross-reference links)' / 'rotation' kind is editorial and is not shown
+                day['offices']['evening'] = {'title': 'Compline (Sunday evening)', 'parts': cp, 'tab': 'Compline'}
             else:
                 day['title'] = f'{WD[wd]} in the week of {short(title_of(y, week_code))}'
                 nxt = by.get((dt.date.fromisoformat(date) + dt.timedelta(days=1)).isoformat())

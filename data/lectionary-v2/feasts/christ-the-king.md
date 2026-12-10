@@ -30,7 +30,7 @@ Jeremiah 23:5–8 *(the righteous Branch shall reign; and again: no longer "who 
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Nov 22 | Psalm 95:1–7 · Matthew 25:31–46<br>*Pss* Psalm 45; Psalm 100 · *Prov* Proverbs 7:22–23 | (the Principal Service set, split for personal reading) |
+| Sun Nov 22 | Psalm 95:1–7 · Matthew 25:31–46<br>*Pss* Psalm 45; Psalm 100 · *Prov* Proverbs 7:22–23 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 4; Luke 2:29–32 |
 | Mon Nov 23 | Exodus 15:1–18 · Mark 14:63–15:5<br>*Pss* Psalm 48; Psalm 48 · *Prov* Proverbs 7:24–27 | Isaiah 22:15–25 · James 5:12–20<br>*Pss* Psalm 37:17–24; Psalm 3 · *Prov* Proverbs 7:24–27 |
 | Tue Nov 24 | Exodus 15:19–16:3 · Mark 15:6–23<br>*Pss* Psalm 46; Psalm 82 · *Prov* Proverbs 8:1–4 | Isaiah 23:1–12 · 1 Thessalonians 1 · *echo* Philippians 2:6–10<br>*Pss* Psalm 37:25–33; Psalm 22:21–31 · *Prov* Proverbs 8:1–4 |
 | Wed Nov 25 | Exodus 16:4–12 · Mark 15:24–39 · *echo* 1 Thessalonians 5:2–6<br>*Pss* Psalm 47; Psalm 94 · *Prov* Proverbs 8:5–8 | Isaiah 23:13–18 · 1 Thessalonians 2:1–12<br>*Pss* Psalm 37:34–40; Psalm 1 · *Prov* Proverbs 8:5–8 |

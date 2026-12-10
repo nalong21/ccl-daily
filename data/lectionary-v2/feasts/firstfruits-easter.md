@@ -35,7 +35,7 @@ Isaiah 65:17–25 *(new heavens and a new earth; the new Jerusalem)* · Psalm 11
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Mar 28 | Psalm 118:1–2, 14–24 · Matthew 28:1–10<br>*Pss* Psalm 1; 150; Psalm 24 · *Prov* Proverbs 17:27–28 | (the Principal Service set, split for personal reading) |
+| Sun Mar 28 | Psalm 118:1–2, 14–24 · Matthew 28:1–10<br>*Pss* Psalm 1; 150; Psalm 24 · *Prov* Proverbs 17:27–28 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 91; Luke 2:29–32 |
 | Mon Mar 29 | Leviticus 16:29–17:7 · Matthew 28<br>*Pss* Psalm 2; Exodus 15:1–18 · *Prov* Proverbs 18:1–3 | Song of Songs 1:1–8 · Acts 1:1–11<br>*Pss* Psalm 82; Psalm 118 · *Prov* Proverbs 18:1–3 |
 | Tue Mar 30 | Leviticus 17:8–18:5 · John 1:1–21 · *echo* Mark 16:4–8<br>*Pss* Psalm 3; Exodus 15:1–18 · *Prov* Proverbs 18:4–5 | Song of Songs 1:9–17 · Acts 1:12–22<br>*Pss* Psalm 83:1–8; Psalm 118 · *Prov* Proverbs 18:4–5 |
 | Wed Mar 31 | Leviticus 18:6–23 · John 1:22–39<br>*Pss* Psalm 4; Exodus 15:1–18 · *Prov* Proverbs 18:6–8 | Song of Songs 2:1–9 · Acts 1:23–2:13<br>*Pss* Psalm 83:9–18; Psalm 118 · *Prov* Proverbs 18:6–8 |

@@ -35,7 +35,7 @@ Jeremiah 16:14–15 *(no longer "as the LORD lives who brought Israel out of Egy
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Oct 11 | Psalm 126 · John 7:1–2, 10, 37–39<br>*Pss* Psalm 16; Psalm 30 · *Prov* Proverbs 2:19–22 | (the Principal Service set, split for personal reading) |
+| Sun Oct 11 | Psalm 126 · John 7:1–2, 10, 37–39<br>*Pss* Psalm 16; Psalm 30 · *Prov* Proverbs 2:19–22 | **Compline:** 1 Peter 5:8–9<br>*Pss* Psalm 91; Luke 2:29–32 |
 | Mon Oct 12 | Genesis 8:15–9:7 · Mark 5:1–17 · *echo* Revelation 5:9–13<br>*Pss* Psalm 17; Psalm 119:1–16 · *Prov* Proverbs 3:1–4 | Isaiah 5:24–30 · Hebrews 6:9–20 · *echo* Revelation 4:8–11<br>*Pss* Psalm 19; Psalm 119:17–32 · *Prov* Proverbs 3:1–4 |
 | Tue Oct 13 | Genesis 9:8–29 · Mark 5:18–34 · *echo* Revelation 21:3–6<br>*Pss* Psalm 18:1–12; Psalm 119:33–48 · *Prov* Proverbs 3:5–8 | Isaiah 6:1–11 · Hebrews 7:1–10<br>*Pss* Psalm 20; Psalm 119:49–64 · *Prov* Proverbs 3:5–8 |
 | Wed Oct 14 | Genesis 10:1–31 · Mark 5:35–6:6 · *echo* Mark 12:29–33<br>*Pss* Psalm 18:13–25; Psalm 119:65–80 · *Prov* Proverbs 3:9–12 | Isaiah 6:12–7:9 · Hebrews 7:11–21<br>*Pss* Psalm 22:1–8; Psalm 119:81–96 · *Prov* Proverbs 3:9–12 |

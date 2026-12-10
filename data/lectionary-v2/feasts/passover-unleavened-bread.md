@@ -56,7 +56,7 @@ Isaiah 52:13–53:12 · Psalm 22 · Hebrews 10:16–25 · John 18:1–19:42 *(a 
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Mar 21 | Psalm 31:9–16; 118:1–2, 19–29 · Matthew 21:1–11; 26:14–27:66<br>*Pss* Psalm 142; Psalm 88 · *Prov* Proverbs 17:11–13 | (the Principal Service set, split for personal reading) |
+| Sun Mar 21 | Psalm 31:9–16; 118:1–2, 19–29 · Matthew 21:1–11; 26:14–27:66<br>*Pss* Psalm 142; Psalm 88 · *Prov* Proverbs 17:11–13 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 91; Luke 2:29–32 |
 | Mon Mar 22 | Leviticus 15:19–31 · Matthew 27:27–40<br>*Pss* Psalm 144; Psalm 109:21–31 · *Prov* Proverbs 17:14–15 | Isaiah 65:1–10 · Romans 15:22–33 · *echo* Matthew 20:18–22<br>*Pss* Psalm 79; Psalm 113; 114 · *Prov* Proverbs 17:14–15 |
 | Tue Mar 23 | Leviticus 15:32–16:14 · Matthew 27:41–53<br>*Pss* Psalm 145; Psalm 3 · *Prov* Proverbs 17:16–17 | Isaiah 65:11–19 · Romans 16:1–16<br>*Pss* Psalm 80:1–10; Psalm 115 · *Prov* Proverbs 17:16–17 |
 | Wed Mar 24 | Leviticus 16:15–28 · Matthew 27:54–66 · *echo* 1 Corinthians 5:6–7<br>*Pss* Psalm 146; Psalm 21 · *Prov* Proverbs 17:18–20 | Isaiah 65:20–66:4 · Romans 16:17–27<br>*Pss* Psalm 80:11–19; Psalm 116 · *Prov* Proverbs 17:18–20 |

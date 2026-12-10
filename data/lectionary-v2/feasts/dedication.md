@@ -41,7 +41,7 @@ Haggai 2:1–9 *(the latter glory of this house — the temple rebuilt after exi
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Dec 13 | Psalm 146:5–10 · Matthew 11:2–11<br>*Pss* Psalm 63; Psalm 10 · *Prov* Proverbs 10:10–12 | (the Principal Service set, split for personal reading) |
+| Sun Dec 13 | Psalm 146:5–10 · Matthew 11:2–11<br>*Pss* Psalm 63; Psalm 10 · *Prov* Proverbs 10:10–12 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 134; Luke 2:29–32 |
 | Mon Dec 14 | Exodus 23:20–24:2 · Matthew 5:38–6:4 · *echo* John 5:35–36<br>*Pss* Psalm 64; Luke 1:68–79 · *Prov* Proverbs 10:13–14 | Isaiah 29:22–30:6 · Colossians 1:24–2:5 · *echo* Hebrews 10:36–37<br>*Pss* Psalm 45:1–8; Luke 1:46–55 · *Prov* Proverbs 10:13–14 |
 | Tue Dec 15 | Exodus 24:3–18 · Matthew 6:5–18<br>*Pss* Psalm 65; Luke 1:68–79 · *Prov* Proverbs 10:15–16 | Isaiah 30:7–17 · Colossians 2:6–15 · *echo* Matthew 3:1–5<br>*Pss* Psalm 45:9–17; Luke 1:46–55 · *Prov* Proverbs 10:15–16 |
 | Wed Dec 16 | Exodus 25:1–22 · Matthew 6:19–30<br>*Pss* Psalm 66:1–15; Luke 1:68–79 · *Prov* Proverbs 10:17–18 | Isaiah 30:18–26 · Colossians 2:16–3:4<br>*Pss* Psalm 46; Luke 1:46–55 · *Prov* Proverbs 10:17–18 |

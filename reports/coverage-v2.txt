@@ -1,5 +1,5 @@
-CCL v2 draft — citations resolved: 11145/11145 (100.00%)
-Distinct citations: 4604
+CCL v2 draft — citations resolved: 11613/11613 (100.00%)
+Distinct citations: 4609
 Citations with part-verses (a/b/c, shown as whole verses): 56
 Days built: 1092 (2026-09-27 to 2029-09-22)
 Books used: Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation, 1 Maccabees

@@ -33,7 +33,7 @@ Leviticus 16:6–22 *(the two goats; the scapegoat)* · Psalm 130 *(with the LOR
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Oct 4 | Psalm 32 · Matthew 9:1–8<br>*Pss* Psalm 8; Psalm 34:1–11 · *Prov* Proverbs 1:24–27 | (the Principal Service set, split for personal reading) |
+| Sun Oct 4 | Psalm 32 · Matthew 9:1–8<br>*Pss* Psalm 8; Psalm 34:1–11 · *Prov* Proverbs 1:24–27 | **Compline:** Jeremiah 14:9<br>*Pss* Psalm 31:1–6; Luke 2:29–32 |
 | Mon Oct 5 | Genesis 4:9–26 · Mark 2:27–3:12 · *echo* Hebrews 9:7–9<br>*Pss* Psalm 9:1–16; Psalm 10 · *Prov* Proverbs 1:28–30 | Isaiah 3:1–12 · Hebrews 3:12–4:5<br>*Pss* Psalm 18:17–25; Psalm 106:20–28 · *Prov* Proverbs 1:28–30 |
 | Tue Oct 6 | Genesis 5:1–5, 21–24; 5:32–6:8 · Mark 3:13–30<br>*Pss* Psalm 9:17–20; 10:1–8; Psalm 14 · *Prov* Proverbs 1:31–33 | Isaiah 3:13–4:1 · Hebrews 4:6–13<br>*Pss* Psalm 18:26–34; Psalm 139:1–12 · *Prov* Proverbs 1:31–33 |
 | Wed Oct 7 | Genesis 6:9–7:4 · Mark 3:31–4:12<br>*Pss* Psalm 10:9–18; Psalm 33:12–22 · *Prov* Proverbs 2:1–4 | Isaiah 4:2–5:2 · Hebrews 4:14–5:5<br>*Pss* Psalm 18:35–42; Psalm 27 · *Prov* Proverbs 2:1–4 |
