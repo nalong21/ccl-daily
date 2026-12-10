@@ -341,7 +341,11 @@ def main():
            'Failures:'] + STATS['failures']
     open(os.path.join(ROOT, 'reports', 'coverage.txt'), 'w').write('\n'.join(rep) + '\n')
     print('\n'.join(rep[:5])); print('\n'.join(STATS['failures'][:40]))
-    return 0 if STATS['fail'] == 0 else 1
+    rc = 0 if STATS['fail'] == 0 else 1
+    # the DRAFT v2 section (site/v2/) is built by build_v2.py from data/lectionary-v2/; it never touches v1 output
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import build_v2
+    return rc or build_v2.main()
 
 if __name__ == '__main__':
     sys.exit(main())

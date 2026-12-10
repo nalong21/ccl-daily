@@ -12,6 +12,15 @@ Live site: https://ccl-daily.netlify.app
   only downloads the day it is showing.
 * Links are shareable: `?date=2026-12-08&office=evening`.
 
+## Draft v2 (`/v2/`)
+
+A clearly marked **draft** of CCL v2 is published at https://ccl-daily.netlify.app/v2/ alongside v1 (the root,
+unchanged apart from one small footer link). Every v2 page carries the banner “Draft — CCL v2, decisions pending”.
+It is the same app (Morning/Evening tabs, date picker, 4 PM Evening default, visitor-local today, WEBU text under every
+citation) reading `site/v2/data/`. See [`docs/V2.md`](docs/V2.md) for how v2's data is mapped, how it differs from v1,
+and the open data questions. Build: `python3 scripts/build.py` also runs `scripts/build_v2.py`
+(needs the `markdown` package for the feast pages; without it the committed pages are left as they are).
+
 ## Layout
 
 | Path | What |
@@ -82,4 +91,4 @@ To pick up new lectionary data, copy the updated CSVs into `data/lectionary/` an
 (non-zero exit) if any citation does not resolve; see `reports/coverage.txt`. Then commit and redeploy
 (the site is the static `site/` folder).
 
-Last build: 5,209 / 5,209 (including the Saturday Vespers sets; unique readings are the same 4,554 as before), citations resolved (100%) across 1,092 days.
+Last v1 build: 5,209 / 5,209 (including the Saturday Vespers sets; unique readings are the same 4,554 as before), citations resolved (100%) across 1,092 days.

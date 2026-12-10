@@ -1,0 +1,918 @@
+{
+ "TRU": {
+  "title": "☩ The Feast of Trumpets — The Great Trumpet Gathers",
+  "note": "*(the year turns; Sunday on or after Sept 21)*",
+  "line": "Isaiah 27:12–13 *(the great trumpet shall be blown, and they shall come which were ready to perish in Assyria, and the outcasts in the land of Egypt)* — *alt:* Joel 2:1, 12–17 · Psalm 81 *(blow up the trumpet in the new moon)* `[fixed psalm]` · 1 Corinthians 15:51–58 *(festal proper: at the last trump the dead are raised)* · Matthew 24:29–35 *(he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds)*",
+  "source": "June A via v1 Year 3 [TRU · kept*]",
+  "slots": {
+   "OT": "Isaiah 27:12–13 *(the great trumpet shall be blown, and they shall come which were ready to perish in Assyria, and the outcasts in the land of Egypt)* — *alt:* Joel 2:1, 12–17",
+   "PS": "Psalm 81 *(blow up the trumpet in the new moon)* `[fixed psalm]`",
+   "EP": "1 Corinthians 15:51–58 *(festal proper: at the last trump the dead are raised)*",
+   "GOS": "Matthew 24:29–35 *(he shall send his angels with a great sound of a trumpet, and they shall gather together his elect from the four winds)*"
+  },
+  "code": "TRU"
+ },
+ "ATO": {
+  "title": "☩ The Day of Atonement — Once for All",
+  "note": "",
+  "line": "Leviticus 16:6–22 *(the two goats; the scapegoat bears away iniquity)* `[fixed]` · Psalm 32 *(blessed is he whose sin is covered)* · Hebrews 9:11–14, 24–28 *(Christ entered once for all by his own blood)* · Matthew 9:1–8 *(the Son of man hath power on earth to forgive sins)*",
+  "source": "June A via v1 Year 3 [ATO · kept]",
+  "slots": {
+   "OT": "Leviticus 16:6–22 *(the two goats; the scapegoat bears away iniquity)* `[fixed]`",
+   "PS": "Psalm 32 *(blessed is he whose sin is covered)*",
+   "EP": "Hebrews 9:11–14, 24–28 *(Christ entered once for all by his own blood)*",
+   "GOS": "Matthew 9:1–8 *(the Son of man hath power on earth to forgive sins)*"
+  },
+  "code": "ATO"
+ },
+ "BTH": {
+  "title": "☩ The Feast of Booths — No Longer Egypt, but All the Lands",
+  "note": "",
+  "line": "Jeremiah 16:14–21 *(no more \"the LORD liveth, that brought up Israel out of Egypt,\" but \"out of the land of the north, and from all the lands\"; the Gentiles shall come from the ends of the earth — the cycle's spine, read at its Tabernacles)* — *festal alt:* Zechariah 14:16–19 *(all nations go up to keep the feast of tabernacles)* · Psalm 126 *(the great ingathering)* · Revelation 7:9–17 *(festal proper: the multitude with palms; he that sitteth on the throne shall dwell among them)* · John 7:1–2, 10, 37–39 *(rivers of living water on the great day of the feast)*",
+  "source": "June A via v1 Year 3 [BTH · kept*]",
+  "slots": {
+   "OT": "Jeremiah 16:14–21 *(no more \"the LORD liveth, that brought up Israel out of Egypt,\" but \"out of the land of the north, and from all the lands\"; the Gentiles shall come from the ends of the earth — the cycle's spine, read at its Tabernacles)* — *festal alt:* Zechariah 14:16–19 *(all nations go up to keep the feast of tabernacles)*",
+   "PS": "Psalm 126 *(the great ingathering)*",
+   "EP": "Revelation 7:9–17 *(festal proper: the multitude with palms; he that sitteth on the throne shall dwell among them)*",
+   "GOS": "John 7:1–2, 10, 37–39 *(rivers of living water on the great day of the feast)*"
+  },
+  "code": "BTH"
+ },
+ "KGD1": {
+  "title": "Kingdom 1 — The Great Commandment",
+  "note": "",
+  "line": "Deuteronomy 6:1–9 *(Hear, O Israel — the words Jesus quotes)* · Psalm 1 *(his delight is in the law of the LORD)* · Hebrews 13:9–16 *(let us go forth unto him without the camp; the sacrifice of praise)* · Matthew 22:34–46",
+  "source": "June A via v1 Year 3 [KGD1 · kept*]",
+  "slots": {
+   "OT": "Deuteronomy 6:1–9 *(Hear, O Israel — the words Jesus quotes)*",
+   "PS": "Psalm 1 *(his delight is in the law of the LORD)*",
+   "EP": "Hebrews 13:9–16 *(let us go forth unto him without the camp; the sacrifice of praise)*",
+   "GOS": "Matthew 22:34–46"
+  },
+  "code": "KGD1"
+ },
+ "KGD2": {
+  "title": "Kingdom 2 — Practice What You Preach",
+  "note": "*(omitted in a 5-Kingdom-week year)*",
+  "line": "Malachi 2:1–10 *(the priests caused many to stumble; have we not all one father?)* · Psalm 107:1–7, 33–37 *(gathered out of the lands, from the east and the west, from the north and the south)* · James 3:1–12 *(be not many masters; the tongue)* · Matthew 23:1–12",
+  "source": "June A via v1 Year 3 [KGD2 · kept*]",
+  "slots": {
+   "OT": "Malachi 2:1–10 *(the priests caused many to stumble; have we not all one father?)*",
+   "PS": "Psalm 107:1–7, 33–37 *(gathered out of the lands, from the east and the west, from the north and the south)*",
+   "EP": "James 3:1–12 *(be not many masters; the tongue)*",
+   "GOS": "Matthew 23:1–12"
+  },
+  "code": "KGD2"
+ },
+ "KGDAS": {
+  "title": "☩ All Saints — The Many from East and West",
+  "note": "*(Sunday nearest Nov 1)*",
+  "line": "Daniel 7:1–3, 15–18 *(the saints of the most High shall take the kingdom)* · Psalm 34:1–10, 22 · 1 John 3:1–3 *(festal proper: we shall be like him)* · Matthew 8:5–13 *(many shall come from the east and west, and shall sit down with Abraham, Isaac, and Jacob)*",
+  "source": "June A via v1 Year 3 [KGD3 default · moved]",
+  "slots": {
+   "OT": "Daniel 7:1–3, 15–18 *(the saints of the most High shall take the kingdom)*",
+   "PS": "Psalm 34:1–10, 22",
+   "EP": "1 John 3:1–3 *(festal proper: we shall be like him)*",
+   "GOS": "Matthew 8:5–13 *(many shall come from the east and west, and shall sit down with Abraham, Isaac, and Jacob)*"
+  },
+  "code": "KGDAS"
+ },
+ "KGD4": {
+  "title": "Kingdom 4 — The Wise and Foolish Virgins",
+  "note": "",
+  "line": "Amos 5:18–24 *(the day of the LORD is darkness; let judgment run down as waters)* · Psalm 70 *(make haste, O God)* · Hebrews 10:19–25, 35–39 *(the day approaching; we are not of them who draw back)* · Matthew 25:1–13",
+  "source": "June A via v1 Year 3 [KGD4 · kept*]",
+  "slots": {
+   "OT": "Amos 5:18–24 *(the day of the LORD is darkness; let judgment run down as waters)*",
+   "PS": "Psalm 70 *(make haste, O God)*",
+   "EP": "Hebrews 10:19–25, 35–39 *(the day approaching; we are not of them who draw back)*",
+   "GOS": "Matthew 25:1–13"
+  },
+  "code": "KGD4"
+ },
+ "KGD5": {
+  "title": "Kingdom 5 — The Talents",
+  "note": "",
+  "line": "Zephaniah 1:7, 12–18 *(the day of the LORD is at hand)* · Psalm 90:1–8, 12 *(teach us to number our days)* · Hebrews 12:18–29 *(ye are come unto mount Sion; a kingdom which cannot be moved)* · Matthew 25:14–30",
+  "source": "June A via v1 Year 3 [KGD5 · kept]",
+  "slots": {
+   "OT": "Zephaniah 1:7, 12–18 *(the day of the LORD is at hand)*",
+   "PS": "Psalm 90:1–8, 12 *(teach us to number our days)*",
+   "EP": "Hebrews 12:18–29 *(ye are come unto mount Sion; a kingdom which cannot be moved)*",
+   "GOS": "Matthew 25:14–30"
+  },
+  "code": "KGD5"
+ },
+ "KGDTG": {
+  "title": "☩ Thanksgiving — The Harvest Gathered In",
+  "note": "*(the Sunday before Christ the King; an optional Thanksgiving Day set is on the feast page)*",
+  "line": "Deuteronomy 8:7–18 *(a good land; when thou hast eaten and art full, then thou shalt bless the LORD)* · Psalm 147:1–14 *(he gathereth together the outcasts of Israel; he covereth the heaven with clouds and prepareth rain)* · 2 Corinthians 9:6–15 *(festal proper: he that soweth bountifully; thanks be unto God for his unspeakable gift)* · Matthew 6:25–33 *(consider the lilies; seek ye first the kingdom)*",
+  "source": "June A via v1 Year 3 [last Kingdom week · new]",
+  "slots": {
+   "OT": "Deuteronomy 8:7–18 *(a good land; when thou hast eaten and art full, then thou shalt bless the LORD)*",
+   "PS": "Psalm 147:1–14 *(he gathereth together the outcasts of Israel; he covereth the heaven with clouds and prepareth rain)*",
+   "EP": "2 Corinthians 9:6–15 *(festal proper: he that soweth bountifully; thanks be unto God for his unspeakable gift)*",
+   "GOS": "Matthew 6:25–33 *(consider the lilies; seek ye first the kingdom)*"
+  },
+  "code": "KGDTG"
+ },
+ "CTK": {
+  "title": "Christ the King — The Shepherd-King Gathers the Remnant",
+  "note": "",
+  "line": "Jeremiah 23:1–8 *(woe to the shepherds that scatter; I will gather the remnant of my flock out of all countries; the righteous Branch; and again: no more \"out of the land of Egypt,\" but \"out of the north country, and from all countries\" — the spine completed)* — *alt:* Ezekiel 34:11–16, 20–24 · Psalm 95:1–7a · Hebrews 2:5–9 *(we see Jesus crowned with glory and honour)* — *festal alt:* 1 Corinthians 15:20–28 · Matthew 25:31–46 *(before him shall be gathered all nations)*",
+  "source": "June A via v1 Year 3 [CTK · kept*]",
+  "slots": {
+   "OT": "Jeremiah 23:1–8 *(woe to the shepherds that scatter; I will gather the remnant of my flock out of all countries; the righteous Branch; and again: no more \"out of the land of Egypt,\" but \"out of the north country, and from all countries\" — the spine completed)* — *alt:* Ezekiel 34:11–16, 20–24",
+   "PS": "Psalm 95:1–7a",
+   "EP": "Hebrews 2:5–9 *(we see Jesus crowned with glory and honour)* — *festal alt:* 1 Corinthians 15:20–28",
+   "GOS": "Matthew 25:31–46 *(before him shall be gathered all nations)*"
+  },
+  "code": "CTK"
+ },
+ "ADV1": {
+  "title": "Advent I — The Coming of the Son of Man",
+  "note": "",
+  "line": "Isaiah 2:1–5 *(all nations shall flow unto it)* · Psalm 122 · Romans 13:11–14 *(seasonal proper: the night is far spent)* · Matthew 24:36–44",
+  "source": "June A via v1 Year 3 [ADV1 · kept]",
+  "slots": {
+   "OT": "Isaiah 2:1–5 *(all nations shall flow unto it)*",
+   "PS": "Psalm 122",
+   "EP": "Romans 13:11–14 *(seasonal proper: the night is far spent)*",
+   "GOS": "Matthew 24:36–44"
+  },
+  "code": "ADV1"
+ },
+ "ADV2": {
+  "title": "Advent II — The Ensign for the Nations",
+  "note": "",
+  "line": "Isaiah 11:1–12 *(the root of Jesse; an ensign for the people; he shall gather the dispersed of Judah from the four corners of the earth)* · Psalm 72:1–7, 18–19 · Romans 15:4–13 *(seasonal proper: there shall be a root of Jesse; in him shall the Gentiles trust)* · Matthew 3:1–12",
+  "source": "June A via v1 Year 3 [ADV2 · kept*]",
+  "slots": {
+   "OT": "Isaiah 11:1–12 *(the root of Jesse; an ensign for the people; he shall gather the dispersed of Judah from the four corners of the earth)*",
+   "PS": "Psalm 72:1–7, 18–19",
+   "EP": "Romans 15:4–13 *(seasonal proper: there shall be a root of Jesse; in him shall the Gentiles trust)*",
+   "GOS": "Matthew 3:1–12"
+  },
+  "code": "ADV2"
+ },
+ "ADV3": {
+  "title": "Advent III — Are You the One?",
+  "note": "",
+  "line": "Isaiah 35:1–10 *(the ransomed of the LORD shall return, and come to Zion)* · Psalm 146:5–10 · James 5:7–10 *(be patient unto the coming of the Lord)* · Matthew 11:2–11",
+  "source": "June A via v1 Year 3 [ADV3 · kept]",
+  "slots": {
+   "OT": "Isaiah 35:1–10 *(the ransomed of the LORD shall return, and come to Zion)*",
+   "PS": "Psalm 146:5–10",
+   "EP": "James 5:7–10 *(be patient unto the coming of the Lord)*",
+   "GOS": "Matthew 11:2–11"
+  },
+  "code": "ADV3"
+ },
+ "ADV4": {
+  "title": "Advent IV — Emmanuel, God With Us",
+  "note": "",
+  "line": "Isaiah 7:10–16 · Psalm 80:1–7, 17–19 *(turn us again, O God)* · Romans 1:1–7 *(seasonal proper: promised afore by his prophets)* · Matthew 1:18–25",
+  "source": "June A via v1 Year 3 [ADV4 · kept]",
+  "slots": {
+   "OT": "Isaiah 7:10–16",
+   "PS": "Psalm 80:1–7, 17–19 *(turn us again, O God)*",
+   "EP": "Romans 1:1–7 *(seasonal proper: promised afore by his prophets)*",
+   "GOS": "Matthew 1:18–25"
+  },
+  "code": "ADV4"
+ },
+ "NATDAY": {
+  "title": "The Nativity of the Lord — The Word Tabernacled Among Us",
+  "note": "",
+  "line": "Isaiah 9:2–7 · Psalm 96 · Titus 2:11–14 · John 1:1–14 *(the Word was made flesh, and dwelt among us)* — *crèche alternative:* Luke 2:1–20",
+  "source": "June A via v1 Year 3 [NAT · kept]",
+  "slots": {
+   "OT": "Isaiah 9:2–7",
+   "PS": "Psalm 96",
+   "EP": "Titus 2:11–14",
+   "GOS": "John 1:1–14 *(the Word was made flesh, and dwelt among us)* — *crèche alternative:* Luke 2:1–20"
+  },
+  "code": "NATDAY"
+ },
+ "NAT1": {
+  "title": "First Sunday after Christmas — Rachel Comforted",
+  "note": "*(when Dec 25 is a Sunday, this set is read at a weekday office on Dec 26–31; see the flex rules)*",
+  "line": "Jeremiah 31:10–17 *(he that scattered Israel will gather him; Rachel weeping for her children; they shall come again from the land of the enemy)* · Psalm 148 · Hebrews 2:10–18 *(bringing many sons unto glory; not ashamed to call them brethren)* · Matthew 2:13–23 *(\"Out of Egypt have I called my son\" and \"Rachel weeping\" — the Exodus absorbed into the return)*",
+  "source": "June A via v1 Year 3 [NAT (Christmas 1) · kept*]",
+  "slots": {
+   "OT": "Jeremiah 31:10–17 *(he that scattered Israel will gather him; Rachel weeping for her children; they shall come again from the land of the enemy)*",
+   "PS": "Psalm 148",
+   "EP": "Hebrews 2:10–18 *(bringing many sons unto glory; not ashamed to call them brethren)*",
+   "GOS": "Matthew 2:13–23 *(\"Out of Egypt have I called my son\" and \"Rachel weeping\" — the Exodus absorbed into the return)*"
+  },
+  "code": "NAT1"
+ },
+ "XM2": {
+  "title": "The Holy Name",
+  "note": "*(only when Jan 1 is a Sunday)*",
+  "line": "Numbers 6:22–27 *(they shall put my name upon the children of Israel)* · Psalm 8 · Philippians 2:5–11 *(the name which is above every name)* · Luke 2:15–21",
+  "source": "June A via v1 Year 3 [XM2 · kept]",
+  "slots": {
+   "OT": "Numbers 6:22–27 *(they shall put my name upon the children of Israel)*",
+   "PS": "Psalm 8",
+   "EP": "Philippians 2:5–11 *(the name which is above every name)*",
+   "GOS": "Luke 2:15–21"
+  },
+  "code": "XM2"
+ },
+ "EPI": {
+  "title": "The Epiphany — Light to the Nations",
+  "note": "",
+  "line": "Isaiah 60:1–6 *(the Gentiles shall come to thy light; thy sons shall come from far)* · Psalm 72:1–7, 10–14 · Ephesians 3:1–12 *(seasonal proper: the Gentiles fellowheirs)* · Matthew 2:1–12",
+  "source": "June A via v1 Year 3 [EPI · kept]",
+  "slots": {
+   "OT": "Isaiah 60:1–6 *(the Gentiles shall come to thy light; thy sons shall come from far)*",
+   "PS": "Psalm 72:1–7, 10–14",
+   "EP": "Ephesians 3:1–12 *(seasonal proper: the Gentiles fellowheirs)*",
+   "GOS": "Matthew 2:1–12"
+  },
+  "code": "EPI"
+ },
+ "BAP": {
+  "title": "Baptism of the Lord — Beloved Son",
+  "note": "",
+  "line": "Isaiah 42:1–9 *(a light of the Gentiles)* · Psalm 29 · Acts 10:34–43 *(in every nation he that feareth him is accepted)* · Matthew 3:13–17",
+  "source": "June A via v1 Year 3 [BAP · kept]",
+  "slots": {
+   "OT": "Isaiah 42:1–9 *(a light of the Gentiles)*",
+   "PS": "Psalm 29",
+   "EP": "Acts 10:34–43 *(in every nation he that feareth him is accepted)*",
+   "GOS": "Matthew 3:13–17"
+  },
+  "code": "BAP"
+ },
+ "LGT1": {
+  "title": "Light 1 — Come and See",
+  "note": "",
+  "line": "Isaiah 49:1–7 *(I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth)* · Psalm 40:1–11 · Hebrews 1:1–4 *(God spake in time past by the prophets; now by his Son)* · John 1:29–42",
+  "source": "June A via v1 Year 3 [LGT1 · kept]",
+  "slots": {
+   "OT": "Isaiah 49:1–7 *(I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth)*",
+   "PS": "Psalm 40:1–11",
+   "EP": "Hebrews 1:1–4 *(God spake in time past by the prophets; now by his Son)*",
+   "GOS": "John 1:29–42"
+  },
+  "code": "LGT1"
+ },
+ "LGT2": {
+  "title": "Light 2 — The Light Has Dawned",
+  "note": "",
+  "line": "Isaiah 9:1–4 *(Galilee of the nations)* · Psalm 27:1, 4–9 · James 1:2–8 *(count it all joy; ask of God wisdom)* · Matthew 4:12–23",
+  "source": "June A via v1 Year 3 [LGT2 · kept]",
+  "slots": {
+   "OT": "Isaiah 9:1–4 *(Galilee of the nations)*",
+   "PS": "Psalm 27:1, 4–9",
+   "EP": "James 1:2–8 *(count it all joy; ask of God wisdom)*",
+   "GOS": "Matthew 4:12–23"
+  },
+  "code": "LGT2"
+ },
+ "LGT3": {
+  "title": "Light 3 — The Beatitudes",
+  "note": "*(the new Sinai begins)*",
+  "line": "Micah 6:1–8 · Psalm 15 · James 1:9–18 *(the brother of low degree exalted; every perfect gift from above)* · Matthew 5:1–12",
+  "source": "June A via v1 Year 3 [LGT3 · kept]",
+  "slots": {
+   "OT": "Micah 6:1–8",
+   "PS": "Psalm 15",
+   "EP": "James 1:9–18 *(the brother of low degree exalted; every perfect gift from above)*",
+   "GOS": "Matthew 5:1–12"
+  },
+  "code": "LGT3"
+ },
+ "LGT4": {
+  "title": "Light 4 — Salt and Light",
+  "note": "",
+  "line": "Isaiah 58:1–12 · Psalm 112:1–9 · James 1:19–27 *(be ye doers of the word)* · Matthew 5:13–20",
+  "source": "June A via v1 Year 3 [LGT4 · kept]",
+  "slots": {
+   "OT": "Isaiah 58:1–12",
+   "PS": "Psalm 112:1–9",
+   "EP": "James 1:19–27 *(be ye doers of the word)*",
+   "GOS": "Matthew 5:13–20"
+  },
+  "code": "LGT4"
+ },
+ "LGT5": {
+  "title": "Light 5 — Choose Life",
+  "note": "",
+  "line": "Deuteronomy 30:15–20 · Psalm 119:1–8 · James 2:1–13 *(the royal law; no respect of persons)* · Matthew 5:21–37",
+  "source": "June A via v1 Year 3 [LGT5 · kept]",
+  "slots": {
+   "OT": "Deuteronomy 30:15–20",
+   "PS": "Psalm 119:1–8",
+   "EP": "James 2:1–13 *(the royal law; no respect of persons)*",
+   "GOS": "Matthew 5:21–37"
+  },
+  "code": "LGT5"
+ },
+ "LGT6": {
+  "title": "Light 6 — Love Your Enemies; Be Perfect",
+  "note": "",
+  "line": "Leviticus 19:1–2, 9–18 · Psalm 119:33–40 · James 2:14–26 *(faith without works is dead)* · Matthew 5:38–48",
+  "source": "June A via v1 Year 3 [LGT6 · kept]",
+  "slots": {
+   "OT": "Leviticus 19:1–2, 9–18",
+   "PS": "Psalm 119:33–40",
+   "EP": "James 2:14–26 *(faith without works is dead)*",
+   "GOS": "Matthew 5:38–48"
+  },
+  "code": "LGT6"
+ },
+ "LGT7": {
+  "title": "Light 7 — The House on the Rock",
+  "note": "*(only in late-Easter years)*",
+  "line": "Isaiah 28:14–18 *(I lay in Zion for a foundation a stone, a tried stone; the waters shall overflow the hiding place)* · Psalm 62:1–8 *(he only is my rock and my salvation)* · Jude 20–25 *(building up yourselves on your most holy faith; unto him that is able to keep you from falling)* · Matthew 7:21–29 *(the rain descended, and the floods came — it fell not)*",
+  "source": "June A via v1 Year 3 [LGT7 · new]",
+  "slots": {
+   "OT": "Isaiah 28:14–18 *(I lay in Zion for a foundation a stone, a tried stone; the waters shall overflow the hiding place)*",
+   "PS": "Psalm 62:1–8 *(he only is my rock and my salvation)*",
+   "EP": "Jude 20–25 *(building up yourselves on your most holy faith; unto him that is able to keep you from falling)*",
+   "GOS": "Matthew 7:21–29 *(the rain descended, and the floods came — it fell not)*"
+  },
+  "code": "LGT7"
+ },
+ "TRF": {
+  "title": "Last Sunday before Lent — The Transfiguration",
+  "note": "",
+  "line": "Exodus 24:12–18 *(Moses on the mount; the glory; the cloud)* · Psalm 2 · 2 Peter 1:16–21 *(festal proper: eyewitnesses of his majesty in the holy mount)* · Matthew 17:1–9",
+  "source": "June A via v1 Year 3 [TRF · kept]",
+  "slots": {
+   "OT": "Exodus 24:12–18 *(Moses on the mount; the glory; the cloud)*",
+   "PS": "Psalm 2",
+   "EP": "2 Peter 1:16–21 *(festal proper: eyewitnesses of his majesty in the holy mount)*",
+   "GOS": "Matthew 17:1–9"
+  },
+  "code": "TRF"
+ },
+ "ASH": {
+  "title": "Ash Wednesday — Return to Me",
+  "note": "",
+  "line": "Joel 2:1–2, 12–17 *(blow ye the trumpet; turn ye even to me with all your heart)* · Psalm 51:1–17 · 2 Corinthians 5:20b–6:10 *(seasonal proper: be ye reconciled to God)* · Matthew 6:1–6, 16–21",
+  "source": "June A via v1 Year 3 [fixed]",
+  "slots": {
+   "OT": "Joel 2:1–2, 12–17 *(blow ye the trumpet; turn ye even to me with all your heart)*",
+   "PS": "Psalm 51:1–17",
+   "EP": "2 Corinthians 5:20b–6:10 *(seasonal proper: be ye reconciled to God)*",
+   "GOS": "Matthew 6:1–6, 16–21"
+  },
+  "code": "ASH"
+ },
+ "LNT1": {
+  "title": "Lent 1 — The Burnt Offering: Wholly Given",
+  "note": "*(Movement I)*",
+  "line": "Leviticus 1:3–9 · Psalm 40:6–10 · Hebrews 10:5–10 · Matthew 4:1–11",
+  "source": "Foundations (implemented)",
+  "slots": {
+   "OT": "Leviticus 1:3–9",
+   "PS": "Psalm 40:6–10",
+   "EP": "Hebrews 10:5–10",
+   "GOS": "Matthew 4:1–11"
+  },
+  "code": "LNT1",
+  "displaced": {
+   "ref": "Genesis 2:15–17; 3:1–7",
+   "note": "the fall"
+  }
+ },
+ "LNT2": {
+  "title": "Lent 2 — The Sin Offering: Sin's Reach",
+  "note": "*(Movement II)*",
+  "line": "Leviticus 4:27–31 · Psalm 51:1–12 · Hebrews 10:1–4 *(the blood that can never take away sins)* · John 3:1–17",
+  "source": "Foundations (implemented)",
+  "slots": {
+   "OT": "Leviticus 4:27–31",
+   "PS": "Psalm 51:1–12",
+   "EP": "Hebrews 10:1–4 *(the blood that can never take away sins)*",
+   "GOS": "John 3:1–17"
+  },
+  "code": "LNT2",
+  "displaced": {
+   "ref": "Genesis 12:1–4a",
+   "note": "the call of Abram"
+  }
+ },
+ "LNT3": {
+  "title": "Lent 3 — The Fire Never Out: Holy Insufficiency",
+  "note": "*(Movement II)*",
+  "line": "Leviticus 6:8–13 *(the fire on the altar shall not go out)* · Psalm 50:7–15 · Hebrews 9:6–10 *(gifts that cannot perfect the conscience)* · John 4:5–26 *(the living water the well cannot give)*",
+  "source": "Foundations (implemented)",
+  "slots": {
+   "OT": "Leviticus 6:8–13 *(the fire on the altar shall not go out)*",
+   "PS": "Psalm 50:7–15",
+   "EP": "Hebrews 9:6–10 *(gifts that cannot perfect the conscience)*",
+   "GOS": "John 4:5–26 *(the living water the well cannot give)*"
+  },
+  "code": "LNT3",
+  "displaced": {
+   "ref": "Exodus 17:1–7",
+   "note": "water from the rock"
+  }
+ },
+ "LNT4": {
+  "title": "Lent 4 — The Blood Is the Life: Once for All",
+  "note": "*(Movement III)*",
+  "line": "Leviticus 17:10–12 · Psalm 49:7–9, 15 · Hebrews 9:24–28 · John 9:1–41",
+  "source": "Foundations (implemented)",
+  "slots": {
+   "OT": "Leviticus 17:10–12",
+   "PS": "Psalm 49:7–9, 15",
+   "EP": "Hebrews 9:24–28",
+   "GOS": "John 9:1–41"
+  },
+  "code": "LNT4",
+  "displaced": {
+   "ref": "1 Samuel 16:1–13",
+   "note": "the LORD looks on the heart"
+  }
+ },
+ "LNT5": {
+  "title": "Lent 5 — Be Holy; Love: the Answering Life",
+  "note": "*(Movement III)*",
+  "line": "Leviticus 19:1–2, 17–18 *(be holy; love your neighbor — with Rom 12:1, the living sacrifice)* · Psalm 26:1–8 · Hebrews 10:19–25 *(by the blood, draw near; stir one another to love)* · John 11:1–45 *The communion telos arrives at Maundy Thursday: the peace-offering meal fulfilled in the Supper.*",
+  "source": "Foundations (implemented)",
+  "slots": {
+   "OT": "Leviticus 19:1–2, 17–18 *(be holy; love your neighbor — with Rom 12:1, the living sacrifice)*",
+   "PS": "Psalm 26:1–8",
+   "EP": "Hebrews 10:19–25 *(by the blood, draw near; stir one another to love)*",
+   "GOS": "John 11:1–45 *The communion telos arrives at Maundy Thursday: the peace-offering meal fulfilled in the Supper.*"
+  },
+  "code": "LNT5",
+  "displaced": {
+   "ref": "Ezekiel 37:1–14",
+   "note": "the valley of dry bones"
+  }
+ },
+ "PAL": {
+  "title": "Palm / Passion Sunday — Hosanna; the Passion",
+  "note": "",
+  "line": "Isaiah 50:4–9a · Psalm 118:1–2, 19–29 *(palms)* / Psalm 31:9–16 *(passion)* · Philippians 2:5–11 · Matthew 21:1–11 *(palms)* / Matthew 26:14–27:66 *(passion)*",
+  "source": "June A via v1 Year 3 [PAL · kept]",
+  "slots": {
+   "OT": "Isaiah 50:4–9a",
+   "PS": "Psalm 118:1–2, 19–29 *(palms)* / Psalm 31:9–16 *(passion)*",
+   "EP": "Philippians 2:5–11",
+   "GOS": "Matthew 21:1–11 *(palms)* / Matthew 26:14–27:66 *(passion)*"
+  },
+  "code": "PAL"
+ },
+ "MTH": {
+  "title": "Maundy Thursday — The Passover Meal; the New Commandment",
+  "note": "",
+  "line": "Exodus 12:1–14 · Psalm 116:1–2, 12–19 *(the cup of salvation)* · 1 Corinthians 11:23–26 · John 13:1–17, 31b–35",
+  "source": "June A via v1 Year 3 [fixed]",
+  "slots": {
+   "OT": "Exodus 12:1–14",
+   "PS": "Psalm 116:1–2, 12–19 *(the cup of salvation)*",
+   "EP": "1 Corinthians 11:23–26",
+   "GOS": "John 13:1–17, 31b–35"
+  },
+  "code": "MTH"
+ },
+ "GFR": {
+  "title": "Good Friday — Christ Our Passover",
+  "note": "",
+  "line": "Isaiah 52:13–53:12 · Psalm 22 · Hebrews 10:16–25 · John 18:1–19:42 *(a bone of him shall not be broken, Jn 19:36)*",
+  "source": "June A via v1 Year 3 [fixed]",
+  "slots": {
+   "OT": "Isaiah 52:13–53:12",
+   "PS": "Psalm 22",
+   "EP": "Hebrews 10:16–25",
+   "GOS": "John 18:1–19:42 *(a bone of him shall not be broken, Jn 19:36)*"
+  },
+  "code": "GFR"
+ },
+ "VIG": {
+  "title": "Holy Saturday / The Great Vigil — From Death to Firstfruits",
+  "note": "",
+  "line": "*Vigil of the Word:* Genesis 1 · Genesis 22 · Exodus 14 · Isaiah 55 · Ezekiel 37 · Zephaniah 3 *(the ingathering: \"at that time will I bring you again, even in the time that I gather you,\" 3:20)* *Responses:* Exodus 15 · Psalm 42 · Psalm 98 Epistle: Romans 6:3–11 · Gospel: Matthew 28:1–10",
+  "source": "June A via v1 Year 3 [kept]",
+  "slots": {
+   "OT": "*Vigil of the Word:* Genesis 1 · Genesis 22 · Exodus 14 · Isaiah 55 · Ezekiel 37 · Zephaniah 3 *(the ingathering: \"at that time will I bring you again, even in the time that I gather you,\" 3:20)* *Responses:* Exodus 15",
+   "PS": "Psalm 42 · Psalm 98 Epistle: Romans 6:3–11",
+   "GOS": "Matthew 28:1–10"
+  },
+  "code": "VIG"
+ },
+ "EAS": {
+  "title": "Easter Day — Christ the Firstfruits",
+  "note": "",
+  "line": "Isaiah 25:6–9 *(a feast for all people; he will swallow up death in victory)* · Psalm 118:1–2, 14–24 · Acts 10:34–43 — *alt. epistle:* 1 Corinthians 15:20–23 *(now is Christ risen from the dead, and become the firstfruits of them that slept)* · Matthew 28:1–10",
+  "source": "June A via v1 Year 3 [EAS · kept]",
+  "slots": {
+   "OT": "Isaiah 25:6–9 *(a feast for all people; he will swallow up death in victory)*",
+   "PS": "Psalm 118:1–2, 14–24",
+   "EP": "Acts 10:34–43 — *alt. epistle:* 1 Corinthians 15:20–23 *(now is Christ risen from the dead, and become the firstfruits of them that slept)*",
+   "GOS": "Matthew 28:1–10"
+  },
+  "code": "EAS"
+ },
+ "EAS2": {
+  "title": "Easter 2 — A New Thing",
+  "note": "",
+  "line": "Isaiah 43:16–21 *(which maketh a way in the sea; remember ye not the former things; I will do a new thing)* — *alt:* Exodus 14:10–31 · Psalm 16 · Acts 2:14a, 22–32 · John 20:19–31",
+  "source": "June A via v1 Year 3 [EAS2 · kept*]",
+  "slots": {
+   "OT": "Isaiah 43:16–21 *(which maketh a way in the sea; remember ye not the former things; I will do a new thing)* — *alt:* Exodus 14:10–31",
+   "PS": "Psalm 16",
+   "EP": "Acts 2:14a, 22–32",
+   "GOS": "John 20:19–31"
+  },
+  "code": "EAS2"
+ },
+ "EAS3": {
+  "title": "Easter 3 — The Ransomed Return with Singing",
+  "note": "",
+  "line": "Isaiah 51:9–11 *(art thou not it which hath dried the sea; the redeemed of the LORD shall return, and come with singing unto Zion)* — *alt:* Exodus 15:1–18 · Psalm 116:1–4, 12–19 · Acts 2:14a, 36–41 *(the promise is to all that are afar off)* · Luke 24:13–35",
+  "source": "June A via v1 Year 3 [EAS3 · kept*]",
+  "slots": {
+   "OT": "Isaiah 51:9–11 *(art thou not it which hath dried the sea; the redeemed of the LORD shall return, and come with singing unto Zion)* — *alt:* Exodus 15:1–18",
+   "PS": "Psalm 116:1–4, 12–19",
+   "EP": "Acts 2:14a, 36–41 *(the promise is to all that are afar off)*",
+   "GOS": "Luke 24:13–35"
+  },
+  "code": "EAS3"
+ },
+ "EAS4": {
+  "title": "Easter 4 — Good Shepherd Sunday",
+  "note": "",
+  "line": "Ezekiel 34:11–16 *(I will gather them from the countries)* · Psalm 23 · Acts 2:42–47 · John 10:1–10",
+  "source": "June A via v1 Year 3 [EAS4 · kept]",
+  "slots": {
+   "OT": "Ezekiel 34:11–16 *(I will gather them from the countries)*",
+   "PS": "Psalm 23",
+   "EP": "Acts 2:42–47",
+   "GOS": "John 10:1–10"
+  },
+  "code": "EAS4"
+ },
+ "EAS5": {
+  "title": "Easter 5 — The Way, the Truth, the Life",
+  "note": "",
+  "line": "Deuteronomy 30:1–6 *(the LORD will gather thee from all the nations whither he hath scattered thee; he will circumcise thine heart)* · Psalm 31:1–5, 15–16 · Acts 7:55–60 · John 14:1–14",
+  "source": "June A via v1 Year 3 [EAS5 · kept*]",
+  "slots": {
+   "OT": "Deuteronomy 30:1–6 *(the LORD will gather thee from all the nations whither he hath scattered thee; he will circumcise thine heart)*",
+   "PS": "Psalm 31:1–5, 15–16",
+   "EP": "Acts 7:55–60",
+   "GOS": "John 14:1–14"
+  },
+  "code": "EAS5"
+ },
+ "EAS6": {
+  "title": "Easter 6 — I Will Not Leave You Comfortless",
+  "note": "",
+  "line": "Isaiah 41:17–20 *(I will open rivers in high places)* · Psalm 66:8–20 · Acts 17:22–31 *(he hath made of one blood all nations)* · John 14:15–21",
+  "source": "June A via v1 Year 3 [EAS6 · kept]",
+  "slots": {
+   "OT": "Isaiah 41:17–20 *(I will open rivers in high places)*",
+   "PS": "Psalm 66:8–20",
+   "EP": "Acts 17:22–31 *(he hath made of one blood all nations)*",
+   "GOS": "John 14:15–21"
+  },
+  "code": "EAS6"
+ },
+ "ASC": {
+  "title": "The Ascension — The Enthroned King",
+  "note": "",
+  "line": "Daniel 7:13–14 *(all people, nations, and languages should serve him)* · Psalm 47 · Acts 1:1–11 *(unto the uttermost part of the earth)* · Luke 24:44–53",
+  "source": "June A via v1 Year 3 [Thursday · kept]",
+  "slots": {
+   "OT": "Daniel 7:13–14 *(all people, nations, and languages should serve him)*",
+   "PS": "Psalm 47",
+   "EP": "Acts 1:1–11 *(unto the uttermost part of the earth)*",
+   "GOS": "Luke 24:44–53"
+  },
+  "code": "ASC"
+ },
+ "EAS7": {
+  "title": "Easter 7 — That They May Be One",
+  "note": "",
+  "line": "Ezekiel 39:21–29 *(when I have gathered them out of their enemies' lands; I have poured out my spirit)* · Psalm 68:1–10, 32–35 · Acts 1:6–14 · John 17:1–11",
+  "source": "June A via v1 Year 3 [EAS7 · kept]",
+  "slots": {
+   "OT": "Ezekiel 39:21–29 *(when I have gathered them out of their enemies' lands; I have poured out my spirit)*",
+   "PS": "Psalm 68:1–10, 32–35",
+   "EP": "Acts 1:6–14",
+   "GOS": "John 17:1–11"
+  },
+  "code": "EAS7"
+ },
+ "PEN": {
+  "title": "The Day of Pentecost — The Spirit Poured Out; Torah Written on the Heart",
+  "note": "",
+  "line": "Numbers 11:24–30 *(\"would God that all the LORD's people were prophets\")* · Psalm 104:24–34, 35b · Acts 2:1–21 *(every nation under heaven)* · John 14:8–17, 25–27",
+  "source": "June A via v1 Year 3 [PEN · kept]",
+  "slots": {
+   "OT": "Numbers 11:24–30 *(\"would God that all the LORD's people were prophets\")*",
+   "PS": "Psalm 104:24–34, 35b",
+   "EP": "Acts 2:1–21 *(every nation under heaven)*",
+   "GOS": "John 14:8–17, 25–27"
+  },
+  "code": "PEN"
+ },
+ "TRI": {
+  "title": "Trinity Sunday — Baptize in the Triune Name",
+  "note": "",
+  "line": "Genesis 1:1–2:4a · Psalm 8 · 2 Corinthians 13:11–14 *(festal proper: the Trinitarian benediction)* · Matthew 28:16–20 *(teach all nations)*",
+  "source": "June A via v1 Year 3 [TRI · kept, citation corrected]",
+  "slots": {
+   "OT": "Genesis 1:1–2:4a",
+   "PS": "Psalm 8",
+   "EP": "2 Corinthians 13:11–14 *(festal proper: the Trinitarian benediction)*",
+   "GOS": "Matthew 28:16–20 *(teach all nations)*"
+  },
+  "code": "TRI"
+ },
+ "ORD1": {
+  "title": "After Pentecost 1 — The Harvest Is Plentiful",
+  "note": "",
+  "line": "Isaiah 66:18–21 *(I will gather all nations and tongues; I will also take of them for priests and for Levites)* · Psalm 100 · Hebrews 2:1–4 *(so great salvation)* · Matthew 9:9–13, 35–10:8",
+  "source": "June A via v1 Year 3 [ORD1 · kept*]",
+  "slots": {
+   "OT": "Isaiah 66:18–21 *(I will gather all nations and tongues; I will also take of them for priests and for Levites)*",
+   "PS": "Psalm 100",
+   "EP": "Hebrews 2:1–4 *(so great salvation)*",
+   "GOS": "Matthew 9:9–13, 35–10:8"
+  },
+  "code": "ORD1"
+ },
+ "ORD2": {
+  "title": "After Pentecost 2 — Do Not Fear",
+  "note": "",
+  "line": "Isaiah 51:12–16 *(I, even I, am he that comforteth you: who art thou, that thou shouldest be afraid of a man)* · Psalm 69:7–18 · 1 Peter 3:13–17 *(be not afraid of their terror)* · Matthew 10:24–42",
+  "source": "June A via v1 Year 3 [ORD2 · kept*; absorbs Year A's Matthew 10:40–42]",
+  "slots": {
+   "OT": "Isaiah 51:12–16 *(I, even I, am he that comforteth you: who art thou, that thou shouldest be afraid of a man)*",
+   "PS": "Psalm 69:7–18",
+   "EP": "1 Peter 3:13–17 *(be not afraid of their terror)*",
+   "GOS": "Matthew 10:24–42"
+  },
+  "code": "ORD2"
+ },
+ "ORD3": {
+  "title": "After Pentecost 3 — My Yoke Is Easy",
+  "note": "",
+  "line": "Zechariah 9:9–12 *(thy King cometh; turn you to the strong hold, ye prisoners of hope)* · Psalm 145:8–14 · Hebrews 4:1–11 *(there remaineth a rest)* · Matthew 11:16–19, 25–30",
+  "source": "June A via v1 Year 3 [ORD3 · kept]",
+  "slots": {
+   "OT": "Zechariah 9:9–12 *(thy King cometh; turn you to the strong hold, ye prisoners of hope)*",
+   "PS": "Psalm 145:8–14",
+   "EP": "Hebrews 4:1–11 *(there remaineth a rest)*",
+   "GOS": "Matthew 11:16–19, 25–30"
+  },
+  "code": "ORD3"
+ },
+ "ORD4": {
+  "title": "After Pentecost 4 — The Sower",
+  "note": "",
+  "line": "Isaiah 55:10–13 *(my word shall not return unto me void; ye shall go out with joy)* · Psalm 65 · Hebrews 4:12–13 *(the word of God is quick, and powerful)* · Matthew 13:1–9, 18–23",
+  "source": "June A via v1 Year 3 [ORD4 · kept*]",
+  "slots": {
+   "OT": "Isaiah 55:10–13 *(my word shall not return unto me void; ye shall go out with joy)*",
+   "PS": "Psalm 65",
+   "EP": "Hebrews 4:12–13 *(the word of God is quick, and powerful)*",
+   "GOS": "Matthew 13:1–9, 18–23"
+  },
+  "code": "ORD4"
+ },
+ "ORD5": {
+  "title": "After Pentecost 5 — Wheat and Tares",
+  "note": "",
+  "line": "Isaiah 44:6–8 · Psalm 139:1–12, 23–24 · James 3:13–18 *(the fruit of righteousness is sown in peace)* · Matthew 13:24–30, 36–43",
+  "source": "June A via v1 Year 3 [ORD5 · kept]",
+  "slots": {
+   "OT": "Isaiah 44:6–8",
+   "PS": "Psalm 139:1–12, 23–24",
+   "EP": "James 3:13–18 *(the fruit of righteousness is sown in peace)*",
+   "GOS": "Matthew 13:24–30, 36–43"
+  },
+  "code": "ORD5"
+ },
+ "ORD6": {
+  "title": "After Pentecost 6 — The Mustard Seed; the Treasure",
+  "note": "",
+  "line": "Ezekiel 17:22–24 *(a tender twig planted on the mountain; under it shall dwell all fowl of every wing)* — *alt:* 1 Kings 3:5–12 · Psalm 119:129–136 · Hebrews 6:13–20 *(the anchor of the soul)* · Matthew 13:31–33, 44–52",
+  "source": "June A via v1 Year 3 [ORD6 · kept*]",
+  "slots": {
+   "OT": "Ezekiel 17:22–24 *(a tender twig planted on the mountain; under it shall dwell all fowl of every wing)* — *alt:* 1 Kings 3:5–12",
+   "PS": "Psalm 119:129–136",
+   "EP": "Hebrews 6:13–20 *(the anchor of the soul)*",
+   "GOS": "Matthew 13:31–33, 44–52"
+  },
+  "code": "ORD6"
+ },
+ "ORD7": {
+  "title": "After Pentecost 7 — The Bread in the Wilderness",
+  "note": "",
+  "line": "Exodus 16:2–15 *(bread from heaven)* · Psalm 78:23–29 *(man did eat angels' food)* · 2 Peter 1:3–8 *(his divine power hath given unto us all things that pertain unto life)* · Matthew 14:13–21",
+  "source": "June A via v1 Year 3 [ORD7 · kept*]",
+  "slots": {
+   "OT": "Exodus 16:2–15 *(bread from heaven)*",
+   "PS": "Psalm 78:23–29 *(man did eat angels' food)*",
+   "EP": "2 Peter 1:3–8 *(his divine power hath given unto us all things that pertain unto life)*",
+   "GOS": "Matthew 14:13–21"
+  },
+  "code": "ORD7"
+ },
+ "ORD8": {
+  "title": "After Pentecost 8 — I AM: The Burning Bush and the Sea",
+  "note": "",
+  "line": "Exodus 3:1–15 *(the bush burned with fire, and was not consumed; I AM THAT I AM)* — *alt:* 1 Kings 19:9–18 *(Elijah at Horeb, the mount of God; the LORD passed by)* · Psalm 85:8–13 · Hebrews 11:23–29 *(by faith they passed through the Red sea)* · Matthew 14:22–33 *(be of good cheer; it is I [egō eimi]; be not afraid)*",
+  "source": "June A via v1 Year 3 [ORD8 · kept*; restores Year A's \"I AM\"]",
+  "slots": {
+   "OT": "Exodus 3:1–15 *(the bush burned with fire, and was not consumed; I AM THAT I AM)* — *alt:* 1 Kings 19:9–18 *(Elijah at Horeb, the mount of God; the LORD passed by)*",
+   "PS": "Psalm 85:8–13",
+   "EP": "Hebrews 11:23–29 *(by faith they passed through the Red sea)*",
+   "GOS": "Matthew 14:22–33 *(be of good cheer; it is I [egō eimi]; be not afraid)*"
+  },
+  "code": "ORD8"
+ },
+ "ORD9": {
+  "title": "After Pentecost 9 — A House of Prayer for All Peoples",
+  "note": "",
+  "line": "Isaiah 56:1, 6–8 *(the Lord GOD which gathereth the outcasts of Israel saith, Yet will I gather others to him)* · Psalm 67 · 1 Peter 2:9–10 *(which in time past were not a people, but are now the people of God)* · Matthew 15:10–28",
+  "source": "June A via v1 Year 3 [ORD9 · kept*]",
+  "slots": {
+   "OT": "Isaiah 56:1, 6–8 *(the Lord GOD which gathereth the outcasts of Israel saith, Yet will I gather others to him)*",
+   "PS": "Psalm 67",
+   "EP": "1 Peter 2:9–10 *(which in time past were not a people, but are now the people of God)*",
+   "GOS": "Matthew 15:10–28"
+  },
+  "code": "ORD9"
+ },
+ "ORD10": {
+  "title": "After Pentecost 10 — You Are the Christ",
+  "note": "",
+  "line": "Isaiah 51:1–6 *(look unto the rock whence ye are hewn)* · Psalm 138 · 1 Peter 2:4–8 *(a living stone; I lay in Sion a chief corner stone)* · Matthew 16:13–20",
+  "source": "June A via v1 Year 3 [ORD10 · kept*]",
+  "slots": {
+   "OT": "Isaiah 51:1–6 *(look unto the rock whence ye are hewn)*",
+   "PS": "Psalm 138",
+   "EP": "1 Peter 2:4–8 *(a living stone; I lay in Sion a chief corner stone)*",
+   "GOS": "Matthew 16:13–20"
+  },
+  "code": "ORD10"
+ },
+ "ORD11": {
+  "title": "After Pentecost 11 — Take Up Your Cross",
+  "note": "",
+  "line": "Jeremiah 15:15–21 · Psalm 26:1–8 · Hebrews 12:1–3 *(who for the joy that was set before him endured the cross)* · Matthew 16:21–28",
+  "source": "June A via v1 Year 3 [ORD11 · kept]",
+  "slots": {
+   "OT": "Jeremiah 15:15–21",
+   "PS": "Psalm 26:1–8",
+   "EP": "Hebrews 12:1–3 *(who for the joy that was set before him endured the cross)*",
+   "GOS": "Matthew 16:21–28"
+  },
+  "code": "ORD11"
+ },
+ "ORD12": {
+  "title": "After Pentecost 12 — Where Two or Three Gather",
+  "note": "",
+  "line": "Ezekiel 33:7–11 *(the watchman; turn ye, turn ye, for why will ye die?)* · Psalm 133 *(how good and how pleasant it is for brethren to dwell together in unity)* · James 4:1–12 · Matthew 18:15–20",
+  "source": "June A via v1 Year 3 [ORD12 · kept*]",
+  "slots": {
+   "OT": "Ezekiel 33:7–11 *(the watchman; turn ye, turn ye, for why will ye die?)*",
+   "PS": "Psalm 133 *(how good and how pleasant it is for brethren to dwell together in unity)*",
+   "EP": "James 4:1–12",
+   "GOS": "Matthew 18:15–20"
+  },
+  "code": "ORD12"
+ },
+ "ORD13": {
+  "title": "After Pentecost 13 — Seventy Times Seven",
+  "note": "*(always the Sunday before Elul 1)*",
+  "line": "Genesis 50:15–21 *(ye thought evil against me; but God meant it unto good)* · Psalm 103:1–13 · Hebrews 12:14–17 *(lest any root of bitterness)* · Matthew 18:21–35",
+  "source": "June A via v1 Year 3 [ORD13 · kept]",
+  "slots": {
+   "OT": "Genesis 50:15–21 *(ye thought evil against me; but God meant it unto good)*",
+   "PS": "Psalm 103:1–13",
+   "EP": "Hebrews 12:14–17 *(lest any root of bitterness)*",
+   "GOS": "Matthew 18:21–35"
+  },
+  "code": "ORD13"
+ },
+ "ELU1": {
+  "title": "Elul 1 — The Labourers in the Vineyard",
+  "note": "",
+  "line": "Jonah 3:10–4:11 *(God repented of the evil; should not I spare Nineveh?)* · Psalm 145:1–8 · James 4:13–17 *(ye know not what shall be on the morrow)* · Matthew 20:1–16",
+  "source": "June A via v1 Year 3 [ELU1 · kept]",
+  "slots": {
+   "OT": "Jonah 3:10–4:11 *(God repented of the evil; should not I spare Nineveh?)*",
+   "PS": "Psalm 145:1–8",
+   "EP": "James 4:13–17 *(ye know not what shall be on the morrow)*",
+   "GOS": "Matthew 20:1–16"
+  },
+  "code": "ELU1"
+ },
+ "ELU2": {
+  "title": "Elul 2 — Two Sons; Turn and Live",
+  "note": "",
+  "line": "Ezekiel 18:1–4, 25–32 *(turn yourselves, and live ye)* · Psalm 25:1–9 · James 5:13–20 *(confess your faults one to another; he which converteth the sinner shall save a soul)* · Matthew 21:23–32",
+  "source": "June A via v1 Year 3 [ELU2 · kept*]",
+  "slots": {
+   "OT": "Ezekiel 18:1–4, 25–32 *(turn yourselves, and live ye)*",
+   "PS": "Psalm 25:1–9",
+   "EP": "James 5:13–20 *(confess your faults one to another; he which converteth the sinner shall save a soul)*",
+   "GOS": "Matthew 21:23–32"
+  },
+  "code": "ELU2"
+ },
+ "ELU3": {
+  "title": "Elul 3 — The Song of the Vineyard",
+  "note": "",
+  "line": "Isaiah 5:1–7 · Psalm 80:7–15 · James 5:1–6 *(the hire of the labourers kept back by fraud crieth)* · Matthew 21:33–46",
+  "source": "June A via v1 Year 3 [ELU3 · kept]",
+  "slots": {
+   "OT": "Isaiah 5:1–7",
+   "PS": "Psalm 80:7–15",
+   "EP": "James 5:1–6 *(the hire of the labourers kept back by fraud crieth)*",
+   "GOS": "Matthew 21:33–46"
+  },
+  "code": "ELU3"
+ },
+ "ELU4": {
+  "title": "Elul 4 — The Wedding Banquet",
+  "note": "",
+  "line": "Isaiah 25:1–9 *(a feast of fat things for all people)* · Psalm 23 · 2 Peter 3:8–15a *(not willing that any should perish, but that all should come to repentance; new heavens and a new earth)* · Matthew 22:1–14 *(go into the highways, and as many as ye shall find, bid to the marriage)*",
+  "source": "June A via v1 Year 3 [ELU4 · kept*]",
+  "slots": {
+   "OT": "Isaiah 25:1–9 *(a feast of fat things for all people)*",
+   "PS": "Psalm 23",
+   "EP": "2 Peter 3:8–15a *(not willing that any should perish, but that all should come to repentance; new heavens and a new earth)*",
+   "GOS": "Matthew 22:1–14 *(go into the highways, and as many as ye shall find, bid to the marriage)*"
+  },
+  "code": "ELU4"
+ },
+ "SEP": {
+  "title": "Septuagesima — The Beloved Son, Rejected and Sold",
+  "note": "",
+  "line": "Genesis 37:3–4, 23–28 *(the robe stripped; sold for silver)* · Psalm 105:16–19 · Hebrews 11:22 · Matthew 26:14–16 *(sold for silver by his own)*",
+  "source": "Foundations (implemented)",
+  "slots": {
+   "OT": "Genesis 37:3–4, 23–28 *(the robe stripped; sold for silver)*",
+   "PS": "Psalm 105:16–19",
+   "EP": "Hebrews 11:22",
+   "GOS": "Matthew 26:14–16 *(sold for silver by his own)*"
+  },
+  "code": "SEP"
+ },
+ "SEX": {
+  "title": "Sexagesima — Descended, Then Exalted; the Forgiving Savior",
+  "note": "",
+  "line": "Genesis 45:3–8; 50:19–21 *(I am Joseph; you meant evil, God meant it for good, to save many)* · Psalm 105:20–24 · Hebrews 2:9–10 · Luke 24:25–27 *(the Christ must suffer and enter his glory)*",
+  "source": "Foundations (implemented)",
+  "slots": {
+   "OT": "Genesis 45:3–8; 50:19–21 *(I am Joseph; you meant evil, God meant it for good, to save many)*",
+   "PS": "Psalm 105:20–24",
+   "EP": "Hebrews 2:9–10",
+   "GOS": "Luke 24:25–27 *(the Christ must suffer and enter his glory)*"
+  },
+  "code": "SEX"
+ },
+ "QUI": {
+  "title": "Quinquagesima *(hinge)* — God Will Provide the Lamb",
+  "note": "",
+  "line": "Genesis 22:1–14 *(the Aqedah; the ram in the thicket)* · Psalm 130 · Hebrews 11:17–19 · John 1:29 *(behold, the Lamb of God)*",
+  "source": "Foundations (implemented)",
+  "slots": {
+   "OT": "Genesis 22:1–14 *(the Aqedah; the ram in the thicket)*",
+   "PS": "Psalm 130",
+   "EP": "Hebrews 11:17–19",
+   "GOS": "John 1:29 *(behold, the Lamb of God)*"
+  },
+  "code": "QUI"
+ },
+ "DED": {
+  "title": "☩ Feast of Dedication — That All Nations May Know Thy Name",
+  "note": "*(optional feast-day proper)*",
+  "line": "Zechariah 4:1–14 *(the golden candlestick: \"not by might, nor by power, but by my spirit\")* — *festal alt:* 1 Maccabees 4:52–59 *(the altar dedicated anew, kept eight days)* · Psalm 30 *(a song at the dedication of the house)* · Hebrews 3:1–6 *(Christ faithful as a Son over his own house)* · John 10:22–39 *(Jesus in the temple at the feast of the dedication)*",
+  "source": "June A (Dedication/Purim as optional propers)",
+  "slots": {
+   "OT": "Zechariah 4:1–14 *(the golden candlestick: \"not by might, nor by power, but by my spirit\")* — *festal alt:* 1 Maccabees 4:52–59 *(the altar dedicated anew, kept eight days)*",
+   "PS": "Psalm 30 *(a song at the dedication of the house)*",
+   "EP": "Hebrews 3:1–6 *(Christ faithful as a Son over his own house)*",
+   "GOS": "John 10:22–39 *(Jesus in the temple at the feast of the dedication)*"
+  },
+  "code": "DED"
+ },
+ "PUR": {
+  "title": "☩ Purim — For Such a Time as This",
+  "note": "*(optional feast-day proper)*",
+  "line": "Esther 4:1–17 *(for such a time as this)* — *institution:* Esther 9:20–28 · Psalm 124 *(the snare is broken, and we are escaped)* · 1 Peter 4:12–19 *(think it not strange concerning the fiery trial)* · Matthew 10:26–33 *(fear them not; nothing covered that shall not be revealed)*",
+  "source": "June A (Dedication/Purim as optional propers)",
+  "slots": {
+   "OT": "Esther 4:1–17 *(for such a time as this)* — *institution:* Esther 9:20–28",
+   "PS": "Psalm 124 *(the snare is broken, and we are escaped)*",
+   "EP": "1 Peter 4:12–19 *(think it not strange concerning the fiery trial)*",
+   "GOS": "Matthew 10:26–33 *(fear them not; nothing covered that shall not be revealed)*"
+  },
+  "code": "PUR"
+ }
+}
