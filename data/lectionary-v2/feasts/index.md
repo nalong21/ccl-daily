@@ -14,7 +14,7 @@ Each page has seven sections: (1) window and placement, (2) Torah basis and key 
 
 | Page | Feast | Lectionary window | Leviticus 23 |
 |---|---|---|---|
-| [passover-unleavened-bread.md](passover-unleavened-bread.md) | Passover and Unleavened Bread: Palm Sunday, Maundy Thursday, Good Friday, the Vigil | Holy Week (`PAL`) | 23:4–8 |
+| [passover-unleavened-bread.md](passover-unleavened-bread.md) | Passover and Unleavened Bread: Palm Sunday, Maundy Thursday (the Passover Meal), Good Friday, the Vigil | Holy Week (`PAL`) | 23:4–8 |
 | [firstfruits-easter.md](firstfruits-easter.md) | Firstfruits: Easter Day and the Fifty Days | `EAS` | 23:9–14 |
 | [weeks-pentecost.md](weeks-pentecost.md) | Weeks: Pentecost | `PEN` (Easter + 49) | 23:15–22 |
 | [trumpets.md](trumpets.md) | Trumpets: the year turn | `TRU`, Sunday on or after Sept 21 | 23:23–25 |
@@ -35,9 +35,9 @@ Included beyond Leviticus 23: Epiphany and Ascension (fixed sets), Christmas, Ch
 1. **Year turn.** The year starts the Sunday on or after Sept 21 (`TRU`). Atonement is Trumpets + 7 and Booths + 14. The Kingdom weeks (5 or 6; All Saints on the one nearest Nov 1; the last is Thanksgiving; a 5-week year omits Kingdom 2) follow, then Christ the King.
 2. **Dedication and Purim are not Sundays.** Every Sunday set stays on its own Sunday; Dedication (fixed Dec 15, eve Dec 14, Monday Dec 16 if Dec 15 is a Sunday) and Purim (Adar 14) are optional feast-day propers with eve and day offices.
 3. **Optional real-date offices.** Tishri 1, 10 and 15, Nisan 15 and Sivan 6, Thanksgiving Day: weekday offices with readings on each page; if chosen they replace that day's course readings and never a Sunday set, the Psalter or Proverbs.
-4. **Weekday feasts keep their stand-alone propers (rules §8).** Christmas Day (when not a Sunday), Ash Wednesday, Maundy Thursday, Good Friday and the Ascension: Morning Prayer reads the feast's First Testament and Epistle, Evening Prayer keeps its OT course and reads the feast Gospel. Where the calendar allows, the preceding days lead up to the feast (not a hard rule).
+4. **Weekday feasts keep their stand-alone propers (rules §8).** Christmas Day (when not a Sunday), Ash Wednesday, Maundy Thursday (the Passover Meal), Good Friday and the Ascension: Morning Prayer reads the feast's First Testament and Epistle, Evening Prayer keeps its OT course and reads the feast Gospel. Where the calendar allows, the preceding days lead up to the feast (not a hard rule).
 5. **Christmas on a Sunday (10 of 73 years).** The Nativity set is read Dec 25, the `XM2` set takes Jan 1, and the Christmas 1 set is read at a weekday office Dec 26–31.
-6. **The Gesima Gateway** (Septuagesima, Sexagesima, Quinquagesima) now precedes Lent; Lent is the Lenten Road of Sacrifice (Foundations). See the year files.
+6. **The Way to Moriah** (Third Sunday before Lent, Second Sunday before Lent, First Sunday before Lent) now precedes Lent; Lent is the Lenten Road of Sacrifice (Foundations). See the year files.
 7. **Set codes name sets and Sundays alike.** `[ADV2]` is Advent II.
 
 ## Where the real feast date falls (2027–2099, 73 years)
@@ -60,14 +60,14 @@ Included beyond Leviticus 23: Epiphany and Ascension (fixed sets), Christmas, Ch
 - Epiphany: First Testament Isaiah 60:1–6 · Psalm 72:1–7, 10–14 · Epistle Ephesians 3:1–12 · Gospel Matthew 2:1–12.
 - Ash Wednesday: First Testament Joel 2:1–2, 12–17 · Psalm 51:1–17 · Epistle 2 Corinthians 5:20b–6:10 · Gospel Matthew 6:1–6, 16–21.
 - Palm Sunday: First Testament Isaiah 50:4–9a · Psalm 118:1–2, 19–29 / Psalm 31:9–16 · Epistle Philippians 2:5–11.
-- Maundy Thursday: First Testament Exodus 12:1–14 · Psalm 116:1–2, 12–19 · Epistle 1 Corinthians 11:23–26 · Gospel John 13:1–17, 31b–35.
+- Maundy Thursday (the Passover Meal): First Testament Exodus 12:1–14 · Psalm 116:1–2, 12–19 · Epistle 1 Corinthians 11:23–26 · Gospel John 13:1–17, 31b–35.
 - Good Friday: First Testament Isaiah 52:13–53:12 · Psalm 22 · Epistle Hebrews 10:16–25 · Gospel John 18:1–19:42.
 - Easter Day: Psalm 118:1–2, 14–24.
 - Ascension: First Testament Daniel 7:13–14 · Psalm 47 · Epistle Acts 1:1–11 · Gospel Luke 24:44–53.
 - Pentecost: Psalm 104:24–34, 35b · Epistle Acts 2:1–21.
 
 ## The Psalter at the feasts (v2)
-- The Psalter course (Psalm 119 excepted) runs three times a year; the Morning and Evening streams never share a psalm on a day. The second psalm or canticle carries the Temple psalm of the day (every sixth week), three Psalm 119 weeks (stanza 22 on a Sunday: the Monday after Booths, after the Baptism, after Easter 7 so that it ends on Pentecost), seasonal canticles (Benedictus and Magnificat in Advent, Nunc dimittis in Christmastide, the Song of Moses in Easter week), the Hallel at Evening Prayer in Holy Week, Psalm 51 on Lent Fridays, Psalm 145 on ordinary Sundays and Psalm 103 in Thanksgiving week.
+- The Psalter course (Psalm 119 excepted) runs three times a year; the Morning and Evening streams never share a psalm on a day. The second psalm or canticle carries the Temple psalm of the day (every sixth week), three Psalm 119 weeks (stanza 22 on a Sunday: the Monday after Booths, after the Baptism, after Easter 7 so that it ends on Pentecost), seasonal canticles (Song of Zechariah (Benedictus) and Song of Mary (Magnificat) in Advent, Song of Simeon (Nunc Dimittis) in Christmastide, the Song of Moses in Easter week), the Hallel at Evening Prayer in Holy Week, Psalm 51 on Lent Fridays, Psalm 145 on ordinary Sundays and Psalm 103 in Thanksgiving week.
 - Proverbs: one thought-group a day, the same at both offices.
 
 ## Decisions of 2026-12-08 (Nate), still standing

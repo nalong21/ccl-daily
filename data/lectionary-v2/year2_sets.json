@@ -156,7 +156,7 @@
   "code": "BAP"
  },
  "TRF": {
-  "title": "Last Sunday after Epiphany — The Transfiguration",
+  "title": "The Transfiguration",
   "note": "",
   "line": "2 Kings 2:1–12 *(Elijah taken up)* · Psalm 50:1–6 *(God shines forth)* · 2 Corinthians 4:3–6 *(festal proper: the glory of God in the face of Christ)* · Mark 9:2–9",
   "source": "June B",
@@ -195,7 +195,7 @@
   "code": "PAL"
  },
  "MTH": {
-  "title": "Maundy Thursday — The Passover Meal",
+  "title": "Maundy Thursday (the Passover Meal)",
   "note": "",
   "line": "Exodus 12:1–14 · Psalm 116:1–2, 12–19 · 1 Corinthians 11:23–26 · John 13:1–17, 31b–35",
   "source": "June B",
@@ -726,7 +726,7 @@
   "code": "ELU4"
  },
  "SEP": {
-  "title": "Septuagesima — Go from Your Country (Abraham the Sojourner)",
+  "title": "Third Sunday before Lent — Go from Your Country (Abraham the Sojourner)",
   "note": "",
   "line": "Genesis 12:1–9 *(leave Ur; the wandering begins)* · Psalm 105:7–15 *(wandering from nation to nation)* · Hebrews 11:8–10 *(he went out, not knowing where; he looked for the city)* · Matthew 8:18–20 *(the Son of Man has nowhere to lay his head)*",
   "source": "Foundations (implemented)",
@@ -739,7 +739,7 @@
   "code": "SEP"
  },
  "SEX": {
-  "title": "Sexagesima — The Ladder and the Wound (Jacob)",
+  "title": "Second Sunday before Lent — The Ladder and the Wound (Jacob)",
   "note": "",
   "line": "Genesis 28:10–17; 32:24–30 *(Bethel's ladder; Peniel's wrestling and blessing)* · Psalm 121 *(the LORD keeps your going out and coming in)* · Hebrews 11:13–16 *(strangers and exiles seeking a homeland)* · John 1:47–51 *(you will see heaven opened — the ladder fulfilled in the Son of Man)*",
   "source": "Foundations (implemented)",
@@ -752,7 +752,7 @@
   "code": "SEX"
  },
  "QUI": {
-  "title": "Quinquagesima *(hinge)* — God Will Provide the Lamb",
+  "title": "First Sunday before Lent — God Will Provide the Lamb",
   "note": "",
   "line": "Genesis 22:1–14 · Psalm 116:12–19 · Hebrews 11:17–19 · John 1:29",
   "source": "Foundations (implemented)",

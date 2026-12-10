@@ -26,8 +26,8 @@
   "code": "ATO"
  },
  "BTH": {
-  "title": "☩ The Feast of Tabernacles — *the climax of the cycle",
-  "note": "* *(near Tishri 15)*",
+  "title": "☩ The Feast of Tabernacles — *the climax of the cycle*",
+  "note": "*(near Tishri 15)*",
   "line": "Jeremiah 16:14–15 *(no longer \"as the LORD lives who brought Israel out of Egypt,\" but \"who brought them from the north country and all the lands\" — the ingathering that surpasses the Exodus)* — *festal alt:* Zechariah 14:16–19 *(all nations keep the Feast of Booths)* · Psalm 126 *(the great ingathering)* · Ephesians 1:3–14 *(the keystone: chosen before the foundation; to gather up all things in Christ, in heaven and on earth; the Gentiles also sealed with the Spirit)* · John 7:1–2, 10, 37–39 *(rivers of living water on the great last day)* *At this one service the whole three-year arc is named: Jeremiah's \"no-longer-Exodus-but-ingathering\" oracle read beside Ephesians' \"to gather up all things in Christ.\"*",
   "source": "June C",
   "slots": {
@@ -67,11 +67,11 @@
  "ADV2": {
   "title": "Advent II — All Flesh Shall See",
   "note": "",
-  "line": "Malachi 3:1–4 *(the messenger who prepares the way; the refiner)* · Psalm 126 *(restored fortunes)* — *canticle alt:* the Benedictus (Luke 1:68–79) · Philippians 1:3–11 *(your love abounding to the day of Christ)* · Luke 3:1–6 *(every valley filled; all flesh shall see the salvation of God)*",
+  "line": "Malachi 3:1–4 *(the messenger who prepares the way; the refiner)* · Psalm 126 *(restored fortunes)* — *canticle alt:* the Song of Zechariah (Benedictus) (Luke 1:68–79) · Philippians 1:3–11 *(your love abounding to the day of Christ)* · Luke 3:1–6 *(every valley filled; all flesh shall see the salvation of God)*",
   "source": "June C",
   "slots": {
    "OT": "Malachi 3:1–4 *(the messenger who prepares the way; the refiner)*",
-   "PS": "Psalm 126 *(restored fortunes)* — *canticle alt:* the Benedictus (Luke 1:68–79)",
+   "PS": "Psalm 126 *(restored fortunes)* — *canticle alt:* the Song of Zechariah (Benedictus) (Luke 1:68–79)",
    "EP": "Philippians 1:3–11 *(your love abounding to the day of Christ)*",
    "GOS": "Luke 3:1–6 *(every valley filled; all flesh shall see the salvation of God)*"
   },
@@ -91,13 +91,13 @@
   "code": "ADV3"
  },
  "ADV4": {
-  "title": "Advent IV — The Magnificat; the Visitation",
+  "title": "Advent IV — The Song of Mary (Magnificat); the Visitation",
   "note": "",
-  "line": "Micah 5:2–5a *(Bethlehem; from you shall come the ruler; he shall be peace)* · Luke 1:46b–55 *(the Magnificat: he has filled the hungry; remembering his mercy to Abraham)* · Galatians 4:4–7 *(when the fullness of time had come, God sent his Son)* · Luke 1:39–45 *(the Visitation)*",
+  "line": "Micah 5:2–5a *(Bethlehem; from you shall come the ruler; he shall be peace)* · Luke 1:46b–55 *(the Song of Mary (Magnificat): he has filled the hungry; remembering his mercy to Abraham)* · Galatians 4:4–7 *(when the fullness of time had come, God sent his Son)* · Luke 1:39–45 *(the Visitation)*",
   "source": "June C",
   "slots": {
    "OT": "Micah 5:2–5a *(Bethlehem; from you shall come the ruler; he shall be peace)*",
-   "PS": "Luke 1:46b–55 *(the Magnificat: he has filled the hungry; remembering his mercy to Abraham)*",
+   "PS": "Luke 1:46b–55 *(the Song of Mary (Magnificat): he has filled the hungry; remembering his mercy to Abraham)*",
    "EP": "Galatians 4:4–7 *(when the fullness of time had come, God sent his Son)*",
    "GOS": "Luke 1:39–45 *(the Visitation)*"
   },
@@ -156,7 +156,7 @@
   "code": "BAP"
  },
  "TRF": {
-  "title": "Last Sunday after Epiphany — The Transfiguration",
+  "title": "The Transfiguration",
   "note": "",
   "line": "Exodus 34:29–35 *(Moses' shining face; the veil)* · Psalm 99 · 2 Corinthians 3:12–4:2 *(the veil removed; transformed from glory to glory)* · Luke 9:28–36 *(they spoke of his \"exodus,\" which he was to accomplish at Jerusalem)*",
   "source": "June C",
@@ -195,7 +195,7 @@
   "code": "PAL"
  },
  "MTH": {
-  "title": "Maundy Thursday — The Passover Meal",
+  "title": "Maundy Thursday (the Passover Meal)",
   "note": "",
   "line": "Exodus 12:1–14 · Psalm 116:1–2, 12–19 · 1 Corinthians 11:23–26 · John 13:1–17, 31b–35",
   "source": "June C",
@@ -726,7 +726,7 @@
   "code": "ELU4"
  },
  "SEP": {
-  "title": "Septuagesima — In the Beginning; the Fall",
+  "title": "Third Sunday before Lent — In the Beginning; the Fall",
   "note": "",
   "line": "Genesis 1:1–5; 3:1–13 *(creation and the fall)* · Psalm 104:1–9, 24 · Hebrews 1:1–3 *(through whom he made the worlds)* · John 1:1–5 *(all things made through the Word)*",
   "source": "Foundations (implemented)",
@@ -739,7 +739,7 @@
   "code": "SEP"
  },
  "SEX": {
-  "title": "Sexagesima — Babel Scattered, Abraham Called",
+  "title": "Second Sunday before Lent — Babel Scattered, Abraham Called",
   "note": "",
   "line": "Genesis 11:1–9; 12:1–3 *(the scattering answered by the gathering-promise)* · Psalm 67 *(let all the peoples praise you)* · Galatians 3:6–9 *(the gospel preached beforehand to Abraham: in you all nations blessed)* · Matthew 8:11 *(many will come from east and west to the feast)*",
   "source": "Foundations (implemented)",
@@ -752,7 +752,7 @@
   "code": "SEX"
  },
  "QUI": {
-  "title": "Quinquagesima *(hinge)* — God Will Provide the Lamb; the Nations Blessed",
+  "title": "First Sunday before Lent — God Will Provide the Lamb; the Nations Blessed",
   "note": "",
   "line": "Genesis 22:1–18 *(the Aqedah; \"in your offspring shall all the nations be blessed,\" v18)* · Psalm 22:27–31 *(all the ends of the earth shall turn to the LORD)* · Hebrews 11:17–19 · John 1:29",
   "source": "Foundations (implemented)",

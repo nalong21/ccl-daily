@@ -28,7 +28,7 @@ Jeremiah 16:14–21 *(no more "the LORD liveth, that brought up Israel out of Eg
 *Year 2 (B):* **☩ The Feast of Tabernacles** `[BTH · June B]` *(near Tishri 15)*
 Zechariah 14:16–19 *(all nations go up to keep the Feast of Booths)* · Psalm 118:19–29 *(the festal procession; open the gates)* · Revelation 7:9–17 *(festal proper: the multitude with palms; the Lamb shall tabernacle over them)* · John 7:1–2, 10, 37–39 *(rivers of living water on the great last day — with 8:12, "I am the light of the world," spoken at the festival illumination)*
 
-*Year 3 (C):* **☩ The Feast of Tabernacles — *the climax of the cycle** `[BTH · June C]` * *(near Tishri 15)*
+*Year 3 (C):* **☩ The Feast of Tabernacles — *the climax of the cycle*** `[BTH · June C]` *(near Tishri 15)*
 Jeremiah 16:14–15 *(no longer "as the LORD lives who brought Israel out of Egypt," but "who brought them from the north country and all the lands" — the ingathering that surpasses the Exodus)* — *festal alt:* Zechariah 14:16–19 *(all nations keep the Feast of Booths)* · Psalm 126 *(the great ingathering)* · Ephesians 1:3–14 *(the keystone: chosen before the foundation; to gather up all things in Christ, in heaven and on earth; the Gentiles also sealed with the Spirit)* · John 7:1–2, 10, 37–39 *(rivers of living water on the great last day)* *At this one service the whole three-year arc is named: Jeremiah's "no-longer-Exodus-but-ingathering" oracle read beside Ephesians' "to gather up all things in Christ."*
 
 ## 5. Offices of the week (Psalter and Proverbs included)

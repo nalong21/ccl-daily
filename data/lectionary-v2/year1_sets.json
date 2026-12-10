@@ -247,7 +247,7 @@
   "code": "BAP"
  },
  "LGT1": {
-  "title": "Light 1 — Come and See",
+  "title": "Epiphany 2 — Come and See",
   "note": "",
   "line": "Isaiah 49:1–7 *(I will also give thee for a light to the Gentiles, that thou mayest be my salvation unto the end of the earth)* · Psalm 40:1–11 · Hebrews 1:1–4 *(God spake in time past by the prophets; now by his Son)* · John 1:29–42",
   "source": "June A via v1 Year 3 [LGT1 · kept]",
@@ -260,7 +260,7 @@
   "code": "LGT1"
  },
  "LGT2": {
-  "title": "Light 2 — The Light Has Dawned",
+  "title": "Epiphany 3 — The Light Has Dawned",
   "note": "",
   "line": "Isaiah 9:1–4 *(Galilee of the nations)* · Psalm 27:1, 4–9 · James 1:2–8 *(count it all joy; ask of God wisdom)* · Matthew 4:12–23",
   "source": "June A via v1 Year 3 [LGT2 · kept]",
@@ -273,7 +273,7 @@
   "code": "LGT2"
  },
  "LGT3": {
-  "title": "Light 3 — The Beatitudes",
+  "title": "Epiphany 4 — The Beatitudes",
   "note": "*(the new Sinai begins)*",
   "line": "Micah 6:1–8 · Psalm 15 · James 1:9–18 *(the brother of low degree exalted; every perfect gift from above)* · Matthew 5:1–12",
   "source": "June A via v1 Year 3 [LGT3 · kept]",
@@ -286,7 +286,7 @@
   "code": "LGT3"
  },
  "LGT4": {
-  "title": "Light 4 — Salt and Light",
+  "title": "Epiphany 5 — Salt and Light",
   "note": "",
   "line": "Isaiah 58:1–12 · Psalm 112:1–9 · James 1:19–27 *(be ye doers of the word)* · Matthew 5:13–20",
   "source": "June A via v1 Year 3 [LGT4 · kept]",
@@ -299,7 +299,7 @@
   "code": "LGT4"
  },
  "LGT5": {
-  "title": "Light 5 — Choose Life",
+  "title": "Epiphany 6 — Choose Life",
   "note": "",
   "line": "Deuteronomy 30:15–20 · Psalm 119:1–8 · James 2:1–13 *(the royal law; no respect of persons)* · Matthew 5:21–37",
   "source": "June A via v1 Year 3 [LGT5 · kept]",
@@ -312,7 +312,7 @@
   "code": "LGT5"
  },
  "LGT6": {
-  "title": "Light 6 — Love Your Enemies; Be Perfect",
+  "title": "Epiphany 7 — Love Your Enemies; Be Perfect",
   "note": "",
   "line": "Leviticus 19:1–2, 9–18 · Psalm 119:33–40 · James 2:14–26 *(faith without works is dead)* · Matthew 5:38–48",
   "source": "June A via v1 Year 3 [LGT6 · kept]",
@@ -325,7 +325,7 @@
   "code": "LGT6"
  },
  "LGT7": {
-  "title": "Light 7 — The House on the Rock",
+  "title": "The House on the Rock",
   "note": "*(only in late-Easter years)*",
   "line": "Isaiah 28:14–18 *(I lay in Zion for a foundation a stone, a tried stone; the waters shall overflow the hiding place)* · Psalm 62:1–8 *(he only is my rock and my salvation)* · Jude 20–25 *(building up yourselves on your most holy faith; unto him that is able to keep you from falling)* · Matthew 7:21–29 *(the rain descended, and the floods came — it fell not)*",
   "source": "June A via v1 Year 3 [LGT7 · new]",
@@ -338,7 +338,7 @@
   "code": "LGT7"
  },
  "TRF": {
-  "title": "Last Sunday before Lent — The Transfiguration",
+  "title": "The Transfiguration",
   "note": "",
   "line": "Exodus 24:12–18 *(Moses on the mount; the glory; the cloud)* · Psalm 2 · 2 Peter 1:16–21 *(festal proper: eyewitnesses of his majesty in the holy mount)* · Matthew 17:1–9",
   "source": "June A via v1 Year 3 [TRF · kept]",
@@ -434,13 +434,13 @@
  "LNT5": {
   "title": "Lent 5 — Be Holy; Love: the Answering Life",
   "note": "*(Movement III)*",
-  "line": "Leviticus 19:1–2, 17–18 *(be holy; love your neighbor — with Rom 12:1, the living sacrifice)* · Psalm 26:1–8 · Hebrews 10:19–25 *(by the blood, draw near; stir one another to love)* · John 11:1–45 *The communion telos arrives at Maundy Thursday: the peace-offering meal fulfilled in the Supper.*",
+  "line": "Leviticus 19:1–2, 17–18 *(be holy; love your neighbor — with Rom 12:1, the living sacrifice)* · Psalm 26:1–8 · Hebrews 10:19–25 *(by the blood, draw near; stir one another to love)* · John 11:1–45 *The communion telos arrives at Maundy Thursday (the Passover Meal): the peace-offering meal fulfilled in the Supper.*",
   "source": "Foundations (implemented)",
   "slots": {
    "OT": "Leviticus 19:1–2, 17–18 *(be holy; love your neighbor — with Rom 12:1, the living sacrifice)*",
    "PS": "Psalm 26:1–8",
    "EP": "Hebrews 10:19–25 *(by the blood, draw near; stir one another to love)*",
-   "GOS": "John 11:1–45 *The communion telos arrives at Maundy Thursday: the peace-offering meal fulfilled in the Supper.*"
+   "GOS": "John 11:1–45 *The communion telos arrives at Maundy Thursday (the Passover Meal): the peace-offering meal fulfilled in the Supper.*"
   },
   "code": "LNT5",
   "displaced": {
@@ -462,7 +462,7 @@
   "code": "PAL"
  },
  "MTH": {
-  "title": "Maundy Thursday — The Passover Meal; the New Commandment",
+  "title": "Maundy Thursday (the Passover Meal) — the New Commandment",
   "note": "",
   "line": "Exodus 12:1–14 · Psalm 116:1–2, 12–19 *(the cup of salvation)* · 1 Corinthians 11:23–26 · John 13:1–17, 31b–35",
   "source": "June A via v1 Year 3 [fixed]",
@@ -851,7 +851,7 @@
   "code": "ELU4"
  },
  "SEP": {
-  "title": "Septuagesima — The Beloved Son, Rejected and Sold",
+  "title": "Third Sunday before Lent — The Beloved Son, Rejected and Sold",
   "note": "",
   "line": "Genesis 37:3–4, 23–28 *(the robe stripped; sold for silver)* · Psalm 105:16–19 · Hebrews 11:22 · Matthew 26:14–16 *(sold for silver by his own)*",
   "source": "Foundations (implemented)",
@@ -864,7 +864,7 @@
   "code": "SEP"
  },
  "SEX": {
-  "title": "Sexagesima — Descended, Then Exalted; the Forgiving Savior",
+  "title": "Second Sunday before Lent — Descended, Then Exalted; the Forgiving Savior",
   "note": "",
   "line": "Genesis 45:3–8; 50:19–21 *(I am Joseph; you meant evil, God meant it for good, to save many)* · Psalm 105:20–24 · Hebrews 2:9–10 · Luke 24:25–27 *(the Christ must suffer and enter his glory)*",
   "source": "Foundations (implemented)",
@@ -877,7 +877,7 @@
   "code": "SEX"
  },
  "QUI": {
-  "title": "Quinquagesima *(hinge)* — God Will Provide the Lamb",
+  "title": "First Sunday before Lent — God Will Provide the Lamb",
   "note": "",
   "line": "Genesis 22:1–14 *(the Aqedah; the ram in the thicket)* · Psalm 130 · Hebrews 11:17–19 · John 1:29 *(behold, the Lamb of God)*",
   "source": "Foundations (implemented)",

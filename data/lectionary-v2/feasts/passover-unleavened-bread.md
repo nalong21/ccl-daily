@@ -1,11 +1,11 @@
-# Passover and Unleavened Bread: Holy Week, Maundy Thursday, Good Friday, the Vigil
+# Passover and Unleavened Bread: Holy Week, Maundy Thursday (the Passover Meal), Good Friday, the Vigil
 
 > *The Sunday and festal propers below are generated from `year1_sundays.md` (A, Matthew), `year2_sundays.md` (B, Mark) and `year3_sundays.md` (C, Luke–Acts) under the v2 year map. Where this page and a year file differ, the year file wins. John is read at the feasts every year. Built by `src/build_feast_pages_v2.py` from `src/feast_src/`.*
 
 ## 1. Window and placement
 - **Window:** Holy Week, from Palm Sunday (`PAL`, Easter − 7) through the Great Vigil on Holy Saturday. Easter carries Nisan: the whole week is the lectionary's Passover and Unleavened Bread.
 - **Real date:** Nisan 15 falls Mar 26–Apr 25. It lands in `PAL` 59 of 73 years, `EAS4` 9, `LNT5` 3 and `EAS5` 2 (`feast_windows.csv`). In 14 years the real Passover is not in Holy Week; the Principal Service stays in Holy Week on the proxy Sunday (Palm Sunday).
-- **2026–27 instance (Year 1, the first year of the cycle):** Palm Sunday is Mar 21, 2027; Maundy Thursday Mar 25, Good Friday Mar 26, the Vigil Sat Mar 27, Easter Mar 28. 5787 is a Hebrew leap year, so the real Passover is late: Nisan 14 is Wed Apr 21 and Nisan 15 is Thu Apr 22, in the Easter 4 week (one of the 9 such years in 73). The optional Nisan 14–15 office falls in Eastertide; Holy Week is unchanged.
+- **2026–27 instance (Year 1, the first year of the cycle):** Palm Sunday is Mar 21, 2027; Maundy Thursday (the Passover Meal) Mar 25, Good Friday Mar 26, the Vigil Sat Mar 27, Easter Mar 28. 5787 is a Hebrew leap year, so the real Passover is late: Nisan 14 is Wed Apr 21 and Nisan 15 is Thu Apr 22, in the Easter 4 week (one of the 9 such years in 73). The optional Nisan 14–15 office falls in Eastertide; Holy Week is unchanged.
 - **Optional feast-day office (decided 2026-12-08).** The Principal Service stays on the proxy Sunday. The real Hebrew date may also be kept as a weekday office with the readings in Section 6. The office is optional: if chosen it replaces that day's course readings and never a Sunday set, the Psalter or Proverbs. If the real day is a Sunday, the Sunday set is read and the office may be said at evening prayer. This applies to the real Nisan 14–15 office in Section 6.
 - **Unleavened Bread** (Nisan 15–21) is the seven days from the Passover meal onward. The lectionary does not mark it separately: Holy Week and the Easter octave carry it.
 - **Cross-link:** `firstfruits-easter.md`.
@@ -34,8 +34,8 @@ Isaiah 50:4–9a · Psalm 118:1–2, 19–29 *(palms)* / Psalm 31:9–16 *(passi
 *Year 3 (C):* **Palm / Passion Sunday** `[PAL · June C]`
 Isaiah 50:4–9a · Psalm 118:1–2, 19–29 *(palms)* / Psalm 31:9–16 *(passion)* · Philippians 2:5–11 · Luke 19:28–40 *(palms)* / Luke 22:14–23:56 *(passion)*
 
-**Maundy Thursday** *(the same set in all three years except in glosses)*
-*All three years (A, B, C):* **Maundy Thursday — The Passover Meal; the New Commandment** `[MTH · June A via v1 Year 3 [fixed]]`
+**Maundy Thursday (the Passover Meal)** *(the same set in all three years except in glosses)*
+*All three years (A, B, C):* **Maundy Thursday (the Passover Meal) — the New Commandment** `[MTH · June A via v1 Year 3 [fixed]]`
 Exodus 12:1–14 · Psalm 116:1–2, 12–19 *(the cup of salvation)* · 1 Corinthians 11:23–26 · John 13:1–17, 31b–35
 
 **Good Friday** *(the same set in all three years except in glosses)*
