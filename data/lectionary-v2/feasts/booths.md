@@ -41,7 +41,7 @@ Jeremiah 16:14–15 *(no longer "as the LORD lives who brought Israel out of Egy
 | Wed Oct 14 | Genesis 10:1–31 · Mark 5:35–6:6 · *echo* Mark 12:29–33<br>*Pss* Psalm 18:17–34; Psalm 119:65–80 · *Prov* Proverbs 3:1–5 | Isaiah 6:12–7:9 · Hebrews 7:11–21<br>*Pss* Psalm 35:15–21; Psalm 119:81–96 · *Prov* Proverbs 3:1–5 |
 | Thu Oct 15 | Genesis 10:32–11:9, 27–32 · Mark 6:7–23 · *echo* Luke 10:25–27<br>*Pss* Psalm 18:35–50; Psalm 119:97–112 · *Prov* Proverbs 3:6–10 | Isaiah 7:10–19 · Hebrews 7:22–8:6<br>*Pss* Psalm 35:22–28; Psalm 119:113–128 · *Prov* Proverbs 3:6–10 |
 | Fri Oct 16 | Exodus 1:1–18 · Mark 6:24–38<br>*Pss* Psalm 19; Psalm 119:129–144 · *Prov* Proverbs 3:11–14 | Isaiah 7:20–8:4 · Hebrews 8:7–13 · *echo* Colossians 2:7–8<br>*Pss* Psalm 36; Psalm 119:145–160 · *Prov* Proverbs 3:11–14 |
-| Sat Oct 17 | Deuteronomy 6:1–9 · Hebrews 13:9–16<br>*Pss* Psalm 20; Psalm 119:161–176 · *Prov* Proverbs 3:15–18 | (the Principal Service set, split for personal reading) |
+| Sat Oct 17 | Deuteronomy 6:1–9 · Hebrews 13:9–16<br>*Pss* Psalm 20; Psalm 119:161–168 · *Prov* Proverbs 3:15–18 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

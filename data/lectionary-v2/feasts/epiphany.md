@@ -26,7 +26,7 @@ Isaiah 60:1–6 *(the Gentiles shall come to thy light; thy sons shall come from
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Jan 3 | **Proper Psalm** Psalm 72:1–7, 10–14 · **Canticle** Isaiah 60:1–3 *Song of Isaiah (Surge, Illuminare)* · **Gospel** Matthew 2:1–12 | **Compline:** 1 Peter 5:8–9<br>*Pss* Psalm 91; Luke 2:29–32 |
+| Sun Jan 3 | **Proper Psalm** Psalm 72:1–7, 10–14 · **Canticle** Luke 1:68–79 *Song of Zechariah (Benedictus)* · **Gospel** Matthew 2:1–12 | **Compline:** 1 Peter 5:8–9<br>*Pss* Psalm 91; Luke 2:29–32 |
 | Mon Jan 4 | Exodus 30:17–38 · Matthew 11:2–15<br>*Pss* Psalm 78:36–53; Psalm 48 · *Prov* Proverbs 11:27–28 | Isaiah 37:8–20 · Philippians 4:1–9 · *echo* Galatians 1:15–16<br>*Pss* Psalm 68:20–25; Luke 2:29–32 · *Prov* Proverbs 11:27–28 |
 | Tue Jan 5 | Exodus 31:1–32:1 · Matthew 11:16–27<br>*Pss* Psalm 78:54–72; Psalm 82 · *Prov* Proverbs 11:29–30 | Isaiah 37:21–29 · Philippians 4:10–23<br>*Pss* Psalm 68:26–32; Luke 2:29–32 · *Prov* Proverbs 11:29–30 |
 | Wed Jan 6 | Exodus 32:2–16 · Matthew 11:28–12:10<br>*Pss* Psalm 79; Psalm 94 · *Prov* Proverbs 11:31–12:2 | Isaiah 37:30–38 · Galatians 1:1–10 · *echo* Matthew 12:17–18<br>*Pss* Psalm 68:33–35; Luke 2:29–32 · *Prov* Proverbs 11:31–12:2 |

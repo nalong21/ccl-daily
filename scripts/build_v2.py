@@ -288,6 +288,14 @@ def main():
             ps = []
             for key, head in (('OT', 'First Testament'), ('PS', 'Proper Psalm'), ('EP', 'Epistle')):
                 if st['slots'].get(key): ps.append({'heading': head, 'readings': slot_readings(bible, st['slots'][key], f'{where} {key}')})
+                if key == 'PS' and st.get('psalm_alt'):
+                    # the Proper Psalm of the Sundays that close Psalm 119 weeks: the former proper psalm is kept as an alternative
+                    alt = slot_readings(bible, st['psalm_alt'], where + ' psalm_alt')
+                    for x in alt:
+                        if not x.get('label'): x['label'] = 'Alternative'
+                    part = next((q for q in ps if q['heading'] == 'Proper Psalm'), None)
+                    if part: part['readings'] += alt
+                    else: ps.append({'heading': 'Proper Psalm', 'readings': alt})
             ca = st.get('canticle')
             if ca and ca.get('ref'):
                 rd = cell_readings(bible, ca['ref'], where + ' canticle')

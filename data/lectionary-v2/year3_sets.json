@@ -15,7 +15,8 @@
    "name": "Song of the Lamb (Dignus es)",
    "ref": "Revelation 15:3–4",
    "links": 0,
-   "key": "LAMB"
+   "key": "LAMB",
+   "skipped_overlap": []
   }
  },
  "ATO": {
@@ -34,7 +35,8 @@
    "name": "Song of the Servant (1 Peter)",
    "ref": "1 Peter 2:21–25",
    "links": 1,
-   "key": "PET"
+   "key": "PET",
+   "skipped_overlap": []
   }
  },
  "BTH": {
@@ -53,7 +55,8 @@
    "name": "First Song of Isaiah (Ecce, Deus)",
    "ref": "Isaiah 12:2–6",
    "links": 4,
-   "key": "ISA12"
+   "key": "ISA12",
+   "skipped_overlap": []
   }
  },
  "CTK": {
@@ -69,10 +72,13 @@
   },
   "code": "CTK",
   "canticle": {
-   "name": "Song of Christ (Colossians)",
-   "ref": "Colossians 1:15–20",
-   "links": 12,
-   "key": "COL"
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 8,
+   "key": "PHIL",
+   "skipped_overlap": [
+    "COL"
+   ]
   }
  },
  "ADV1": {
@@ -91,7 +97,8 @@
    "name": "Song of Mary (Magnificat)",
    "ref": "Luke 1:46–55",
    "links": 1,
-   "key": "MAG"
+   "key": "MAG",
+   "skipped_overlap": []
   }
  },
  "ADV2": {
@@ -107,10 +114,13 @@
   },
   "code": "ADV2",
   "canticle": {
-   "name": "Song of Zechariah (Benedictus)",
-   "ref": "Luke 1:68–79",
-   "links": 5,
-   "key": "BEN"
+   "name": "Song of Mary (Magnificat)",
+   "ref": "Luke 1:46–55",
+   "links": 3,
+   "key": "MAG",
+   "skipped_overlap": [
+    "BEN"
+   ]
   }
  },
  "ADV3": {
@@ -129,7 +139,8 @@
    "name": "Song of Mary (Magnificat)",
    "ref": "Luke 1:46–55",
    "links": 1,
-   "key": "MAG"
+   "key": "MAG",
+   "skipped_overlap": []
   }
  },
  "ADV4": {
@@ -145,10 +156,13 @@
   },
   "code": "ADV4",
   "canticle": {
-   "name": "Song of Mary (Magnificat)",
-   "ref": "Luke 1:46–55",
-   "links": 1,
-   "key": "MAG"
+   "name": "Song of Zechariah (Benedictus)",
+   "ref": "Luke 1:68–79",
+   "links": 2,
+   "key": "BEN",
+   "skipped_overlap": [
+    "MAG"
+   ]
   }
  },
  "NATDAY": {
@@ -164,10 +178,13 @@
   },
   "code": "NATDAY",
   "canticle": {
-   "name": "Song of the Angels (Gloria in Excelsis)",
-   "ref": "Luke 2:14",
-   "links": 1,
-   "key": "GLOR"
+   "name": "First Song of Isaiah (Ecce, Deus)",
+   "ref": "Isaiah 12:2–6",
+   "links": 2,
+   "key": "ISA12",
+   "skipped_overlap": [
+    "GLOR"
+   ]
   }
  },
  "NAT1": {
@@ -186,7 +203,8 @@
    "name": "Song of Zechariah (Benedictus)",
    "ref": "Luke 1:68–79",
    "links": 1,
-   "key": "BEN"
+   "key": "BEN",
+   "skipped_overlap": []
   }
  },
  "EPI": {
@@ -202,10 +220,13 @@
   },
   "code": "EPI",
   "canticle": {
-   "name": "Song of Isaiah (Surge, Illuminare)",
-   "ref": "Isaiah 60:1–3",
-   "links": 4,
-   "key": "SURGE"
+   "name": "Song of Zechariah (Benedictus)",
+   "ref": "Luke 1:68–79",
+   "links": 3,
+   "key": "BEN",
+   "skipped_overlap": [
+    "SURGE"
+   ]
   }
  },
  "BAP": {
@@ -224,7 +245,8 @@
    "name": "Song of Isaiah (Surge, Illuminare)",
    "ref": "Isaiah 60:1–3",
    "links": 1,
-   "key": "SURGE"
+   "key": "SURGE",
+   "skipped_overlap": []
   }
  },
  "TRF": {
@@ -243,7 +265,8 @@
    "name": "Song of Isaiah (Surge, Illuminare)",
    "ref": "Isaiah 60:1–3",
    "links": 2,
-   "key": "SURGE"
+   "key": "SURGE",
+   "skipped_overlap": []
   }
  },
  "ASH": {
@@ -262,7 +285,8 @@
    "name": "Song of the Servant (1 Peter)",
    "ref": "1 Peter 2:21–25",
    "links": 1,
-   "key": "PET"
+   "key": "PET",
+   "skipped_overlap": []
   }
  },
  "PAL": {
@@ -281,7 +305,8 @@
    "name": "Song of the Servant (1 Peter)",
    "ref": "1 Peter 2:21–25",
    "links": 12,
-   "key": "PET"
+   "key": "PET",
+   "skipped_overlap": []
   }
  },
  "MTH": {
@@ -300,7 +325,8 @@
    "name": "Song of Christ (Philippians)",
    "ref": "Philippians 2:6–11",
    "links": 5,
-   "key": "PHIL"
+   "key": "PHIL",
+   "skipped_overlap": []
   }
  },
  "GFR": {
@@ -319,7 +345,8 @@
    "name": "Song of Christ (Philippians)",
    "ref": "Philippians 2:6–11",
    "links": 11,
-   "key": "PHIL"
+   "key": "PHIL",
+   "skipped_overlap": []
   }
  },
  "VIG": {
@@ -336,7 +363,8 @@
    "name": "Song of Moses (Cantemus Domino)",
    "ref": "Exodus 15:1–18",
    "links": 0,
-   "key": "CANT"
+   "key": "CANT",
+   "skipped_overlap": []
   }
  },
  "EAS": {
@@ -355,7 +383,8 @@
    "name": "Song of Moses (Cantemus Domino)",
    "ref": "Exodus 15:1–18",
    "links": 4,
-   "key": "CANT"
+   "key": "CANT",
+   "skipped_overlap": []
   }
  },
  "EAS2": {
@@ -374,7 +403,8 @@
    "name": "Song of the Redeemed (Revelation 5)",
    "ref": "Revelation 5:9–14",
    "links": 3,
-   "key": "REV5"
+   "key": "REV5",
+   "skipped_overlap": []
   }
  },
  "EAS3": {
@@ -393,7 +423,8 @@
    "name": "Song of Moses (Cantemus Domino)",
    "ref": "Exodus 15:1–18",
    "links": 1,
-   "key": "CANT"
+   "key": "CANT",
+   "skipped_overlap": []
   }
  },
  "EAS4": {
@@ -412,7 +443,8 @@
    "name": "Song of Moses (Cantemus Domino)",
    "ref": "Exodus 15:1–18",
    "links": 0,
-   "key": "CANT"
+   "key": "CANT",
+   "skipped_overlap": []
   }
  },
  "EAS5": {
@@ -431,7 +463,8 @@
    "name": "Song of the Redeemed (Revelation 5)",
    "ref": "Revelation 5:9–14",
    "links": 2,
-   "key": "REV5"
+   "key": "REV5",
+   "skipped_overlap": []
   }
  },
  "EAS6": {
@@ -450,7 +483,8 @@
    "name": "First Song of Isaiah (Ecce, Deus)",
    "ref": "Isaiah 12:2–6",
    "links": 2,
-   "key": "ISA12"
+   "key": "ISA12",
+   "skipped_overlap": []
   }
  },
  "EAS7": {
@@ -469,7 +503,8 @@
    "name": "Song of the Redeemed (Revelation 5)",
    "ref": "Revelation 5:9–14",
    "links": 1,
-   "key": "REV5"
+   "key": "REV5",
+   "skipped_overlap": []
   }
  },
  "ASC": {
@@ -488,26 +523,29 @@
    "name": "Song of Christ (Philippians)",
    "ref": "Philippians 2:6–11",
    "links": 3,
-   "key": "PHIL"
+   "key": "PHIL",
+   "skipped_overlap": []
   }
  },
  "PEN": {
   "title": "The Day of Pentecost — The Scattered Tongues Gathered",
   "note": "",
-  "line": "Genesis 11:1–9 *(the tower of Babel; the scattering and the confusion of tongues)* · Psalm 104:24–34, 35b *(send forth your Spirit)* · Acts 2:1–21 *(every nation under heaven hears in its own tongue)* · John 14:8–17, 25–27 *(the Spirit of truth)* *Keynote:* Pentecost reverses Babel — the nations scattered there are gathered into one new humanity hearing the one Word: the firstfruits of the Great Ingathering and the down-payment of Ephesians' \"one new humanity.\"",
+  "line": "Genesis 11:1–9 *(the tower of Babel; the scattering and the confusion of tongues)* · Psalm 119:169–176 — *alt:* Psalm 104:24–34, 35b *(send forth your Spirit)* · Acts 2:1–21 *(every nation under heaven hears in its own tongue)* · John 14:8–17, 25–27 *(the Spirit of truth)* *Keynote:* Pentecost reverses Babel — the nations scattered there are gathered into one new humanity hearing the one Word: the firstfruits of the Great Ingathering and the down-payment of Ephesians' \"one new humanity.\"",
   "source": "June C",
   "slots": {
    "OT": "Genesis 11:1–9 *(the tower of Babel; the scattering and the confusion of tongues)*",
-   "PS": "Psalm 104:24–34, 35b *(send forth your Spirit)*",
+   "PS": "Psalm 119:169–176",
    "EP": "Acts 2:1–21 *(every nation under heaven hears in its own tongue)*",
    "GOS": "John 14:8–17, 25–27 *(the Spirit of truth)* *Keynote:* Pentecost reverses Babel — the nations scattered there are gathered into one new humanity hearing the one Word: the firstfruits of the Great Ingathering and the down-payment of Ephesians' \"one new humanity.\""
   },
   "code": "PEN",
+  "psalm_alt": "Psalm 104:24–34, 35b *(send forth your Spirit)*",
   "canticle": {
    "name": "Song of Christ (Colossians)",
    "ref": "Colossians 1:15–20",
    "links": 3,
-   "key": "COL"
+   "key": "COL",
+   "skipped_overlap": []
   }
  },
  "TRI": {
@@ -526,26 +564,29 @@
    "name": "Song of Christ (Colossians)",
    "ref": "Colossians 1:15–20",
    "links": 5,
-   "key": "COL"
+   "key": "COL",
+   "skipped_overlap": []
   }
  },
  "LGT1": {
   "title": "Epiphany 2 — The Wedding at Cana",
   "note": "",
-  "line": "Isaiah 62:1–5 *(as the bridegroom rejoices over the bride, so shall your God rejoice over you)* · Psalm 36:5–10 · 1 Corinthians 12:1–11 *(varieties of gifts, one Spirit)* · John 2:1–11 *(water to wine; the messianic banquet begins)*",
+  "line": "Isaiah 62:1–5 *(as the bridegroom rejoices over the bride, so shall your God rejoice over you)* · Psalm 119:169–176 — *alt:* Psalm 36:5–10 · 1 Corinthians 12:1–11 *(varieties of gifts, one Spirit)* · John 2:1–11 *(water to wine; the messianic banquet begins)*",
   "source": "June C",
   "slots": {
    "OT": "Isaiah 62:1–5 *(as the bridegroom rejoices over the bride, so shall your God rejoice over you)*",
-   "PS": "Psalm 36:5–10",
+   "PS": "Psalm 119:169–176",
    "EP": "1 Corinthians 12:1–11 *(varieties of gifts, one Spirit)*",
    "GOS": "John 2:1–11 *(water to wine; the messianic banquet begins)*"
   },
   "code": "LGT1",
+  "psalm_alt": "Psalm 36:5–10",
   "canticle": {
    "name": "Song of Isaiah (Surge, Illuminare)",
    "ref": "Isaiah 60:1–3",
-   "links": 2,
-   "key": "SURGE"
+   "links": 1,
+   "key": "SURGE",
+   "skipped_overlap": []
   }
  },
  "LGT2": {
@@ -564,7 +605,8 @@
    "name": "Song of Isaiah (Surge, Illuminare)",
    "ref": "Isaiah 60:1–3",
    "links": 0,
-   "key": "SURGE"
+   "key": "SURGE",
+   "skipped_overlap": []
   }
  },
  "LGT3": {
@@ -583,7 +625,8 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 0,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   }
  },
  "LGT4": {
@@ -602,7 +645,8 @@
    "name": "First Song of Isaiah (Ecce, Deus)",
    "ref": "Isaiah 12:2–6",
    "links": 2,
-   "key": "ISA12"
+   "key": "ISA12",
+   "skipped_overlap": []
   }
  },
  "LGT5": {
@@ -621,7 +665,8 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 2,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   }
  },
  "LGT6": {
@@ -640,26 +685,29 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 2,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   }
  },
  "KGD1": {
   "title": "The Ten Lepers; the Samaritan Returns",
   "note": "",
-  "line": "2 Kings 5:1–3, 7–15c *(Naaman the foreigner cleansed)* · Psalm 111 · 2 Timothy 2:8–15 *(remember Jesus Christ, raised; the word of God is not chained)* · Luke 17:11–19 *(only the Samaritan — the foreigner — returns to give thanks)*",
+  "line": "2 Kings 5:1–3, 7–15c *(Naaman the foreigner cleansed)* · Psalm 119:169–176 — *alt:* Psalm 111 · 2 Timothy 2:8–15 *(remember Jesus Christ, raised; the word of God is not chained)* · Luke 17:11–19 *(only the Samaritan — the foreigner — returns to give thanks)*",
   "source": "June C",
   "slots": {
    "OT": "2 Kings 5:1–3, 7–15c *(Naaman the foreigner cleansed)*",
-   "PS": "Psalm 111",
+   "PS": "Psalm 119:169–176",
    "EP": "2 Timothy 2:8–15 *(remember Jesus Christ, raised; the word of God is not chained)*",
    "GOS": "Luke 17:11–19 *(only the Samaritan — the foreigner — returns to give thanks)*"
   },
   "code": "KGD1",
+  "psalm_alt": "Psalm 111",
   "canticle": {
    "name": "Song of Praise (1 Chronicles 29)",
    "ref": "1 Chronicles 29:10–13",
-   "links": 1,
-   "key": "KINGS"
+   "links": 0,
+   "key": "KINGS",
+   "skipped_overlap": []
   }
  },
  "KGD2": {
@@ -678,7 +726,8 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 1,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   }
  },
  "KGD4": {
@@ -697,7 +746,8 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 1,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   }
  },
  "KGD5": {
@@ -716,7 +766,8 @@
    "name": "Song of the Great Multitude (Revelation 19)",
    "ref": "Revelation 19:1–8",
    "links": 2,
-   "key": "REV19"
+   "key": "REV19",
+   "skipped_overlap": []
   }
  },
  "LGT7": {
@@ -735,7 +786,8 @@
    "name": "First Song of Isaiah (Ecce, Deus)",
    "ref": "Isaiah 12:2–6",
    "links": 1,
-   "key": "ISA12"
+   "key": "ISA12",
+   "skipped_overlap": []
   }
  },
  "ORD1": {
@@ -754,7 +806,8 @@
    "name": "Song of Blessing (Ephesians)",
    "ref": "Ephesians 1:3–10",
    "links": 4,
-   "key": "EPH"
+   "key": "EPH",
+   "skipped_overlap": []
   }
  },
  "ORD2": {
@@ -773,7 +826,8 @@
    "name": "Song of Blessing (Ephesians)",
    "ref": "Ephesians 1:3–10",
    "links": 3,
-   "key": "EPH"
+   "key": "EPH",
+   "skipped_overlap": []
   }
  },
  "ORD3": {
@@ -792,7 +846,8 @@
    "name": "Song of Blessing (Ephesians)",
    "ref": "Ephesians 1:3–10",
    "links": 3,
-   "key": "EPH"
+   "key": "EPH",
+   "skipped_overlap": []
   }
  },
  "ORD4": {
@@ -811,7 +866,8 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 2,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   }
  },
  "ORD5": {
@@ -830,7 +886,8 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 2,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   }
  },
  "ORD6": {
@@ -849,7 +906,8 @@
    "name": "Song of Blessing (Ephesians)",
    "ref": "Ephesians 1:3–10",
    "links": 4,
-   "key": "EPH"
+   "key": "EPH",
+   "skipped_overlap": []
   }
  },
  "ORD7": {
@@ -865,10 +923,13 @@
   },
   "code": "ORD7",
   "canticle": {
-   "name": "Song of Christ (Colossians)",
-   "ref": "Colossians 1:15–20",
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
    "links": 8,
-   "key": "COL"
+   "key": "EPH",
+   "skipped_overlap": [
+    "COL"
+   ]
   }
  },
  "ORD8": {
@@ -887,7 +948,8 @@
    "name": "Song of Christ (Colossians)",
    "ref": "Colossians 1:15–20",
    "links": 5,
-   "key": "COL"
+   "key": "COL",
+   "skipped_overlap": []
   }
  },
  "ORD9": {
@@ -906,7 +968,8 @@
    "name": "Song of Christ (Colossians)",
    "ref": "Colossians 1:15–20",
    "links": 1,
-   "key": "COL"
+   "key": "COL",
+   "skipped_overlap": []
   }
  },
  "ORD10": {
@@ -925,7 +988,8 @@
    "name": "First Song of Isaiah (Ecce, Deus)",
    "ref": "Isaiah 12:2–6",
    "links": 2,
-   "key": "ISA12"
+   "key": "ISA12",
+   "skipped_overlap": []
   }
  },
  "ORD11": {
@@ -944,7 +1008,8 @@
    "name": "First Song of Isaiah (Ecce, Deus)",
    "ref": "Isaiah 12:2–6",
    "links": 0,
-   "key": "ISA12"
+   "key": "ISA12",
+   "skipped_overlap": []
   }
  },
  "ORD12": {
@@ -963,7 +1028,8 @@
    "name": "Song of Blessing (Ephesians)",
    "ref": "Ephesians 1:3–10",
    "links": 4,
-   "key": "EPH"
+   "key": "EPH",
+   "skipped_overlap": []
   }
  },
  "ORD13": {
@@ -982,7 +1048,8 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 1,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   }
  },
  "ELU1": {
@@ -1001,7 +1068,8 @@
    "name": "First Song of Isaiah (Ecce, Deus)",
    "ref": "Isaiah 12:2–6",
    "links": 0,
-   "key": "ISA12"
+   "key": "ISA12",
+   "skipped_overlap": []
   }
  },
  "ELU2": {
@@ -1020,7 +1088,8 @@
    "name": "Song of Blessing (Ephesians)",
    "ref": "Ephesians 1:3–10",
    "links": 4,
-   "key": "EPH"
+   "key": "EPH",
+   "skipped_overlap": []
   }
  },
  "ELU3": {
@@ -1039,7 +1108,8 @@
    "name": "Song of Blessing (Ephesians)",
    "ref": "Ephesians 1:3–10",
    "links": 3,
-   "key": "EPH"
+   "key": "EPH",
+   "skipped_overlap": []
   }
  },
  "ELU4": {
@@ -1058,7 +1128,8 @@
    "name": "Song of Christ (Colossians)",
    "ref": "Colossians 1:15–20",
    "links": 2,
-   "key": "COL"
+   "key": "COL",
+   "skipped_overlap": []
   }
  },
  "SEP": {
@@ -1077,7 +1148,8 @@
    "name": "Song of Hannah (Exultavit Cor Meum)",
    "ref": "1 Samuel 2:1–10",
    "links": 2,
-   "key": "HAN"
+   "key": "HAN",
+   "skipped_overlap": []
   }
  },
  "SEX": {
@@ -1096,7 +1168,8 @@
    "name": "Song of Moses (Deuteronomy 32)",
    "ref": "Deuteronomy 32:1–12",
    "links": 1,
-   "key": "MAN"
+   "key": "MAN",
+   "skipped_overlap": []
   }
  },
  "QUI": {
@@ -1115,7 +1188,8 @@
    "name": "Song of the Servant (1 Peter)",
    "ref": "1 Peter 2:21–25",
    "links": 2,
-   "key": "PET"
+   "key": "PET",
+   "skipped_overlap": []
   }
  },
  "LNT1": {
@@ -1134,7 +1208,8 @@
    "name": "Song of Christ (Philippians)",
    "ref": "Philippians 2:6–11",
    "links": 2,
-   "key": "PHIL"
+   "key": "PHIL",
+   "skipped_overlap": []
   },
   "displaced": {
    "ref": "Deuteronomy 26:1–11",
@@ -1157,7 +1232,8 @@
    "name": "Song of the Servant (1 Peter)",
    "ref": "1 Peter 2:21–25",
    "links": 2,
-   "key": "PET"
+   "key": "PET",
+   "skipped_overlap": []
   },
   "displaced": {
    "ref": "Genesis 15:1–18",
@@ -1180,7 +1256,8 @@
    "name": "Second Song of Isaiah (Quaerite Dominum)",
    "ref": "Isaiah 26:1–9",
    "links": 0,
-   "key": "ISA26"
+   "key": "ISA26",
+   "skipped_overlap": []
   },
   "displaced": {
    "ref": "Isaiah 55:1–9",
@@ -1203,7 +1280,8 @@
    "name": "Song of the Servant (1 Peter)",
    "ref": "1 Peter 2:21–25",
    "links": 2,
-   "key": "PET"
+   "key": "PET",
+   "skipped_overlap": []
   },
   "displaced": {
    "ref": "Joshua 5:9–12",
@@ -1226,7 +1304,8 @@
    "name": "Song of Christ (Philippians)",
    "ref": "Philippians 2:6–11",
    "links": 0,
-   "key": "PHIL"
+   "key": "PHIL",
+   "skipped_overlap": []
   },
   "displaced": {
    "ref": "Isaiah 43:16–21",
@@ -1249,7 +1328,8 @@
    "name": "Song of Hannah (Exultavit Cor Meum)",
    "ref": "1 Samuel 2:1–10",
    "links": 1,
-   "key": "HAN"
+   "key": "HAN",
+   "skipped_overlap": []
   }
  },
  "KGDAS": {
@@ -1268,7 +1348,8 @@
    "name": "Song of the Great Multitude (Revelation 19)",
    "ref": "Revelation 19:1–8",
    "links": 9,
-   "key": "REV19"
+   "key": "REV19",
+   "skipped_overlap": []
   }
  },
  "XM2": {
@@ -1284,10 +1365,13 @@
   },
   "code": "XM2",
   "canticle": {
-   "name": "Song of Christ (Philippians)",
-   "ref": "Philippians 2:6–11",
-   "links": 6,
-   "key": "PHIL"
+   "name": "Song of the Angels (Gloria in Excelsis)",
+   "ref": "Luke 2:14",
+   "links": 2,
+   "key": "GLOR",
+   "skipped_overlap": [
+    "PHIL"
+   ]
   }
  },
  "DED": {
@@ -1306,7 +1390,8 @@
    "name": "Song of Christ (Colossians)",
    "ref": "Colossians 1:15–20",
    "links": 0,
-   "key": "COL"
+   "key": "COL",
+   "skipped_overlap": []
   }
  },
  "PUR": {
@@ -1325,7 +1410,8 @@
    "name": "Song of Moses (Cantemus Domino)",
    "ref": "Exodus 15:1–18",
    "links": 2,
-   "key": "CANT"
+   "key": "CANT",
+   "skipped_overlap": []
   }
  }
 }

@@ -64,7 +64,7 @@ Included beyond Leviticus 23: Epiphany and Ascension (fixed sets), Christmas, Ch
 - Good Friday: First Testament Isaiah 52:13–53:12 · Psalm 22 · Epistle Hebrews 10:16–25 · Gospel John 18:1–19:42.
 - Easter Day: Psalm 118:1–2, 14–24.
 - Ascension: First Testament Daniel 7:13–14 · Psalm 47 · Epistle Acts 1:1–11 · Gospel Luke 24:44–53.
-- Pentecost: Psalm 104:24–34, 35b · Epistle Acts 2:1–21.
+- Pentecost: Psalm 119:169–176 · Epistle Acts 2:1–21.
 
 ## The Psalter at the feasts (v2)
 - The Psalter course (Psalm 119 excepted) runs three times a year; the Morning and Evening streams never share a psalm on a day. The second psalm or canticle carries the Temple psalm of the day (every sixth week), three Psalm 119 weeks (stanza 22 on a Sunday: the Monday after Booths, after the Baptism, after Easter 7 so that it ends on Pentecost), seasonal canticles: Song of Zechariah (Benedictus) and Song of Mary (Magnificat) in Advent; Song of Simeon (Nunc Dimittis) in Christmastide; the Song of Moses in Easter week, the Hallel at Evening Prayer in Holy Week, Psalm 51 on Lent Fridays, Psalm 145 on ordinary Sundays and Psalm 103 in Thanksgiving week.
