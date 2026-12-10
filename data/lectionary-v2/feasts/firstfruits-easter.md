@@ -35,13 +35,13 @@ Isaiah 65:17–25 *(new heavens and a new earth; the new Jerusalem)* · Psalm 11
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Mar 28 | Psalm 118:1–2, 14–24 · Matthew 28:1–10<br>*Pss* Psalm 1; 150; Psalm 24 · *Prov* Proverbs 17:27–28 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 91; Luke 2:29–32 |
-| Mon Mar 29 | Leviticus 16:29–17:7 · Matthew 28<br>*Pss* Psalm 2; Exodus 15:1–18 · *Prov* Proverbs 18:1–3 | Song of Songs 1:1–8 · Acts 1:1–11<br>*Pss* Psalm 82; Psalm 118 · *Prov* Proverbs 18:1–3 |
-| Tue Mar 30 | Leviticus 17:8–18:5 · John 1:1–21 · *echo* Mark 16:4–8<br>*Pss* Psalm 3; Exodus 15:1–18 · *Prov* Proverbs 18:4–5 | Song of Songs 1:9–17 · Acts 1:12–22<br>*Pss* Psalm 83:1–8; Psalm 118 · *Prov* Proverbs 18:4–5 |
-| Wed Mar 31 | Leviticus 18:6–23 · John 1:22–39<br>*Pss* Psalm 4; Exodus 15:1–18 · *Prov* Proverbs 18:6–8 | Song of Songs 2:1–9 · Acts 1:23–2:13<br>*Pss* Psalm 83:9–18; Psalm 118 · *Prov* Proverbs 18:6–8 |
-| Thu Apr 1 | Leviticus 18:24–19:12 · John 1:40–2:4<br>*Pss* Psalm 5; Exodus 15:1–18 · *Prov* Proverbs 18:9–10 | Song of Songs 2:10–17 · Acts 2:14–21<br>*Pss* Psalm 84; Psalm 118 · *Prov* Proverbs 18:9–10 |
-| Fri Apr 2 | Leviticus 19:13–27 · John 2:5–18<br>*Pss* Psalm 6; 7:1–5; Exodus 15:1–18 · *Prov* Proverbs 18:11–13 | Song of Songs 3:1–5 · Acts 2:22–28<br>*Pss* Psalm 85; Psalm 118 · *Prov* Proverbs 18:11–13 |
-| Sat Apr 3 | Exodus 14:10–31; Isaiah 43:16–21 · Acts 2:14, 22–32<br>*Pss* Psalm 7:6–17; Psalm 118 · *Prov* Proverbs 18:14–15 | (the Principal Service set, split for personal reading) |
+| Sun Mar 28 | **Proper Psalm** Psalm 118:1–2, 14–24 · **Canticle** Exodus 15:1–18 *Song of Moses (Cantemus Domino)* · **Gospel** Matthew 28:1–10 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 91; Luke 2:29–32 |
+| Mon Mar 29 | Leviticus 16:29–17:7 · Matthew 28<br>*Pss* Psalm 2; Exodus 15:1–18 · *Prov* Proverbs 18:7–9 | Song of Songs 1:1–8 · Acts 1:1–11<br>*Pss* Psalm 92:9–15; Psalm 118 · *Prov* Proverbs 18:7–9 |
+| Tue Mar 30 | Leviticus 17:8–18:5 · John 1:1–21 · *echo* Mark 16:4–8<br>*Pss* Psalm 1; 150; Exodus 15:1–18 · *Prov* Proverbs 18:10–12 | Song of Songs 1:9–17 · Acts 1:12–22<br>*Pss* Psalm 93; Psalm 118 · *Prov* Proverbs 18:10–12 |
+| Wed Mar 31 | Leviticus 18:6–23 · John 1:22–39<br>*Pss* Psalm 3; 4; Exodus 15:1–18 · *Prov* Proverbs 18:13–15 | Song of Songs 2:1–9 · Acts 1:23–2:13<br>*Pss* Psalm 94:1–12; Psalm 118 · *Prov* Proverbs 18:13–15 |
+| Thu Apr 1 | Leviticus 18:24–19:12 · John 1:40–2:4<br>*Pss* Psalm 5; Exodus 15:1–18 · *Prov* Proverbs 18:16–18 | Song of Songs 2:10–17 · Acts 2:14–21<br>*Pss* Psalm 94:13–23; Psalm 118 · *Prov* Proverbs 18:16–18 |
+| Fri Apr 2 | Leviticus 19:13–27 · John 2:5–18<br>*Pss* Psalm 6; 7:1–5; Exodus 15:1–18 · *Prov* Proverbs 18:19–20 | Song of Songs 3:1–5 · Acts 2:22–28<br>*Pss* Psalm 95; Psalm 118 · *Prov* Proverbs 18:19–20 |
+| Sat Apr 3 | Exodus 14:10–31; Isaiah 43:16–21 · Acts 2:14, 22–32<br>*Pss* Psalm 7:6–17; Psalm 118 · *Prov* Proverbs 18:21–23 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

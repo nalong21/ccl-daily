@@ -33,20 +33,20 @@ Deuteronomy 26:1–11 *(a Syrian ready to perish was my father… the LORD broug
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Nov 15 | Psalm 147:1–14 · Matthew 6:25–33<br>*Pss* Psalm 40:1–9; Psalm 145 · *Prov* Proverbs 6:32–35 | **Compline:** Jeremiah 14:9<br>*Pss* Psalm 134; Luke 2:29–32 |
-| Mon Nov 16 | Exodus 12:28–42 · Mark 13:24–37 · *echo* 1 Peter 5:6–7<br>*Pss* Psalm 40:10–17; Psalm 103 · *Prov* Proverbs 7:1–5 | Isaiah 19:11–22 · James 2:19–26 · *echo* 1 Peter 3:2–4<br>*Pss* Psalm 35:15–21; Psalm 33:1–11 · *Prov* Proverbs 7:1–5 |
-| Tue Nov 17 | Exodus 12:43–13:10 · Mark 14:1–15<br>*Pss* Psalm 41; Psalm 103 · *Prov* Proverbs 7:6–8 | Isaiah 19:23–20:6 · James 3:1–12 · *echo* Luke 12:6–8<br>*Pss* Psalm 35:22–28; Psalm 16 · *Prov* Proverbs 7:6–8 |
-| Wed Nov 18 | Exodus 13:11–22 · Mark 14:16–31 · *echo* John 21:15–16<br>*Pss* Psalm 42; Psalm 103 · *Prov* Proverbs 7:9–11 | Isaiah 21:1–10 · James 3:13–4:10 · *echo* Ephesians 1:20–22<br>*Pss* Psalm 36; Psalm 32 · *Prov* Proverbs 7:9–11 |
-| Thu Nov 19 | Exodus 14:1–14 · Mark 14:32–47<br>*Pss* Psalm 43; Psalm 103 · *Prov* Proverbs 7:12–15 | Isaiah 21:11–22:4 · James 4:11–17 · *echo* John 10:9–11<br>*Pss* Psalm 37:1–8; Psalm 39 · *Prov* Proverbs 7:12–15 |
-| Fri Nov 20 | Exodus 14:15–31 · Mark 14:48–62<br>*Pss* Psalm 44:1–8; Psalm 103 · *Prov* Proverbs 7:16–18 | Isaiah 22:5–14 · James 5:1–11<br>*Pss* Psalm 37:9–16; Psalm 94:12–23 · *Prov* Proverbs 7:16–18 |
-| Sat Nov 21 | Jeremiah 23:1–8; Ezekiel 34:11–16, 20–24 · 1 Corinthians 15:20–28; Hebrews 2:5–9<br>*Pss* Psalm 44:9–26; Psalm 103 · *Prov* Proverbs 7:19–21 | (the Principal Service set, split for personal reading) |
-| Sun Nov 22 | Psalm 95:1–7 · Matthew 25:31–46<br>*Pss* Psalm 45; Psalm 100 · *Prov* Proverbs 7:22–23 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 4; Luke 2:29–32 |
-| Mon Nov 23 | Exodus 15:1–18 · Mark 14:63–15:5<br>*Pss* Psalm 48; Psalm 48 · *Prov* Proverbs 7:24–27 | Isaiah 22:15–25 · James 5:12–20<br>*Pss* Psalm 37:17–24; Psalm 3 · *Prov* Proverbs 7:24–27 |
-| Tue Nov 24 | Exodus 15:19–16:3 · Mark 15:6–23<br>*Pss* Psalm 46; Psalm 82 · *Prov* Proverbs 8:1–4 | Isaiah 23:1–12 · 1 Thessalonians 1 · *echo* Philippians 2:6–10<br>*Pss* Psalm 37:25–33; Psalm 22:21–31 · *Prov* Proverbs 8:1–4 |
-| Wed Nov 25 | Exodus 16:4–12 · Mark 15:24–39 · *echo* 1 Thessalonians 5:2–6<br>*Pss* Psalm 47; Psalm 94 · *Prov* Proverbs 8:5–8 | Isaiah 23:13–18 · 1 Thessalonians 2:1–12<br>*Pss* Psalm 37:34–40; Psalm 1 · *Prov* Proverbs 8:5–8 |
-| Thu Nov 26 | Exodus 16:13–30 · Mark 15:40–16:8 · *echo* Luke 12:39–40<br>*Pss* Psalm 49:1–13; Psalm 81 · *Prov* Proverbs 8:9–11 | Isaiah 24:1–13 · 1 Thessalonians 2:13–20 · *echo* Luke 21:34–36<br>*Pss* Psalm 38:1–11; Psalm 21 · *Prov* Proverbs 8:9–11 |
-| Fri Nov 27 | Exodus 16:31–17:7 · Mark 16:9–20<br>*Pss* Psalm 49:14–20; 50:1–6; Psalm 93 · *Prov* Proverbs 8:12–15 | Isaiah 24:14–23 · 1 Thessalonians 3:1–10 · *echo* Mark 13:35–36<br>*Pss* Psalm 38:12–22; Psalm 97 · *Prov* Proverbs 8:12–15 |
-| Sat Nov 28 | Isaiah 2:1–5 · Romans 13:11–14<br>*Pss* Psalm 50:7–23; Psalm 92 · *Prov* Proverbs 8:16–19 | (the Principal Service set, split for personal reading) |
+| Sun Nov 15 | **Proper Psalm** Psalm 147:1–14 · **Canticle** 1 Chronicles 29:10–13 *Song of Praise (1 Chronicles 29)* · **Gospel** Matthew 6:25–33 | **Compline:** Jeremiah 14:9<br>*Pss* Psalm 134; Luke 2:29–32 |
+| Mon Nov 16 | Exodus 12:28–42 · Mark 13:24–37 · *echo* 1 Peter 5:6–7<br>*Pss* Psalm 42; Psalm 103 · *Prov* Proverbs 7:1–5 | Isaiah 19:11–22 · James 2:19–26 · *echo* 1 Peter 3:2–4<br>*Pss* Psalm 47; Psalm 63 · *Prov* Proverbs 7:1–5 |
+| Tue Nov 17 | Exodus 12:43–13:10 · Mark 14:1–15<br>*Pss* Psalm 43; 44:1–8; Psalm 103 · *Prov* Proverbs 7:6–8 | Isaiah 19:23–20:6 · James 3:1–12 · *echo* Luke 12:6–8<br>*Pss* Psalm 48; Psalm 16 · *Prov* Proverbs 7:6–8 |
+| Wed Nov 18 | Exodus 13:11–22 · Mark 14:16–31 · *echo* John 21:15–16<br>*Pss* Psalm 44:9–26; Psalm 103 · *Prov* Proverbs 7:9–11 | Isaiah 21:1–10 · James 3:13–4:10 · *echo* Ephesians 1:20–22<br>*Pss* Psalm 49:1–13; Psalm 32 · *Prov* Proverbs 7:9–11 |
+| Thu Nov 19 | Exodus 14:1–14 · Mark 14:32–47<br>*Pss* Psalm 46; Psalm 103 · *Prov* Proverbs 7:12–15 | Isaiah 21:11–22:4 · James 4:11–17 · *echo* John 10:9–11<br>*Pss* Psalm 49:14–20; Psalm 39 · *Prov* Proverbs 7:12–15 |
+| Fri Nov 20 | Exodus 14:15–31 · Mark 14:48–62<br>*Pss* Psalm 45; Psalm 103 · *Prov* Proverbs 7:16–20 | Isaiah 22:5–14 · James 5:1–11<br>*Pss* Psalm 50:1–6; Psalm 94:12–23 · *Prov* Proverbs 7:16–20 |
+| Sat Nov 21 | Jeremiah 23:1–8; Ezekiel 34:11–16, 20–24 · 1 Corinthians 15:20–28; Hebrews 2:5–9<br>*Pss* Psalm 47; Psalm 103 · *Prov* Proverbs 7:21–23 | (the Principal Service set, split for personal reading) |
+| Sun Nov 22 | **Proper Psalm** Psalm 95:1–7 · **Canticle** Philippians 2:6–11 *Song of Christ (Philippians)* · **Gospel** Matthew 25:31–46 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 4; Luke 2:29–32 |
+| Mon Nov 23 | Exodus 15:1–18 · Mark 14:63–15:5<br>*Pss* Psalm 48; Psalm 48 · *Prov* Proverbs 7:24–27 | Isaiah 22:15–25 · James 5:12–20<br>*Pss* Psalm 50:7–15; Psalm 3 · *Prov* Proverbs 7:24–27 |
+| Tue Nov 24 | Exodus 15:19–16:3 · Mark 15:6–23<br>*Pss* Psalm 49:1–13; Psalm 82 · *Prov* Proverbs 8:1–5 | Isaiah 23:1–12 · 1 Thessalonians 1 · *echo* Philippians 2:6–10<br>*Pss* Psalm 50:16–23; Psalm 22:21–31 · *Prov* Proverbs 8:1–5 |
+| Wed Nov 25 | Exodus 16:4–12 · Mark 15:24–39 · *echo* 1 Thessalonians 5:2–6<br>*Pss* Psalm 49:14–20; 50:1–6; Psalm 94 · *Prov* Proverbs 8:6–9 | Isaiah 23:13–18 · 1 Thessalonians 2:1–12<br>*Pss* Psalm 51:1–9; Psalm 1 · *Prov* Proverbs 8:6–9 |
+| Thu Nov 26 | Exodus 16:13–30 · Mark 15:40–16:8 · *echo* Luke 12:39–40<br>*Pss* Psalm 50:7–23; Psalm 81 · *Prov* Proverbs 8:10–13 | Isaiah 24:1–13 · 1 Thessalonians 2:13–20 · *echo* Luke 21:34–36<br>*Pss* Psalm 51:10–19; Psalm 21 · *Prov* Proverbs 8:10–13 |
+| Fri Nov 27 | Exodus 16:31–17:7 · Mark 16:9–20<br>*Pss* Psalm 51; Psalm 93 · *Prov* Proverbs 8:14–18 | Isaiah 24:14–23 · 1 Thessalonians 3:1–10 · *echo* Mark 13:35–36<br>*Pss* Psalm 52; Psalm 97 · *Prov* Proverbs 8:14–18 |
+| Sat Nov 28 | Isaiah 2:1–5 · Romans 13:11–14<br>*Pss* Psalm 52; 53; Psalm 92 · *Prov* Proverbs 8:19–22 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

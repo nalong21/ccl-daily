@@ -56,13 +56,13 @@ Isaiah 52:13–53:12 · Psalm 22 · Hebrews 10:16–25 · John 18:1–19:42 *(a 
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Mar 21 | Psalm 31:9–16; 118:1–2, 19–29 · Matthew 21:1–11; 26:14–27:66<br>*Pss* Psalm 142; Psalm 88 · *Prov* Proverbs 17:11–13 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 91; Luke 2:29–32 |
-| Mon Mar 22 | Leviticus 15:19–31 · Matthew 27:27–40<br>*Pss* Psalm 144; Psalm 109:21–31 · *Prov* Proverbs 17:14–15 | Isaiah 65:1–10 · Romans 15:22–33 · *echo* Matthew 20:18–22<br>*Pss* Psalm 79; Psalm 113; 114 · *Prov* Proverbs 17:14–15 |
-| Tue Mar 23 | Leviticus 15:32–16:14 · Matthew 27:41–53<br>*Pss* Psalm 145; Psalm 3 · *Prov* Proverbs 17:16–17 | Isaiah 65:11–19 · Romans 16:1–16<br>*Pss* Psalm 80:1–10; Psalm 115 · *Prov* Proverbs 17:16–17 |
-| Wed Mar 24 | Leviticus 16:15–28 · Matthew 27:54–66 · *echo* 1 Corinthians 5:6–7<br>*Pss* Psalm 146; Psalm 21 · *Prov* Proverbs 17:18–20 | Isaiah 65:20–66:4 · Romans 16:17–27<br>*Pss* Psalm 80:11–19; Psalm 116 · *Prov* Proverbs 17:18–20 |
-| Thu Mar 25 | Exodus 12:1–14 · 1 Corinthians 11:23–26<br>*Pss* Psalm 147; Psalm 116:1–2, 12–19 · *Prov* Proverbs 17:21–22 | Isaiah 66:5–14 · John 13:1–17, 31–35<br>*Pss* Psalm 81:1–7; Psalm 106:1–9 · *Prov* Proverbs 17:21–22 |
-| Fri Mar 26 | Isaiah 52:13–53:12 · Hebrews 10:16–25<br>*Pss* Psalm 149; Psalm 22 · *Prov* Proverbs 17:23–24 | Isaiah 66:15–24 · John 18–19<br>*Pss* Psalm 81:8–16; Psalm 65 · *Prov* Proverbs 17:23–24 |
-| Sat Mar 27 | Isaiah 25:6–9 · Acts 10:34–43; 1 Corinthians 15:20–23<br>*Pss* Psalm 148; Psalm 25:1–11 · *Prov* Proverbs 17:25–26 | (the Principal Service set, split for personal reading) |
+| Sun Mar 21 | **Proper Psalm** Psalm 31:9–16; 118:1–2, 19–29 · **Canticle** 1 Peter 2:21–25 *Song of the Servant (1 Peter)* · **Gospel** Matthew 21:1–11; 26:14–27:66 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 91; Luke 2:29–32 |
+| Mon Mar 22 | Leviticus 15:19–31 · Matthew 27:27–40<br>*Pss* Psalm 144; Psalm 35:10–18 · *Prov* Proverbs 17:18–20 | Isaiah 65:1–10 · Romans 15:22–33 · *echo* Matthew 20:18–22<br>*Pss* Psalm 90:1–9; Psalm 113; 114 · *Prov* Proverbs 17:18–20 |
+| Tue Mar 23 | Leviticus 15:32–16:14 · Matthew 27:41–53<br>*Pss* Psalm 145; Psalm 3 · *Prov* Proverbs 17:21–23 | Isaiah 65:11–19 · Romans 16:1–16<br>*Pss* Psalm 90:10–17; Psalm 115 · *Prov* Proverbs 17:21–23 |
+| Wed Mar 24 | Leviticus 16:15–28 · Matthew 27:54–66 · *echo* 1 Corinthians 5:6–7<br>*Pss* Psalm 146; Psalm 21 · *Prov* Proverbs 17:24–26 | Isaiah 65:20–66:4 · Romans 16:17–27<br>*Pss* Psalm 91:1–8; Psalm 116 · *Prov* Proverbs 17:24–26 |
+| Thu Mar 25 | Exodus 12:1–14 · 1 Corinthians 11:23–26<br>*Pss* Psalm 147; Psalm 116:1–2, 12–19 · *Prov* Proverbs 17:27–28 | Isaiah 66:5–14 · John 13:1–17, 31–35<br>*Pss* Psalm 91:9–16; Psalm 85 · *Prov* Proverbs 17:27–28 |
+| Fri Mar 26 | Isaiah 52:13–53:12 · Hebrews 10:16–25<br>*Pss* Psalm 149; Psalm 22 · *Prov* Proverbs 18:1–3 | Isaiah 66:15–24 · John 18–19<br>*Pss* Psalm 92:1–8; Psalm 65 · *Prov* Proverbs 18:1–3 |
+| Sat Mar 27 | Isaiah 25:6–9 · Acts 10:34–43; 1 Corinthians 15:20–23<br>*Pss* Psalm 148; Psalm 25:1–11 · *Prov* Proverbs 18:4–6 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

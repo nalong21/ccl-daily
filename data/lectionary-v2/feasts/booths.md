@@ -35,13 +35,13 @@ Jeremiah 16:14–15 *(no longer "as the LORD lives who brought Israel out of Egy
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Oct 11 | Psalm 126 · John 7:1–2, 10, 37–39<br>*Pss* Psalm 16; Psalm 30 · *Prov* Proverbs 2:19–22 | **Compline:** 1 Peter 5:8–9<br>*Pss* Psalm 91; Luke 2:29–32 |
-| Mon Oct 12 | Genesis 8:15–9:7 · Mark 5:1–17 · *echo* Revelation 5:9–13<br>*Pss* Psalm 17; Psalm 119:1–16 · *Prov* Proverbs 3:1–4 | Isaiah 5:24–30 · Hebrews 6:9–20 · *echo* Revelation 4:8–11<br>*Pss* Psalm 19; Psalm 119:17–32 · *Prov* Proverbs 3:1–4 |
-| Tue Oct 13 | Genesis 9:8–29 · Mark 5:18–34 · *echo* Revelation 21:3–6<br>*Pss* Psalm 18:1–12; Psalm 119:33–48 · *Prov* Proverbs 3:5–8 | Isaiah 6:1–11 · Hebrews 7:1–10<br>*Pss* Psalm 20; Psalm 119:49–64 · *Prov* Proverbs 3:5–8 |
-| Wed Oct 14 | Genesis 10:1–31 · Mark 5:35–6:6 · *echo* Mark 12:29–33<br>*Pss* Psalm 18:13–25; Psalm 119:65–80 · *Prov* Proverbs 3:9–12 | Isaiah 6:12–7:9 · Hebrews 7:11–21<br>*Pss* Psalm 22:1–8; Psalm 119:81–96 · *Prov* Proverbs 3:9–12 |
-| Thu Oct 15 | Genesis 10:32–11:9, 27–32 · Mark 6:7–23 · *echo* Luke 10:25–27<br>*Pss* Psalm 18:26–38; Psalm 119:97–112 · *Prov* Proverbs 3:13–15 | Isaiah 7:10–19 · Hebrews 7:22–8:6<br>*Pss* Psalm 22:9–16; Psalm 119:113–128 · *Prov* Proverbs 3:13–15 |
-| Fri Oct 16 | Exodus 1:1–18 · Mark 6:24–38<br>*Pss* Psalm 18:39–50; Psalm 119:129–144 · *Prov* Proverbs 3:16–18 | Isaiah 7:20–8:4 · Hebrews 8:7–13 · *echo* Colossians 2:7–8<br>*Pss* Psalm 22:17–24; Psalm 119:145–160 · *Prov* Proverbs 3:16–18 |
-| Sat Oct 17 | Deuteronomy 6:1–9 · Hebrews 13:9–16<br>*Pss* Psalm 19; Psalm 119:161–168 · *Prov* Proverbs 3:19–22 | (the Principal Service set, split for personal reading) |
+| Sun Oct 11 | **Proper Psalm** Psalm 126 · **Canticle** Isaiah 12:2–6 *First Song of Isaiah (Ecce, Deus)* · **Gospel** John 7:1–2, 10, 37–39 | **Compline:** 1 Peter 5:8–9<br>*Pss* Psalm 91; Luke 2:29–32 |
+| Mon Oct 12 | Genesis 8:15–9:7 · Mark 5:1–17 · *echo* Revelation 5:9–13<br>*Pss* Psalm 17; Psalm 119:1–16 · *Prov* Proverbs 2:14–18 | Isaiah 5:24–30 · Hebrews 6:9–20 · *echo* Revelation 4:8–11<br>*Pss* Psalm 35:1–7; Psalm 119:17–32 · *Prov* Proverbs 2:14–18 |
+| Tue Oct 13 | Genesis 9:8–29 · Mark 5:18–34 · *echo* Revelation 21:3–6<br>*Pss* Psalm 18:1–16; Psalm 119:33–48 · *Prov* Proverbs 2:19–22 | Isaiah 6:1–11 · Hebrews 7:1–10<br>*Pss* Psalm 35:8–14; Psalm 119:49–64 · *Prov* Proverbs 2:19–22 |
+| Wed Oct 14 | Genesis 10:1–31 · Mark 5:35–6:6 · *echo* Mark 12:29–33<br>*Pss* Psalm 18:17–34; Psalm 119:65–80 · *Prov* Proverbs 3:1–5 | Isaiah 6:12–7:9 · Hebrews 7:11–21<br>*Pss* Psalm 35:15–21; Psalm 119:81–96 · *Prov* Proverbs 3:1–5 |
+| Thu Oct 15 | Genesis 10:32–11:9, 27–32 · Mark 6:7–23 · *echo* Luke 10:25–27<br>*Pss* Psalm 18:35–50; Psalm 119:97–112 · *Prov* Proverbs 3:6–10 | Isaiah 7:10–19 · Hebrews 7:22–8:6<br>*Pss* Psalm 35:22–28; Psalm 119:113–128 · *Prov* Proverbs 3:6–10 |
+| Fri Oct 16 | Exodus 1:1–18 · Mark 6:24–38<br>*Pss* Psalm 19; Psalm 119:129–144 · *Prov* Proverbs 3:11–14 | Isaiah 7:20–8:4 · Hebrews 8:7–13 · *echo* Colossians 2:7–8<br>*Pss* Psalm 36; Psalm 119:145–160 · *Prov* Proverbs 3:11–14 |
+| Sat Oct 17 | Deuteronomy 6:1–9 · Hebrews 13:9–16<br>*Pss* Psalm 20; Psalm 119:161–176 · *Prov* Proverbs 3:15–18 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

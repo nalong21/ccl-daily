@@ -10,7 +10,13 @@
    "EP": "1 Corinthians 15:51–58 *(festal proper: the last trumpet)*",
    "GOS": "Mark 13:24–37 *(the Son of Man gathers the elect from the four winds)*"
   },
-  "code": "TRU"
+  "code": "TRU",
+  "canticle": {
+   "name": "Song of the Lamb (Dignus es)",
+   "ref": "Revelation 15:3–4",
+   "links": 0,
+   "key": "LAMB"
+  }
  },
  "ATO": {
   "title": "☩ The Day of Atonement",
@@ -23,7 +29,13 @@
    "EP": "Hebrews 9:24–28 *(Christ entered once for all to bear the sins of many)*",
    "GOS": "John 1:29–34 *(behold the Lamb of God who takes away the sin of the world)*"
   },
-  "code": "ATO"
+  "code": "ATO",
+  "canticle": {
+   "name": "Song of the Servant (1 Peter)",
+   "ref": "1 Peter 2:21–25",
+   "links": 5,
+   "key": "PET"
+  }
  },
  "BTH": {
   "title": "☩ The Feast of Tabernacles",
@@ -36,7 +48,13 @@
    "EP": "Revelation 7:9–17 *(festal proper: the multitude with palms; the Lamb shall tabernacle over them)*",
    "GOS": "John 7:1–2, 10, 37–39 *(rivers of living water on the great last day — with 8:12, \"I am the light of the world,\" spoken at the festival illumination)*"
   },
-  "code": "BTH"
+  "code": "BTH",
+  "canticle": {
+   "name": "First Song of Isaiah (Ecce, Deus)",
+   "ref": "Isaiah 12:2–6",
+   "links": 6,
+   "key": "ISA12"
+  }
  },
  "CTK": {
   "title": "Christ the King — The King of Truth; the Consummate Ingathering",
@@ -49,7 +67,13 @@
    "EP": "Revelation 1:4b–8 *(the ruler of kings on earth; he is coming with the clouds; every eye shall see)*",
    "GOS": "John 18:33–37 *(my kingdom is not of this world; \"for this I was born — to bear witness to the truth\")*"
   },
-  "code": "CTK"
+  "code": "CTK",
+  "canticle": {
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 4,
+   "key": "PHIL"
+  }
  },
  "ADV1": {
   "title": "Advent I — Keep Awake",
@@ -62,7 +86,13 @@
    "EP": "1 Peter 1:3–9 *(new birth into a living hope; the revelation of Jesus Christ)*",
    "GOS": "Mark 13:24–37"
   },
-  "code": "ADV1"
+  "code": "ADV1",
+  "canticle": {
+   "name": "Song of Mary (Magnificat)",
+   "ref": "Luke 1:46–55",
+   "links": 2,
+   "key": "MAG"
+  }
  },
  "ADV2": {
   "title": "Advent II — Comfort in the Wilderness",
@@ -75,7 +105,13 @@
    "EP": "2 Peter 3:8–15a *(the Lord is not slow; new heavens and a new earth)*",
    "GOS": "Mark 1:1–8 *(John, quoting Isaiah 40)*"
   },
-  "code": "ADV2"
+  "code": "ADV2",
+  "canticle": {
+   "name": "Song of Zechariah (Benedictus)",
+   "ref": "Luke 1:68–79",
+   "links": 5,
+   "key": "BEN"
+  }
  },
  "ADV3": {
   "title": "Advent III — A Witness to the Light",
@@ -88,7 +124,13 @@
    "EP": "1 John 1:5–2:2 *(God is light; an advocate with the Father)*",
    "GOS": "John 1:6–8, 19–28 *(John, a witness to the light)*"
   },
-  "code": "ADV3"
+  "code": "ADV3",
+  "canticle": {
+   "name": "Song of Mary (Magnificat)",
+   "ref": "Luke 1:46–55",
+   "links": 3,
+   "key": "MAG"
+  }
  },
  "ADV4": {
   "title": "Advent IV — The House and the Throne",
@@ -101,7 +143,13 @@
    "EP": "1 John 4:7–16 *(God sent his Son; God is love)*",
    "GOS": "Luke 1:26–38 *(the Annunciation)*"
   },
-  "code": "ADV4"
+  "code": "ADV4",
+  "canticle": {
+   "name": "Song of Mary (Magnificat)",
+   "ref": "Luke 1:46–55",
+   "links": 3,
+   "key": "MAG"
+  }
  },
  "NATDAY": {
   "title": "The Nativity of the Lord — The Word Tabernacled Among Us",
@@ -114,7 +162,13 @@
    "EP": "1 John 1:1–4 *(the word of life, made manifest)*",
    "GOS": "John 1:1–14 *(the Word became flesh and tabernacled among us)* — *crèche alternative:* Luke 2:1–20"
   },
-  "code": "NATDAY"
+  "code": "NATDAY",
+  "canticle": {
+   "name": "Song of the Angels (Gloria in Excelsis)",
+   "ref": "Luke 2:14",
+   "links": 0,
+   "key": "GLOR"
+  }
  },
  "NAT1": {
   "title": "First Sunday after Christmas — A Light for the Nations",
@@ -127,7 +181,13 @@
    "EP": "1 John 2:7–11 *(the true light already shining)*",
    "GOS": "Luke 2:22–40 *(Simeon: a light for the Gentiles, glory for Israel)*"
   },
-  "code": "NAT1"
+  "code": "NAT1",
+  "canticle": {
+   "name": "Song of Zechariah (Benedictus)",
+   "ref": "Luke 1:68–79",
+   "links": 4,
+   "key": "BEN"
+  }
  },
  "EPI": {
   "title": "The Epiphany — Light to the Nations",
@@ -140,7 +200,13 @@
    "EP": "Ephesians 3:1–12 *(the mystery: the Gentiles fellow heirs — the feast's epistle every year)*",
    "GOS": "Matthew 2:1–12"
   },
-  "code": "EPI"
+  "code": "EPI",
+  "canticle": {
+   "name": "Song of Isaiah (Surge, Illuminare)",
+   "ref": "Isaiah 60:1–3",
+   "links": 4,
+   "key": "SURGE"
+  }
  },
  "BAP": {
   "title": "Baptism of the Lord — The Beloved Son; New Creation",
@@ -153,7 +219,13 @@
    "EP": "Acts 19:1–7 *(the Spirit at Ephesus)*",
    "GOS": "Mark 1:4–11"
   },
-  "code": "BAP"
+  "code": "BAP",
+  "canticle": {
+   "name": "Song of Zechariah (Benedictus)",
+   "ref": "Luke 1:68–79",
+   "links": 3,
+   "key": "BEN"
+  }
  },
  "TRF": {
   "title": "The Transfiguration",
@@ -166,7 +238,13 @@
    "EP": "2 Corinthians 4:3–6 *(festal proper: the glory of God in the face of Christ)*",
    "GOS": "Mark 9:2–9"
   },
-  "code": "TRF"
+  "code": "TRF",
+  "canticle": {
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 4,
+   "key": "PHIL"
+  }
  },
  "ASH": {
   "title": "Ash Wednesday — Return to Me",
@@ -179,7 +257,13 @@
    "EP": "2 Corinthians 5:20b–6:10",
    "GOS": "Matthew 6:1–6, 16–21"
   },
-  "code": "ASH"
+  "code": "ASH",
+  "canticle": {
+   "name": "Song of the Servant (1 Peter)",
+   "ref": "1 Peter 2:21–25",
+   "links": 1,
+   "key": "PET"
+  }
  },
  "PAL": {
   "title": "Palm / Passion Sunday",
@@ -192,7 +276,13 @@
    "EP": "Philippians 2:5–11",
    "GOS": "Mark 11:1–11 *(palms)* / Mark 14:1–15:47 *(passion)*"
   },
-  "code": "PAL"
+  "code": "PAL",
+  "canticle": {
+   "name": "Song of the Servant (1 Peter)",
+   "ref": "1 Peter 2:21–25",
+   "links": 7,
+   "key": "PET"
+  }
  },
  "MTH": {
   "title": "Maundy Thursday (the Passover Meal)",
@@ -205,7 +295,13 @@
    "EP": "1 Corinthians 11:23–26",
    "GOS": "John 13:1–17, 31b–35"
   },
-  "code": "MTH"
+  "code": "MTH",
+  "canticle": {
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 5,
+   "key": "PHIL"
+  }
  },
  "GFR": {
   "title": "Good Friday — Christ Our Passover",
@@ -218,7 +314,13 @@
    "EP": "Hebrews 10:16–25",
    "GOS": "John 18:1–19:42"
   },
-  "code": "GFR"
+  "code": "GFR",
+  "canticle": {
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 11,
+   "key": "PHIL"
+  }
  },
  "VIG": {
   "title": "Holy Saturday / The Great Vigil — From Death to Firstfruits",
@@ -229,7 +331,13 @@
    "EP": "Romans 6:3–11",
    "GOS": "Mark 16:1–8"
   },
-  "code": "VIG"
+  "code": "VIG",
+  "canticle": {
+   "name": "Song of Moses (Cantemus Domino)",
+   "ref": "Exodus 15:1–18",
+   "links": 0,
+   "key": "CANT"
+  }
  },
  "EAS": {
   "title": "Easter Day — Christ the Firstfruits",
@@ -242,7 +350,13 @@
    "EP": "Acts 10:34–43",
    "GOS": "Mark 16:1–8 *(alt John 20:1–18)*"
   },
-  "code": "EAS"
+  "code": "EAS",
+  "canticle": {
+   "name": "Song of Moses (Cantemus Domino)",
+   "ref": "Exodus 15:1–18",
+   "links": 4,
+   "key": "CANT"
+  }
  },
  "EAS2": {
   "title": "Easter 2 — Doubt to Faith",
@@ -255,7 +369,13 @@
    "EP": "1 John 1:1–2:2 *(the word of life; walk in the light)*",
    "GOS": "John 20:19–31 *(Thomas)*"
   },
-  "code": "EAS2"
+  "code": "EAS2",
+  "canticle": {
+   "name": "Song of the Redeemed (Revelation 5)",
+   "ref": "Revelation 5:9–14",
+   "links": 3,
+   "key": "REV5"
+  }
  },
  "EAS3": {
   "title": "Easter 3 — The Risen Lord Eats; Repentance to the Nations",
@@ -268,7 +388,13 @@
    "EP": "1 John 3:1–7 *(see what love; we shall be like him)*",
    "GOS": "Luke 24:36b–48 *(repentance and forgiveness proclaimed to all nations)*"
   },
-  "code": "EAS3"
+  "code": "EAS3",
+  "canticle": {
+   "name": "Song of Moses (Cantemus Domino)",
+   "ref": "Exodus 15:1–18",
+   "links": 2,
+   "key": "CANT"
+  }
  },
  "EAS4": {
   "title": "Easter 4 — Good Shepherd Sunday",
@@ -281,7 +407,13 @@
    "EP": "1 John 3:16–24 *(lay down our lives, as he laid down his)*",
    "GOS": "John 10:11–18 *(the good shepherd; other sheep not of this fold — the ingathering)*"
   },
-  "code": "EAS4"
+  "code": "EAS4",
+  "canticle": {
+   "name": "Song of the Redeemed (Revelation 5)",
+   "ref": "Revelation 5:9–14",
+   "links": 1,
+   "key": "REV5"
+  }
  },
  "EAS5": {
   "title": "Easter 5 — Abide in the Vine",
@@ -294,7 +426,13 @@
    "EP": "1 John 4:7–21 *(God is love; abide in love)*",
    "GOS": "John 15:1–8 *(I am the true vine; abide in me)*"
   },
-  "code": "EAS5"
+  "code": "EAS5",
+  "canticle": {
+   "name": "First Song of Isaiah (Ecce, Deus)",
+   "ref": "Isaiah 12:2–6",
+   "links": 1,
+   "key": "ISA12"
+  }
  },
  "EAS6": {
   "title": "Easter 6 — Love One Another",
@@ -307,7 +445,13 @@
    "EP": "1 John 5:1–6 *(faith that overcomes the world)*",
    "GOS": "John 15:9–17 *(abide in my love; love one another)*"
   },
-  "code": "EAS6"
+  "code": "EAS6",
+  "canticle": {
+   "name": "Song of the Redeemed (Revelation 5)",
+   "ref": "Revelation 5:9–14",
+   "links": 1,
+   "key": "REV5"
+  }
  },
  "EAS7": {
   "title": "Easter 7 — That They May Be One",
@@ -320,7 +464,13 @@
    "EP": "1 John 5:9–13 *(the testimony: eternal life in the Son)*",
    "GOS": "John 17:6–19 *(keep them in your name; that they may be one)*"
   },
-  "code": "EAS7"
+  "code": "EAS7",
+  "canticle": {
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 2,
+   "key": "PHIL"
+  }
  },
  "ASC": {
   "title": "The Ascension — The Enthroned King",
@@ -333,7 +483,13 @@
    "EP": "Acts 1:1–11",
    "GOS": "Luke 24:44–53 *(he opened their minds to the Scriptures)*"
   },
-  "code": "ASC"
+  "code": "ASC",
+  "canticle": {
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 3,
+   "key": "PHIL"
+  }
  },
  "PEN": {
   "title": "The Day of Pentecost — The Spirit Poured Out; the Scattered Gathered",
@@ -346,7 +502,13 @@
    "EP": "Acts 2:1–21",
    "GOS": "John 15:26–27; 16:4b–15 *(the Spirit of truth)* *Keynote:* the Spirit re-creates and gathers the scattered house (Ezek 37) and constitutes the church from \"every nation under heaven\" (Acts 2) — Shavuot as the firstfruits of the great ingathering."
   },
-  "code": "PEN"
+  "code": "PEN",
+  "canticle": {
+   "name": "Song of Christ (Colossians)",
+   "ref": "Colossians 1:15–20",
+   "links": 1,
+   "key": "COL"
+  }
  },
  "TRI": {
   "title": "Trinity Sunday — Holy, Holy, Holy; Born of the Spirit",
@@ -359,7 +521,13 @@
    "EP": "1 Peter 1:1–9 *(chosen by the Father, sanctified by the Spirit, sprinkled with the blood of Jesus — the Triune greeting \"to the exiles of the Dispersion\")*",
    "GOS": "John 3:1–17 *(born of water and Spirit)*"
   },
-  "code": "TRI"
+  "code": "TRI",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 3,
+   "key": "EPH"
+  }
  },
  "LGT1": {
   "title": "Epiphany 2 — Come and See",
@@ -372,7 +540,13 @@
    "EP": "1 Corinthians 6:12–20 *(seasonal proper: your body a temple)*",
    "GOS": "John 1:43–51 *(Nathanael)*"
   },
-  "code": "LGT1"
+  "code": "LGT1",
+  "canticle": {
+   "name": "Song of Isaiah (Surge, Illuminare)",
+   "ref": "Isaiah 60:1–3",
+   "links": 0,
+   "key": "SURGE"
+  }
  },
  "LGT2": {
   "title": "Epiphany 3 — The Time is Fulfilled",
@@ -385,7 +559,13 @@
    "EP": "1 Corinthians 7:29–31 *(seasonal proper: the appointed time has grown short)*",
    "GOS": "Mark 1:14–20"
   },
-  "code": "LGT2"
+  "code": "LGT2",
+  "canticle": {
+   "name": "Second Song of Isaiah (Quaerite Dominum)",
+   "ref": "Isaiah 26:1–9",
+   "links": 3,
+   "key": "ISA26"
+  }
  },
  "LGT3": {
   "title": "Epiphany 4 — Authority; A Prophet Like Moses",
@@ -398,7 +578,13 @@
    "EP": "1 Corinthians 8:1–13 *(seasonal proper: knowledge puffs up, love builds up)*",
    "GOS": "Mark 1:21–28 *(the unclean spirit cast out)*"
   },
-  "code": "LGT3"
+  "code": "LGT3",
+  "canticle": {
+   "name": "Second Song of Isaiah (Quaerite Dominum)",
+   "ref": "Isaiah 26:1–9",
+   "links": 0,
+   "key": "ISA26"
+  }
  },
  "LGT4": {
   "title": "Epiphany 5 — They Shall Mount Up with Wings",
@@ -411,7 +597,13 @@
    "EP": "1 Corinthians 9:16–23 *(seasonal proper: all things to all people)*",
    "GOS": "Mark 1:29–39"
   },
-  "code": "LGT4"
+  "code": "LGT4",
+  "canticle": {
+   "name": "Second Song of Isaiah (Quaerite Dominum)",
+   "ref": "Isaiah 26:1–9",
+   "links": 1,
+   "key": "ISA26"
+  }
  },
  "LGT5": {
   "title": "Epiphany 6 — The Cleansing of the Leper; Naaman the Foreigner",
@@ -424,7 +616,13 @@
    "EP": "1 Corinthians 9:24–27 *(seasonal proper: run to win)*",
    "GOS": "Mark 1:40–45"
   },
-  "code": "LGT5"
+  "code": "LGT5",
+  "canticle": {
+   "name": "Song of Moses (Deuteronomy 32)",
+   "ref": "Deuteronomy 32:1–12",
+   "links": 1,
+   "key": "MAN"
+  }
  },
  "LGT6": {
   "title": "Epiphany 7 — I Am Doing a New Thing",
@@ -437,7 +635,13 @@
    "EP": "2 Corinthians 1:18–22 *(seasonal proper: in him every promise is Yes)*",
    "GOS": "Mark 2:1–12 *(the paralytic forgiven)*"
   },
-  "code": "LGT6"
+  "code": "LGT6",
+  "canticle": {
+   "name": "Song of Moses (Deuteronomy 32)",
+   "ref": "Deuteronomy 32:1–12",
+   "links": 1,
+   "key": "MAN"
+  }
  },
  "KGD1": {
   "title": "Blind Bartimaeus",
@@ -450,7 +654,13 @@
    "EP": "Hebrews 7:23–28 *(he always lives to intercede)*",
    "GOS": "Mark 10:46–52"
   },
-  "code": "KGD1"
+  "code": "KGD1",
+  "canticle": {
+   "name": "Song of Praise (1 Chronicles 29)",
+   "ref": "1 Chronicles 29:10–13",
+   "links": 1,
+   "key": "KINGS"
+  }
  },
  "KGD2": {
   "title": "The Greatest Commandment",
@@ -463,7 +673,13 @@
    "EP": "Hebrews 9:11–14 *(the blood of Christ purifies the conscience)*",
    "GOS": "Mark 12:28–34"
   },
-  "code": "KGD2"
+  "code": "KGD2",
+  "canticle": {
+   "name": "Song of Praise (1 Chronicles 29)",
+   "ref": "1 Chronicles 29:10–13",
+   "links": 2,
+   "key": "KINGS"
+  }
  },
  "KGD4": {
   "title": "The Widow's Offering",
@@ -476,7 +692,13 @@
    "EP": "Hebrews 11:1–3, 8–16 *(faith; the pilgrims seeking a homeland)*",
    "GOS": "Mark 12:38–44 *(the widow's two coins)*"
   },
-  "code": "KGD4"
+  "code": "KGD4",
+  "canticle": {
+   "name": "Song of the Great Multitude (Revelation 19)",
+   "ref": "Revelation 19:1–8",
+   "links": 0,
+   "key": "REV19"
+  }
  },
  "KGD5": {
   "title": "The Temple Thrown Down",
@@ -489,7 +711,13 @@
    "EP": "Hebrews 10:11–25 *(one sacrifice for all time; hold fast; the Day drawing near)*",
    "GOS": "Mark 13:1–8 *(not one stone left; the birth pangs)*"
   },
-  "code": "KGD5"
+  "code": "KGD5",
+  "canticle": {
+   "name": "Song of Praise (1 Chronicles 29)",
+   "ref": "1 Chronicles 29:10–13",
+   "links": 1,
+   "key": "KINGS"
+  }
  },
  "LGT7": {
   "title": "Lord of the Sabbath",
@@ -502,7 +730,13 @@
    "EP": "1 Peter 1:13–25 *(be holy; born anew of imperishable seed)*",
    "GOS": "Mark 2:23–3:6"
   },
-  "code": "LGT7"
+  "code": "LGT7",
+  "canticle": {
+   "name": "Song of Moses (Deuteronomy 32)",
+   "ref": "Deuteronomy 32:1–12",
+   "links": 2,
+   "key": "MAN"
+  }
  },
  "ORD1": {
   "title": "A House Divided",
@@ -515,7 +749,13 @@
    "EP": "1 Peter 2:1–10 *(living stones; a holy nation)*",
    "GOS": "Mark 3:20–35"
   },
-  "code": "ORD1"
+  "code": "ORD1",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 6,
+   "key": "EPH"
+  }
  },
  "ORD2": {
   "title": "The Growing Seed",
@@ -528,7 +768,13 @@
    "EP": "1 Peter 2:11–17 *(sojourners and exiles; honorable among the Gentiles)*",
    "GOS": "Mark 4:26–34"
   },
-  "code": "ORD2"
+  "code": "ORD2",
+  "canticle": {
+   "name": "First Song of Isaiah (Ecce, Deus)",
+   "ref": "Isaiah 12:2–6",
+   "links": 1,
+   "key": "ISA12"
+  }
  },
  "ORD3": {
   "title": "The Storm Stilled",
@@ -541,7 +787,13 @@
    "EP": "1 Peter 2:18–25 *(the suffering servant; by his wounds healed)*",
    "GOS": "Mark 4:35–41"
   },
-  "code": "ORD3"
+  "code": "ORD3",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 1,
+   "key": "EPH"
+  }
  },
  "ORD4": {
   "title": "Jairus's Daughter",
@@ -554,7 +806,13 @@
    "EP": "1 Peter 3:8–17 *(do not repay evil for evil; suffering for righteousness)*",
    "GOS": "Mark 5:21–43"
   },
-  "code": "ORD4"
+  "code": "ORD4",
+  "canticle": {
+   "name": "Second Song of Isaiah (Quaerite Dominum)",
+   "ref": "Isaiah 26:1–9",
+   "links": 1,
+   "key": "ISA26"
+  }
  },
  "ORD5": {
   "title": "Rejected at Nazareth; the Twelve Sent",
@@ -567,7 +825,13 @@
    "EP": "1 Peter 4:1–11 *(live for the will of God; be hospitable; serve)*",
    "GOS": "Mark 6:1–13"
   },
-  "code": "ORD5"
+  "code": "ORD5",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 1,
+   "key": "EPH"
+  }
  },
  "ORD6": {
   "title": "The Shepherdless Crowd",
@@ -580,7 +844,13 @@
    "EP": "2 Peter 2:1–10a *(false teachers; the Lord rescues the godly)*",
    "GOS": "Mark 6:30–34, 53–56"
   },
-  "code": "ORD6"
+  "code": "ORD6",
+  "canticle": {
+   "name": "Song of Christ (Colossians)",
+   "ref": "Colossians 1:15–20",
+   "links": 2,
+   "key": "COL"
+  }
  },
  "ORD7": {
   "title": "I Am the Bread of Life (1) — Feeding the Multitude",
@@ -593,7 +863,13 @@
    "EP": "Ephesians 3:14–21 *(filled with all the fullness of God)*",
    "GOS": "John 6:1–21"
   },
-  "code": "ORD7"
+  "code": "ORD7",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 6,
+   "key": "EPH"
+  }
  },
  "ORD8": {
   "title": "The Bread from Heaven (2)",
@@ -606,7 +882,13 @@
    "EP": "Ephesians 4:1–16 *(one body, one Spirit, one hope; grown up into the Head)*",
    "GOS": "John 6:24–35"
   },
-  "code": "ORD8"
+  "code": "ORD8",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 3,
+   "key": "EPH"
+  }
  },
  "ORD9": {
   "title": "The Living Bread (3)",
@@ -619,7 +901,13 @@
    "EP": "Ephesians 4:25–5:2 *(put away the old; be imitators of God; walk in love)*",
    "GOS": "John 6:35, 41–51"
   },
-  "code": "ORD9"
+  "code": "ORD9",
+  "canticle": {
+   "name": "First Song of Isaiah (Ecce, Deus)",
+   "ref": "Isaiah 12:2–6",
+   "links": 1,
+   "key": "ISA12"
+  }
  },
  "ORD10": {
   "title": "My Flesh Is True Food (4)",
@@ -632,7 +920,13 @@
    "EP": "Ephesians 5:15–20 *(be filled with the Spirit; giving thanks)*",
    "GOS": "John 6:51–58"
   },
-  "code": "ORD10"
+  "code": "ORD10",
+  "canticle": {
+   "name": "Second Song of Isaiah (Quaerite Dominum)",
+   "ref": "Isaiah 26:1–9",
+   "links": 1,
+   "key": "ISA26"
+  }
  },
  "ORD11": {
   "title": "To Whom Shall We Go? (5)",
@@ -645,7 +939,13 @@
    "EP": "Ephesians 6:10–20 *(the whole armor of God)*",
    "GOS": "John 6:56–69"
   },
-  "code": "ORD11"
+  "code": "ORD11",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 2,
+   "key": "EPH"
+  }
  },
  "ORD12": {
   "title": "What Defiles",
@@ -658,7 +958,13 @@
    "EP": "James 1:17–27 *(be doers of the word; religion that is pure — James enters as the wisdom of the formed people)*",
    "GOS": "Mark 7:1–8, 14–15, 21–23"
   },
-  "code": "ORD12"
+  "code": "ORD12",
+  "canticle": {
+   "name": "Song of Christ (Colossians)",
+   "ref": "Colossians 1:15–20",
+   "links": 1,
+   "key": "COL"
+  }
  },
  "ORD13": {
   "title": "The Syrophoenician Woman",
@@ -671,7 +977,13 @@
    "EP": "James 2:1–17 *(show no partiality; faith and works)*",
    "GOS": "Mark 7:24–37 *(the Gentile woman; the deaf-mute in the Decapolis — the gospel breaks out to the nations)*"
   },
-  "code": "ORD13"
+  "code": "ORD13",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 2,
+   "key": "EPH"
+  }
  },
  "ELU1": {
   "title": "You Are the Christ",
@@ -684,7 +996,13 @@
    "EP": "James 3:1–12 *(the tongue)*",
    "GOS": "Mark 8:27–38 *(Peter's confession; take up your cross)*"
   },
-  "code": "ELU1"
+  "code": "ELU1",
+  "canticle": {
+   "name": "Second Song of Isaiah (Quaerite Dominum)",
+   "ref": "Isaiah 26:1–9",
+   "links": 1,
+   "key": "ISA26"
+  }
  },
  "ELU2": {
   "title": "Marriage and the Children",
@@ -697,7 +1015,13 @@
    "EP": "Hebrews 1:1–4; 2:5–12 *(lower than the angels, then crowned; not ashamed to call them brothers — Hebrews opens the autumn run)*",
    "GOS": "Mark 10:2–16"
   },
-  "code": "ELU2"
+  "code": "ELU2",
+  "canticle": {
+   "name": "Song of Christ (Colossians)",
+   "ref": "Colossians 1:15–20",
+   "links": 5,
+   "key": "COL"
+  }
  },
  "ELU3": {
   "title": "The Rich Man",
@@ -710,7 +1034,13 @@
    "EP": "Hebrews 4:12–16 *(the word piercing; the throne of grace)*",
    "GOS": "Mark 10:17–31"
   },
-  "code": "ELU3"
+  "code": "ELU3",
+  "canticle": {
+   "name": "First Song of Isaiah (Ecce, Deus)",
+   "ref": "Isaiah 12:2–6",
+   "links": 0,
+   "key": "ISA12"
+  }
  },
  "ELU4": {
   "title": "To Serve, Not to Be Served",
@@ -723,7 +1053,13 @@
    "EP": "Hebrews 5:1–10 *(the high priest who learned obedience)*",
    "GOS": "Mark 10:35–45"
   },
-  "code": "ELU4"
+  "code": "ELU4",
+  "canticle": {
+   "name": "Song of Blessing (Ephesians)",
+   "ref": "Ephesians 1:3–10",
+   "links": 2,
+   "key": "EPH"
+  }
  },
  "SEP": {
   "title": "Third Sunday before Lent — Go from Your Country (Abraham the Sojourner)",
@@ -736,7 +1072,13 @@
    "EP": "Hebrews 11:8–10 *(he went out, not knowing where; he looked for the city)*",
    "GOS": "Matthew 8:18–20 *(the Son of Man has nowhere to lay his head)*"
   },
-  "code": "SEP"
+  "code": "SEP",
+  "canticle": {
+   "name": "Second Song of Isaiah (Quaerite Dominum)",
+   "ref": "Isaiah 26:1–9",
+   "links": 1,
+   "key": "ISA26"
+  }
  },
  "SEX": {
   "title": "Second Sunday before Lent — The Ladder and the Wound (Jacob)",
@@ -749,7 +1091,13 @@
    "EP": "Hebrews 11:13–16 *(strangers and exiles seeking a homeland)*",
    "GOS": "John 1:47–51 *(you will see heaven opened — the ladder fulfilled in the Son of Man)*"
   },
-  "code": "SEX"
+  "code": "SEX",
+  "canticle": {
+   "name": "Song of Hannah (Exultavit Cor Meum)",
+   "ref": "1 Samuel 2:1–10",
+   "links": 2,
+   "key": "HAN"
+  }
  },
  "QUI": {
   "title": "First Sunday before Lent — God Will Provide the Lamb",
@@ -762,7 +1110,13 @@
    "EP": "Hebrews 11:17–19",
    "GOS": "John 1:29"
   },
-  "code": "QUI"
+  "code": "QUI",
+  "canticle": {
+   "name": "Song of the Servant (1 Peter)",
+   "ref": "1 Peter 2:21–25",
+   "links": 2,
+   "key": "PET"
+  }
  },
  "LNT1": {
   "title": "Lent 1 — The Burnt Offering",
@@ -776,6 +1130,12 @@
    "GOS": "Mark 1:9–15"
   },
   "code": "LNT1",
+  "canticle": {
+   "name": "Song of the Servant (1 Peter)",
+   "ref": "1 Peter 2:21–25",
+   "links": 2,
+   "key": "PET"
+  },
   "displaced": {
    "ref": "Genesis 9:8–17",
    "note": "the bow in the cloud"
@@ -793,6 +1153,12 @@
    "GOS": "Mark 8:31–38"
   },
   "code": "LNT2",
+  "canticle": {
+   "name": "Song of the Servant (1 Peter)",
+   "ref": "1 Peter 2:21–25",
+   "links": 1,
+   "key": "PET"
+  },
   "displaced": {
    "ref": "Genesis 17:1–7",
    "note": "father of nations"
@@ -810,6 +1176,12 @@
    "GOS": "John 2:13–22 *(the temple of his body)*"
   },
   "code": "LNT3",
+  "canticle": {
+   "name": "Second Song of Isaiah (Quaerite Dominum)",
+   "ref": "Isaiah 26:1–9",
+   "links": 0,
+   "key": "ISA26"
+  },
   "displaced": {
    "ref": "Exodus 20:1–17",
    "note": "the Ten Words"
@@ -827,6 +1199,12 @@
    "GOS": "John 3:14–21 *(the Son lifted up as the serpent)*"
   },
   "code": "LNT4",
+  "canticle": {
+   "name": "Song of the Servant (1 Peter)",
+   "ref": "1 Peter 2:21–25",
+   "links": 4,
+   "key": "PET"
+  },
   "displaced": {
    "ref": "Numbers 21:4–9",
    "note": "the bronze serpent"
@@ -844,6 +1222,12 @@
    "GOS": "John 12:20–33 *(the grain of wheat dies; I will draw all to myself)*"
   },
   "code": "LNT5",
+  "canticle": {
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 1,
+   "key": "PHIL"
+  },
   "displaced": {
    "ref": "Jeremiah 31:31–34",
    "note": "the new covenant"
@@ -860,7 +1244,13 @@
    "EP": "Revelation 14:1–5, 13 *(blessed are the dead which die in the Lord from henceforth)*",
    "GOS": "John 8:51–59 *(your father Abraham rejoiced to see my day… before Abraham was, I am)*"
   },
-  "code": "KGDAS"
+  "code": "KGDAS",
+  "canticle": {
+   "name": "Song of the Great Multitude (Revelation 19)",
+   "ref": "Revelation 19:1–8",
+   "links": 2,
+   "key": "REV19"
+  }
  },
  "KGDTG": {
   "title": "☩ Thanksgiving — Your Sorrow Shall Be Turned into Joy",
@@ -873,7 +1263,13 @@
    "EP": "Revelation 15:2–4 *(they sing the song of Moses the servant of God, and the song of the Lamb)*",
    "GOS": "John 16:16–24 *(your sorrow shall be turned into joy… ask, and ye shall receive, that your joy may be full)*"
   },
-  "code": "KGDTG"
+  "code": "KGDTG",
+  "canticle": {
+   "name": "First Song of Isaiah (Ecce, Deus)",
+   "ref": "Isaiah 12:2–6",
+   "links": 2,
+   "key": "ISA12"
+  }
  },
  "XM2": {
   "title": "Second Sunday after Christmas — Not by Measure",
@@ -886,7 +1282,13 @@
    "EP": "Ephesians 1:3–10 *(that in the dispensation of the fulness of times he might gather together in one all things in Christ)*",
    "GOS": "John 3:31–36 *(he that cometh from above is above all… God giveth not the Spirit by measure unto him)*"
   },
-  "code": "XM2"
+  "code": "XM2",
+  "canticle": {
+   "name": "Song of Christ (Philippians)",
+   "ref": "Philippians 2:6–11",
+   "links": 5,
+   "key": "PHIL"
+  }
  },
  "DED": {
   "title": "☩ Feast of Dedication — The Latter Glory of This House",
@@ -899,7 +1301,13 @@
    "EP": "1 Peter 2:4–10 *(living stones built into a spiritual house)*",
    "GOS": "John 10:22–39 *(Jesus at the Feast of Dedication)*"
   },
-  "code": "DED"
+  "code": "DED",
+  "canticle": {
+   "name": "Song of Christ (Colossians)",
+   "ref": "Colossians 1:15–20",
+   "links": 1,
+   "key": "COL"
+  }
  },
  "PUR": {
   "title": "☩ Purim — The Reversal",
@@ -912,6 +1320,12 @@
    "EP": "1 Peter 4:12–19 *(the fiery trial; entrust your souls to a faithful Creator)*",
    "GOS": "Mark 13:9–13 *(hated for my name's sake; the one who endures will be saved)*"
   },
-  "code": "PUR"
+  "code": "PUR",
+  "canticle": {
+   "name": "Song of Moses (Cantemus Domino)",
+   "ref": "Exodus 15:1–18",
+   "links": 2,
+   "key": "CANT"
+  }
  }
 }

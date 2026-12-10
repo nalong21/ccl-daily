@@ -31,13 +31,13 @@ Isaiah 25:6–9 *(a feast of fat things for all people; he will swallow up death
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Nov 1 | Psalm 34:1–10, 22 · Matthew 8:5–13<br>*Pss* Psalm 32; Psalm 145 · *Prov* Proverbs 5:7–10 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 31:1–6; Luke 2:29–32 |
-| Mon Nov 2 | Exodus 7:20–8:10 · Mark 10:17–27 · *echo* Luke 16:22–23<br>*Pss* Psalm 33:1–11; Psalm 78:42–51 · *Prov* Proverbs 5:11–14 | Isaiah 13:6–16 · Hebrews 11:31–12:2<br>*Pss* Psalm 31:1–9; Psalm 137 · *Prov* Proverbs 5:11–14 |
-| Tue Nov 3 | Exodus 8:11–24 · Mark 10:28–39<br>*Pss* Psalm 33:12–22; Psalm 107:33–43 · *Prov* Proverbs 5:15–18 | Isaiah 13:17–14:2 · Hebrews 12:3–13<br>*Pss* Psalm 31:10–17; Psalm 73:10–18 · *Prov* Proverbs 5:15–18 |
-| Wed Nov 4 | Exodus 8:25–9:7 · Mark 10:40–52 · *echo* Hebrews 10:27–29<br>*Pss* Psalm 34:1–11; Psalm 62 · *Prov* Proverbs 5:19–20 | Isaiah 14:3–11 · Hebrews 12:14–24 · *echo* 2 Corinthians 5:8–10<br>*Pss* Psalm 31:18–24; Psalm 48 · *Prov* Proverbs 5:19–20 |
-| Thu Nov 5 | Exodus 9:8–19 · Mark 11:1–14<br>*Pss* Psalm 34:12–22; Psalm 118:20–29 · *Prov* Proverbs 5:21–23 | Isaiah 14:12–23 · Hebrews 12:25–13:6<br>*Pss* Psalm 32; Psalm 10 · *Prov* Proverbs 5:21–23 |
-| Fri Nov 6 | Exodus 9:20–35 · Mark 11:15–28 · *echo* 1 Corinthians 4:1–5<br>*Pss* Psalm 35:1–14; Psalm 29 · *Prov* Proverbs 6:1–3 | Isaiah 14:24–15:1 · Hebrews 13:7–16<br>*Pss* Psalm 33:1–11; Psalm 87 · *Prov* Proverbs 6:1–3 |
-| Sat Nov 7 | Zephaniah 1:7, 12–18 · Hebrews 12:18–29<br>*Pss* Psalm 35:15–28; Psalm 50:1–11 · *Prov* Proverbs 6:4–8 | (the Principal Service set, split for personal reading) |
+| Sun Nov 1 | **Proper Psalm** Psalm 34:1–10, 22 · **Canticle** Revelation 15:3–4 *Song of the Lamb (Dignus es)* · **Gospel** Matthew 8:5–13 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 31:1–6; Luke 2:29–32 |
+| Mon Nov 2 | Exodus 7:20–8:10 · Mark 10:17–27 · *echo* Luke 16:22–23<br>*Pss* Psalm 32; Psalm 78:42–51 · *Prov* Proverbs 5:7–10 | Isaiah 13:6–16 · Hebrews 11:31–12:2<br>*Pss* Psalm 40:12–17; Psalm 137 · *Prov* Proverbs 5:7–10 |
+| Tue Nov 3 | Exodus 8:11–24 · Mark 10:28–39<br>*Pss* Psalm 33; Psalm 107:33–43 · *Prov* Proverbs 5:11–15 | Isaiah 13:17–14:2 · Hebrews 12:3–13<br>*Pss* Psalm 41; Psalm 73:10–18 · *Prov* Proverbs 5:11–15 |
+| Wed Nov 4 | Exodus 8:25–9:7 · Mark 10:40–52 · *echo* Hebrews 10:27–29<br>*Pss* Psalm 34; Psalm 62 · *Prov* Proverbs 5:16–19 | Isaiah 14:3–11 · Hebrews 12:14–24 · *echo* 2 Corinthians 5:8–10<br>*Pss* Psalm 42; Psalm 48 · *Prov* Proverbs 5:16–19 |
+| Thu Nov 5 | Exodus 9:8–19 · Mark 11:1–14<br>*Pss* Psalm 35:1–14; Psalm 118:20–29 · *Prov* Proverbs 5:20–23 | Isaiah 14:12–23 · Hebrews 12:25–13:6<br>*Pss* Psalm 43; Psalm 10 · *Prov* Proverbs 5:20–23 |
+| Fri Nov 6 | Exodus 9:20–35 · Mark 11:15–28 · *echo* 1 Corinthians 4:1–5<br>*Pss* Psalm 35:15–28; Psalm 29 · *Prov* Proverbs 6:1–4 | Isaiah 14:24–15:1 · Hebrews 13:7–16<br>*Pss* Psalm 44:1–8; Psalm 51 · *Prov* Proverbs 6:1–4 |
+| Sat Nov 7 | Zephaniah 1:7, 12–18 · Hebrews 12:18–29<br>*Pss* Psalm 36; Psalm 24 · *Prov* Proverbs 6:5–9 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

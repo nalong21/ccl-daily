@@ -35,20 +35,20 @@ Genesis 11:1–9 *(the tower of Babel; the scattering and the confusion of tongu
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun May 9 | Psalm 68:1–10, 32–35 · John 17:1–11<br>*Pss* Psalm 36; Psalm 66 · *Prov* Proverbs 21:12–13 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 4; Luke 2:29–32 |
-| Mon May 10 | Numbers 4:4–15 · John 11:8–28<br>*Pss* Psalm 37:1–13; Psalm 119:1–16 · *Prov* Proverbs 21:14–15 | Hosea 8:8–14 · Acts 9:15–25 · *echo* John 17:21–25<br>*Pss* Psalm 98; Psalm 119:17–32 · *Prov* Proverbs 21:14–15 |
-| Tue May 11 | Numbers 4:16–28 · John 11:29–44<br>*Pss* Psalm 37:14–26; Psalm 119:33–48 · *Prov* Proverbs 21:16–17 | Hosea 9:1–8 · Acts 9:26–35 · *echo* 1 John 5:19–20<br>*Pss* Psalm 101; Psalm 119:49–64 · *Prov* Proverbs 21:16–17 |
-| Wed May 12 | Numbers 4:29–45 · John 11:45–12:8 · *echo* John 7:37–39<br>*Pss* Psalm 37:27–40; Psalm 119:65–80 · *Prov* Proverbs 21:18–19 | Hosea 9:9–17 · Acts 9:36–43<br>*Pss* Psalm 99; Psalm 119:81–96 · *Prov* Proverbs 21:18–19 |
-| Thu May 13 | Numbers 4:46–5:10 · John 12:9–26<br>*Pss* Psalm 38:1–11; Psalm 119:97–112 · *Prov* Proverbs 21:20–21 | Hosea 10:1–8 · Acts 10:1–13<br>*Pss* Psalm 100; Psalm 119:113–128 · *Prov* Proverbs 21:20–21 |
-| Fri May 14 | Numbers 5:11–22 · John 12:27–43<br>*Pss* Psalm 38:12–22; Psalm 119:129–144 · *Prov* Proverbs 21:22–24 | Hosea 10:9–15 · Acts 10:14–23<br>*Pss* Psalm 102:1–10; Psalm 119:145–160 · *Prov* Proverbs 21:22–24 |
-| Sat May 15 | Numbers 11:24–30 · Acts 2:1–21<br>*Pss* Psalm 39; Psalm 119:161–168 · *Prov* Proverbs 21:25–27 | (the Principal Service set, split for personal reading) |
-| Sun May 16 | Psalm 104:24–35 · John 14:8–17, 25–27<br>*Pss* Psalm 40:1–9; Psalm 119:169–176 · *Prov* Proverbs 21:28–30 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 31:1–6; Luke 2:29–32 |
-| Mon May 17 | Numbers 5:23–6:5 · John 12:44–13:8<br>*Pss* Psalm 40:10–17; Psalm 36 · *Prov* Proverbs 21:31–22:1 | Hosea 11:1–7 · Acts 10:24–33 · *echo* Acts 1:4–8<br>*Pss* Psalm 102:11–19; Psalm 55:12–23 · *Prov* Proverbs 21:31–22:1 |
-| Tue May 18 | Numbers 6:6–20 · John 13:9–27<br>*Pss* Psalm 41; Psalm 51 · *Prov* Proverbs 22:2–3 | Hosea 11:8–12 · Acts 10:34–43<br>*Pss* Psalm 102:20–28; Psalm 45 · *Prov* Proverbs 22:2–3 |
-| Wed May 19 | Numbers 6:21–7:17 · John 13:28–14:8<br>*Pss* Psalm 42; Psalm 67 · *Prov* Proverbs 22:4–5 | Hosea 12:1–8 · Acts 10:44–11:3<br>*Pss* Psalm 103:1–12; Psalm 52 · *Prov* Proverbs 22:4–5 |
-| Thu May 20 | Numbers 7:84–8:11 · John 14:9–24<br>*Pss* Psalm 43; Psalm 91 · *Prov* Proverbs 22:6–7 | Hosea 12:9–13:3 · Acts 11:4–17 · *echo* Hebrews 4:3–4<br>*Pss* Psalm 103:13–22; Psalm 19 · *Prov* Proverbs 22:6–7 |
-| Fri May 21 | Numbers 8:12–26 · John 14:25–15:11<br>*Pss* Psalm 44:1–8; Psalm 92 · *Prov* Proverbs 22:8–10 | Hosea 13:4–14 · Acts 11:18–30<br>*Pss* Psalm 104:1–9; Psalm 121 · *Prov* Proverbs 22:8–10 |
-| Sat May 22 | Genesis 1:1–2:4 · 2 Corinthians 13:11–14<br>*Pss* Psalm 44:9–26; Psalm 148 · *Prov* Proverbs 22:11–12 | (the Principal Service set, split for personal reading) |
+| Sun May 9 | **Proper Psalm** Psalm 68:1–10, 32–35 · **Canticle** Philippians 2:6–11 *Song of Christ (Philippians)* · **Gospel** John 17:1–11 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 4; Luke 2:29–32 |
+| Mon May 10 | Numbers 4:4–15 · John 11:8–28<br>*Pss* Psalm 37:1–20; Psalm 119:1–16 · *Prov* Proverbs 21:17–18 | Hosea 8:8–14 · Acts 9:15–25 · *echo* John 17:21–25<br>*Pss* Psalm 107:12–22; Psalm 119:17–32 · *Prov* Proverbs 21:17–18 |
+| Tue May 11 | Numbers 4:16–28 · John 11:29–44<br>*Pss* Psalm 37:21–40; Psalm 119:33–48 · *Prov* Proverbs 21:19–20 | Hosea 9:1–8 · Acts 9:26–35 · *echo* 1 John 5:19–20<br>*Pss* Psalm 107:23–32; Psalm 119:49–64 · *Prov* Proverbs 21:19–20 |
+| Wed May 12 | Numbers 4:29–45 · John 11:45–12:8 · *echo* John 7:37–39<br>*Pss* Psalm 38; Psalm 119:65–80 · *Prov* Proverbs 21:21–23 | Hosea 9:9–17 · Acts 9:36–43<br>*Pss* Psalm 107:33–43; Psalm 119:81–96 · *Prov* Proverbs 21:21–23 |
+| Thu May 13 | Numbers 4:46–5:10 · John 12:9–26<br>*Pss* Psalm 39; Psalm 119:97–112 · *Prov* Proverbs 21:24–26 | Hosea 10:1–8 · Acts 10:1–13<br>*Pss* Psalm 108; Psalm 119:113–128 · *Prov* Proverbs 21:24–26 |
+| Fri May 14 | Numbers 5:11–22 · John 12:27–43<br>*Pss* Psalm 41; Psalm 119:129–144 · *Prov* Proverbs 21:27–29 | Hosea 10:9–15 · Acts 10:14–23<br>*Pss* Psalm 109:1–12; Psalm 119:145–160 · *Prov* Proverbs 21:27–29 |
+| Sat May 15 | Numbers 11:24–30 · Acts 2:1–21<br>*Pss* Psalm 40; Psalm 119:161–176 · *Prov* Proverbs 21:30–22:1 | (the Principal Service set, split for personal reading) |
+| Sun May 16 | **Proper Psalm** Psalm 104:24–35 · **Canticle** Colossians 1:15–20 *Song of Christ (Colossians)* · **Gospel** John 14:8–17, 25–27 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 31:1–6; Luke 2:29–32 |
+| Mon May 17 | Numbers 5:23–6:5 · John 12:44–13:8<br>*Pss* Psalm 42; Psalm 36 · *Prov* Proverbs 22:2–4 | Hosea 11:1–7 · Acts 10:24–33 · *echo* Acts 1:4–8<br>*Pss* Psalm 109:13–20; Psalm 55:12–23 · *Prov* Proverbs 22:2–4 |
+| Tue May 18 | Numbers 6:6–20 · John 13:9–27<br>*Pss* Psalm 43; 44:1–8; Psalm 41 · *Prov* Proverbs 22:5–6 | Hosea 11:8–12 · Acts 10:34–43<br>*Pss* Psalm 109:21–31; Psalm 45 · *Prov* Proverbs 22:5–6 |
+| Wed May 19 | Numbers 6:21–7:17 · John 13:28–14:8<br>*Pss* Psalm 44:9–26; Psalm 42 · *Prov* Proverbs 22:7–9 | Hosea 12:1–8 · Acts 10:44–11:3<br>*Pss* Psalm 110; Psalm 52 · *Prov* Proverbs 22:7–9 |
+| Thu May 20 | Numbers 7:84–8:11 · John 14:9–24<br>*Pss* Psalm 45; Psalm 91 · *Prov* Proverbs 22:10–12 | Hosea 12:9–13:3 · Acts 11:4–17 · *echo* Hebrews 4:3–4<br>*Pss* Psalm 112; Psalm 19 · *Prov* Proverbs 22:10–12 |
+| Fri May 21 | Numbers 8:12–26 · John 14:25–15:11<br>*Pss* Psalm 47; Psalm 92 · *Prov* Proverbs 22:13–14 | Hosea 13:4–14 · Acts 11:18–30<br>*Pss* Psalm 111; Psalm 121 · *Prov* Proverbs 22:13–14 |
+| Sat May 22 | Genesis 1:1–2:4 · 2 Corinthians 13:11–14<br>*Pss* Psalm 46; Psalm 148 · *Prov* Proverbs 22:15–16 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

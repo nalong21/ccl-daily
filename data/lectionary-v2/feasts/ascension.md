@@ -25,13 +25,13 @@ Daniel 7:13–14 *(all people, nations, and languages should serve him)* · Psal
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun May 2 | Psalm 66:8–20 · John 14:15–21<br>*Pss* Psalm 32; Psalm 116 · *Prov* Proverbs 20:26–28 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 134; Luke 2:29–32 |
-| Mon May 3 | Numbers 2:18–3:2 · John 9:17–34<br>*Pss* Psalm 33:1–11; Psalm 80 · *Prov* Proverbs 20:29–30 | Hosea 5:13–6:3 · Acts 8:9–23<br>*Pss* Psalm 94:1–12; Psalm 30 · *Prov* Proverbs 20:29–30 |
-| Tue May 4 | Numbers 3:3–21 · John 9:35–10:10<br>*Pss* Psalm 33:12–22; Psalm 100 · *Prov* Proverbs 21:1–2 | Hosea 6:4–11 · Acts 8:24–34 · *echo* John 4:22–24<br>*Pss* Psalm 94:13–23; Psalm 44:9–17 · *Prov* Proverbs 21:1–2 |
-| Wed May 5 | Numbers 3:22–37 · John 10:11–30 · *echo* Matthew 28:18–19<br>*Pss* Psalm 34:1–11; Psalm 1 · *Prov* Proverbs 21:3–5 | Hosea 7:1–10 · Acts 8:35–9:4 · *echo* Acts 10:38–42<br>*Pss* Psalm 95; Psalm 10 · *Prov* Proverbs 21:3–5 |
-| Thu May 6 | Daniel 7:13–14 · Acts 1:1–11<br>*Pss* Psalm 34:12–22; Psalm 47 · *Prov* Proverbs 21:6–7 | Hosea 7:11–16 · Luke 24:44–53<br>*Pss* Psalm 96; Psalm 2 · *Prov* Proverbs 21:6–7 |
-| Fri May 7 | Numbers 3:38–4:3 · John 10:31–11:7<br>*Pss* Psalm 35:1–14; Psalm 82 · *Prov* Proverbs 21:8–9 | Hosea 8:1–7 · Acts 9:5–14 · *echo* John 10:28–30<br>*Pss* Psalm 97; Psalm 16 · *Prov* Proverbs 21:8–9 |
-| Sat May 8 | Ezekiel 39:21–29 · Acts 1:6–14<br>*Pss* Psalm 35:15–28; Psalm 68:18–26 · *Prov* Proverbs 21:10–11 | (the Principal Service set, split for personal reading) |
+| Sun May 2 | **Proper Psalm** Psalm 66:8–20 · **Canticle** Isaiah 12:2–6 *First Song of Isaiah (Ecce, Deus)* · **Gospel** John 14:15–21 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 134; Luke 2:29–32 |
+| Mon May 3 | Numbers 2:18–3:2 · John 9:17–34<br>*Pss* Psalm 34; Psalm 66 · *Prov* Proverbs 21:2–4 | Hosea 5:13–6:3 · Acts 8:9–23<br>*Pss* Psalm 106:9–19; Psalm 7 · *Prov* Proverbs 21:2–4 |
+| Tue May 4 | Numbers 3:3–21 · John 9:35–10:10<br>*Pss* Psalm 32; Psalm 80 · *Prov* Proverbs 21:5–6 | Hosea 6:4–11 · Acts 8:24–34 · *echo* John 4:22–24<br>*Pss* Psalm 106:20–29; Psalm 39 · *Prov* Proverbs 21:5–6 |
+| Wed May 5 | Numbers 3:22–37 · John 10:11–30 · *echo* Matthew 28:18–19<br>*Pss* Psalm 33; Psalm 1 · *Prov* Proverbs 21:7–9 | Hosea 7:1–10 · Acts 8:35–9:4 · *echo* Acts 10:38–42<br>*Pss* Psalm 106:30–39; Psalm 10 · *Prov* Proverbs 21:7–9 |
+| Thu May 6 | Daniel 7:13–14 · Acts 1:1–11<br>*Pss* Psalm 35:1–14; Psalm 47 · *Prov* Proverbs 21:10–11 | Hosea 7:11–16 · Luke 24:44–53<br>*Pss* Psalm 106:40–48; Psalm 2 · *Prov* Proverbs 21:10–11 |
+| Fri May 7 | Numbers 3:38–4:3 · John 10:31–11:7<br>*Pss* Psalm 35:15–28; Psalm 82 · *Prov* Proverbs 21:12–13 | Hosea 8:1–7 · Acts 9:5–14 · *echo* John 10:28–30<br>*Pss* Psalm 107:1–11; Psalm 16 · *Prov* Proverbs 21:12–13 |
+| Sat May 8 | Ezekiel 39:21–29 · Acts 1:6–14<br>*Pss* Psalm 36; Psalm 68:18–26 · *Prov* Proverbs 21:14–16 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

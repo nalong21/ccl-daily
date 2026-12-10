@@ -30,13 +30,13 @@ Jeremiah 23:5–8 *(the righteous Branch shall reign; and again: no longer "who 
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Nov 22 | Psalm 95:1–7 · Matthew 25:31–46<br>*Pss* Psalm 45; Psalm 100 · *Prov* Proverbs 7:22–23 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 4; Luke 2:29–32 |
-| Mon Nov 23 | Exodus 15:1–18 · Mark 14:63–15:5<br>*Pss* Psalm 48; Psalm 48 · *Prov* Proverbs 7:24–27 | Isaiah 22:15–25 · James 5:12–20<br>*Pss* Psalm 37:17–24; Psalm 3 · *Prov* Proverbs 7:24–27 |
-| Tue Nov 24 | Exodus 15:19–16:3 · Mark 15:6–23<br>*Pss* Psalm 46; Psalm 82 · *Prov* Proverbs 8:1–4 | Isaiah 23:1–12 · 1 Thessalonians 1 · *echo* Philippians 2:6–10<br>*Pss* Psalm 37:25–33; Psalm 22:21–31 · *Prov* Proverbs 8:1–4 |
-| Wed Nov 25 | Exodus 16:4–12 · Mark 15:24–39 · *echo* 1 Thessalonians 5:2–6<br>*Pss* Psalm 47; Psalm 94 · *Prov* Proverbs 8:5–8 | Isaiah 23:13–18 · 1 Thessalonians 2:1–12<br>*Pss* Psalm 37:34–40; Psalm 1 · *Prov* Proverbs 8:5–8 |
-| Thu Nov 26 | Exodus 16:13–30 · Mark 15:40–16:8 · *echo* Luke 12:39–40<br>*Pss* Psalm 49:1–13; Psalm 81 · *Prov* Proverbs 8:9–11 | Isaiah 24:1–13 · 1 Thessalonians 2:13–20 · *echo* Luke 21:34–36<br>*Pss* Psalm 38:1–11; Psalm 21 · *Prov* Proverbs 8:9–11 |
-| Fri Nov 27 | Exodus 16:31–17:7 · Mark 16:9–20<br>*Pss* Psalm 49:14–20; 50:1–6; Psalm 93 · *Prov* Proverbs 8:12–15 | Isaiah 24:14–23 · 1 Thessalonians 3:1–10 · *echo* Mark 13:35–36<br>*Pss* Psalm 38:12–22; Psalm 97 · *Prov* Proverbs 8:12–15 |
-| Sat Nov 28 | Isaiah 2:1–5 · Romans 13:11–14<br>*Pss* Psalm 50:7–23; Psalm 92 · *Prov* Proverbs 8:16–19 | (the Principal Service set, split for personal reading) |
+| Sun Nov 22 | **Proper Psalm** Psalm 95:1–7 · **Canticle** Philippians 2:6–11 *Song of Christ (Philippians)* · **Gospel** Matthew 25:31–46 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 4; Luke 2:29–32 |
+| Mon Nov 23 | Exodus 15:1–18 · Mark 14:63–15:5<br>*Pss* Psalm 48; Psalm 48 · *Prov* Proverbs 7:24–27 | Isaiah 22:15–25 · James 5:12–20<br>*Pss* Psalm 50:7–15; Psalm 3 · *Prov* Proverbs 7:24–27 |
+| Tue Nov 24 | Exodus 15:19–16:3 · Mark 15:6–23<br>*Pss* Psalm 49:1–13; Psalm 82 · *Prov* Proverbs 8:1–5 | Isaiah 23:1–12 · 1 Thessalonians 1 · *echo* Philippians 2:6–10<br>*Pss* Psalm 50:16–23; Psalm 22:21–31 · *Prov* Proverbs 8:1–5 |
+| Wed Nov 25 | Exodus 16:4–12 · Mark 15:24–39 · *echo* 1 Thessalonians 5:2–6<br>*Pss* Psalm 49:14–20; 50:1–6; Psalm 94 · *Prov* Proverbs 8:6–9 | Isaiah 23:13–18 · 1 Thessalonians 2:1–12<br>*Pss* Psalm 51:1–9; Psalm 1 · *Prov* Proverbs 8:6–9 |
+| Thu Nov 26 | Exodus 16:13–30 · Mark 15:40–16:8 · *echo* Luke 12:39–40<br>*Pss* Psalm 50:7–23; Psalm 81 · *Prov* Proverbs 8:10–13 | Isaiah 24:1–13 · 1 Thessalonians 2:13–20 · *echo* Luke 21:34–36<br>*Pss* Psalm 51:10–19; Psalm 21 · *Prov* Proverbs 8:10–13 |
+| Fri Nov 27 | Exodus 16:31–17:7 · Mark 16:9–20<br>*Pss* Psalm 51; Psalm 93 · *Prov* Proverbs 8:14–18 | Isaiah 24:14–23 · 1 Thessalonians 3:1–10 · *echo* Mark 13:35–36<br>*Pss* Psalm 52; Psalm 97 · *Prov* Proverbs 8:14–18 |
+| Sat Nov 28 | Isaiah 2:1–5 · Romans 13:11–14<br>*Pss* Psalm 52; 53; Psalm 92 · *Prov* Proverbs 8:19–22 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

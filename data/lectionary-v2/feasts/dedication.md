@@ -41,13 +41,13 @@ Haggai 2:1–9 *(the latter glory of this house — the temple rebuilt after exi
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Dec 13 | Psalm 146:5–10 · Matthew 11:2–11<br>*Pss* Psalm 63; Psalm 10 · *Prov* Proverbs 10:10–12 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 134; Luke 2:29–32 |
-| Mon Dec 14 | Exodus 23:20–24:2 · Matthew 5:38–6:4 · *echo* John 5:35–36<br>*Pss* Psalm 64; Luke 1:68–79 · *Prov* Proverbs 10:13–14 | Isaiah 29:22–30:6 · Colossians 1:24–2:5 · *echo* Hebrews 10:36–37<br>*Pss* Psalm 45:1–8; Luke 1:46–55 · *Prov* Proverbs 10:13–14 |
-| Tue Dec 15 | Exodus 24:3–18 · Matthew 6:5–18<br>*Pss* Psalm 65; Luke 1:68–79 · *Prov* Proverbs 10:15–16 | Isaiah 30:7–17 · Colossians 2:6–15 · *echo* Matthew 3:1–5<br>*Pss* Psalm 45:9–17; Luke 1:46–55 · *Prov* Proverbs 10:15–16 |
-| Wed Dec 16 | Exodus 25:1–22 · Matthew 6:19–30<br>*Pss* Psalm 66:1–15; Luke 1:68–79 · *Prov* Proverbs 10:17–18 | Isaiah 30:18–26 · Colossians 2:16–3:4<br>*Pss* Psalm 46; Luke 1:46–55 · *Prov* Proverbs 10:17–18 |
-| Thu Dec 17 | Exodus 25:23–40 · Matthew 6:31–7:6 · *echo* Luke 1:31–35<br>*Pss* Psalm 66:16–20; 67; Luke 1:68–79 · *Prov* Proverbs 10:19–20 | Isaiah 30:27–33 · Colossians 3:5–17<br>*Pss* Psalm 47; Luke 1:46–55 · *Prov* Proverbs 10:19–20 |
-| Fri Dec 18 | Exodus 26:1–14 · Matthew 7:7–20 · *echo* Luke 1:26–27<br>*Pss* Psalm 68:1–7; Luke 1:68–79 · *Prov* Proverbs 10:21–23 | Isaiah 31:1–7 · Colossians 3:18–4:6<br>*Pss* Psalm 48; Luke 1:46–55 · *Prov* Proverbs 10:21–23 |
-| Sat Dec 19 | Isaiah 7:10–16 · Romans 1:1–7<br>*Pss* Psalm 68:8–19; Psalm 2 · *Prov* Proverbs 10:24–25 | (the Principal Service set, split for personal reading) |
+| Sun Dec 13 | **Proper Psalm** Psalm 146:5–10 · **Canticle** Luke 1:46–55 *Song of Mary (Magnificat)* · **Gospel** Matthew 11:2–11 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 134; Luke 2:29–32 |
+| Mon Dec 14 | Exodus 23:20–24:2 · Matthew 5:38–6:4 · *echo* John 5:35–36<br>*Pss* Psalm 66; Luke 1:68–79 · *Prov* Proverbs 10:12–14 | Isaiah 29:22–30:6 · Colossians 1:24–2:5 · *echo* Hebrews 10:36–37<br>*Pss* Psalm 59:6–13; Luke 1:46–55 · *Prov* Proverbs 10:12–14 |
+| Tue Dec 15 | Exodus 24:3–18 · Matthew 6:5–18<br>*Pss* Psalm 67; 68:1–7; Luke 1:68–79 · *Prov* Proverbs 10:15–17 | Isaiah 30:7–17 · Colossians 2:6–15 · *echo* Matthew 3:1–5<br>*Pss* Psalm 59:14–17; Luke 1:46–55 · *Prov* Proverbs 10:15–17 |
+| Wed Dec 16 | Exodus 25:1–22 · Matthew 6:19–30<br>*Pss* Psalm 68:8–19; Luke 1:68–79 · *Prov* Proverbs 10:18–20 | Isaiah 30:18–26 · Colossians 2:16–3:4<br>*Pss* Psalm 62; Luke 1:46–55 · *Prov* Proverbs 10:18–20 |
+| Thu Dec 17 | Exodus 25:23–40 · Matthew 6:31–7:6 · *echo* Luke 1:31–35<br>*Pss* Psalm 68:20–35; Luke 1:68–79 · *Prov* Proverbs 10:21–23 | Isaiah 30:27–33 · Colossians 3:5–17<br>*Pss* Psalm 60; Luke 1:46–55 · *Prov* Proverbs 10:21–23 |
+| Fri Dec 18 | Exodus 26:1–14 · Matthew 7:7–20 · *echo* Luke 1:26–27<br>*Pss* Psalm 69:1–16; Luke 1:68–79 · *Prov* Proverbs 10:24–25 | Isaiah 31:1–7 · Colossians 3:18–4:6<br>*Pss* Psalm 61; Luke 1:46–55 · *Prov* Proverbs 10:24–25 |
+| Sat Dec 19 | Isaiah 7:10–16 · Romans 1:1–7<br>*Pss* Psalm 69:17–36; Psalm 2 · *Prov* Proverbs 10:26–27 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

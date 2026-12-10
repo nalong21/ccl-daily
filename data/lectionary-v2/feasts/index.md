@@ -14,20 +14,20 @@ Each page has seven sections: (1) window and placement, (2) Torah basis and key 
 
 | Page | Feast | Lectionary window | Leviticus 23 |
 |---|---|---|---|
-| [passover-unleavened-bread.md](passover-unleavened-bread.md) | Passover and Unleavened Bread: Palm Sunday, Maundy Thursday (the Passover Meal), Good Friday, the Vigil | Holy Week (`PAL`) | 23:4–8 |
-| [firstfruits-easter.md](firstfruits-easter.md) | Firstfruits: Easter Day and the Fifty Days | `EAS` | 23:9–14 |
-| [weeks-pentecost.md](weeks-pentecost.md) | Weeks: Pentecost | `PEN` (Easter + 49) | 23:15–22 |
-| [trumpets.md](trumpets.md) | Trumpets: the year turn | `TRU`, Sunday on or after Sept 21 | 23:23–25 |
-| [atonement.md](atonement.md) | Day of Atonement | `ATO`, Trumpets + 7 | 16; 23:26–32 |
-| [booths.md](booths.md) | Booths / Sukkot | `BTH`, Trumpets + 14 | 23:33–43 |
-| [thanksgiving.md](thanksgiving.md) | Thanksgiving (modern harvest counterpart to Booths); optional Day set | last Kingdom week; Day set optional | cross-linked to 23:39 |
-| [dedication.md](dedication.md) | Dedication / Hanukkah: stand-alone optional feast day and offices, no Sunday | Dec 15 every year (eve Dec 14; Mon Dec 16 if Dec 15 is a Sunday) | none |
-| [purim.md](purim.md) | Purim: optional feast-day proper and offices, no Sunday | Adar 14 (Feb 24–Mar 26) | none |
-| [nativity.md](nativity.md) | Christmas: Tabernacles fulfilled | Dec 25; `NAT`, `XM2` | cross-linked to Booths |
-| [epiphany.md](epiphany.md) | Epiphany (fixed set) | `EPI`, Sunday on or after Jan 2 | none |
-| [ascension.md](ascension.md) | Ascension (fixed Acts 1:1–11) | Thursday, Easter + 39 | none |
-| [christ-the-king.md](christ-the-king.md) | Christ the King  | `CTK`, Sunday before Advent 1 | none |
-| [all-saints.md](all-saints.md) | All Saints  | floating, default `KGD3` | none |
+| [Passover and Unleavened Bread: Palm Sunday, Maundy Thursday (the Passover Meal), Good Friday, the Vigil](passover-unleavened-bread.md) | Passover and Unleavened Bread: Palm Sunday, Maundy Thursday (the Passover Meal), Good Friday, the Vigil | Holy Week (`PAL`) | 23:4–8 |
+| [Firstfruits: Easter Day and the Fifty Days](firstfruits-easter.md) | Firstfruits: Easter Day and the Fifty Days | `EAS` | 23:9–14 |
+| [Weeks: Pentecost](weeks-pentecost.md) | Weeks: Pentecost | `PEN` (Easter + 49) | 23:15–22 |
+| [Trumpets: the year turn](trumpets.md) | Trumpets: the year turn | `TRU`, Sunday on or after Sept 21 | 23:23–25 |
+| [Day of Atonement](atonement.md) | Day of Atonement | `ATO`, Trumpets + 7 | 16; 23:26–32 |
+| [Booths / Sukkot](booths.md) | Booths / Sukkot | `BTH`, Trumpets + 14 | 23:33–43 |
+| [Thanksgiving (modern harvest counterpart to Booths); optional Day set](thanksgiving.md) | Thanksgiving (modern harvest counterpart to Booths); optional Day set | last Kingdom week; Day set optional | cross-linked to 23:39 |
+| [Dedication / Hanukkah: stand-alone optional feast day and offices, no Sunday](dedication.md) | Dedication / Hanukkah: stand-alone optional feast day and offices, no Sunday | Dec 15 every year (eve Dec 14; Mon Dec 16 if Dec 15 is a Sunday) | none |
+| [Purim: optional feast-day proper and offices, no Sunday](purim.md) | Purim: optional feast-day proper and offices, no Sunday | Adar 14 (Feb 24–Mar 26) | none |
+| [Christmas: Tabernacles fulfilled](nativity.md) | Christmas: Tabernacles fulfilled | Dec 25; `NAT`, `XM2` | cross-linked to Booths |
+| [Epiphany (fixed set)](epiphany.md) | Epiphany (fixed set) | `EPI`, Sunday on or after Jan 2 | none |
+| [Ascension (fixed Acts 1:1–11)](ascension.md) | Ascension (fixed Acts 1:1–11) | Thursday, Easter + 39 | none |
+| [Christ the King](christ-the-king.md) | Christ the King | `CTK`, Sunday before Advent 1 | none |
+| [All Saints](all-saints.md) | All Saints | floating, default `KGD3` | none |
 
 Included beyond Leviticus 23: Epiphany and Ascension (fixed sets), Christmas, Christ the King and All Saints (festal propers or alternates). Ash Wednesday also has a fully fixed set but is a season door, not a feast; it has no page.
 

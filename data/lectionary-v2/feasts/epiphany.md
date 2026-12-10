@@ -26,13 +26,13 @@ Isaiah 60:1–6 *(the Gentiles shall come to thy light; thy sons shall come from
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Jan 3 | Psalm 72:1–7, 10–14 · Matthew 2:1–12<br>*Pss* Psalm 76; Psalm 109:21–31 · *Prov* Proverbs 11:25–26 | **Compline:** 1 Peter 5:8–9<br>*Pss* Psalm 91; Luke 2:29–32 |
-| Mon Jan 4 | Exodus 30:17–38 · Matthew 11:2–15<br>*Pss* Psalm 77:1–9; Psalm 48 · *Prov* Proverbs 11:27–28 | Isaiah 37:8–20 · Philippians 4:1–9 · *echo* Galatians 1:15–16<br>*Pss* Psalm 55:1–7; Luke 2:29–32 · *Prov* Proverbs 11:27–28 |
-| Tue Jan 5 | Exodus 31:1–32:1 · Matthew 11:16–27<br>*Pss* Psalm 77:10–20; Psalm 82 · *Prov* Proverbs 11:29–30 | Isaiah 37:21–29 · Philippians 4:10–23<br>*Pss* Psalm 55:8–13; Luke 2:29–32 · *Prov* Proverbs 11:29–30 |
-| Wed Jan 6 | Exodus 32:2–16 · Matthew 11:28–12:10<br>*Pss* Psalm 78:1–13; Psalm 94 · *Prov* Proverbs 11:31–12:2 | Isaiah 37:30–38 · Galatians 1:1–10 · *echo* Matthew 12:17–18<br>*Pss* Psalm 55:14–19; Luke 2:29–32 · *Prov* Proverbs 11:31–12:2 |
-| Thu Jan 7 | Exodus 32:17–30 · Matthew 12:11–24<br>*Pss* Psalm 78:14–27; Psalm 81 · *Prov* Proverbs 12:3–4 | Isaiah 38:1–8 · Galatians 1:11–24 · *echo* Acts 1:2–4<br>*Pss* Psalm 55:20–23; Psalm 6 · *Prov* Proverbs 12:3–4 |
-| Fri Jan 8 | Exodus 32:31–33:11 · Matthew 12:25–37<br>*Pss* Psalm 78:28–42; Psalm 93 · *Prov* Proverbs 12:5–6 | Isaiah 38:9–20 · Galatians 2:1–10<br>*Pss* Psalm 56; Psalm 30 · *Prov* Proverbs 12:5–6 |
-| Sat Jan 9 | Isaiah 42:1–9 · Acts 10:34–43<br>*Pss* Psalm 78:43–56; Psalm 92 · *Prov* Proverbs 12:7–8 | (the Principal Service set, split for personal reading) |
+| Sun Jan 3 | **Proper Psalm** Psalm 72:1–7, 10–14 · **Canticle** Isaiah 60:1–3 *Song of Isaiah (Surge, Illuminare)* · **Gospel** Matthew 2:1–12 | **Compline:** 1 Peter 5:8–9<br>*Pss* Psalm 91; Luke 2:29–32 |
+| Mon Jan 4 | Exodus 30:17–38 · Matthew 11:2–15<br>*Pss* Psalm 78:36–53; Psalm 48 · *Prov* Proverbs 11:27–28 | Isaiah 37:8–20 · Philippians 4:1–9 · *echo* Galatians 1:15–16<br>*Pss* Psalm 68:20–25; Luke 2:29–32 · *Prov* Proverbs 11:27–28 |
+| Tue Jan 5 | Exodus 31:1–32:1 · Matthew 11:16–27<br>*Pss* Psalm 78:54–72; Psalm 82 · *Prov* Proverbs 11:29–30 | Isaiah 37:21–29 · Philippians 4:10–23<br>*Pss* Psalm 68:26–32; Luke 2:29–32 · *Prov* Proverbs 11:29–30 |
+| Wed Jan 6 | Exodus 32:2–16 · Matthew 11:28–12:10<br>*Pss* Psalm 79; Psalm 94 · *Prov* Proverbs 11:31–12:2 | Isaiah 37:30–38 · Galatians 1:1–10 · *echo* Matthew 12:17–18<br>*Pss* Psalm 68:33–35; Luke 2:29–32 · *Prov* Proverbs 11:31–12:2 |
+| Thu Jan 7 | Exodus 32:17–30 · Matthew 12:11–24<br>*Pss* Psalm 80; Psalm 81 · *Prov* Proverbs 12:3–4 | Isaiah 38:1–8 · Galatians 1:11–24 · *echo* Acts 1:2–4<br>*Pss* Psalm 69:1–8; Psalm 6 · *Prov* Proverbs 12:3–4 |
+| Fri Jan 8 | Exodus 32:31–33:11 · Matthew 12:25–37<br>*Pss* Psalm 81; Psalm 93 · *Prov* Proverbs 12:5–7 | Isaiah 38:9–20 · Galatians 2:1–10<br>*Pss* Psalm 69:9–16; Psalm 30 · *Prov* Proverbs 12:5–7 |
+| Sat Jan 9 | Isaiah 42:1–9 · Acts 10:34–43<br>*Pss* Psalm 82; 83:1–8; Psalm 92 · *Prov* Proverbs 12:8–9 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

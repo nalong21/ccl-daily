@@ -58,20 +58,20 @@ Numbers 6:22–27 *(they shall put my name upon the children of Israel)* · Psal
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Dec 20 | Psalm 80:1–7, 17–19 · Matthew 1:18–25<br>*Pss* Psalm 68:20–32; Psalm 80 · *Prov* Proverbs 10:26–27 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 4; Luke 2:29–32 |
-| Mon Dec 21 | Exodus 26:15–37 · Matthew 7:21–8:7 · *echo* John 1:14–16<br>*Pss* Psalm 68:33–35; 69:1–9; Luke 1:68–79 · *Prov* Proverbs 10:28–29 | Isaiah 31:8–32:8 · Colossians 4:7–18<br>*Pss* Psalm 49:1–13; Luke 1:46–55 · *Prov* Proverbs 10:28–29 |
-| Tue Dec 22 | Exodus 27:1–19 · Matthew 8:8–17<br>*Pss* Psalm 69:10–21; Luke 1:68–79 · *Prov* Proverbs 10:30–31 | Isaiah 32:9–20 · Philippians 1:1–11<br>*Pss* Psalm 49:14–20; Luke 1:46–55 · *Prov* Proverbs 10:30–31 |
-| Wed Dec 23 | Exodus 27:20–28:14 · Matthew 8:18–32<br>*Pss* Psalm 69:22–36; Luke 1:68–79 · *Prov* Proverbs 10:32–11:1 | Isaiah 33:1–12 · Philippians 1:12–26 · *echo* Galatians 4:4–5<br>*Pss* Psalm 50:1–6; Luke 1:46–55 · *Prov* Proverbs 10:32–11:1 |
-| Thu Dec 24 | Exodus 28:15–30 · Matthew 8:33–9:13<br>*Pss* Psalm 70; Luke 1:68–79 · *Prov* Proverbs 11:2–4 | Isaiah 33:13–22 · Philippians 1:27–2:4<br>*Pss* Psalm 50:7–15; Luke 1:46–55 · *Prov* Proverbs 11:2–4 |
-| Fri Dec 25 | Isaiah 9:2–7 · Titus 2:11–14<br>*Pss* Psalm 71:1–13; Psalm 96 · *Prov* Proverbs 11:5–6 | Isaiah 33:23–34:7 · Luke 2:1–20; John 1:1–14<br>*Pss* Psalm 50:16–23; Psalm 85 · *Prov* Proverbs 11:5–6 |
-| Sat Dec 26 | Jeremiah 31:10–17 · Hebrews 2:10–18<br>*Pss* Psalm 71:14–24; Psalm 22:21–31 · *Prov* Proverbs 11:7–9 | (the Principal Service set, split for personal reading) |
-| Sun Dec 27 | Psalm 148 · Matthew 2:13–23<br>*Pss* Psalm 72:1–11; Psalm 8 · *Prov* Proverbs 11:10–11 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 31:1–6; Luke 2:29–32 |
-| Mon Dec 28 | Exodus 28:31–43 · Matthew 9:14–24 · *echo* Matthew 1:20–22<br>*Pss* Psalm 72:12–20; Psalm 45 · *Prov* Proverbs 11:12–13 | Isaiah 34:8–17 · Philippians 2:5–13<br>*Pss* Psalm 51:1–9; Luke 2:29–32 · *Prov* Proverbs 11:12–13 |
-| Tue Dec 29 | Exodus 29:1–18 · Matthew 9:25–38 · *echo* Hebrews 7:25–28<br>*Pss* Psalm 73:1–15; Psalm 68:9–17 · *Prov* Proverbs 11:14–16 | Isaiah 35 · Philippians 2:14–24<br>*Pss* Psalm 51:10–19; Luke 2:29–32 · *Prov* Proverbs 11:14–16 |
-| Wed Dec 30 | Exodus 29:19–30 · Matthew 10:1–15 · *echo* 2 Timothy 1:9–11<br>*Pss* Psalm 73:16–28; Psalm 35:10–18 · *Prov* Proverbs 11:17–18 | Isaiah 36:1–10 · Philippians 2:25–3:1 · *echo* Ephesians 1:7–11<br>*Pss* Psalm 52; Luke 2:29–32 · *Prov* Proverbs 11:17–18 |
-| Thu Dec 31 | Exodus 29:31–46 · Matthew 10:16–28<br>*Pss* Psalm 74:1–11; Psalm 141 · *Prov* Proverbs 11:19–20 | Isaiah 36:11–21 · Philippians 3:2–12<br>*Pss* Psalm 53; Luke 2:29–32 · *Prov* Proverbs 11:19–20 |
-| Fri Jan 1 | Exodus 30:1–16 · Matthew 10:29–11:1 · *echo* 1 Corinthians 2:6–10<br>*Pss* Psalm 74:12–23; Psalm 18:21–30 · *Prov* Proverbs 11:21–22 | Isaiah 36:22–37:7 · Philippians 3:13–21 · *echo* Luke 2:10–11<br>*Pss* Psalm 54; Luke 2:29–32 · *Prov* Proverbs 11:21–22 |
-| Sat Jan 2 | Isaiah 60:1–6 · Ephesians 3:1–12<br>*Pss* Psalm 75; Psalm 72 · *Prov* Proverbs 11:23–24 | (the Principal Service set, split for personal reading) |
+| Sun Dec 20 | **Proper Psalm** Psalm 80:1–7, 17–19 · **Canticle** Luke 1:46–55 *Song of Mary (Magnificat)* · **Gospel** Matthew 1:18–25 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 4; Luke 2:29–32 |
+| Mon Dec 21 | Exodus 26:15–37 · Matthew 7:21–8:7 · *echo* John 1:14–16<br>*Pss* Psalm 70; 71:1–10; Luke 1:68–79 · *Prov* Proverbs 10:28–30 | Isaiah 31:8–32:8 · Colossians 4:7–18<br>*Pss* Psalm 64; Luke 1:46–55 · *Prov* Proverbs 10:28–30 |
+| Tue Dec 22 | Exodus 27:1–19 · Matthew 8:8–17<br>*Pss* Psalm 71:11–24; Luke 1:68–79 · *Prov* Proverbs 10:31–11:1 | Isaiah 32:9–20 · Philippians 1:1–11<br>*Pss* Psalm 63; Luke 1:46–55 · *Prov* Proverbs 10:31–11:1 |
+| Wed Dec 23 | Exodus 27:20–28:14 · Matthew 8:18–32<br>*Pss* Psalm 72; Luke 1:68–79 · *Prov* Proverbs 11:2–4 | Isaiah 33:1–12 · Philippians 1:12–26 · *echo* Galatians 4:4–5<br>*Pss* Psalm 65; Luke 1:46–55 · *Prov* Proverbs 11:2–4 |
+| Thu Dec 24 | Exodus 28:15–30 · Matthew 8:33–9:13<br>*Pss* Psalm 73:1–15; Luke 1:68–79 · *Prov* Proverbs 11:5–7 | Isaiah 33:13–22 · Philippians 1:27–2:4<br>*Pss* Psalm 66:1–7; Luke 1:46–55 · *Prov* Proverbs 11:5–7 |
+| Fri Dec 25 | Isaiah 9:2–7 · Titus 2:11–14<br>*Pss* Psalm 73:16–28; Psalm 96 · *Prov* Proverbs 11:8–10 | Isaiah 33:23–34:7 · Luke 2:1–20; John 1:1–14<br>*Pss* Psalm 66:8–15; Psalm 85 · *Prov* Proverbs 11:8–10 |
+| Sat Dec 26 | Jeremiah 31:10–17 · Hebrews 2:10–18<br>*Pss* Psalm 74:1–11; Psalm 22:21–31 · *Prov* Proverbs 11:11–12 | (the Principal Service set, split for personal reading) |
+| Sun Dec 27 | **Proper Psalm** Psalm 148 · **Canticle** Luke 2:14 *Song of the Angels (Gloria in Excelsis)* · **Gospel** Matthew 2:13–23 | **Compline:** Hebrews 13:20–21<br>*Pss* Psalm 31:1–6; Luke 2:29–32 |
+| Mon Dec 28 | Exodus 28:31–43 · Matthew 9:14–24 · *echo* Matthew 1:20–22<br>*Pss* Psalm 74:12–23; Psalm 45 · *Prov* Proverbs 11:13–15 | Isaiah 34:8–17 · Philippians 2:5–13<br>*Pss* Psalm 66:16–20; Luke 2:29–32 · *Prov* Proverbs 11:13–15 |
+| Tue Dec 29 | Exodus 29:1–18 · Matthew 9:25–38 · *echo* Hebrews 7:25–28<br>*Pss* Psalm 75; Psalm 33:12–22 · *Prov* Proverbs 11:16–18 | Isaiah 35 · Philippians 2:14–24<br>*Pss* Psalm 67; Luke 2:29–32 · *Prov* Proverbs 11:16–18 |
+| Wed Dec 30 | Exodus 29:19–30 · Matthew 10:1–15 · *echo* 2 Timothy 1:9–11<br>*Pss* Psalm 76; 77:1–3; Psalm 35:10–18 · *Prov* Proverbs 11:19–20 | Isaiah 36:1–10 · Philippians 2:25–3:1 · *echo* Ephesians 1:7–11<br>*Pss* Psalm 68:1–7; Luke 2:29–32 · *Prov* Proverbs 11:19–20 |
+| Thu Dec 31 | Exodus 29:31–46 · Matthew 10:16–28<br>*Pss* Psalm 77:4–20; Psalm 141 · *Prov* Proverbs 11:21–22 | Isaiah 36:11–21 · Philippians 3:2–12<br>*Pss* Psalm 68:8–13; Luke 2:29–32 · *Prov* Proverbs 11:21–22 |
+| Fri Jan 1 | Exodus 30:1–16 · Matthew 10:29–11:1 · *echo* 1 Corinthians 2:6–10<br>*Pss* Psalm 78:1–16; Psalm 8 · *Prov* Proverbs 11:23–24 | Isaiah 36:22–37:7 · Philippians 3:13–21 · *echo* Luke 2:10–11<br>*Pss* Psalm 68:14–19; Luke 2:29–32 · *Prov* Proverbs 11:23–24 |
+| Sat Jan 2 | Isaiah 60:1–6 · Ephesians 3:1–12<br>*Pss* Psalm 78:17–35; Psalm 72 · *Prov* Proverbs 11:25–26 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*
 

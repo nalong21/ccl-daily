@@ -34,12 +34,12 @@ Isaiah 27:12–13 *(the great trumpet is blown; you will be gathered one by one,
 
 | Day | Morning Prayer | Evening Prayer |
 |---|---|---|
-| Sun Sep 27 | Psalm 81 · Matthew 24:29–35<br>*Pss* Psalm 1; Psalm 50:1–11 · *Prov* Proverbs 1:1–4 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 4; Luke 2:29–32 |
-| Mon Sep 28 | Genesis 1:1–19 · Mark 1:1–15<br>*Pss* Psalm 2; Psalm 148 · *Prov* Proverbs 1:5–7 | Isaiah 1:1–9 · Hebrews 1:1–9 · *echo* 1 Thessalonians 4:14–16<br>*Pss* Psalm 16; Psalm 45 · *Prov* Proverbs 1:5–7 |
-| Tue Sep 29 | Genesis 1:20–2:3 · Mark 1:16–31 · *echo* 2 Peter 3:7–10<br>*Pss* Psalm 3; Psalm 104:18–26 · *Prov* Proverbs 1:8–10 | Isaiah 1:10–20 · Hebrews 1:10–2:4<br>*Pss* Psalm 17:1–8; Psalm 51 · *Prov* Proverbs 1:8–10 |
-| Wed Sep 30 | Genesis 2:4–25 · Mark 1:32–45<br>*Pss* Psalm 5; Psalm 8 · *Prov* Proverbs 1:11–13 | Isaiah 1:21–31 · Hebrews 2:5–12 · *echo* Hebrews 7:26–27<br>*Pss* Psalm 17:9–15; Psalm 22:21–31 · *Prov* Proverbs 1:11–13 |
-| Thu Oct 1 | Genesis 3:1–15 · Mark 2:1–16<br>*Pss* Psalm 4; Psalm 103:1–11 · *Prov* Proverbs 1:14–16 | Isaiah 2:1–11 · Hebrews 2:13–18<br>*Pss* Psalm 18:1–8; Psalm 72 · *Prov* Proverbs 1:14–16 |
-| Fri Oct 2 | Genesis 3:16–4:8 · Mark 2:17–26<br>*Pss* Psalm 6; 7:1–5; Psalm 19 · *Prov* Proverbs 1:17–19 | Isaiah 2:12–22 · Hebrews 3:1–11<br>*Pss* Psalm 18:9–16; Psalm 95 · *Prov* Proverbs 1:17–19 |
+| Sun Sep 27 | **Proper Psalm** Psalm 81 · **Canticle** Revelation 15:3–4 *Song of the Lamb (Dignus es)* · **Gospel** Matthew 24:29–35 | **Compline:** Matthew 11:28–30<br>*Pss* Psalm 4; Luke 2:29–32 |
+| Mon Sep 28 | Genesis 1:1–19 · Mark 1:1–15<br>*Pss* Psalm 1; Psalm 148 · *Prov* Proverbs 1:1–4 | Isaiah 1:1–9 · Hebrews 1:1–9 · *echo* 1 Thessalonians 4:14–16<br>*Pss* Psalm 29; Psalm 2 · *Prov* Proverbs 1:1–4 |
+| Tue Sep 29 | Genesis 1:20–2:3 · Mark 1:16–31 · *echo* 2 Peter 3:7–10<br>*Pss* Psalm 2; Psalm 104:18–26 · *Prov* Proverbs 1:5–7 | Isaiah 1:10–20 · Hebrews 1:10–2:4<br>*Pss* Psalm 30; Psalm 51 · *Prov* Proverbs 1:5–7 |
+| Wed Sep 30 | Genesis 2:4–25 · Mark 1:32–45<br>*Pss* Psalm 5; Psalm 8 · *Prov* Proverbs 1:8–11 | Isaiah 1:21–31 · Hebrews 2:5–12 · *echo* Hebrews 7:26–27<br>*Pss* Psalm 31:1–9; Psalm 22:21–31 · *Prov* Proverbs 1:8–11 |
+| Thu Oct 1 | Genesis 3:1–15 · Mark 2:1–16<br>*Pss* Psalm 3; 4; Psalm 103:1–11 · *Prov* Proverbs 1:12–16 | Isaiah 2:1–11 · Hebrews 2:13–18<br>*Pss* Psalm 31:10–17; Psalm 72 · *Prov* Proverbs 1:12–16 |
+| Fri Oct 2 | Genesis 3:16–4:8 · Mark 2:17–26<br>*Pss* Psalm 6; 7:1–5; Psalm 19 · *Prov* Proverbs 1:17–19 | Isaiah 2:12–22 · Hebrews 3:1–11<br>*Pss* Psalm 31:18–24; Psalm 95 · *Prov* Proverbs 1:17–19 |
 | Sat Oct 3 | Leviticus 16:6–22 · Hebrews 9:11–14, 24–28<br>*Pss* Psalm 7:6–17; Psalm 32 · *Prov* Proverbs 1:20–23 | (the Principal Service set, split for personal reading) |
 
 *The table is the 2026–27 instance (Year 1, A): the daily offices of the week named. The OT and NT courses, psalm streams and Proverbs groups differ in the other years (`year2_dailies.md`, `year3_dailies.md`).*

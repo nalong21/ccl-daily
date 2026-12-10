@@ -172,6 +172,25 @@ PAGE_TMPL = """<!doctype html>
 </html>
 """
 
+def drop_duplicate_feast_column(body):
+    """The feast index table lists the feast name twice (the 'Page' link text and the 'Feast' column).
+    Drop the 'Feast' column when every row repeats the link text."""
+    def fix(m):
+        t = m.group(0)
+        rows = re.findall(r'<tr>(.*?)</tr>', t, re.S)
+        cells = [re.findall(r'<t[dh][^>]*>(.*?)</t[dh]>', r, re.S) for r in rows]
+        if not cells or len(cells[0]) < 2: return t
+        heads = [re.sub(r'<[^>]+>', '', c).strip() for c in cells[0]]
+        if heads[:2] != ['Page', 'Feast']: return t
+        plain = lambda c: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', c)).strip()
+        if not all(len(c) >= 2 and plain(c[0]) == plain(c[1]) for c in cells[1:]): return t
+        def drop(rm):
+            cs = re.findall(r'<t[dh][^>]*>.*?</t[dh]>', rm.group(1), re.S)
+            del cs[1]
+            return '<tr>\n' + '\n'.join(cs) + '\n</tr>'
+        return re.sub(r'<tr>(.*?)</tr>', drop, t, flags=re.S)
+    return re.sub(r'<table>.*?</table>', fix, body, flags=re.S)
+
 def build_feasts():
     try:
         import markdown
@@ -189,6 +208,7 @@ def build_feasts():
         body = markdown.markdown(text, extensions=['tables'])
         body = re.sub(r'href="([a-z0-9\-]+)\.md(#[^"]*)?"', lambda m: f'href="{"./" if m.group(1)=="index" else m.group(1)+".html"}{m.group(2) or ""}"', body)
         body = body.replace('<table>', '<div class="tablewrap"><table>').replace('</table>', '</table></div>')
+        if slug == 'index': body = drop_duplicate_feast_column(body)
         name = 'index.html' if slug == 'index' else slug + '.html'
         page = PAGE_TMPL.format(title=html.escape(titles[slug]), body=body)
         assert not re.search(r'\bNate\b|Panama|Inhabit\b|Einstein|DECISIONS_FOR', page), fn
@@ -263,16 +283,27 @@ def main():
             prov = [x for x in pp if x['heading'] == 'Proverbs']
             return [x for x in (first, *p1, second, echo, *p2, *prov) if x]
 
+        def principal_parts(st, where):
+            """Principal Service set in the order First Testament · Proper Psalm · Epistle · Canticle · Gospel (Nate, 12/10)."""
+            ps = []
+            for key, head in (('OT', 'First Testament'), ('PS', 'Proper Psalm'), ('EP', 'Epistle')):
+                if st['slots'].get(key): ps.append({'heading': head, 'readings': slot_readings(bible, st['slots'][key], f'{where} {key}')})
+            ca = st.get('canticle')
+            if ca and ca.get('ref'):
+                rd = cell_readings(bible, ca['ref'], where + ' canticle')
+                for x in rd: x['label'] = ca['name']
+                ps.append({'heading': 'Canticle', 'readings': rd})
+            if st['slots'].get('GOS'): ps.append({'heading': 'Gospel', 'readings': slot_readings(bible, st['slots']['GOS'], f'{where} GOS')})
+            return ps
+
         if wd in ('Sat', 'Sun'):
             r = offs['DAY']
             if wd == 'Sun':
                 s = set_of(y, week_code); assert s, (date, week_code)
                 day['title'] = clean(s['title'])
-                ps = []
-                for key, head in (('OT', 'First Testament'), ('PS', 'Psalm'), ('EP', 'Epistle'), ('GOS', 'Gospel')):
-                    if s['slots'].get(key): ps.append({'heading': head, 'readings': slot_readings(bible, s['slots'][key], f'{W} set {week_code} {key}')})
-                day['offices'] = {
-                    'morning': {'title': 'The Principal Service', 'parts': ps + [{'heading': 'Psalms and Proverbs of the Day', 'sub': True}] + psalm_parts(r)}}
+                ps = principal_parts(s, f'{W} set {week_code}')
+                # Sunday DAY rows: ot = Proper Psalm, nt = Gospel (shown from the set); psalm1 and proverb are empty (old Sunday psalms and Proverbs dropped)
+                day['offices'] = {'morning': {'title': 'The Principal Service', 'parts': ps}}
                 c = offs.get('COMPLINE')
                 assert c, ('Sunday without a Compline row', date)
                 cp = []
@@ -293,9 +324,7 @@ def main():
                                   'note': 'Saturday carries the First Testament and Epistle of the coming Principal Service. The whole set is read together at Vespers on Saturday evening or on Sunday morning.',
                                   'parts': ep}}
                 if nset:
-                    ps = []
-                    for key, head in (('OT', 'First Testament'), ('PS', 'Psalm'), ('EP', 'Epistle'), ('GOS', 'Gospel')):
-                        if nset['slots'].get(key): ps.append({'heading': head, 'readings': slot_readings(bible, nset['slots'][key], f'{W} vespers {ncode} {key}')})
+                    ps = principal_parts(nset, f'{W} vespers {ncode}')
                     day['offices']['evening'] = {'title': 'Principal Service (Vespers)',
                         'note': f'The Principal Service of {clean(nset["title"])}, begun on Saturday evening. No separate Saturday Evening Prayer is appointed.',
                         'parts': ps, 'vespers': True}
@@ -337,9 +366,7 @@ def main():
             if slug in ('dedication', 'purim') and 'eve' not in low:
                 s = sets[y].get('DED' if slug == 'dedication' else 'PUR')
                 if s:
-                    ps = []
-                    for key, head in (('OT', 'First Testament'), ('PS', 'Psalm'), ('EP', 'Epistle'), ('GOS', 'Gospel')):
-                        if s['slots'].get(key): ps.append({'heading': head, 'readings': slot_readings(bible, s['slots'][key], f'{W} optional {key}')})
+                    ps = principal_parts(s, f'{W} optional')
                     o['title'] = clean(s['title']); o['parts'] = ps
             day['optional'] = o
         json.dump(day, open(os.path.join(OUT, 'data', 'days', date + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
