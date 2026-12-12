@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Build the static CCL daily-readings site.
+"""Build the static CCL daily-readings site (CCL v2, served at the site root).
 
-Inputs : data/lectionary/*.csv (copied from the CCL data groundwork)
+Inputs : data/lectionary-v2/ (copied from the CCL v2 build)
          src/usfm/*.usfm       (World English Bible Updated, eBible.org, public domain)
-Outputs: site/data/index.json, site/data/days/YYYY-MM-DD.json
-         reports/coverage.txt
+Outputs: site/data/index.json, site/data/days/YYYY-MM-DD.json, site/feasts/*.html
+         reports/coverage-v2.txt
 """
 import csv, json, re, os, sys, html, zipfile, urllib.request, datetime as dt
 from collections import OrderedDict
@@ -248,104 +248,14 @@ def optional_readings(bible, note, where):
 # ---------------------------------------------------------------- build
 WD = {'Mon':'Monday','Tue':'Tuesday','Wed':'Wednesday','Thu':'Thursday','Fri':'Friday','Sat':'Saturday','Sun':'Sunday'}
 def main():
-    bible = load_bible()
-    rows = []
-    sunday_titles = {}  # (year, code) -> title
-    for y, fn in YEARS:
-        for r in csv.DictReader(open(os.path.join(LECT, fn), encoding='utf-8')):
-            r['_year'] = y; rows.append(r)
-            if r['weekday'] == 'Sun': sunday_titles.setdefault((y, r['sunday_set']), r['feast_or_office'])
-    rows.sort(key=lambda r: r['date'])
-    # contiguity
-    d0 = dt.date.fromisoformat(rows[0]['date'])
-    for i, r in enumerate(rows):
-        assert r['date'] == (d0 + dt.timedelta(days=i)).isoformat(), ('gap at', r['date'])
-    byd = {r['date']: r for r in rows}
-    os.makedirs(os.path.join(OUT, 'days'), exist_ok=True)
-    for r in rows:
-        y = r['_year']; date = r['date']; wd = r['weekday']
-        def title_for(code):
-            m = re.match(r'Y(\d)(.+)', code or '')
-            return sunday_titles.get((int(m.group(1)), m.group(2))) if m else sunday_titles.get((y, code))
-        week_title = title_for(r['sunday_set']) or r['sunday_set']
-        short = week_title.split(' — ')[0].replace('☩ ', '')
-        day = {'date': date, 'weekday': WD[wd], 'year': y, 'week': int(r['week']), 'sunday_set': r['sunday_set']}
-        if wd == 'Sun':
-            day['title'] = r['feast_or_office'].replace('☩ ', ''); day['festal'] = r['feast_or_office'].startswith('☩')
-        else:
-            day['title'] = f'{WD[wd]} in the week of {short}'
-            if r['feast_or_office']: day['feast'] = r['feast_or_office']
-            if r['orientation'] == 'reflect': day['orientation'] = 'Reflecting on ' + week_title.replace('☩ ', '')
-            elif r['orientation'] == 'prepare':
-                t = title_for(r['echo_target']); day['orientation'] = 'Preparing for ' + (t or r['echo_target']).replace('☩ ', '')
-        W = f'{date} {wd}'
-        morning, evening = [], []
-        if wd == 'Sun':
-            ps = parse_field(bible, r['morning'], W + ' morning')
-            morning.append({'heading': 'The Principal Service', **ps})
-            evening = None  # same Principal Service (Saturday evening into Sunday); client shows note + set
-        else:
-            f = parse_field(bible, r['morning'], W + ' morning')
-            morning.append({'heading': f['label'] or 'The Course Reading', **f})
-            psalm = parse_field(bible, r['psalm'], W + ' psalm'); prov = parse_field(bible, r['proverbs'], W + ' proverbs')
-            morning.append({'heading': 'The Psalm', **psalm}); morning.append({'heading': 'Proverbs', **prov})
-            if r['echo'] and r['echo_slot'] == 'morning':
-                e = parse_field(bible, r['echo'], W + ' echo'); e['link'] = r['echo_note']
-                morning.append({'heading': 'The Echo', **e})
-            if r['evening']:
-                e = parse_field(bible, r['evening'], W + ' evening')
-                evening.append({'heading': e['label'] or 'The Evening Readings', **e})
-            if r['echo'] and r['echo_slot'] == 'evening':
-                e = parse_field(bible, r['echo'], W + ' echo'); e['link'] = r['echo_note']
-                evening.append({'heading': 'The Echo', **e})
-            if evening and wd != 'Sat':
-                evening.append({'heading': 'The Psalm', **psalm}); evening.append({'heading': 'Proverbs', **prov})
-            if not evening: evening = []
-        day['morning'] = morning
-        day['evening'] = evening
-        if wd == 'Sat':
-            if evening:
-                day['evening_prayer'] = evening          # Holy Saturday: the Great Vigil (evening column)
-                day['evening_prayer_source'] = 'evening'
-            else:
-                day['evening_prayer'] = [{'heading': 'The Psalm', **psalm}, {'heading': 'Proverbs', **prov}]
-                day['evening_prayer_source'] = 'psalm_proverbs'
-            ves = None
-            nd = (dt.date.fromisoformat(date) + dt.timedelta(days=1)).isoformat()
-            nxt = byd.get(nd)
-            if nxt is None:
-                # last Saturday of the dated cycle: echo_target names the coming Sunday set (e.g. Y1TRU)
-                m = re.match(r'Y(\d)(.+)', r['echo_target'] or '')
-                if m:
-                    nxt = next((x for x in rows if x['_year'] == int(m.group(1)) and x['weekday'] == 'Sun' and x['sunday_set'] == m.group(2)), None)
-                    ves = {'source_date': nxt['date'], 'dated_next_day': False} if nxt else None
-            else:
-                ves = {'source_date': nd, 'dated_next_day': True}
-            if nxt is not None:
-                ps = parse_field(bible, nxt['morning'], W + ' vespers')
-                ves.update({'title': nxt['feast_or_office'].replace('☩ ', ''),
-                            'parts': [{'heading': 'The Principal Service', **ps}]})
-            day['vespers'] = ves
-        if r['optional_notes']:
-            day['optional'] = {'note': r['optional_notes'], 'offices': optional_readings(bible, r['optional_notes'], W)}
-        json.dump(day, open(os.path.join(OUT, 'days', date + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    idx = {'first': rows[0]['date'], 'last': rows[-1]['date'], 'translation': 'World English Bible (Updated)',
-           'years': [{'year': y, 'first': min(r['date'] for r in rows if r['_year'] == y), 'last': max(r['date'] for r in rows if r['_year'] == y)} for y, _ in YEARS]}
-    json.dump(idx, open(os.path.join(OUT, 'index.json'), 'w'), indent=1)
-    os.makedirs(os.path.join(ROOT, 'reports'), exist_ok=True)
-    total = STATS['ok'] + STATS['fail']
-    rep = [f'Citations resolved: {STATS["ok"]}/{total} ({100*STATS["ok"]/max(total,1):.2f}%)',
-           f'Citations with partial verses (a/b, shown as whole verses): {STATS["partial"]}',
-           f'Days built: {len(rows)} ({rows[0]["date"]} to {rows[-1]["date"]})',
-           'Books used: ' + ', '.join(BOOKS[b] for b in BOOKS if b in STATS['books']),
-           'Failures:'] + STATS['failures']
-    open(os.path.join(ROOT, 'reports', 'coverage.txt'), 'w').write('\n'.join(rep) + '\n')
-    print('\n'.join(rep[:5])); print('\n'.join(STATS['failures'][:40]))
-    rc = 0 if STATS['fail'] == 0 else 1
-    # the DRAFT v2 section (site/v2/) is built by build_v2.py from data/lectionary-v2/; it never touches v1 output
+    """Build the site: CCL v2 at the root of site/ (site/index.html, app.js, style.css, data/, feasts/).
+
+    v1 (the former root edition) is kept in git history and under the tag v1-final; it is no longer built.
+    The v1 helper functions above (USFM loading, citation parsing, rendering) are still used by build_v2.
+    """
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
     import build_v2
-    return rc or build_v2.main()
+    return build_v2.main()
 
 if __name__ == '__main__':
     sys.exit(main())

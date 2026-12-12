@@ -293,13 +293,11 @@
   },
   "code": "NATDAY",
   "canticle": {
-   "name": "First Song of Isaiah (Ecce, Deus)",
-   "ref": "Isaiah 12:2–6",
+   "name": "Song of the Angels (Gloria in Excelsis)",
+   "ref": "Luke 2:14",
    "links": 2,
-   "key": "ISA12",
-   "skipped_overlap": [
-    "GLOR"
-   ]
+   "key": "GLOR",
+   "skipped_overlap": []
   }
  },
  "NAT1": {
@@ -357,13 +355,11 @@
   },
   "code": "EPI",
   "canticle": {
-   "name": "Song of Zechariah (Benedictus)",
-   "ref": "Luke 1:68–79",
-   "links": 3,
-   "key": "BEN",
-   "skipped_overlap": [
-    "SURGE"
-   ]
+   "name": "Song of Isaiah (Surge, Illuminare)",
+   "ref": "Isaiah 60:1–3",
+   "links": 4,
+   "key": "SURGE",
+   "skipped_overlap": []
   }
  },
  "BAP": {

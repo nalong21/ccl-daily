@@ -1,4 +1,4 @@
-CCL v2 draft — citations resolved: 11481/11481 (100.00%)
+CCL v2 — citations resolved: 11481/11481 (100.00%)
 Distinct citations: 4566
 Citations with part-verses (a/b/c, shown as whole verses): 56
 Days built: 1092 (2026-09-27 to 2029-09-22)

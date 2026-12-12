@@ -1,0 +1,4 @@
+# Old draft URLs: v2 now lives at the site root. Forced (301!) so no stale file can shadow the redirect.
+/v2        /          301!
+/v2/       /          301!
+/v2/*      /:splat    301!

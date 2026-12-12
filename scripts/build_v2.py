@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Build the DRAFT CCL v2 section of the site (site/v2/).
+"""Build the CCL v2 site at the site root (site/).
 
 Inputs : data/lectionary-v2/*.csv, *_sets.json, feasts/*.md  (copied read-only from the v2 build)
          src/usfm/*.usfm  (World English Bible Updated, via build.py)
-Outputs: site/v2/data/index.json, site/v2/data/days/YYYY-MM-DD.json, site/v2/feasts/*.html
+Outputs: site/data/index.json, site/data/days/YYYY-MM-DD.json, site/feasts/*.html
          reports/coverage-v2.txt
-Called from scripts/build.py (v1 output is untouched), or run directly.
+Called from scripts/build.py, or run directly.
 """
 import csv, json, os, re, sys, html, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -13,7 +13,7 @@ import build as B
 
 ROOT = B.ROOT
 V2 = os.path.join(ROOT, 'data', 'lectionary-v2')
-OUT = os.path.join(ROOT, 'site', 'v2')
+OUT = os.path.join(ROOT, 'site')          # v2 is the site itself, at the root
 YEARS = [(1, 'year1_dailies_2026-27.csv'), (2, 'year2_dailies_2027-28.csv'), (3, 'year3_dailies_2028-29.csv')]
 WD = B.WD
 BOOK_START = re.compile(r'^(?:' + B.BOOK_RE + r')\b')
@@ -151,22 +151,20 @@ PAGE_TMPL = """<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} — CCL v2 (draft)</title>
-<meta name="robots" content="noindex">
+<title>{title} — Covenant Coherence Lectionary</title>
 <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<div class="draft-banner" role="note">Draft — CCL v2, decisions pending</div>
 <header class="masthead">
   <p class="series"><a href="../">Covenant Coherence Lectionary</a></p>
-  <p class="sub">Feast pages · draft v2</p>
+  <p class="sub">Feast pages</p>
 </header>
 <main class="feast">
 <p class="back"><a href="../">← Daily readings</a> · <a href="./">All feast pages</a></p>
 {body}
 </main>
 <footer>
-  <p>Draft v2 of the lectionary. The current edition is <a href="../../">v1</a>.</p>
+  <p>Scripture: World English Bible (Updated), public domain, from <a href="https://ebible.org/find/details.php?id=engwebu">eBible.org</a>.</p>
 </footer>
 </body>
 </html>
@@ -196,7 +194,7 @@ def build_feasts():
         import markdown
     except ImportError:
         markdown = None
-        print('NOTE: python "markdown" package not installed; feast pages (site/v2/feasts/) left as committed. pip install markdown to rebuild them.')
+        print('NOTE: python "markdown" package not installed; feast pages (site/feasts/) left as committed. pip install markdown to rebuild them.')
     src = os.path.join(V2, 'feasts'); out = os.path.join(OUT, 'feasts'); os.makedirs(out, exist_ok=True)
     titles = {}
     for fn in sorted(os.listdir(src)):
@@ -379,11 +377,10 @@ def main():
             day['optional'] = o
         json.dump(day, open(os.path.join(OUT, 'data', 'days', date + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
-    idx = {'first': dates[0], 'last': dates[-1], 'translation': 'World English Bible (Updated)', 'draft': True,
-           'years': [{'year': y, 'first': year_first[y], 'last': max(r['date'] for r in rows if r['_year'] == y)} for y, _ in YEARS]}
+    idx = {'first': dates[0], 'last': dates[-1], 'translation': 'World English Bible (Updated)',            'years': [{'year': y, 'first': year_first[y], 'last': max(r['date'] for r in rows if r['_year'] == y)} for y, _ in YEARS]}
     json.dump(idx, open(os.path.join(OUT, 'data', 'index.json'), 'w'), indent=1)
     total = STATS['ok'] + STATS['fail']
-    rep = [f'CCL v2 draft — citations resolved: {STATS["ok"]}/{total} ({100*STATS["ok"]/max(total,1):.2f}%)',
+    rep = [f'CCL v2 — citations resolved: {STATS["ok"]}/{total} ({100*STATS["ok"]/max(total,1):.2f}%)',
            f'Distinct citations: {len(STATS["cites"])}',
            f'Citations with part-verses (a/b/c, shown as whole verses): {STATS["partial"]}',
            f'Days built: {len(dates)} ({dates[0]} to {dates[-1]})',
