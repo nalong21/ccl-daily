@@ -1,7 +1,6 @@
 Psalm readings in the 3-year cycle: 3777
 matched to a collect and a devotional thought: 3777 (100.00%)
 unmatched: 0
-day files with toggles: 1092
 companion entries used: 171 of 171
 multi-Psalm readings (31 distinct):
   Psalm 113; 114 -> ['113', '114']

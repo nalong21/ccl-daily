@@ -27,13 +27,34 @@
     show();
   }
 
+  var comp = null, compP = null;
+  function loadComp() {
+    if (!compP) compP = fetch('data/psalter_companions.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function (j) { comp = j; }).catch(function () { comp = {}; });
+    return compP;
+  }
+  function companions(r) {
+    if (!r.ps || !r.ps.length || !comp) return '';
+    var items = r.ps.map(function (k) { return comp[k]; }).filter(Boolean);
+    if (!items.length) return '';
+    function box(title, field) {
+      var h = '<details><summary>' + title + '</summary><div class="compbody">';
+      items.forEach(function (e) {
+        if (items.length > 1) h += '<p class="comphead">' + esc(e.h) + '</p>';
+        h += '<p>' + esc(e[field]) + '</p>';
+      });
+      return h + '</div></details>';
+    }
+    return '<div class="companions">' + box('Collect upon this Psalm', 'c') + box('Devotional thought', 't') + '</div>';
+  }
+
   function renderReading(r) {
     var h = '<div class="reading">';
     if (r.label) h += '<p class="label">' + md(r.label) + '</p>';
     h += '<p class="cite">' + (r.title ? '<span class="rl">' + md(r.title) + '</span>' : '') + esc(r.cite) + (r.more ? ' …' : '') + '</p>';
     if (r.gloss) h += '<p class="gloss">' + md(r.gloss) + '</p>';
     if (r.partial) h += '<p class="partial">Part-verses are shown in full.</p>';
-    h += '<div class="text">' + (r.html || '<p class="note">Text unavailable.</p>') + '</div></div>';
+    h += '<div class="text">' + (r.html || '<p class="note">Text unavailable.</p>') + '</div>' + companions(r) + '</div>';
     return h;
   }
   function renderPart(p) {
@@ -91,8 +112,8 @@
     if (!idx) return;
     if (state.date < idx.first || state.date > idx.last) return outOfRange();
     var want = state.date;
-    fetch('data/days/' + want + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (day) { if (want === state.date) { render(day); setTabLabels(day); } })
+    Promise.all([fetch('data/days/' + want + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }), loadComp()])
+      .then(function (res) { var day = res[0]; if (want === state.date) { render(day); setTabLabels(day); } })
       .catch(function () { $('main').innerHTML = '<p class="quiet">The readings could not be loaded. Please try again.</p>'; });
   }
 

@@ -71,3 +71,16 @@ main.feast .back{font-size:.9rem;color:var(--muted)}
 main.feast table{border-collapse:collapse;font-size:.88rem;line-height:1.45;min-width:34rem}
 main.feast th,main.feast td{border:1px solid var(--rule);padding:.35rem .5rem;vertical-align:top;text-align:left}
 main.feast th{font-weight:normal;font-variant:small-caps;color:var(--muted)}
+
+/* collect and devotional thought under each Psalm reading (collapsed by default) */
+.companions{margin:.5rem 0 0;text-align:center}
+.companions details{margin:0}
+.companions summary{display:block;cursor:pointer;list-style:none;font-variant:small-caps;letter-spacing:.06em;font-size:.95rem;color:var(--muted);padding:.4rem .6rem;min-height:2.4rem}
+.companions summary::-webkit-details-marker{display:none}
+.companions summary::before{content:"+\2002"}
+.companions details[open]>summary::before{content:"\2013\2002"}
+.companions details[open]>summary{color:var(--accent)}
+.companions .compbody{text-align:left;font-size:1rem;line-height:1.65;margin:.1rem 0 .9rem;padding:.1rem 0 .1rem 1rem;border-left:2px solid var(--rule)}
+.companions .compbody p{margin:0 0 .6rem;hyphens:auto}
+.companions .compbody p.comphead{font-variant:small-caps;letter-spacing:.05em;color:var(--muted);font-size:.9rem;margin:0 0 .15rem}
+.companions .compbody p:last-child{margin-bottom:0}

@@ -3,13 +3,15 @@
 
 Inputs : data/lectionary-v2/*.csv, *_sets.json, feasts/*.md  (copied read-only from the v2 build)
          src/usfm/*.usfm  (World English Bible Updated, via build.py)
+         data/psalter-companions.json  (collect and devotional thought for each Psalm and Psalm 119 stanza)
          data/ashrei_overrides.json  (ashrei verses: "Happy"/"happy" -> "Blessed"/"blessed")
-Outputs: site/data/index.json, site/data/days/YYYY-MM-DD.json, site/feasts/*.html
+Outputs: site/data/index.json, site/data/days/YYYY-MM-DD.json, site/data/psalter_companions.json, site/feasts/*.html
          reports/coverage-v2.txt
 Called from scripts/build.py, or run directly.
 """
 import csv, json, os, re, sys, html, datetime as dt
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import glob
 import build as B
 
 ROOT = B.ROOT
@@ -53,6 +55,72 @@ def apply_overrides(bible):
     if len(log) != spec['_meta']['total_overrides'] or sum(r['changed'] for r in log) != spec['_meta']['total_happy_tokens_changed']:
         raise SystemExit('ashrei override totals do not match the metadata')
     return log
+
+# ---------------------------------------------------------------- Psalter companions (collects and devotional thoughts)
+COMP = os.path.join(ROOT, 'data', 'psalter-companions.json')
+
+def psalm_keys(cite):
+    """'Psalm 88:8–18; 89:1–4' -> ['88','89'];  'Psalm 119:1–16' -> ['119.1','119.2'];  None if it is not a Psalm cite."""
+    m = re.match(r'^Psalm\s+(.*)$', cite)
+    if not m: return None
+    keys = []
+    for piece in [p.strip() for p in m.group(1).split(';') if p.strip()]:
+        mm = re.match(r'^(\d+)(?::(.*))?$', piece)
+        if not mm: raise ValueError(f'cannot read Psalm citation {cite!r}')
+        n, rest = int(mm.group(1)), mm.group(2)
+        if n != 119:
+            keys.append(str(n)); continue
+        stanzas = []
+        for part in rest.split(','):
+            a, _, b = part.strip().replace('-', '–').partition('–')
+            a = int(re.sub(r'[a-z]$', '', a)); b = int(re.sub(r'[a-z]$', '', b)) if b else a
+            stanzas += list(range((a - 1) // 8 + 1, (b - 1) // 8 + 1 + 1))
+        keys += ['119.%d' % s for s in sorted(set(stanzas))]
+    return keys
+
+
+def add_companions():
+    """Write site/data/psalter_companions.json and give every Psalm reading in the day files a 'ps' list of keys.
+
+    Under each Psalm reading the page shows two collapsed toggles, "Collect upon this Psalm" and "Devotional thought".
+    A reading that is part of a Psalm shows the whole Psalm's entry; a reading of several Psalms lists one key per Psalm;
+    Psalm 119 readings map to the stanza(s) of 8 verses they cover. Canticles never get keys.
+    """
+    src = json.load(open(COMP, encoding='utf-8'))['entries']
+    comp = {k: {'h': v['heading'], 'c': v['collect'], 't': v['thought']} for k, v in src.items()}
+    assert len(comp) == 171 and all(v['c'].strip() and v['t'].strip() for v in comp.values()), 'psalter companions incomplete'
+    json.dump(comp, open(os.path.join(OUT, 'data', 'psalter_companions.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    stats = {'psalm_readings': 0, 'matched': 0, 'unmatched': [], 'keys_used': set(), 'multi': {}, 's119': {}, 'partial': 0}
+    def readings(day):
+        for o in day['offices'].values():
+            for p in o['parts']:
+                for r in p.get('readings', []): yield p, r
+        for p in (day.get('optional') or {}).get('parts', []):
+            for r in p.get('readings', []): yield p, r
+    for f in sorted(glob.glob(os.path.join(OUT, 'data', 'days', '*.json'))):
+        day = json.load(open(f, encoding='utf-8')); changed = False
+        for p, r in readings(day):
+            keys = psalm_keys(r['cite'])
+            if keys is None or p['heading'] == 'Canticle': continue
+            stats['psalm_readings'] += 1
+            if not keys or any(k not in comp for k in keys):
+                stats['unmatched'].append((os.path.basename(f)[:-5], r['cite'], keys)); continue
+            r['ps'] = keys; changed = True; stats['matched'] += 1; stats['keys_used'].update(keys)
+            if len(keys) > 1 and not r['cite'].startswith('Psalm 119'): stats['multi'][r['cite']] = keys
+            if r['cite'].startswith('Psalm 119'): stats['s119'][r['cite']] = keys
+            if ':' in r['cite'] and not r['cite'].startswith('Psalm 119'): stats['partial'] += 1
+        if changed:
+            json.dump(day, open(f, 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+    rep = [f'Psalm readings in the 3-year cycle: {stats["psalm_readings"]}',
+           f'matched to a collect and a devotional thought: {stats["matched"]} ({100*stats["matched"]/max(stats["psalm_readings"],1):.2f}%)',
+           f'unmatched: {len(stats["unmatched"])}', f'companion entries used: {len(stats["keys_used"])} of {len(comp)}',
+           f'multi-Psalm readings ({len(stats["multi"])} distinct):'] + [f'  {c} -> {k}' for c, k in sorted(stats['multi'].items())] + \
+          [f'Psalm 119 readings ({len(stats["s119"])} distinct):'] + [f'  {c} -> {k}' for c, k in stats['s119'].items()] + \
+          [f'readings that are part of a Psalm (shown with the collect for the whole Psalm): {stats["partial"]}'] + \
+          [f'UNMATCHED {u}' for u in stats['unmatched']]
+    open(os.path.join(ROOT, 'reports', 'psalter-companions.txt'), 'w', encoding='utf-8').write('\n'.join(rep) + '\n')
+    print('\n'.join(rep[:4]))
+    return not stats['unmatched']
 
 # ---------------------------------------------------------------- reference parsing (v2 rules)
 def parse_refs_v2(bible, bid, refs):
@@ -198,6 +266,7 @@ PAGE_TMPL = """<!doctype html>
 </main>
 <footer>
   <p>Scripture: adapted from the World English Bible (Updated), public domain, from <a href="https://ebible.org/find/details.php?id=engwebu">eBible.org</a>.</p>
+  <p>Collects: contemporary renderings of the collects in <i>The Psalter of David</i> (Hatton–Taylor, 1644; attributed to Jeremy Taylor), public domain.</p>
 </footer>
 </body>
 </html>
@@ -426,7 +495,8 @@ def main():
     open(os.path.join(ROOT, 'reports', 'ashrei.txt'), 'w', encoding='utf-8').write('\n'.join(orep) + '\n')
     print('\n'.join(orep))
     print('\n'.join(rep[:6])); print('\n'.join(STATS['failures'][:60]))
-    return 0 if STATS['fail'] == 0 else 1
+    comp_ok = add_companions()
+    return 0 if STATS['fail'] == 0 and comp_ok else 1
 
 if __name__ == '__main__':
     sys.exit(main())

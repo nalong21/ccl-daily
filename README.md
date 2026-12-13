@@ -7,7 +7,7 @@ Live site: https://ccl-daily.netlify.app
 
 The site serves **CCL v2** at its root. v2 was published as a draft at `/v2/` from 2026-12-10 and became the
 primary edition on 2026-12-11. The earlier edition (v1) is preserved in git history and under the tag `v1-final`.
-Old `/v2/...` links (from earlier drafts and previews) redirect to the same page at the root (`site/_redirects`).
+Old `/v2/...` links redirect to the same page at the root (`site/_redirects`).
 
 * Plain HTML, CSS and vanilla JavaScript; no framework and no runtime API.
 * “Today” is the visitor's own local date (computed in the browser). From 4 PM local time the Evening tab opens by default.
@@ -21,12 +21,13 @@ Old `/v2/...` links (from earlier drafts and previews) redirect to the same page
 |---|---|
 | `site/` | The deployable site (`index.html`, `style.css`, `app.js`, `data/`, `feasts/`, `_redirects`) |
 | `site/data/index.json` | Date range and year boundaries |
-| `site/data/days/*.json` | One file per day: liturgical day, offices and readings with pre-rendered WEBU text, optional observances |
+| `site/data/days/*.json` | One file per day: liturgical day, offices and readings with pre-rendered WEBU text, optional observances; each Psalm reading lists its companion keys (`ps`) |
 | `site/feasts/*.html` | Feast pages rendered from `data/lectionary-v2/feasts/*.md` |
 | `site/_redirects` | `/v2` and `/v2/*` → `/` and `/:splat` (301, forced) |
 | `data/lectionary-v2/` | Copies of the CCL v2 data the site is built from |
-| `data/psalter-companions.json` | Collect and devotional thought for each Psalm and each stanza of Psalm 119 (used by the `/v2/` preview) |
-| `scripts/build_preview.py` | Builds the draft preview in `site/v2/` (root site untouched) |
+| `data/psalter-companions.json` | Collect and devotional thought for each Psalm and each stanza of Psalm 119 |
+| `site/data/psalter_companions.json` | The same texts, written by the build; `app.js` loads it once |
+| `reports/psalter-companions.txt` | How many Psalm readings matched a collect and thought in the last build |
 | `data/ashrei_overrides.json` | The 8 *ashrei* verses shown with “Blessed” instead of “Happy” |
 | `reports/ashrei.txt` | *Ashrei* overrides applied in the last build |
 | `data/lectionary/` | The v1 data (kept for reference; no longer built) |
@@ -76,20 +77,16 @@ Psalm 146:5, Proverbs 3:13 and Ecclesiastes 10:17. The list is `data/ashrei_over
 applies it when the Bible text is loaded and stops if any verse does not match. The result of the last build is in
 `reports/ashrei.txt`. All other verses keep the World English Bible (Updated) wording.
 
-## Draft preview at `/v2/`: Psalter collects and devotional thoughts
+## Collects and devotional thoughts on the Psalms
 
-`python3 scripts/build_preview.py` builds `site/v2/`, a draft copy of the site that adds, under each Psalm reading, two
-collapsed toggles: **Collect upon this Psalm** and **Devotional thought**. The live site at `/` is not changed.
-The preview pages carry a draft banner with a link back to `/`, `noindex, nofollow`, and a footer crediting
-the collects to *The Psalter of David* (Hatton–Taylor, 1644). While the preview is active, `site/_redirects`
-does not redirect `/v2` to `/`.
+Since 2026-12-13, under each Psalm reading the page shows two collapsed toggles: **Collect upon this Psalm** and
+**Devotional thought**. The collects are contemporary renderings of the collects in *The Psalter of David*
+(Hatton–Taylor, 1644).
 
 * Text: `data/psalter-companions.json` (171 entries: Psalms 1–150 except 119, and the 22 stanzas of Psalm 119).
-  The build writes it to `site/v2/data/psalter_companions.json`, one shared file that `app.js` loads once.
-* Matching: each Psalm reading in the `/v2/` day files gets a `ps` list of keys. A reading that is part of a Psalm
+  The build writes it to `site/data/psalter_companions.json`, one shared file that `app.js` loads once.
+* Matching: each Psalm reading in the day files gets a `ps` list of keys. A reading that is part of a Psalm
   (e.g. `Psalm 146:5–10`) shows the collect and thought for the whole Psalm. A reading of several Psalms
   (e.g. `Psalm 88:8–18; 89:1–4`) shows each Psalm's text under a heading with its number. `Psalm 119:161–168` maps to
   its stanza (`119.21`); a 16-verse reading such as `Psalm 119:1–16` shows two stanzas, each under its own heading.
-  Canticles never get toggles. The last build's counts are in `reports/psalter-companions.txt`.
-* To retire the preview: delete `site/v2/` and restore the three forced `/v2` redirects in `site/_redirects`
-  (they are listed in its comment).
+  Canticles never get toggles. The build stops if any Psalm reading has no match.
