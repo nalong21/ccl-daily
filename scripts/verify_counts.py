@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Independent check: verse numbers rendered for each reading == verses expected by KJV versification (pythonbible).
-Usage: /path/to/venv-with-pythonbible/python scripts/verify_counts.py site/v2/data/days"""
+Usage: /path/to/venv-with-pythonbible/python scripts/verify_counts.py site/data/days"""
 import json, glob, re, sys
 import pythonbible as pb
 NAME = {'Ps': 'Psalms', 'Psalm': 'Psalms'}

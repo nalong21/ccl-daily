@@ -1,7 +1,7 @@
 {
  "_meta": {
   "generated": "2026-12-13",
-  "purpose": "Override for the CCL /v2/ draft preview: World English Bible (Updated) \"Happy\"/\"happy\" -> \"Blessed\"/\"blessed\" in 8 verses (9 tokens) where the word renders Hebrew ashrei.",
+  "purpose": "Override for the CCL daily-readings site: World English Bible (Updated) \"Happy\"/\"happy\" -> \"Blessed\"/\"blessed\" in 8 verses (9 tokens) where the word renders Hebrew ashrei.",
   "how_to_apply": "Match by (usfm_book, chapter, verse). In the cleaned verse fragments (after footnotes, cross-references and word tags are stripped) replace whole-word \"Happy\" -> \"Blessed\" and \"happy\" -> \"blessed\" (regex \\b). A verse may span several fragments (poetry lines). Apply to every happy token in the verse (happy_tokens_in_verse).",
   "text_format": "old_text/new_text are plain text with tags stripped and lines joined with single spaces.",
   "total_overrides": 8,

@@ -3,6 +3,7 @@
 
 Inputs : data/lectionary-v2/*.csv, *_sets.json, feasts/*.md  (copied read-only from the v2 build)
          src/usfm/*.usfm  (World English Bible Updated, via build.py)
+         data/ashrei_overrides.json  (ashrei verses: "Happy"/"happy" -> "Blessed"/"blessed")
 Outputs: site/data/index.json, site/data/days/YYYY-MM-DD.json, site/feasts/*.html
          reports/coverage-v2.txt
 Called from scripts/build.py, or run directly.
@@ -20,6 +21,38 @@ BOOK_START = re.compile(r'^(?:' + B.BOOK_RE + r')\b')
 CIT_FULL = re.compile(r'^(' + B.BOOK_RE + r')\s+(\d.*)$')
 
 STATS = {'ok': 0, 'fail': 0, 'partial': 0, 'failures': [], 'books': {}, 'cites': set()}
+
+# ---------------------------------------------------------------- ashrei overrides
+OVR = os.path.join(ROOT, 'data', 'ashrei_overrides.json')
+HAPPY = re.compile(r'\b(Happy|happy)\b')
+SWAP = {'Happy': 'Blessed', 'happy': 'blessed'}
+
+def apply_overrides(bible):
+    """Apply data/ashrei_overrides.json to the loaded WEBU text.
+
+    Match by (usfm_book, chapter, verse); in the cleaned fragments of that verse replace whole-word
+    "Happy" -> "Blessed" and "happy" -> "blessed". Each verse must match its old_text before and its
+    new_text after, and the number of changed tokens must equal happy_tokens_in_verse; otherwise the build stops.
+    Returns a list of per-verse results.
+    """
+    spec = json.load(open(OVR, encoding='utf-8'))
+    plain = lambda frags: re.sub(r'\s+', ' ', ' '.join(re.sub(r'<[^>]+>', '', f[3]).strip() for f in frags)).strip()
+    log = []
+    for o in spec['overrides']:
+        frags = [f for f in bible[o['usfm_book']].get(o['chapter'], []) if f[0] == o['verse']]
+        before = plain(frags)
+        n = 0
+        for f in frags:
+            f[3], k = HAPPY.subn(lambda m: SWAP[m.group(1)], f[3]); n += k
+        after = plain(frags)
+        res = {'ref': o['ref'], 'expected': o['happy_tokens_in_verse'], 'changed': n,
+               'old_ok': before == o['old_text'], 'new_ok': after == o['new_text']}
+        if n != o['happy_tokens_in_verse'] or not res['old_ok'] or not res['new_ok']:
+            raise SystemExit(f'ashrei override did not apply cleanly: {res}')
+        log.append(res)
+    if len(log) != spec['_meta']['total_overrides'] or sum(r['changed'] for r in log) != spec['_meta']['total_happy_tokens_changed']:
+        raise SystemExit('ashrei override totals do not match the metadata')
+    return log
 
 # ---------------------------------------------------------------- reference parsing (v2 rules)
 def parse_refs_v2(bible, bid, refs):
@@ -164,7 +197,7 @@ PAGE_TMPL = """<!doctype html>
 {body}
 </main>
 <footer>
-  <p>Scripture: World English Bible (Updated), public domain, from <a href="https://ebible.org/find/details.php?id=engwebu">eBible.org</a>.</p>
+  <p>Scripture: adapted from the World English Bible (Updated), public domain, from <a href="https://ebible.org/find/details.php?id=engwebu">eBible.org</a>.</p>
 </footer>
 </body>
 </html>
@@ -216,6 +249,7 @@ def build_feasts():
 # ---------------------------------------------------------------- build
 def main():
     bible = B.load_bible()
+    ovr_log = apply_overrides(bible)
     feast_titles = build_feasts()
     sets = {y: json.load(open(os.path.join(V2, f'year{y}_sets.json'), encoding='utf-8')) for y, _ in YEARS}
     rows = []
@@ -387,6 +421,10 @@ def main():
            'Books used: ' + ', '.join(B.BOOKS[b] for b in B.BOOKS if b in STATS['books']),
            'Failures:'] + STATS['failures']
     open(os.path.join(ROOT, 'reports', 'coverage-v2.txt'), 'w').write('\n'.join(rep) + '\n')
+    orep = [f'ashrei overrides applied: {len(ovr_log)} verses, {sum(r["changed"] for r in ovr_log)} tokens']
+    orep += [f'  {r["ref"]}: {r["changed"]}/{r["expected"]} tokens' for r in ovr_log]
+    open(os.path.join(ROOT, 'reports', 'ashrei.txt'), 'w', encoding='utf-8').write('\n'.join(orep) + '\n')
+    print('\n'.join(orep))
     print('\n'.join(rep[:6])); print('\n'.join(STATS['failures'][:60]))
     return 0 if STATS['fail'] == 0 else 1
 

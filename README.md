@@ -7,7 +7,7 @@ Live site: https://ccl-daily.netlify.app
 
 The site serves **CCL v2** at its root. v2 was published as a draft at `/v2/` from 2026-12-10 and became the
 primary edition on 2026-12-11. The earlier edition (v1) is preserved in git history and under the tag `v1-final`.
-Old `/v2/...` links redirect to the same page at the root (`site/_redirects`).
+Old `/v2/...` links (from earlier drafts and previews) redirect to the same page at the root (`site/_redirects`).
 
 * Plain HTML, CSS and vanilla JavaScript; no framework and no runtime API.
 * “Today” is the visitor's own local date (computed in the browser). From 4 PM local time the Evening tab opens by default.
@@ -25,6 +25,8 @@ Old `/v2/...` links redirect to the same page at the root (`site/_redirects`).
 | `site/feasts/*.html` | Feast pages rendered from `data/lectionary-v2/feasts/*.md` |
 | `site/_redirects` | `/v2` and `/v2/*` → `/` and `/:splat` (301, forced) |
 | `data/lectionary-v2/` | Copies of the CCL v2 data the site is built from |
+| `data/ashrei_overrides.json` | The 8 *ashrei* verses shown with “Blessed” instead of “Happy” |
+| `reports/ashrei.txt` | *Ashrei* overrides applied in the last build |
 | `data/lectionary/` | The v1 data (kept for reference; no longer built) |
 | `scripts/build.py` | Builds the site (calls `scripts/build_v2.py`) |
 | `scripts/build_v2.py` | Builds `site/data/` and `site/feasts/` from `data/lectionary-v2/` and the WEBU USFM |
@@ -64,10 +66,10 @@ To pick up new lectionary data, copy the updated v2 files into `data/lectionary-
 (non-zero exit) if any citation does not resolve; see `reports/coverage-v2.txt`. Then commit and redeploy
 (the site is the static `site/` folder).
 
-## Draft preview at `/v2/` (branch `ashrei-preview`, local only)
+## *Ashrei* wording
 
-`python3 scripts/build_preview.py` rebuilds `site/v2/` — a draft preview of the site with the *ashrei*
-(“Happy” → “Blessed”) overrides from `data/ashrei_overrides.json` applied. It reads the root site files and never
-writes them. The preview pages carry a draft banner, a link back to the live site, and the credit “adapted from the
-World English Bible (Updated)”. While the preview is active, `site/_redirects` does not redirect `/v2` to `/`.
-`scripts/build.py` still builds only the root site.
+Since 2026-12-13 the site uses “Blessed”/“blessed” where the World English Bible (Updated) has “Happy”/“happy”
+for Hebrew *ashrei*, in 8 verses (9 words): Deuteronomy 33:29, Job 5:17, Psalm 127:5, Psalm 128:2, Psalm 144:15,
+Psalm 146:5, Proverbs 3:13 and Ecclesiastes 10:17. The list is `data/ashrei_overrides.json`; `scripts/build_v2.py`
+applies it when the Bible text is loaded and stops if any verse does not match. The result of the last build is in
+`reports/ashrei.txt`. All other verses keep the World English Bible (Updated) wording.
