@@ -25,6 +25,8 @@ Old `/v2/...` links (from earlier drafts and previews) redirect to the same page
 | `site/feasts/*.html` | Feast pages rendered from `data/lectionary-v2/feasts/*.md` |
 | `site/_redirects` | `/v2` and `/v2/*` → `/` and `/:splat` (301, forced) |
 | `data/lectionary-v2/` | Copies of the CCL v2 data the site is built from |
+| `data/psalter-companions.json` | Collect and devotional thought for each Psalm and each stanza of Psalm 119 (used by the `/v2/` preview) |
+| `scripts/build_preview.py` | Builds the draft preview in `site/v2/` (root site untouched) |
 | `data/ashrei_overrides.json` | The 8 *ashrei* verses shown with “Blessed” instead of “Happy” |
 | `reports/ashrei.txt` | *Ashrei* overrides applied in the last build |
 | `data/lectionary/` | The v1 data (kept for reference; no longer built) |
@@ -73,3 +75,21 @@ for Hebrew *ashrei*, in 8 verses (9 words): Deuteronomy 33:29, Job 5:17, Psalm 1
 Psalm 146:5, Proverbs 3:13 and Ecclesiastes 10:17. The list is `data/ashrei_overrides.json`; `scripts/build_v2.py`
 applies it when the Bible text is loaded and stops if any verse does not match. The result of the last build is in
 `reports/ashrei.txt`. All other verses keep the World English Bible (Updated) wording.
+
+## Draft preview at `/v2/`: Psalter collects and devotional thoughts
+
+`python3 scripts/build_preview.py` builds `site/v2/`, a draft copy of the site that adds, under each Psalm reading, two
+collapsed toggles: **Collect upon this Psalm** and **Devotional thought**. The live site at `/` is not changed.
+The preview pages carry a draft banner with a link back to `/`, `noindex, nofollow`, and a footer crediting
+the collects to *The Psalter of David* (Hatton–Taylor, 1644). While the preview is active, `site/_redirects`
+does not redirect `/v2` to `/`.
+
+* Text: `data/psalter-companions.json` (171 entries: Psalms 1–150 except 119, and the 22 stanzas of Psalm 119).
+  The build writes it to `site/v2/data/psalter_companions.json`, one shared file that `app.js` loads once.
+* Matching: each Psalm reading in the `/v2/` day files gets a `ps` list of keys. A reading that is part of a Psalm
+  (e.g. `Psalm 146:5–10`) shows the collect and thought for the whole Psalm. A reading of several Psalms
+  (e.g. `Psalm 88:8–18; 89:1–4`) shows each Psalm's text under a heading with its number. `Psalm 119:161–168` maps to
+  its stanza (`119.21`); a 16-verse reading such as `Psalm 119:1–16` shows two stanzas, each under its own heading.
+  Canticles never get toggles. The last build's counts are in `reports/psalter-companions.txt`.
+* To retire the preview: delete `site/v2/` and restore the three forced `/v2` redirects in `site/_redirects`
+  (they are listed in its comment).

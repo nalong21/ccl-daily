@@ -1,5 +1,7 @@
-# Old draft/preview URLs: the site is served at the root. Forced (301!) so no stale file can shadow the redirect.
-/v2        /          301!
-/v2/       /          301!
-/v2/*      /:splat    301!
-/feasts    /feasts/   301
+# Draft preview at /v2/ is active: /v2, /v2/ and /v2/* are served directly (no redirect to /).
+# When the preview is retired, restore:
+#   /v2        /          301!
+#   /v2/       /          301!
+#   /v2/*      /:splat    301!
+/feasts      /feasts/     301
+/v2/feasts   /v2/feasts/  301
