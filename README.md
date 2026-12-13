@@ -63,3 +63,11 @@ python3 scripts/build.py     # downloads the WEBU USFM into src/ on first run; f
 To pick up new lectionary data, copy the updated v2 files into `data/lectionary-v2/` and rebuild. The build fails
 (non-zero exit) if any citation does not resolve; see `reports/coverage-v2.txt`. Then commit and redeploy
 (the site is the static `site/` folder).
+
+## Draft preview at `/v2/` (branch `ashrei-preview`, local only)
+
+`python3 scripts/build_preview.py` rebuilds `site/v2/` — a draft preview of the site with the *ashrei*
+(“Happy” → “Blessed”) overrides from `data/ashrei_overrides.json` applied. It reads the root site files and never
+writes them. The preview pages carry a draft banner, a link back to the live site, and the credit “adapted from the
+World English Bible (Updated)”. While the preview is active, `site/_redirects` does not redirect `/v2` to `/`.
+`scripts/build.py` still builds only the root site.

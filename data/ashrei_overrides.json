@@ -1,0 +1,154 @@
+{
+ "_meta": {
+  "generated": "2026-12-13",
+  "purpose": "Override for the CCL /v2/ draft preview: World English Bible (Updated) \"Happy\"/\"happy\" -> \"Blessed\"/\"blessed\" in 8 verses (9 tokens) where the word renders Hebrew ashrei.",
+  "how_to_apply": "Match by (usfm_book, chapter, verse). In the cleaned verse fragments (after footnotes, cross-references and word tags are stripped) replace whole-word \"Happy\" -> \"Blessed\" and \"happy\" -> \"blessed\" (regex \\b). A verse may span several fragments (poetry lines). Apply to every happy token in the verse (happy_tokens_in_verse).",
+  "text_format": "old_text/new_text are plain text with tags stripped and lines joined with single spaces.",
+  "total_overrides": 8,
+  "total_happy_tokens_changed": 9,
+  "unchanged": "All other verses keep the World English Bible (Updated) wording, including Psalm 137:8, Psalm 137:9, 1 Kings 10:8, 2 Chronicles 9:7, Proverbs 3:18 and the New Testament verses that use \"happy\"."
+ },
+ "overrides": [
+  {
+   "usfm_book": "DEU",
+   "book": "Deuteronomy",
+   "chapter": 33,
+   "verse": 29,
+   "ref": "Deuteronomy 33:29",
+   "happy_tokens_in_verse": 1,
+   "old_text": "You are happy, Israel! Who is like you, a people saved by the LORD, the shield of your help, the sword of your excellency? Your enemies will submit themselves to you. You will tread on their high places.”",
+   "new_text": "You are blessed, Israel! Who is like you, a people saved by the LORD, the shield of your help, the sword of your excellency? Your enemies will submit themselves to you. You will tread on their high places.”",
+   "edits": [
+    {
+     "occurrence": 1,
+     "old_word": "happy",
+     "new_word": "blessed"
+    }
+   ]
+  },
+  {
+   "usfm_book": "JOB",
+   "book": "Job",
+   "chapter": 5,
+   "verse": 17,
+   "ref": "Job 5:17",
+   "happy_tokens_in_verse": 1,
+   "old_text": "“Behold, happy is the man whom God corrects. Therefore do not despise the chastening of the Almighty.",
+   "new_text": "“Behold, blessed is the man whom God corrects. Therefore do not despise the chastening of the Almighty.",
+   "edits": [
+    {
+     "occurrence": 1,
+     "old_word": "happy",
+     "new_word": "blessed"
+    }
+   ]
+  },
+  {
+   "usfm_book": "PSA",
+   "book": "Psalms",
+   "chapter": 127,
+   "verse": 5,
+   "ref": "Psalms 127:5",
+   "happy_tokens_in_verse": 1,
+   "old_text": "Happy is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.",
+   "new_text": "Blessed is the man who has his quiver full of them. They won’t be disappointed when they speak with their enemies in the gate.",
+   "edits": [
+    {
+     "occurrence": 1,
+     "old_word": "Happy",
+     "new_word": "Blessed"
+    }
+   ]
+  },
+  {
+   "usfm_book": "PSA",
+   "book": "Psalms",
+   "chapter": 128,
+   "verse": 2,
+   "ref": "Psalms 128:2",
+   "happy_tokens_in_verse": 1,
+   "old_text": "For you will eat the labor of your hands. You will be happy, and it will be well with you.",
+   "new_text": "For you will eat the labor of your hands. You will be blessed, and it will be well with you.",
+   "edits": [
+    {
+     "occurrence": 1,
+     "old_word": "happy",
+     "new_word": "blessed"
+    }
+   ]
+  },
+  {
+   "usfm_book": "PSA",
+   "book": "Psalms",
+   "chapter": 144,
+   "verse": 15,
+   "ref": "Psalms 144:15",
+   "happy_tokens_in_verse": 2,
+   "old_text": "Happy are the people who are in such a situation. Happy are the people whose God is the LORD.",
+   "new_text": "Blessed are the people who are in such a situation. Blessed are the people whose God is the LORD.",
+   "edits": [
+    {
+     "occurrence": 1,
+     "old_word": "Happy",
+     "new_word": "Blessed"
+    },
+    {
+     "occurrence": 2,
+     "old_word": "Happy",
+     "new_word": "Blessed"
+    }
+   ]
+  },
+  {
+   "usfm_book": "PSA",
+   "book": "Psalms",
+   "chapter": 146,
+   "verse": 5,
+   "ref": "Psalms 146:5",
+   "happy_tokens_in_verse": 1,
+   "old_text": "Happy is he who has the God of Jacob for his help, whose hope is in the LORD, his God,",
+   "new_text": "Blessed is he who has the God of Jacob for his help, whose hope is in the LORD, his God,",
+   "edits": [
+    {
+     "occurrence": 1,
+     "old_word": "Happy",
+     "new_word": "Blessed"
+    }
+   ]
+  },
+  {
+   "usfm_book": "PRO",
+   "book": "Proverbs",
+   "chapter": 3,
+   "verse": 13,
+   "ref": "Proverbs 3:13",
+   "happy_tokens_in_verse": 1,
+   "old_text": "Happy is the man who finds wisdom, the man who gets understanding.",
+   "new_text": "Blessed is the man who finds wisdom, the man who gets understanding.",
+   "edits": [
+    {
+     "occurrence": 1,
+     "old_word": "Happy",
+     "new_word": "Blessed"
+    }
+   ]
+  },
+  {
+   "usfm_book": "ECC",
+   "book": "Ecclesiastes",
+   "chapter": 10,
+   "verse": 17,
+   "ref": "Ecclesiastes 10:17",
+   "happy_tokens_in_verse": 1,
+   "old_text": "Happy are you, land, when your king is the son of nobles, and your princes eat in due season, for strength, and not for drunkenness!",
+   "new_text": "Blessed are you, land, when your king is the son of nobles, and your princes eat in due season, for strength, and not for drunkenness!",
+   "edits": [
+    {
+     "occurrence": 1,
+     "old_word": "Happy",
+     "new_word": "Blessed"
+    }
+   ]
+  }
+ ]
+}

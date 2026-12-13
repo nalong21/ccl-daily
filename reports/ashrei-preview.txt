@@ -1,0 +1,9 @@
+ashrei overrides applied: 8 verses, 9 tokens
+  Deuteronomy 33:29: 1/1 tokens; WEBU text matched: True; new text matched: True
+  Job 5:17: 1/1 tokens; WEBU text matched: True; new text matched: True
+  Psalms 127:5: 1/1 tokens; WEBU text matched: True; new text matched: True
+  Psalms 128:2: 1/1 tokens; WEBU text matched: True; new text matched: True
+  Psalms 144:15: 2/2 tokens; WEBU text matched: True; new text matched: True
+  Psalms 146:5: 1/1 tokens; WEBU text matched: True; new text matched: True
+  Proverbs 3:13: 1/1 tokens; WEBU text matched: True; new text matched: True
+  Ecclesiastes 10:17: 1/1 tokens; WEBU text matched: True; new text matched: True
