@@ -1280,7 +1280,10 @@ def render_year(meta, services):
         svc["anchor"] = anchor
         if svc["section"] != current_section:
             current_section = svc["section"]
-            blocks.append(f'<h2 id="{esc(slugify(current_section))}">{esc(current_section)}</h2>')
+            heading = current_section
+            if heading.startswith("Tishrei — "):
+                heading = "The Fall Festivals — " + heading[len("Tishrei — "):]
+            blocks.append(f'<h2 id="{esc(slugify(current_section))}">{esc(heading)}</h2>')
         toc.append(f'<a href="#{esc(anchor)}">{esc(svc["title"])}</a>')
         place = f'<p class="place">{esc(svc["placement"])}</p>' if svc["placement"] else ""
         opt = '<p class="place">Optional feast-day proper</p>' if svc["optional"] else ""
