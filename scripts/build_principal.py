@@ -834,7 +834,7 @@ TITLE_FIXES = {
         "Matthew 9:6 WEBU: the Son of Man has authority on earth to forgive sins.",
     ),
     (1, "Jeremiah 16:14–21", "No More \"the LORD Liveth, That Brought Up Israel Out of Egypt,\" but \"Out of the Land of the North, and from All the Lands\""): (
-        "No More \"As the LORD Lives\"",
+        "No More \"As the LORD Lives, Who Brought Israel Out of Egypt,\" but \"from the Land of the North and All the Countries\"",
         "Jeremiah 16:14–15 WEBU: it will no more be said, 'As the LORD lives, who brought up the children of Israel out of the land of Egypt;' but, 'As the LORD lives, who brought up the children of Israel from the land of the north, and from all the countries where he had driven them.'",
     ),
     (1, "Hebrews 13:9–16", "Let Us Go Forth unto Him Without the Camp"): (
@@ -934,7 +934,7 @@ TITLE_FIXES = {
         "Isaiah 51:1 WEBU: Look to the rock you were cut from, and to the quarry you were dug from.",
     ),
     (1, "Psalm 133", "How Good and How Pleasant It Is for Brethren to Dwell Together in Unity"): (
-        "How Good and Pleasant for Brothers to Live Together",
+        "How Good and Pleasant for Brothers to Live Together in Unity",
         "Psalm 133:1 WEBU: See how good and how pleasant it is for brothers to live together in unity!",
     ),
     (1, "Genesis 50:15–21", "Ye Thought Evil Against Me"): (
@@ -950,7 +950,7 @@ TITLE_FIXES = {
         "Ezekiel 18:32 WEBU: Therefore turn yourselves, and live!",
     ),
     (1, "James 5:1–6", "The Hire of the Labourers Kept Back by Fraud Crieth"): (
-        "The Wages of the Laborers Cry Out",
+        "The Wages Kept Back by Fraud Cry Out",
         "James 5:4 WEBU: Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out.",
     ),
     (2, "Psalm 39:4–7, 12–13", "I Am a Stranger with Thee"): (
@@ -1002,12 +1002,204 @@ TITLE_FIXES = {
         "Numbers 11:29 WEBU: I wish that all the LORD's people were prophets, that the LORD would put his Spirit on them!",
     ),
     (2, "Isaiah 64:1–9", "O That You Would Rend the Heavens and Come Down"): (
-        "Oh That You Would Tear the Heavens",
+        "Oh That You Would Tear the Heavens and Come Down",
         "Isaiah 64:1 WEBU: Oh that you would tear the heavens, that you would come down, that the mountains might quake at your presence!",
     ),
     (6, "Genesis 22:1–18", "\"In Your Offspring Shall All the Nations of the Earth Be Blessed\""): (
         "All the Nations of the Earth Will Be Blessed",
         "Genesis 22:18 WEBU: All the nations of the earth will be blessed by your offspring.",
+    ),
+    (1, "Isaiah 27:12–13", "The Great Trumpet Shall Be Blown"): (
+        "The Great Trumpet Will Be Blown",
+        "Isaiah 27:13 WEBU: a great trumpet will be blown.",
+    ),
+    (1, "Matthew 24:29–35", "He Shall Send His Angels with a Great Sound of a Trumpet"): (
+        "He Will Send Out His Angels with a Great Sound of a Trumpet",
+        "Matthew 24:31 WEBU: He will send out his angels with a great sound of a trumpet, and they will gather together his chosen ones from the four winds.",
+    ),
+    (1, "Daniel 7:1–3, 15–18", "The Saints of the Most High Shall Take the Kingdom"): (
+        "The Saints of the Most High Will Receive the Kingdom",
+        "Daniel 7:18 WEBU: But the saints of the Most High will receive the kingdom.",
+    ),
+    (1, "1 John 3:1–3", "We Shall Be Like Him"): (
+        "We Will Be Like Him",
+        "1 John 3:2 WEBU: we will be like him, for we will see him just as he is.",
+    ),
+    (1, "Matthew 8:5–13", "Many Shall Come from the East and West"): (
+        "Many Will Come from the East and the West",
+        "Matthew 8:11 WEBU: many will come from the east and the west, and will sit down with Abraham, Isaac, and Jacob in the Kingdom of Heaven.",
+    ),
+    (1, "Matthew 25:31–46", "Before Him Shall Be Gathered All Nations"): (
+        "Before Him All the Nations Will Be Gathered",
+        "Matthew 25:32 WEBU: Before him all the nations will be gathered.",
+    ),
+    (1, "Romans 15:4–13", "There Shall Be a Root of Jesse"): (
+        "There Will Be a Root of Jesse",
+        "Romans 15:12 WEBU: There will be the root of Jesse, he who arises to rule over the Gentiles.",
+    ),
+    (1, "Isaiah 35:1–10", "The Ransomed of the LORD Shall Return"): (
+        "The LORD's Ransomed Ones Will Return",
+        "Isaiah 35:10 WEBU: Then the LORD's ransomed ones will return, and come with singing to Zion.",
+    ),
+    (1, "Numbers 6:22–27", "They Shall Put My Name upon the Children of Israel"): (
+        "They Shall Put My Name on the Children of Israel",
+        "Numbers 6:27 WEBU: So they shall put my name on the children of Israel; and I will bless them.",
+    ),
+    (3, "Numbers 6:22–27", "They Shall Put My Name upon the Children of Israel"): (
+        "They Shall Put My Name on the Children of Israel",
+        "Numbers 6:27 WEBU: So they shall put my name on the children of Israel; and I will bless them.",
+    ),
+    (4, "Numbers 6:22–27", "They Shall Put My Name upon the Children of Israel"): (
+        "They Shall Put My Name on the Children of Israel",
+        "Numbers 6:27 WEBU: So they shall put my name on the children of Israel; and I will bless them.",
+    ),
+    (5, "Numbers 6:22–27", "They Shall Put My Name upon the Children of Israel"): (
+        "They Shall Put My Name on the Children of Israel",
+        "Numbers 6:27 WEBU: So they shall put my name on the children of Israel; and I will bless them.",
+    ),
+    (6, "Numbers 6:22–27", "They Shall Put My Name upon the Children of Israel"): (
+        "They Shall Put My Name on the Children of Israel",
+        "Numbers 6:27 WEBU: So they shall put my name on the children of Israel; and I will bless them.",
+    ),
+    (1, "John 18:1–19:42", "A Bone of Him Shall Not Be Broken, Jn 19:36"): (
+        "A Bone of Him Will Not Be Broken",
+        "John 19:36 WEBU: A bone of him will not be broken.",
+    ),
+    (1, "Isaiah 51:12–16", "I, Even I, Am He That Comforteth You"): (
+        "I, Even I, Am He Who Comforts You",
+        "Isaiah 51:12 WEBU: I, even I, am he who comforts you.",
+    ),
+    (1, "Hebrews 4:1–11", "There Remaineth a Rest"): (
+        "There Remains a Sabbath Rest",
+        "Hebrews 4:9 WEBU: There remains therefore a Sabbath rest for the people of God.",
+    ),
+    (1, "Psalm 124", "The Snare Is Broken, and We Are Escaped"): (
+        "The Snare Is Broken, and We Have Escaped",
+        "Psalm 124:7 WEBU: The snare is broken, and we have escaped.",
+    ),
+    (1, "1 Peter 4:12–19", "Think It Not Strange Concerning the Fiery Trial"): (
+        "Don't Be Astonished at the Fiery Trial",
+        "1 Peter 4:12 WEBU: Beloved, don't be astonished at the fiery trial which has come upon you to test you, as though a strange thing happened to you.",
+    ),
+    (2, "John 16:16–24", "Your Sorrow Shall Be Turned into Joy"): (
+        "Your Sorrow Will Be Turned into Joy",
+        "John 16:20 WEBU: You will be sorrowful, but your sorrow will be turned into joy.",
+    ),
+    (2, "Isaiah 61:10–62:3", "The Nations Shall See Your Vindication"): (
+        "The Nations Will See Your Righteousness",
+        "Isaiah 62:2 WEBU: The nations will see your righteousness, and all kings your glory.",
+    ),
+    (2, "Daniel 12:1–3", "Those Who Sleep in the Dust Shall Awake"): (
+        "Those Who Sleep in the Dust Will Awake",
+        "Daniel 12:2 WEBU: Many of those who sleep in the dust of the earth will awake.",
+    ),
+    (2, "1 John 3:1–7", "See What Love; We Shall Be Like Him"): (
+        "See What Love; We Will Be Like Him",
+        "1 John 3:2 WEBU: we will be like him, for we will see him just as he is.",
+    ),
+    (2, "Genesis 23:1–4, 17–20", "I Am a Stranger and a Sojourner with You"): (
+        "I Am a Stranger and a Foreigner Living with You",
+        "Genesis 23:4 WEBU: I am a stranger and a foreigner living with you.",
+    ),
+    (2, "Isaiah 61:1–4, 8–11", "The Spirit upon Me"): (
+        "The Lord GOD's Spirit Is on Me",
+        "Isaiah 61:1 WEBU: The Lord GOD's Spirit is on me, because the LORD has anointed me.",
+    ),
+    (2, "Psalm 15", "Who Shall Dwell on Your Holy Hill"): (
+        "Who Shall Live on Your Holy Hill",
+        "Psalm 15:1 WEBU: LORD, who shall dwell in your sanctuary? Who shall live on your holy hill?",
+    ),
+    (3, "Luke 13:22–30", "They Shall Come from the East, and from the West"): (
+        "They Will Come from the East, West, North, and South",
+        "Luke 13:29 WEBU: They will come from the east, west, north, and south, and will sit down in God's Kingdom.",
+    ),
+    (3, "Malachi 4:1–2a", "The Sun of Righteousness Shall Rise with Healing in Its Wings"): (
+        "The Sun of Righteousness Shall Arise with Healing in Its Wings",
+        "Malachi 4:2 WEBU: to you who fear my name shall the sun of righteousness arise with healing in its wings.",
+    ),
+    (3, "Jeremiah 23:5–8", "The Righteous Branch Shall Reign"): (
+        "The Righteous Branch Will Reign",
+        "Jeremiah 23:5 WEBU: he will reign as king and deal wisely.",
+    ),
+    (3, "Luke 3:7–18", "John's Preaching: What Then Shall We Do?"): (
+        "John's Preaching: What Then Must We Do?",
+        "Luke 3:10 WEBU: The multitudes asked him, \"What then must we do?\"",
+    ),
+    (3, "Psalm 138", "All the Kings of the Earth Shall Praise You"): (
+        "All the Kings of the Earth Will Give You Thanks",
+        "Psalm 138:4 WEBU: All the kings of the earth will give you thanks, LORD.",
+    ),
+    (3, "Psalm 22:19–28", "All the Families of the Nations Shall Worship"): (
+        "All the Relatives of the Nations Shall Worship",
+        "Psalm 22:27 WEBU: All the relatives of the nations shall worship before you.",
+    ),
+    (4, "Deuteronomy 18:15–18", "A Prophet Like Me; Him You Shall Heed"): (
+        "A Prophet Like Me; You Shall Listen to Him",
+        "Deuteronomy 18:15 WEBU: You shall listen to him.",
+    ),
+    (4, "Ezekiel 2:3–5", "They Shall Know"): (
+        "They Will Know",
+        "Ezekiel 2:5 WEBU: they will know that there has been a prophet among them.",
+    ),
+    (4, "Isaiah 56:6–8", "My House Shall Be Called a House of Prayer for All Peoples"): (
+        "My House Will Be Called a House of Prayer for All Peoples",
+        "Isaiah 56:7 WEBU: my house will be called a house of prayer for all peoples.",
+    ),
+    (4, "Psalm 15", "Who Shall Dwell on Your Holy Hill?"): (
+        "Who Shall Live on Your Holy Hill?",
+        "Psalm 15:1 WEBU: Who shall live on your holy hill?",
+    ),
+    (4, "Leviticus 19:9–10", "Leave the Gleanings for the Poor and the Sojourner"): (
+        "Leave Them for the Poor and for the Foreigner",
+        "Leviticus 19:10 WEBU: You shall leave them for the poor and for the foreigner.",
+    ),
+    (4, "Exodus 22:21–27", "You Shall Not Wrong a Sojourner"): (
+        "You Shall Not Wrong an Alien",
+        "Exodus 22:21 WEBU: You shall not wrong an alien or oppress him, for you were aliens in the land of Egypt.",
+    ),
+    (5, "Isaiah 56:6–7", "My House Shall Be Called a House of Prayer for All Nations"): (
+        "My House Will Be Called a House of Prayer for All Peoples",
+        "Isaiah 56:7 WEBU: my house will be called a house of prayer for all peoples.",
+    ),
+    (5, "Mark 11:15–19", "My House Shall Be Called a House of Prayer for All the Nations"): (
+        "My House Will Be Called a House of Prayer for All the Nations",
+        "Mark 11:17 WEBU: My house will be called a house of prayer for all the nations.",
+    ),
+    (5, "2 Kings 4:42–44", "They Shall Eat and Have Some Left"): (
+        "They Will Eat and Have Some Left",
+        "2 Kings 4:43 WEBU: They will eat, and will have some left over.",
+    ),
+    (5, "Daniel 12:1–3", "Many Who Sleep in the Dust Shall Awake"): (
+        "Many Who Sleep in the Dust Will Awake",
+        "Daniel 12:2 WEBU: Many of those who sleep in the dust of the earth will awake.",
+    ),
+    (5, "Deuteronomy 10:18–19", "He Loves the Sojourner"): (
+        "He Loves the Foreigner",
+        "Deuteronomy 10:18 WEBU: He executes justice for the fatherless and widow and loves the foreigner in giving him food and clothing.",
+    ),
+    (6, "Psalm 22:25–31", "The Afflicted Shall Eat and Be Satisfied"): (
+        "The Humble Shall Eat and Be Satisfied",
+        "Psalm 22:26 WEBU: The humble shall eat and be satisfied.",
+    ),
+    (6, "Joel 3:17–18", "A Fountain Shall Flow from the House of the LORD"): (
+        "A Fountain Will Flow Out from the LORD's House",
+        "Joel 3:18 WEBU: a fountain will flow out from the LORD's house.",
+    ),
+    (6, "Deuteronomy 24:19–22", "Leave the Gleanings for the Sojourner"): (
+        "It Shall Be for the Foreigner",
+        "Deuteronomy 24:19 WEBU: It shall be for the foreigner, for the fatherless, and for the widow.",
+    ),
+    (2, "1 Peter 2:11–17", "Sojourners and Exiles"): (
+        "Foreigners and Pilgrims",
+        "1 Peter 2:11 WEBU: Beloved, I beg you as foreigners and pilgrims, to abstain from fleshly lusts.",
+    ),
+    (5, "1 Peter 2:11–12", "As Sojourners and Exiles"): (
+        "As Foreigners and Pilgrims",
+        "1 Peter 2:11 WEBU: Beloved, I beg you as foreigners and pilgrims, to abstain from fleshly lusts.",
+    ),
+    (5, "Psalm 15", "Who May Dwell on Your Holy Hill"): (
+        "Who Shall Live on Your Holy Hill",
+        "Psalm 15:1 WEBU: LORD, who shall dwell in your sanctuary? Who shall live on your holy hill?",
     ),
 }
 
