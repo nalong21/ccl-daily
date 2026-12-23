@@ -1,0 +1,221 @@
+Principal Service reading-title readability fixes
+Changes in this pass, from 88ab18d.
+Each line: year | service | slot | citation | old title | new title
+Titles were rewritten for a typical reader: complete, short, and clear.
+Service names were not changed. Untitled slots remain untitled.
+
+Changed titles: 213
+
+1 | The Feast of Trumpets — The Great Trumpet Gathers | Epistle | 1 Corinthians 15:51–58 | At the Last Trump the Dead Are Raised | At the Last Trumpet the Dead Are Raised
+1 | The Day of Atonement — Once for All | Psalm | Psalm 32 | Blessed Is He Whose Sin Is Covered | Blessed Is the One Whose Sin Is Covered
+1 | Kingdom 2 — Practice What You Preach | Epistle | James 3:1–12 | Let Not Many of You Be Teachers | Not Many of You Should Become Teachers
+1 | Kingdom 4 — The Wise and Foolish Virgins | Psalm | Psalm 70 | Make Haste, O God | Hurry, God, to Deliver Me
+1 | Christ the King — The Shepherd-King Gathers the Remnant | First Testament | Jeremiah 23:1–8 | Woe to the Shepherds That Scatter | Woe to the Shepherds Who Scatter
+1 | Advent I — The Coming of the Son of Man | Epistle | Romans 13:11–14 | The Night Is Far Spent | The Night Is Almost Gone
+1 | Advent IV — Emmanuel, God With Us | Psalm | Psalm 80:1–7, 17–19 | Turn Us Again, O God | Restore Us, O God
+1 | The Nativity of the Lord — The Word Tabernacled Among Us | Gospel | John 1:1–14 | The Word Was Made Flesh, and Dwelt Among Us | The Word Became Flesh and Lived Among Us
+1 | First Sunday after Christmas — Rachel Comforted | First Testament | Jeremiah 31:10–17 | He That Scattered Israel Will Gather Him | He Who Scattered Israel Will Gather Him
+1 | First Sunday after Christmas — Rachel Comforted | Gospel | Matthew 2:13–23 | "Out of Egypt Have I Called My Son" and "Rachel Weeping" | "Out of Egypt I Called My Son" and "Rachel Weeping"
+1 | The Holy Name | Epistle | Philippians 2:5–11 | The Name Which Is Above Every Name | The Name Above Every Name
+1 | The Epiphany — Light to the Nations | Epistle | Ephesians 3:1–12 | The Gentiles Fellowheirs | The Gentiles Are Fellow Heirs
+1 | Baptism of the Lord — Beloved Son | First Testament | Isaiah 42:1–9 | A Light of the Gentiles | A Light for the Nations
+1 | Baptism of the Lord — Beloved Son | Epistle | Acts 10:34–43 | In Every Nation He | In Every Nation, Whoever Fears Him Is Accepted
+1 | Epiphany 3 — The Light Has Dawned | Epistle | James 1:2–8 | Count It All Joy; Ask of God Wisdom | Count It All Joy; Ask God for Wisdom
+1 | Epiphany 4 — The Beatitudes | Epistle | James 1:9–18 | The Brother of Low Degree Exalted | The Brother in Humble Circumstances Lifted Up
+1 | Epiphany 6 — Choose Life | Epistle | James 2:1–13 | The Royal Law; No Respect of Persons | The Royal Law; Show No Favoritism
+1 | The House on the Rock | First Testament | Isaiah 28:14–18 | I Lay in Zion for a Foundation a Stone | I Lay in Zion a Foundation Stone
+1 | The House on the Rock | Psalm | Psalm 62:1–8 | He Only Is My Rock and My Salvation | He Alone Is My Rock and My Salvation
+1 | The House on the Rock | Epistle | Jude 20–25 | Building Up Yourselves on Your Most Holy Faith | Build Yourselves Up in Your Most Holy Faith
+1 | The House on the Rock | Gospel | Matthew 7:21–29 | The Rain Descended, and the Floods Came | The Rain Fell and the Floods Came
+1 | The Transfiguration | Epistle | 2 Peter 1:16–21 | Eyewitnesses of His Majesty in the Holy Mount | Eyewitnesses of His Majesty on the Holy Mountain
+1 | First Sunday before Lent — God Will Provide the Lamb | First Testament | Genesis 22:1–14 | The Aqedah; the Ram in the Thicket | The Binding of Isaac; the Ram in the Thicket
+1 | Easter 3 — The Ransomed Return with Singing | First Testament | Isaiah 51:9–11 | Isn't It You Who Dried Up the Sea | Was It Not You Who Dried Up the Sea
+1 | Easter 3 — The Ransomed Return with Singing | Epistle | Acts 2:14a, 36–41 | The Promise Is to All That Are Afar Off | The Promise Is for All Who Are Far Away
+1 | Easter 6 — I Will Not Leave You Comfortless | First Testament | Isaiah 41:17–20 | I Will Open Rivers in High Places | I Will Open Rivers on the Bare Heights
+1 | Easter 6 — I Will Not Leave You Comfortless | Epistle | Acts 17:22–31 | He Made from One Blood Every Nation | He Made Every Nation from One Blood
+1 | The Ascension — The Enthroned King | Epistle | Acts 1:1–11 | To the Uttermost Parts of the Earth | To the Ends of the Earth
+1 | Easter 7 — That They May Be One | First Testament | Ezekiel 39:21–29 | When I Have Gathered Them Out of Their Enemies' Lands | When I Gather Them from the Lands of Their Enemies
+1 | After Pentecost 1 — The Harvest Is Plentiful | Epistle | Hebrews 2:1–4 | So Great Salvation | So Great a Salvation
+1 | After Pentecost 2 — Do Not Fear | Epistle | 1 Peter 3:13–17 | Be Not Afraid of Their Terror | Do Not Fear What They Fear
+1 | After Pentecost 4 — The Sower | First Testament | Isaiah 55:10–13 | My Word Will Not Return to Me Void | My Word Will Not Return to Me Empty
+1 | After Pentecost 7 — The Bread in the Wilderness | Psalm | Psalm 78:23–29 | Man Did Eat Angels' Food | They Ate the Bread of Angels
+1 | After Pentecost 8 — I AM: The Burning Bush and the Sea | First Testament | Exodus 3:1–15 | The Bush Burned with Fire, and Was Not Consumed | The Bush Burned but Was Not Consumed
+1 | After Pentecost 8 — I AM: The Burning Bush and the Sea | Gospel | Matthew 14:22–33 | Be of Good Cheer | Take Courage
+1 | After Pentecost 9 — A House of Prayer for All Peoples | First Testament | Isaiah 56:1, 6–8 | The Lord GOD | The LORD Gathers the Outcasts of Israel
+1 | After Pentecost 9 — A House of Prayer for All Peoples | Epistle | 1 Peter 2:9–10 | Which in Time Past Were Not a People | Once You Were Not a People
+1 | After Pentecost 11 — Take Up Your Cross | Epistle | Hebrews 12:1–3 | Who for the Joy | For the Joy Set Before Him
+1 | After Pentecost 13 — Seventy Times Seven | Epistle | Hebrews 12:14–17 | Lest Any Root of Bitterness | See That No Root of Bitterness Springs Up
+1 | Elul 1 — The Labourers in the Vineyard | First Testament | Jonah 3:10–4:11 | God Repented of the Evil | God Relented from the Disaster
+1 | Elul 1 — The Labourers in the Vineyard | Epistle | James 4:13–17 | You Don't Know What Your Life Will Be Like Tomorrow | You Do Not Know What Your Life Will Be Like Tomorrow
+1 | Elul 2 — Two Sons; Turn and Live | Epistle | James 5:13–20 | Confess Your Faults One to Another | Confess Your Sins to One Another
+1 | Elul 4 — The Wedding Banquet | First Testament | Isaiah 25:1–9 | A Feast of Fat Things for All People | A Feast of Rich Food for All Peoples
+1 | Elul 4 — The Wedding Banquet | Epistle | 2 Peter 3:8–15a | Not Willing That Any Should Perish, but | Not Wishing That Any Should Perish
+1 | Elul 4 — The Wedding Banquet | Gospel | Matthew 22:1–14 | Go into the Highways | Go Out to the Roads and Invite Them
+1 | Feast of Dedication — That All Nations May Know Thy Name | First Testament | Zechariah 4:1–14 | The Golden Candlestick | The Golden Lampstand
+1 | Purim — For Such a Time as This | Epistle | 1 Peter 4:12–19 | Don't Be Astonished at the Fiery Trial | Do Not Be Surprised at the Fiery Trial
+1 | Purim — For Such a Time as This | Gospel | Matthew 10:26–33 | Fear Them Not | Do Not Fear Them
+2 | All Saints — Before Abraham Was, I Am | First Testament | Genesis 23:1–4, 17–20 | I Am a Stranger and a Foreigner Living with You | A Stranger and a Foreigner Among You
+2 | Thanksgiving — Your Sorrow Shall Be Turned into Joy | Psalm | Psalm 104:10–15 | Wine That Makes the Heart of Man Glad | Wine That Gladdens the Heart
+2 | Advent II — Comfort in the Wilderness | Gospel | Mark 1:1–8 | John, Quoting Isaiah 40 | John Prepares the Way
+2 | Advent III — A Witness to the Light | First Testament | Isaiah 61:1–4, 8–11 | The Lord GOD's Spirit Is on Me | The Lord's Spirit Is on Me
+2 | The Nativity of the Lord — The Word Tabernacled Among Us | Epistle | 1 John 1:1–4 | The Word of Life, Made Manifest | The Word of Life Made Known
+2 | The Nativity of the Lord — The Word Tabernacled Among Us | Gospel | John 1:1–14 | The Word Became Flesh and Tabernacled Among Us | The Word Became Flesh and Lived Among Us
+2 | First Sunday after Christmas — A Light for the Nations | Gospel | Luke 2:22–40 | Simeon: a Light for the Gentiles, Glory for Israel | Simeon: a Light for the Nations, Glory for Israel
+2 | Second Sunday after Christmas — Not by Measure | Psalm | Psalm 119:17–24 | I Am a Stranger in the Earth | I Am a Stranger on the Earth
+2 | Second Sunday after Christmas — Not by Measure | Epistle | Ephesians 1:3–10 | That in the Dispensation of the Fulness of Times He Might Gather Together in One All Things in Christ | To Gather All Things Together in Christ
+2 | Second Sunday after Christmas — Not by Measure | Gospel | John 3:31–36 | He Who Comes from Above Is Above All | The One Who Comes from Above Is Above All
+2 | The Epiphany — Light to the Nations | Epistle | Ephesians 3:1–12 | The Mystery: the Gentiles Fellow Heirs | The Gentiles Are Fellow Heirs
+2 | Epiphany 2 — Come and See | Epistle | 1 Corinthians 6:12–20 | Your Body a Temple | Your Body Is a Temple
+2 | Epiphany 4 — Authority; A Prophet Like Moses | Gospel | Mark 1:21–28 | The Unclean Spirit Cast Out | The Unclean Spirit Driven Out
+2 | Second Sunday before Lent — The Ladder and the Wound (Jacob) | First Testament | Genesis 28:10–17; 32:24–30 | Bethel's Ladder | The Ladder at Bethel
+2 | Second Sunday before Lent — The Ladder and the Wound (Jacob) | Psalm | Psalm 121 | The LORD Keeps Your Going Out and Coming in | The LORD Watches Over Your Coming and Going
+2 | Lent 4 — Within the Veil; the Scapegoat | Gospel | John 3:14–21 | The Son Lifted Up as the Serpent | As Moses Lifted Up the Serpent
+2 | Easter 2 — Doubt to Faith | Psalm | Psalm 133 | When Kindred Dwell in Unity | When Brothers Live Together in Unity
+2 | Easter 7 — That They May Be One | Gospel | John 17:6–19 | Keep Them in Your Name; That They May Be One | Keep Them in Your Name So They May Be One
+2 | The Living Bread (3) | Epistle | Ephesians 4:25–5:2 | Put Away the Old | Put Away the Old Self
+2 | What Defiles | Epistle | James 1:17–27 | Be Doers of the Word; Religion That Is Pure | Be Doers of the Word; Pure Religion
+2 | The Syrophoenician Woman | Gospel | Mark 7:24–37 | The Gentile Woman | A Gentile Woman's Faith
+2 | The Rich Man | Epistle | Hebrews 4:12–16 | The Word Piercing; the Throne of Grace | The Word Pierces; the Throne of Grace
+2 | Purim — The Reversal | Gospel | Mark 13:9–13 | Hated for My Name's Sake | Hated for My Name
+3 | The Day of Atonement | Epistle | Romans 3:21–26 | A Propitiation by His Blood | A Sacrifice of Atonement by His Blood
+3 | The Feast of Tabernacles — the climax of the cycle | Epistle | Ephesians 1:3–14 | The Keystone: Chosen Before the Foundation | Chosen Before the Foundation of the World
+3 | The Ten Lepers; the Samaritan Returns | Epistle | 2 Timothy 2:8–15 | Remember Jesus Christ, Raised | Remember Jesus Christ, Raised from the Dead
+3 | The Ten Lepers; the Samaritan Returns | Gospel | Luke 17:11–19 | Only the Samaritan | Only the Samaritan Returned
+3 | All Saints — From East and West to the Feast | First Testament | Isaiah 25:6–9 | A Feast of Fat Things for All People | A Feast of Rich Food for All Peoples
+3 | Endurance; the Day Coming | Gospel | Luke 21:5–19 | By Your Endurance You Will Gain Your Souls | By Your Endurance You Will Gain Your Lives
+3 | Thanksgiving — Bread in the Desert Place | First Testament | Deuteronomy 26:1–11 | A Syrian Ready to Perish Was My Father | My Father Was a Wandering Aramean
+3 | Thanksgiving — Bread in the Desert Place | Psalm | Psalm 136:1–3, 10–16, 23–26 | To Him Which Led His People Through the Wilderness | To Him Who Led His People Through the Wilderness
+3 | Thanksgiving — Bread in the Desert Place | Epistle | 1 Thessalonians 5:16–24 | In Every Thing Give Thanks | Give Thanks in Everything
+3 | Advent II — All Flesh Shall See | Epistle | Philippians 1:3–11 | Your Love Abounding to the Day of Christ | Your Love Growing Until the Day of Christ
+3 | The Nativity of the Lord — The Word Tabernacled Among Us | Epistle | Titus 3:4–7 | The Goodness and Loving Kindness of God Our Savior Appeared | The Goodness of God Our Savior Appeared
+3 | The Nativity of the Lord — The Word Tabernacled Among Us | Gospel | John 1:1–14 | The Word Became Flesh and Tabernacled Among Us | The Word Became Flesh and Lived Among Us
+3 | The Holy Name | Epistle | Philippians 2:5–11 | The Name Which Is Above Every Name | The Name Above Every Name
+3 | The Epiphany — Light to the Nations | Epistle | Ephesians 3:1–12 | The Mystery: the Gentiles Fellow Heirs | The Gentiles Are Fellow Heirs
+3 | Epiphany 4 — A Prophet to the Nations | Gospel | Luke 4:21–30 | Elijah to the Widow of Zarephath | Elijah Sent to the Widow of Zarephath
+3 | Epiphany 6 — Blessings and Woes | First Testament | Jeremiah 17:5–10 | Blessed Who Trusts in the LORD | Blessed Is the One Who Trusts in the LORD
+3 | Epiphany 6 — Blessings and Woes | Epistle | 1 Corinthians 15:12–20 | Christ Raised, the Firstfruits of Those | Christ, the Firstfruits of Those Who Have Died
+3 | The Centurion's Faith | First Testament | Isaiah 49:5–7 | The Servant a Light to the Nations | The Servant, a Light to the Nations
+3 | The Centurion's Faith | Epistle | Galatians 1:1–12 | The Gospel Not of Human Origin | The Gospel Is Not of Human Origin
+3 | The Transfiguration | Gospel | Luke 9:28–36 | They Spoke of His "Exodus," | They Spoke of His Departure
+3 | Second Sunday before Lent — Babel Scattered, Abraham Called | First Testament | Genesis 11:1–9; 12:1–3 | The Scattering Answered by the Gathering-promise | Babel Scattered, Then the Promise to Gather
+3 | First Sunday before Lent — God Will Provide the Lamb; the Nations Blessed | First Testament | Genesis 22:1–18 | The Aqedah | The Binding of Isaac
+3 | Lent 3 — Be Holy; Love Your Neighbor | Epistle | Hebrews 12:14–17 | Strive for the Holiness Without | Strive for Holiness
+3 | Easter 2 — Doubt to Faith | Psalm | Psalm 150 | Let Everything That Breathes Praise | Let Everything That Breathes Praise the LORD
+3 | Easter 3 — Breakfast on the Shore | First Testament | Isaiah 49:8–16a | They Shall Come from Afar | They Will Come from Far Away
+3 | Trinity Sunday — The Spirit of Truth; Wisdom at Creation | First Testament | Proverbs 8:1–4, 22–31 | Wisdom Rejoicing in the Inhabited World | Wisdom Rejoicing in the World
+3 | The Widow of Nain's Son | Psalm | Psalm 113 | He Raises the Poor; Gives the Barren a Home | He Raises the Poor and Gives the Childless a Home
+3 | The Gerasene Demoniac | First Testament | Isaiah 65:1–9 | I Was Ready to Be Sought by Those | Ready to Be Found by Those Who Did Not Ask
+3 | The Gerasene Demoniac | Psalm | Psalm 22:19–28 | All the Relatives of the Nations Shall Worship | All the Families of the Nations Will Worship
+3 | The Good Samaritan | Gospel | Luke 10:25–37 | The Despised Outsider as the True Neighbor | The Outsider Who Proved to Be the Neighbor
+3 | Mary and Martha; the Mystery Revealed | Gospel | Luke 10:38–42 | The One Needful Thing | The One Thing Needed
+3 | The Rich Fool; Christ Is All in All | First Testament | Ecclesiastes 1:2, 12–14; 2:18–23 | Vanity | All Is Vanity
+3 | Do Not Fear, Little Flock | First Testament | Isaiah 1:1, 10–20 | Though Your Sins Be as Scarlet | Though Your Sins Are Like Scarlet
+3 | Do Not Fear, Little Flock | Gospel | Luke 12:32–40 | Fear Not, Little Flock; Be Ready | Do Not Be Afraid, Little Flock
+3 | The Shrewd Manager; Prayers for All | Epistle | 1 Timothy 2:1–7 | God Desires Everyone to Be Saved and to Come to the Knowledge of the Truth | God Desires Everyone to Be Saved
+3 | The Rich Man and Lazarus | Psalm | Psalm 146 | He Lifts the Bowed; Gives Food to the Hungry | He Lifts Up the Bowed Down and Feeds the Hungry
+3 | Purim — The Persistent Widow | Epistle | 2 Corinthians 1:8–11 | God Who Raises the Dead Delivered Us | God, Who Raises the Dead, Delivered Us
+4 | The Feast of Tabernacles — the Light of the World | First Testament | Leviticus 23:39–43 | Dwell in Booths | Live in Booths
+4 | The Feast of Tabernacles — the Light of the World | Epistle | Revelation 21:22–26 | No Temple | No Temple in the City
+4 | Kingdom 1 — Jerusalem Lamented; Blessed Is He Who Comes | First Testament | Jeremiah 7:3–7 | Amend Your Ways and Your Deeds | Change Your Ways and Your Deeds
+4 | Kingdom 2 — Anointed for Burial | First Testament | Deuteronomy 15:10–11 | You Shall Give to the Poor Freely | Give Freely to the Poor
+4 | The Greatest in the Kingdom Serves | First Testament | Numbers 12:1–9 | Moses, the Meekest of Men | Moses, the Most Humble Man
+4 | Watch; the Faithful Steward | First Testament | Isaiah 51:1–6 | Look to the Rock from Which You Were Hewn | Look to the Rock You Were Cut From
+4 | Thanksgiving — The Firstfruits Confession | Psalm | Psalm 136:1–9, 23–26 | His Steadlove Endures Forever | His Steadfast Love Endures Forever
+4 | Advent IV — The Generations of the Promise | Psalm | Psalm 132:11–18 | The LORD Swore to David; the Horn to Sprout | The LORD Swore to David
+4 | The Holy Name | Epistle | Philippians 2:5–11 | The Name Which Is Above Every Name | The Name Above Every Name
+4 | Baptism of the Lord — Through the Sea, the Spirit Among Us | Epistle | Hebrews 6:1–3 | Instruction About Washings | The Teaching About Baptisms
+4 | Epiphany 2 — Lord, Teach Us to Pray | Epistle | James 1:5–8 | If Any Lacks Wisdom, Let Him Ask in Faith | If Anyone Lacks Wisdom, Ask in Faith
+4 | Epiphany 5 — Judge Not; Ask, Seek, Knock | Epistle | James 4:11–12 | Do Not Speak Evil | Do Not Speak Evil of One Another
+4 | The Transfiguration | First Testament | Deuteronomy 18:15–18 | A Prophet Like Me; You Shall Listen to Him | A Prophet Like Me; Listen to Him
+4 | Third Sunday before Lent — The Innocent Stripped and Condemned | Psalm | Psalm 105:17–19 | His Feet Hurt with Fetters, His Neck in Irons | They Hurt His Feet with Fetters
+4 | Lent 1 — Be Holy, For I Am Holy | Epistle | Hebrews 12:14 | Strive for the Holiness Without | Strive for Holiness
+4 | Lent 2 — Holiness as Open-Handedness | First Testament | Leviticus 19:9–10 | Leave Them for the Poor and for the Foreigner | Leave the Gleanings for the Poor and the Foreigner
+4 | Lent 5 — The Fire Never Goes Out | Epistle | Hebrews 10:11–14 | By One Offering He Has Perfected for All Time Those | By One Offering, Perfected for All Time
+4 | Easter 6 — Keep My Commandments; Abide in My Love | Epistle | Acts 17:22–31 | The God Who Made All | The God Who Made the World
+4 | Easter 7 — Made One in His Name | Epistle | Acts 1:15–26 | The Company at Prayer; the Witness Completed | The Believers at Prayer Choose Matthias
+4 | After Pentecost 1 — Those Who Do the Will of My Father | First Testament | Deuteronomy 5:28–33 | O That They Had Such a Heart | If Only They Had Such a Heart
+4 | After Pentecost 1 — Those Who Do the Will of My Father | Psalm | Psalm 119:1–8 | Blessed Are Those Who Keep His Testimonies | Blessed Are Those Who Keep His Decrees
+4 | After Pentecost 2 — Follow Me | Psalm | Psalm 27:7–14 | Your Face, LORD, Do I Seek | LORD, I Seek Your Face
+4 | After Pentecost 3 — Woe to Unrepentant Cities | Epistle | Hebrews 3:12–14 | Exhort One Another Every Day | Encourage One Another Every Day
+4 | After Pentecost 3 — Woe to Unrepentant Cities | Gospel | Matthew 11:20–24 | He Began to Denounce the Cities Where Most of His Mighty Works Had Been Done | He Rebuked the Cities Where He Had Done Most of His Miracles
+4 | After Pentecost 4 — Why Parables; Hearing and Understanding | Psalm | Psalm 78:1–4 | I Will Utter Dark Sayings from of Old | I Will Speak Hidden Things from of Old
+4 | After Pentecost 4 — Why Parables; Hearing and Understanding | Epistle | James 1:19–21 | Receive with Meekness the Implanted Word | Receive with Humility the Word Planted in You
+4 | After Pentecost 5 — A Prophet Without Honor | First Testament | Ezekiel 2:3–5 | They Will Know | They Will Know a Prophet Has Been Among Them
+4 | After Pentecost 5 — A Prophet Without Honor | Psalm | Psalm 69:7–9 | For Your Sake I Have Borne Reproach | For Your Sake I Have Endured Insult
+4 | After Pentecost 5 — A Prophet Without Honor | Epistle | Hebrews 12:3 | Consider Him | Consider Jesus, Who Endured Hostility
+4 | After Pentecost 7 — The Question about the Resurrection | Psalm | Psalm 16:9–11 | You Will Not Abandon My Soul to Sheol | You Will Not Abandon Me to the Grave
+4 | After Pentecost 7 — The Question about the Resurrection | Gospel | Matthew 22:23–33 | He Is Not God of the Dead, but of the Living | He Is God of the Living, Not of the Dead
+4 | Faith Like the Centurion's | First Testament | Exodus 22:21–27 | You Shall Not Wrong an Alien | Do Not Mistreat a Foreigner
+4 | The Storm Stilled; O You of Little Faith | Gospel | Matthew 8:23–27 | Why Are You Afraid, O You of Little Faith? | Why Are You Afraid, You of Little Faith?
+4 | Faith That Reaches Out | Psalm | Psalm 116:1–9 | He Heard My Voice; He Delivered My Soul | He Heard My Voice and Delivered Me
+4 | A House Divided; the Stronger One | First Testament | Isaiah 49:24–26 | Can the Prey Be Taken from the Mighty? I Will Contend | Can Plunder Be Taken from the Mighty?
+4 | The Sign of Jonah; Repent | First Testament | Jonah 2:1–10 | Out of the Belly of the Deep | Out of the Depths of the Sea
+4 | Render to God What Is God's | Epistle | James 1:27; 4:4 | Keep Unstained by the World | Keep Yourselves Unstained by the World
+4 | Render to God What Is God's | Gospel | Matthew 22:15–22 | Render to Caesar What Is Caesar's | Give to Caesar What Is Caesar's
+4 | The Children Are Free | Psalm | Psalm 49:7–9, 15 | No Man Can Ransom Another | No One Can Ransom Another
+4 | The Children Are Free | Gospel | Matthew 17:24–27 | Then the Sons Are Free | Then the Children Are Free
+5 | The Feast of Tabernacles | First Testament | Zechariah 10:8–12 | I Will Signal and Gather Them | I Will Gather Them
+5 | The Feast of Tabernacles | Gospel | John 8:31–36 | At the Feast | If You Remain in My Word
+5 | All Saints — Enduring to the End | First Testament | Daniel 7:21–22, 27 | The Horn Made War with the Saints | The Horn Made War Against the Saints
+5 | Stand in Your Allotted Place | Epistle | 2 Peter 3:14–18 | Be Diligent to Be Found at Peace, Without Spot | Be Diligent to Be Found in Peace, Without Spot
+5 | Thanksgiving — Jesus Heals Many at Gennesaret | First Testament | Deuteronomy 26:1–11 | The Firstfruits Confession | The Confession of the Firstfruits
+5 | Thanksgiving — Jesus Heals Many at Gennesaret | Gospel | Mark 6:53–56 | Wherever He Came | Wherever He Went, the Sick Were Healed
+5 | The Nativity — The Word Tabernacled Among Us | Epistle | 1 John 4:9–10 | In This the Love of God Was Made Manifest | In This the Love of God Was Shown
+5 | First Sunday after Christmas — A Light for the Nations | Gospel | Luke 2:22–35 | Simeon: a Light for the Gentiles, Glory for Israel | Simeon: a Light for the Nations, Glory for Israel
+5 | The Holy Name | Epistle | Philippians 2:5–11 | The Name Which Is Above Every Name | The Name Above Every Name
+5 | Baptism of the Lord — The Servant Anointed | First Testament | Isaiah 42:1–7 | My Servant | My Servant, a Light to the Nations
+5 | Epiphany 6 — The Lamp Not Hidden | Epistle | 1 Peter 2:11–12 | Keep Your Conduct Honorable Among the Gentiles | Keep Your Conduct Honorable Among the Nations
+5 | Epiphany 6 — The Lamp Not Hidden | Gospel | Mark 4:21–25 | The Lamp | The Lamp Is Not to Be Hidden
+5 | Epiphany 7 — The Gerasene; the First Witness to the Nations | First Testament | Isaiah 65:1–5 | I Was Ready to Be Sought by Those | Ready to Be Found by Those Who Did Not Ask
+5 | Second Sunday before Lent — Return to Bethel; Build the Altar | First Testament | Genesis 35:1–7 | Jacob Purifies His Household and Builds an Altar Where God Answered Him | Jacob Builds an Altar at Bethel
+5 | Second Sunday before Lent — Return to Bethel; Build the Altar | Psalm | Psalm 84:5–7 | The Highways to Zion | The Roads to Zion
+5 | First Sunday before Lent — On the Third Day | First Testament | Genesis 22:1–14 | "On the Third Day Abraham Lifted Up His Eyes" | On the Third Day, Abraham Looked Up
+5 | Lent 1 — The Goat Sent into the Wilderness | First Testament | Leviticus 16:20–22 | The Goat Bearing All Their Iniquities | The Goat That Bears All Their Sins
+5 | Lent 2 — The Two Goats; the Ransom for Many | First Testament | Leviticus 16:6–10 | The Lots | The Two Lots
+5 | Easter 7 — Kept in the World, Not of It | Gospel | John 17:14–19 | I Do Not Ask | I Do Not Ask You to Take Them Out of the World
+5 | After Pentecost 2 — What Defiles | Epistle | 1 Peter 1:22 | Purified Your Souls by Obedience to the Truth | You Have Purified Your Souls
+5 | After Pentecost 4 — Who Is the Greatest? Receive the Child | First Testament | Daniel 4:37 | Those Who Walk in Pride He Is Able to Humble | He Is Able to Humble Those Who Walk in Pride
+5 | After Pentecost 4 — Who Is the Greatest? Receive the Child | Gospel | Mark 9:33–37 | If Anyone Would Be First | If Anyone Wants to Be First
+5 | After Pentecost 6 — Whose Son Is the Christ? | Epistle | Hebrews 1:5–9 | To Which of the Angels Did He Ever Say | To Which of the Angels Did He Ever Say, You Are My Son?
+5 | After Pentecost 8 — Whoever Is Not Against Us | First Testament | Numbers 11:26–29 | Would That All the LORD's People Were Prophets | If Only All the LORD's People Were Prophets
+5 | After Pentecost 8 — Whoever Is Not Against Us | Psalm | Psalm 133 | How Good and Pleasant When Brothers Dwell in Unity | How Good When Brothers Live Together in Unity
+5 | Beware the Leaven; Do Not Defile Yourself | Epistle | 1 Peter 2:1–3 | Put Away Malice and Guile | Put Away Malice and Deceit
+5 | By What Authority | Epistle | Jude 17–23 | Scoffers in the Last Time | Scoffers in the Last Days
+5 | Render to Caesar; Render to God | Psalm | Psalm 146 | Put Not Your Trust in Princes | Do Not Put Your Trust in Princes
+5 | Render to Caesar; Render to God | Gospel | Mark 12:13–17 | Render to Caesar What Is Caesar's | Give to Caesar What Is Caesar's
+5 | The Wicked Tenants; the Den of Robbers | First Testament | Jeremiah 7:1–11 | Amend Your Ways | Change Your Ways
+5 | The God of the Living | Gospel | Mark 12:18–27 | He Is God Not of the Dead but of the Living | He Is God of the Living, Not of the Dead
+5 | Feast of Dedication | Epistle | 2 Peter 1:3–11 | Confirm Your Calling; the Consecrated Life | Confirm Your Calling
+6 | Kingdom 1 — Jesus Weeps over Jerusalem | Gospel | Luke 19:41–44 | Would That You, Even You | If Only You Had Known the Things That Make for Peace
+6 | All Saints — The Beatitudes and the Feast | Psalm | Psalm 149 | Let the Saints Exult in Glory | Let the Saints Rejoice in Glory
+6 | The Widow's Two Coins | First Testament | Deuteronomy 24:19–22 | It Shall Be for the Foreigner | Leave the Gleanings for the Foreigner
+6 | Thanksgiving — Every Good Gift | Gospel | Luke 11:11–13 | If You Then | If You Know How to Give Good Gifts
+6 | Christ the King — The Table of the Kingdom Conferred | Gospel | Luke 22:24–30 | "I Confer on You a Kingdom… That You May Eat and Drink at My Table in My Kingdom" | I Confer on You a Kingdom
+6 | Advent IV — The Way of Peace | First Testament | Malachi 4:5–6 | Elijah, Turning the Hearts | Elijah, Turning Hearts
+6 | First Sunday after Christmas — Simeon and Anna | Gospel | Luke 2:25–38 | Simeon: a Light for the Gentiles | Simeon: a Light for the Nations
+6 | The Holy Name | Epistle | Philippians 2:5–11 | The Name Which Is Above Every Name | The Name Above Every Name
+6 | Baptism of the Lord — The Spirit on the Offspring | Epistle | Titus 3:4–7 | The Washing of Regeneration and Renewal by the Spirit | Washed and Renewed by the Spirit
+6 | Epiphany 4 — Blessed Are Those Who Keep the Word | First Testament | Deuteronomy 6:4–9 | The Shema: These Words Shall Be on Your Heart | The Shema: These Words on Your Heart
+6 | Epiphany 4 — Blessed Are Those Who Keep the Word | Epistle | Ephesians 1:3–14 | He Chose Us | He Chose Us in Christ
+6 | Epiphany 4 — Blessed Are Those Who Keep the Word | Gospel | Luke 11:27–28 | Blessed Rather Are Those | Blessed Are Those Who Hear God's Word and Keep It
+6 | Epiphany 5 — The Twelve Sent | Epistle | Ephesians 4:1–16 | Walk Worthy | Walk in a Manner Worthy of Your Calling
+6 | Epiphany 7 — Forgive Your Brother | Psalm | Psalm 133 | How Good When Kindred Dwell in Unity | How Good When Brothers Live Together in Unity
+6 | Epiphany 7 — Forgive Your Brother | Epistle | Romans 12:9–21 | Bless Those Who Persecute | Bless Those Who Persecute You
+6 | The Transfiguration | Gospel | Luke 9:28–36 | They Spoke of His Exodus | They Spoke of His Departure
+6 | Easter 5 — The City and the New Commandment | Epistle | Revelation 21:9–14, 22–27 | The Bride-city | The Bride, the Holy City
+6 | The Day of Pentecost — A New Heart, a New Spirit | First Testament | Ezekiel 36:26–27 | A New Heart and a New Spirit I Will Put Within You | I Will Give You a New Heart and a New Spirit
+6 | After Pentecost 1 — Jairus's Daughter Raised | Psalm | Psalm 30:1–5 | Weeping May Tarry for the Night | Weeping May Last for the Night
+6 | After Pentecost 1 — Jairus's Daughter Raised | Epistle | Romans 8:11 | He Who Raised Christ Jesus from the Dead Will Give Life to Your Mortal Bodies | He Who Raised Jesus Will Give Life to Your Mortal Bodies
+6 | After Pentecost 2 — The Woman Who Was a Sinner; Forgiven Much | First Testament | Isaiah 55:6–7 | Let the Wicked Forsake His Way | Let the Wicked Forsake Their Way
+6 | After Pentecost 2 — The Woman Who Was a Sinner; Forgiven Much | Psalm | Psalm 32:1–5 | Blessed Is the One | Blessed Is the One Whose Sin Is Forgiven
+6 | After Pentecost 2 — The Woman Who Was a Sinner; Forgiven Much | Gospel | Luke 7:36–50 | Her Sins, Which Are Many | Her Many Sins Are Forgiven
+6 | After Pentecost 6 — The Blind Beggar near Jericho | First Testament | Isaiah 42:6–7 | To Open the Eyes That Are Blind | To Open Blind Eyes
+6 | Take Care How You Hear | First Testament | Isaiah 60:1–3 | Arise, Shine; the Nations to Your Light | Arise, Shine; the Nations Come to Your Light
+6 | Those Who Hear and Do | Gospel | Luke 8:19–21 | My Mother and Brothers Are Those | My Mother and Brothers Hear God's Word and Do It
+6 | Take Up Your Cross Daily | First Testament | Isaiah 50:4–9a | The Servant Who Sets His Face | The Servant Who Set His Face Like Flint
+6 | Take Up Your Cross Daily | Epistle | Galatians 6:14–18 | Far Be It from Me to Boast Except in the Cross | May I Never Boast Except in the Cross
+6 | The Least Is the Greatest | Gospel | Luke 9:46–48 | The One Who Is Least Among You Is the One | The Least Among You Is the Greatest
+6 | To Whom Much Is Given | First Testament | Amos 3:1–2 | You Only Have I Known | You Only Have I Chosen
+6 | To Whom Much Is Given | Epistle | 1 Corinthians 4:1–5 | Stewards of the Mysteries | Stewards of God's Mysteries
+6 | The Rich Ruler; Sell and Follow | Gospel | Luke 18:18–30 | Sell All and Follow | Sell Everything and Follow Me
+6 | Purim | Epistle | Romans 12:14–21 | Bless; Never Avenge Yourselves; Leave It to God | Bless; Do Not Take Revenge

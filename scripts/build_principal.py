@@ -12,6 +12,8 @@ import os
 import re
 from collections import OrderedDict
 
+from principal_title_readability import apply_readability
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "data", "principal")
 OUT = os.path.join(ROOT, "site", "principal")
@@ -1229,11 +1231,23 @@ def apply_title_fixes(year_n, services):
             return
         if "pair" in reading:
             for part in reading["pair"]:
-                part["title"] = fix_reading_title(year_n, part.get("cite") or "", part.get("title") or "")
+                part["title"] = apply_readability(
+                    year_n,
+                    part.get("cite") or "",
+                    fix_reading_title(year_n, part.get("cite") or "", part.get("title") or ""),
+                )
             return
-        reading["title"] = fix_reading_title(year_n, reading.get("cite") or "", reading.get("title") or "")
+        reading["title"] = apply_readability(
+            year_n,
+            reading.get("cite") or "",
+            fix_reading_title(year_n, reading.get("cite") or "", reading.get("title") or ""),
+        )
         for alt in reading.get("alts") or []:
-            alt["title"] = fix_reading_title(year_n, alt.get("cite") or "", alt.get("title") or "")
+            alt["title"] = apply_readability(
+                year_n,
+                alt.get("cite") or "",
+                fix_reading_title(year_n, alt.get("cite") or "", alt.get("title") or ""),
+            )
 
     for svc in services:
         if svc.get("slots"):
@@ -1242,7 +1256,11 @@ def apply_title_fixes(year_n, services):
         vigil = svc.get("vigil")
         if vigil:
             for row in (vigil.get("word") or []) + (vigil.get("responses") or []):
-                row["title"] = fix_reading_title(year_n, row.get("cite") or "", row.get("title") or "")
+                row["title"] = apply_readability(
+                    year_n,
+                    row.get("cite") or "",
+                    fix_reading_title(year_n, row.get("cite") or "", row.get("title") or ""),
+                )
             for key in ("epistle", "canticle", "gospel"):
                 fix_one(vigil.get(key))
 
