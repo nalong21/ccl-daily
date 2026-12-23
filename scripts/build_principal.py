@@ -1,0 +1,927 @@
+#!/usr/bin/env python3
+"""Build the draft Principal Service pages under site/principal/.
+
+Reads the seven year files in data/principal/ and writes static HTML.
+Does not touch the daily-readings pages, feast pages, or site data.
+"""
+from __future__ import annotations
+
+import html
+import json
+import os
+import re
+from collections import OrderedDict
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SRC = os.path.join(ROOT, "data", "principal")
+OUT = os.path.join(ROOT, "site", "principal")
+REPORT = os.path.join(ROOT, "reports", "principal-build.txt")
+
+YEARS = [
+    {
+        "n": 1,
+        "file": "year1_A_principal-service.md",
+        "label": "Year 1",
+        "cycle": "A",
+        "gospel": "Matthew",
+        "theme": "The Exodus",
+        "draft": False,
+        "tentative": False,
+        "dates": None,
+        "date_note": "The source file’s earlier first-instance year is not shown.",
+        "frame": "tishrei",
+    },
+    {
+        "n": 2,
+        "file": "year2_B_principal-service.md",
+        "label": "Year 2",
+        "cycle": "B",
+        "gospel": "Mark",
+        "theme": "The Diaspora",
+        "draft": False,
+        "tentative": False,
+        "dates": None,
+        "date_note": "The source file’s earlier first-instance year is not shown.",
+        "frame": "tishrei",
+    },
+    {
+        "n": 3,
+        "file": "year3_C_principal-service.md",
+        "label": "Year 3",
+        "cycle": "C",
+        "gospel": "Luke–Acts",
+        "theme": "The Great Ingathering",
+        "draft": False,
+        "tentative": False,
+        "dates": None,
+        "date_note": "The source file’s earlier first-instance year is not shown.",
+        "frame": "tishrei",
+    },
+    {
+        "n": 4,
+        "file": "year4_A-prime_principal-service.md",
+        "label": "Year 4",
+        "cycle": "A′",
+        "gospel": "Matthew",
+        "theme": "The Exodus, in the Key of Formation and Practice",
+        "draft": True,
+        "tentative": False,
+        "dates": "First instance 2032–33",
+        "date_note": None,
+        "frame": "tishrei",
+    },
+    {
+        "n": 5,
+        "file": "year5_B-prime_principal-service.md",
+        "label": "Year 5",
+        "cycle": "B′",
+        "gospel": "Mark",
+        "theme": "The Diaspora, in the Key of Formation and Conduct",
+        "draft": True,
+        "tentative": False,
+        "dates": "Lead-in 2026–27",
+        "date_note": None,
+        "frame": "tishrei",
+    },
+    {
+        "n": 6,
+        "file": "year6_C-prime_principal-service.md",
+        "label": "Year 6",
+        "cycle": "C′",
+        "gospel": "Luke–Acts",
+        "theme": "The Great Ingathering, in the Key of Formation and Practice",
+        "draft": True,
+        "tentative": False,
+        "dates": "Lead-in 2027–28",
+        "date_note": None,
+        "frame": "tishrei",
+    },
+    {
+        "n": 7,
+        "file": "year7_principal-service.md",
+        "label": "Year Seven",
+        "cycle": "Sabbatical",
+        "gospel": "The journey into God’s rest",
+        "theme": "The Sabbatical Year",
+        "draft": True,
+        "tentative": True,
+        "dates": "First instance 2028–29",
+        "date_note": "Runs from Advent to Christ the King. Placeholder dates from an earlier draft are not shown.",
+        "frame": "advent",
+    },
+]
+
+SMALL = {
+    "a", "an", "the", "and", "or", "of", "to", "in", "on", "for", "from",
+    "with", "by", "at", "as", "but", "nor", "into", "unto", "upon",
+}
+HEAD_RE = re.compile(r"^\*\*(.+?)\*\*(.*)$")
+SECTION_RE = re.compile(r"^##\s+(.+)$")
+CODE_RE = re.compile(r"`\[([A-Z0-9]+)")
+GLOSS_RE = re.compile(r"\*\((.+?)\)\*")
+ALT_SPLIT = re.compile(
+    r"\s+—\s+\*(alt|festal alt|crèche alternative|institution|alt\. epistle|keystone alt|canticle alt):\*\s*",
+    re.I,
+)
+BOOKS = (
+    "Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|"
+    "1 Samuel|2 Samuel|1 Kings|2 Kings|1 Chronicles|2 Chronicles|Ezra|Nehemiah|"
+    "Esther|Job|Psalm|Psalms|Proverbs|Ecclesiastes|Song of Songs|Isaiah|Jeremiah|"
+    "Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|"
+    "Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|"
+    "Romans|1 Corinthians|2 Corinthians|Galatians|Ephesians|Philippians|"
+    "Colossians|1 Thessalonians|2 Thessalonians|1 Timothy|2 Timothy|Titus|"
+    "Philemon|Hebrews|James|1 Peter|2 Peter|1 John|2 John|3 John|Jude|"
+    "Revelation|1 Maccabees|2 Maccabees"
+)
+CITE_RE = re.compile(rf"(?:{BOOKS})\s+\d[\d\w:.,;\-–— ]*")
+
+
+def esc(s: str) -> str:
+    return html.escape(s, quote=True)
+
+
+def slugify(text: str) -> str:
+    text = text.lower().replace("′", "").replace("'", "")
+    text = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+    return text or "service"
+
+
+def title_case_gloss(text: str) -> str:
+    text = text.strip()
+    text = re.sub(r"^(festal proper|seasonal proper|canticle):\s*", "", text, flags=re.I)
+    text = text.strip(" .")
+    if not text:
+        return ""
+    words = text.split()
+    out = []
+    for i, word in enumerate(words):
+        bare = re.sub(r"^[^A-Za-z0-9]+|[^A-Za-z0-9]+$", "", word)
+        if i > 0 and bare.lower() in SMALL and not word[:1].isupper():
+            out.append(word)
+        elif word[:1].islower():
+            out.append(word[:1].upper() + word[1:])
+        else:
+            out.append(word)
+    return " ".join(out)
+
+
+def clean_heading(raw: str, year_n: int = 0) -> str:
+    text = raw.replace("☩", "").strip()
+    text = re.sub(r"\*+", "", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    if year_n == 7:
+        # Placeholder-year dates (including Hebrew-year dates tied to that draft) are not current.
+        text = re.sub(r"\s*\(real Tishri[^)]*\)", "", text)
+        text = re.sub(r"\s*\(Tishri \d+, 5794\)", "", text)
+        text = re.sub(r":\s*the Trumpets proper is on Sun Sep 25", "", text)
+        text = re.sub(r":\s*the Hakhel Service of the Word is on Sun Oct 9", "", text)
+        text = re.sub(r"\s+", " ", text).strip(" :")
+    return text
+
+
+def placement_note(rest: str) -> str:
+    """Keep only short calendar placement notes; drop decision commentary."""
+    notes = re.findall(r"\*\((.+?)\)\*", rest)
+    keep = []
+    for note in notes:
+        low = note.lower()
+        if "draft date" in low:
+            continue
+        if any(k in low for k in (
+            "near tishri", "near tishrei", "sunday", "thursday", "friday",
+            "saturday", "wednesday", "only when", "omitted", "long epiphany",
+            "optional", "christmas", "nov 1", "5-kingdom", "5 kingdom",
+            "weekday", "feast-core", "doorway",
+        )):
+            # Drop notes that are mainly editorial asides.
+            if "facet" in low or "keynote" in low:
+                continue
+            keep.append(note)
+    return "; ".join(keep)
+
+
+def first_gloss(chunk: str) -> str:
+    m = GLOSS_RE.search(chunk)
+    return m.group(1).strip() if m else ""
+
+
+def strip_labels(chunk: str) -> str:
+    chunk = chunk.strip()
+    chunk = re.sub(
+        r"^(First Testament|Psalm|Epistle|Gospel|Wisdom|Canticle):\s*",
+        "",
+        chunk,
+        flags=re.I,
+    )
+    return chunk.strip()
+
+
+def citation_text(chunk: str) -> str:
+    """Citation only: drop glosses, source tags, and trailing commentary."""
+    chunk = strip_labels(chunk)
+    chunk = re.sub(r"`\[[^\]]*\]`", "", chunk)
+    chunk = GLOSS_RE.sub("", chunk)
+    chunk = re.sub(r"\s+", " ", chunk).strip(" ·")
+    # Drop a trailing italic commentary that is not part of the citation.
+    chunk = re.sub(r"\s+\*[^*]+\*\s*$", "", chunk).strip()
+    return chunk
+
+
+def split_alts(chunk: str):
+    """Return (main, [(kind, alt_text), ...])."""
+    parts = ALT_SPLIT.split(chunk)
+    main = parts[0].strip()
+    alts = []
+    i = 1
+    while i + 1 < len(parts):
+        alts.append((parts[i].strip(), parts[i + 1].strip()))
+        i += 2
+    return main, alts
+
+
+def parse_canticle(chunk: str):
+    chunk = strip_labels(chunk)
+    # "Song of the Lamb (Dignus es), Revelation 15:3–4"
+    m = re.match(r"(.+?),\s*((?:%s)\s+.+)$" % BOOKS, chunk)
+    if m:
+        name = m.group(1).strip()
+        name = re.sub(r"\s*\([^)]*\)\s*$", "", name).strip()
+        # Keep a biblical parenthetical such as "(1 Peter)" or "(Revelation 19)".
+        raw_name = m.group(1).strip()
+        if re.search(r"\((?:1 Peter|Revelation \d+|Dignus|Magnificat|Benedictus|Gloria|Ecce|Surge|Quaerite|Cantemus|Exultavit|Philippians|Colossians|Ephesians|1 Chronicles|Deuteronomy)[^)]*\)", raw_name):
+            # Prefer the English song name; keep a short biblical identifier when it is part of the name.
+            eng = re.sub(r"\s*\((?:Dignus es|Magnificat|Benedictus|Gloria in Excelsis|Ecce, Deus|Surge, Illuminare|Quaerite Dominum|Cantemus Domino|Exultavit Cor Meum)\)", "", raw_name)
+            name = eng.strip()
+        cite = citation_text(m.group(2))
+        gloss = first_gloss(chunk)
+        return name, cite, gloss
+    return "", citation_text(chunk), first_gloss(chunk)
+
+
+def reading_from_chunk(chunk: str, slot: str):
+    chunk = chunk.strip()
+    if not chunk:
+        return None
+    # Palm / Passion pairs use " / ".
+    if " / " in chunk and slot in ("psalm", "gospel"):
+        sides = [s.strip() for s in chunk.split(" / ")]
+        readings = []
+        for side in sides:
+            gloss = first_gloss(side)
+            role = gloss if gloss in ("palms", "passion") else ""
+            readings.append({
+                "cite": citation_text(side),
+                "title": role.capitalize() if role else (title_case_gloss(gloss) if gloss else ""),
+                "alts": [],
+                "role": role,
+            })
+        return {"pair": readings}
+
+    main, alts = split_alts(chunk)
+    if slot == "canticle":
+        name, cite, gloss = parse_canticle(main)
+        title = name or title_case_gloss(gloss)
+        alt_items = []
+        for kind, alt in alts:
+            alt_items.append({"kind": kind, "cite": citation_text(alt), "title": title_case_gloss(first_gloss(alt))})
+        return {"cite": cite, "title": title, "alts": alt_items, "canticle_name": name}
+
+    gloss = first_gloss(main)
+    alt_items = []
+    for kind, alt in alts:
+        # Alt may itself contain a further gloss.
+        alt_main, _ = split_alts(alt)
+        alt_items.append({
+            "kind": kind,
+            "cite": citation_text(alt_main),
+            "title": title_case_gloss(first_gloss(alt_main)),
+        })
+    # Gospel alternatives written as "(alt John 20:1–18)"
+    m = re.search(r"\*\(alt\s+([^)]+)\)\*", main)
+    if m and not alt_items:
+        alt_items.append({"kind": "alt", "cite": m.group(1).strip(), "title": ""})
+        main = main[: m.start()] + main[m.end():]
+    return {
+        "cite": citation_text(main),
+        "title": title_case_gloss(gloss) if gloss and gloss not in ("palms", "passion") else "",
+        "alts": alt_items,
+    }
+
+
+def split_slots(line: str):
+    """Split a Principal Service line on middle dots, keeping glosses intact."""
+    # Protect middle dots inside glosses by a temporary marker — glosses here do not use ·.
+    parts = [p.strip() for p in line.split(" · ")]
+    return [p for p in parts if p]
+
+
+def classify_year16(parts):
+    """Map a Year 1–6 reading line onto the five slots."""
+    slots = OrderedDict((k, None) for k in ("first", "psalm", "epistle", "canticle", "gospel"))
+    leftovers = []
+    unlabeled = []
+    for part in parts:
+        low = part.lower()
+        if low.startswith("canticle:") or part.startswith("Canticle:"):
+            slots["canticle"] = part
+        elif low.startswith("first testament:"):
+            slots["first"] = part
+        elif low.startswith("epistle:"):
+            slots["epistle"] = part
+        elif low.startswith("gospel:"):
+            slots["gospel"] = part
+        elif low.startswith("psalm:") or part.startswith("Psalm ") or part.startswith("Psalms "):
+            slots["psalm"] = part
+        else:
+            unlabeled.append(part)
+    # Fill remaining slots in order: first, psalm, epistle, gospel.
+    order = ["first", "psalm", "epistle", "gospel"]
+    for part in unlabeled:
+        placed = False
+        # A canticle used in the psalm slot (Year 3 Advent).
+        if slots["psalm"] is None and re.match(rf"(?:{BOOKS})\s+", strip_labels(part)) and "canticle" in part.lower():
+            slots["psalm"] = part
+            placed = True
+        if placed:
+            continue
+        for key in order:
+            if slots[key] is None:
+                slots[key] = part
+                placed = True
+                break
+        if not placed:
+            leftovers.append(part)
+    return slots, leftovers
+
+
+def parse_vigil(line: str, year_a_vigil: dict | None):
+    vigil = {
+        "word": [],
+        "responses": [],
+        "epistle": None,
+        "canticle": None,
+        "gospel": None,
+        "as_year_a": False,
+    }
+    if "as in Year A" in line:
+        vigil["as_year_a"] = True
+        if year_a_vigil:
+            vigil["word"] = list(year_a_vigil["word"])
+            vigil["responses"] = list(year_a_vigil["responses"])
+    # Word readings
+    m = re.search(r"Vigil of the Word:\*(.+?)(?:\*Responses:\*|$)", line)
+    if m:
+        body = m.group(1)
+        # Responses may follow without a clean split if the regex stopped early.
+        for piece in re.split(r"\s+·\s+", body):
+            piece = piece.strip()
+            if piece:
+                vigil["word"].append({
+                    "cite": citation_text(piece),
+                    "title": title_case_gloss(first_gloss(piece)),
+                })
+    m = re.search(r"\*Responses:\*\s*(.+?)(?:\s+Epistle:|$)", line)
+    if m:
+        body = m.group(1).strip()
+        # "Exodus 15 · Psalm 42 · Psalm 98"
+        for piece in re.split(r"\s+·\s+", body):
+            piece = piece.strip()
+            if piece:
+                vigil["responses"].append({"cite": citation_text(piece), "title": ""})
+    m = re.search(r"Epistle:\s*(.+?)(?:\s+·\s+Canticle:|$)", line)
+    if m:
+        vigil["epistle"] = reading_from_chunk(m.group(1), "epistle")
+    m = re.search(r"Canticle:\s*(.+?)(?:\s+·\s+Gospel:|$)", line)
+    if m:
+        vigil["canticle"] = reading_from_chunk("Canticle: " + m.group(1), "canticle")
+    m = re.search(r"Gospel:\s*(.+)$", line)
+    if m:
+        vigil["gospel"] = reading_from_chunk(m.group(1), "gospel")
+    return vigil
+
+
+def parse_year7_line(line: str):
+    parts = split_slots(line)
+    slots = OrderedDict((k, None) for k in ("first", "psalm", "wisdom", "gospel"))
+    unlabeled = []
+    for part in parts:
+        low = part.lower()
+        if low.startswith("psalm:"):
+            slots["psalm"] = part
+        elif low.startswith("wisdom:"):
+            slots["wisdom"] = part
+        elif low.startswith("gospel:"):
+            slots["gospel"] = part
+        elif low.startswith("first testament:"):
+            slots["first"] = part
+        else:
+            unlabeled.append(part)
+    order = ["first", "gospel"]
+    # First unlabeled is First Testament; last unlabeled after wisdom is Gospel.
+    if unlabeled and slots["first"] is None:
+        slots["first"] = unlabeled.pop(0)
+    if unlabeled and slots["gospel"] is None:
+        slots["gospel"] = unlabeled.pop()
+    leftovers = unlabeled
+    parsed = OrderedDict()
+    for key, chunk in slots.items():
+        parsed[key] = reading_from_chunk(chunk, key) if chunk else None
+    return parsed, leftovers
+
+
+def parse_file(path: str, year_meta: dict, year_a_vigil=None):
+    text = open(path, encoding="utf-8").read().splitlines()
+    services = []
+    section = ""
+    optional = False
+    i = 0
+    pending = None
+    unused_notes = []
+    displaced = []
+    while i < len(text):
+        line = text[i].rstrip()
+        sec = SECTION_RE.match(line)
+        if sec:
+            section = sec.group(1).strip()
+            optional = section.lower().startswith("optional")
+            i += 1
+            continue
+        if line.startswith("**Not used on this calendar**"):
+            unused_notes.append(re.sub(r"\*+", "", line))
+            i += 1
+            continue
+        if line.startswith("*Displaced First Testament"):
+            displaced.append(re.sub(r"\*+", "", line))
+            i += 1
+            continue
+        hm = HEAD_RE.match(line)
+        if hm and not line.startswith("**Flex") and not line.startswith("**Saturday") and not line.startswith("**Calendar") and not line.startswith("**Adopted") and not line.startswith("**The four") and not line.startswith("**Dates") and not line.startswith("**Frame") and not line.startswith("**Not used"):
+            title = clean_heading(hm.group(1), year_meta["n"])
+            rest = hm.group(2)
+            code_m = CODE_RE.search(rest)
+            code = code_m.group(1) if code_m else ""
+            no_set = "no set" in rest.lower() or title.lower().startswith("late-easter")
+            pending = {
+                "title": title,
+                "code": code,
+                "section": section,
+                "optional": optional,
+                "placement": placement_note(rest),
+                "no_set": no_set,
+                "line": "",
+                "vigil": None,
+                "slots": None,
+                "leftovers": [],
+            }
+            i += 1
+            # Reading line is the next non-empty, non-source, non-note line.
+            while i < len(text):
+                nxt = text[i].rstrip()
+                if not nxt or nxt.startswith("*Source:*") or nxt.startswith("*Continuity") or nxt.startswith("*Distinction") or nxt.startswith("*Note:*") or nxt.startswith("*Keynote"):
+                    i += 1
+                    if nxt.startswith("*Source:*") or nxt.startswith("*Continuity") or nxt.startswith("*Keynote"):
+                        # Year 7 source lines follow the reading; keep scanning only blanks/sources until next heading.
+                        continue
+                    continue
+                if nxt.startswith("## ") or HEAD_RE.match(nxt) or nxt.startswith("*Displaced"):
+                    break
+                if nxt.startswith("*Vigil") or "Canticle:" in nxt or " · " in nxt or nxt.startswith("Vigil"):
+                    pending["line"] = nxt
+                    i += 1
+                    break
+                # A wrapped note line that is not a reading.
+                i += 1
+            services.append(pending)
+            pending = None
+            continue
+        i += 1
+
+    # Second pass: parse reading lines.
+    parsed = []
+    for svc in services:
+        if svc["no_set"] or not svc["line"]:
+            parsed.append(svc)
+            continue
+        line = svc["line"]
+        if line.startswith("*Vigil") or line.startswith("Vigil"):
+            svc["vigil"] = parse_vigil(line, year_a_vigil)
+            parsed.append(svc)
+            continue
+        if year_meta["n"] == 7:
+            slots, leftovers = parse_year7_line(line)
+            svc["slots"] = slots
+            svc["leftovers"] = leftovers
+        else:
+            raw_slots, leftovers = classify_year16(split_slots(line))
+            slots = OrderedDict()
+            for key, chunk in raw_slots.items():
+                slots[key] = reading_from_chunk(chunk, key) if chunk else None
+            svc["slots"] = slots
+            svc["leftovers"] = leftovers
+        parsed.append(svc)
+    return parsed, unused_notes, displaced
+
+
+def anchor_for(svc, used):
+    if svc["code"]:
+        base = svc["code"].lower()
+    else:
+        short = re.split(r"\s*[—:]\s*", svc["title"], maxsplit=1)[0]
+        base = slugify(short)
+    anchor = base
+    n = 2
+    while anchor in used:
+        anchor = f"{base}-{n}"
+        n += 1
+    used.add(anchor)
+    return anchor
+
+
+def alt_html(alts):
+    if not alts:
+        return ""
+    bits = []
+    for alt in alts:
+        label = alt["kind"]
+        cite = alt["cite"]
+        title = f" — {esc(alt['title'])}" if alt.get("title") else ""
+        bits.append(f'<span class="alt">{esc(label)}: {esc(cite)}{title}</span>')
+    return "".join(bits)
+
+
+def cell_title(reading):
+    if not reading:
+        return ""
+    if "pair" in reading:
+        return "<br>".join(esc(p["title"] or "—") for p in reading["pair"])
+    return esc(reading.get("title") or "")
+
+
+def cell_cite(reading):
+    if not reading:
+        return ""
+    if "pair" in reading:
+        bits = []
+        for p in reading["pair"]:
+            role = f'<span class="role">{esc(p["role"])}</span> ' if p.get("role") else ""
+            bits.append(role + esc(p["cite"]))
+        return "<br>".join(bits)
+    cite = esc(reading.get("cite") or "")
+    # Multiple citations already joined by semicolons in the source stay as written.
+    return cite + alt_html(reading.get("alts") or [])
+
+
+def table_html(svc, columns):
+    slots = svc["slots"]
+    keys = [c[0] for c in columns]
+    head = "".join(f"<th>{esc(c[1])}</th>" for c in columns)
+    title_cells = [cell_title(slots.get(k)) for k in keys]
+    titles = "".join(f"<td>{cell}</td>" for cell in title_cells)
+    cites = "".join(f"<td class=\"cite\">{cell_cite(slots.get(k))}</td>" for k in keys)
+    title_row = f"<tr class=\"titles\">{titles}</tr>" if any(title_cells) else ""
+    # Mobile stacked fallback, same data.
+    stacked = []
+    for key, label in columns:
+        reading = slots.get(key)
+        stacked.append(
+            "<div class=\"slot\">"
+            f"<p class=\"slot-name\">{esc(label)}</p>"
+            f"<p class=\"slot-title\">{cell_title(reading) or '—'}</p>"
+            f"<p class=\"slot-cite\">{cell_cite(reading)}</p>"
+            "</div>"
+        )
+    return (
+        '<div class="tablewrap"><table class="lection">'
+        f"<thead><tr>{head}</tr></thead>"
+        f"<tbody>{title_row}<tr class=\"cites\">{cites}</tr></tbody>"
+        "</table></div>"
+        f'<div class="stack">{"".join(stacked)}</div>'
+    )
+
+
+def vigil_html(vigil):
+    def items(rows):
+        out = []
+        for row in rows:
+            title = f" — {esc(row['title'])}" if row.get("title") else ""
+            out.append(f"<li>{esc(row['cite'])}{title}</li>")
+        return "".join(out)
+
+    note = ""
+    if vigil.get("as_year_a"):
+        note = '<p class="quiet-note">The vigil readings of the Word are the Year 1 readings, as this year’s file directs.</p>'
+    ep = vigil.get("epistle") or {}
+    ca = vigil.get("canticle") or {}
+    go = vigil.get("gospel") or {}
+    return (
+        note
+        + '<div class="vigil">'
+        + "<h3>Vigil of the Word</h3><ol>" + items(vigil.get("word") or []) + "</ol>"
+        + "<h3>Responses</h3><ol>" + items(vigil.get("responses") or []) + "</ol>"
+        + "<table class=\"lection\"><thead><tr><th>Epistle</th><th>Canticle</th><th>Gospel</th></tr></thead><tbody>"
+        + f"<tr class=\"titles\"><td>{esc(ep.get('title') or '')}</td><td>{esc(ca.get('title') or '')}</td><td>{esc(go.get('title') or '')}</td></tr>"
+        + f"<tr class=\"cites\"><td class=\"cite\">{esc(ep.get('cite') or '')}</td><td class=\"cite\">{esc(ca.get('cite') or '')}</td><td class=\"cite\">{esc(go.get('cite') or '')}</td></tr>"
+        + "</tbody></table></div>"
+    )
+
+
+def page_shell(title, body, year_nav=True):
+    nav = ""
+    if year_nav:
+        links = " · ".join(
+            f'<a href="year-{y["n"]}.html">{esc(y["label"])}</a>' for y in YEARS
+        )
+        nav = f'<nav class="yearnav" aria-label="Years">{links}</nav>'
+    return f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(title)}</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="principal.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M7 1h2v4h4v2H9v8H7V7H3V5h4z' fill='%237a2e2e'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="masthead">
+  <p class="series">Covenant Coherence Lectionary</p>
+  <p class="sub">Principal Service · draft</p>
+</header>
+{nav}
+{body}
+<footer>
+  <p>Draft pages for the seven-year Principal Service. Citations follow the year files. These pages are separate from the daily readings.</p>
+</footer>
+</body>
+</html>
+"""
+
+
+def year_status(meta):
+    bits = []
+    if meta["draft"]:
+        bits.append("Draft")
+    if meta["tentative"]:
+        bits.append("Tentative")
+    if meta["dates"]:
+        bits.append(meta["dates"])
+    return " · ".join(bits)
+
+
+def render_year(meta, services):
+    columns = (
+        [("first", "First Testament"), ("psalm", "Psalm"), ("wisdom", "Wisdom"), ("gospel", "Gospel")]
+        if meta["n"] == 7
+        else [("first", "First Testament"), ("psalm", "Psalm"), ("epistle", "Epistle"), ("canticle", "Canticle"), ("gospel", "Gospel")]
+    )
+    used = set()
+    toc = []
+    blocks = []
+    current_section = None
+    for svc in services:
+        anchor = anchor_for(svc, used)
+        svc["anchor"] = anchor
+        if svc["section"] != current_section:
+            current_section = svc["section"]
+            blocks.append(f'<h2 id="{esc(slugify(current_section))}">{esc(current_section)}</h2>')
+        toc.append(f'<a href="#{esc(anchor)}">{esc(svc["title"])}</a>')
+        place = f'<p class="place">{esc(svc["placement"])}</p>' if svc["placement"] else ""
+        opt = '<p class="place">Optional feast-day proper</p>' if svc["optional"] else ""
+        if svc["no_set"]:
+            body = '<p class="quiet-note">No set is appointed for this slot.</p>'
+        elif svc.get("vigil"):
+            body = vigil_html(svc["vigil"])
+        elif svc.get("slots"):
+            body = table_html(svc, columns)
+        else:
+            body = '<p class="quiet-note">No reading line was found for this service.</p>'
+        blocks.append(
+            f'<article class="service" id="{esc(anchor)}">'
+            f'<h3 class="service-title">{esc(svc["title"])}</h3>'
+            f"{opt}{place}{body}</article>"
+        )
+    status = year_status(meta)
+    status_html = f'<p class="status">{esc(status)}</p>' if status else ""
+    date_note = f'<p class="status">{esc(meta["date_note"])}</p>' if meta["date_note"] else ""
+    frame = (
+        "First Testament · Psalm · Wisdom · Gospel. Wisdom stands in the place of the Epistle. There is no separate canticle."
+        if meta["n"] == 7
+        else "First Testament · Psalm · Epistle · Canticle · Gospel."
+    )
+    body = f"""
+<main>
+<p class="crumb"><a href="./">All years</a></p>
+<header class="yearhead" id="year-{meta['n']}">
+  <h1>{esc(meta['label'])} ({esc(meta['cycle'])})</h1>
+  <p class="theme">{esc(meta['gospel'])} · {esc(meta['theme'])}</p>
+  {status_html}
+  {date_note}
+  <p class="frame">{esc(frame)}</p>
+</header>
+<nav class="toc" aria-label="Services">{' · '.join(toc)}</nav>
+{''.join(blocks)}
+</main>
+"""
+    return page_shell(f"{meta['label']} Principal Service — Covenant Coherence Lectionary", body)
+
+
+def render_index(all_services):
+    cards = []
+    for meta in YEARS:
+        status = year_status(meta)
+        status_html = f'<span class="status">{esc(status)}</span>' if status else ""
+        n = len(all_services[meta["n"]])
+        cards.append(
+            f'<li id="year-{meta["n"]}"><a href="year-{meta["n"]}.html">{esc(meta["label"])} ({esc(meta["cycle"])})</a>'
+            f' — {esc(meta["theme"])} {status_html}'
+            f'<span class="count">{n} services</span></li>'
+        )
+    body = f"""
+<main>
+<header class="yearhead">
+  <h1>Principal Service</h1>
+  <p class="theme">Lections for each service of the seven-year lectionary</p>
+  <p class="status">Draft. Years 4–6 and Year Seven are still drafts. Year Seven is tentative.</p>
+</header>
+<p class="intro">Each year lists its Principal Service propers. Years 1–6 begin with the autumn feasts. Year Seven runs from Advent to Christ the King, and its columns are First Testament, Psalm, Wisdom, and Gospel.</p>
+<ol class="years">
+{''.join(cards)}
+</ol>
+</main>
+"""
+    return page_shell("Principal Service — Covenant Coherence Lectionary", body, year_nav=True)
+
+
+CSS = """\
+:root{--ink:#2a2622;--muted:#7a716a;--rule:#e4ddd3;--paper:#fbf8f3;--accent:#7a2e2e;--measure:52rem}
+@media (prefers-color-scheme:dark){:root{--ink:#e8e2d9;--muted:#a39a90;--rule:#3a352f;--paper:#1c1a17;--accent:#d49a8a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;font-size:1.05rem;line-height:1.55}
+a{color:var(--accent)}
+.masthead,main,footer,.yearnav{max-width:var(--measure);margin:0 auto;padding:0 1.1rem}
+.masthead{text-align:center;padding-top:1.6rem}
+.series{margin:0;font-variant:small-caps;letter-spacing:.08em;font-size:1.1rem}
+.sub{margin:.1rem 0 .6rem;color:var(--muted);font-style:italic}
+.yearnav{text-align:center;font-size:.92rem;color:var(--muted);padding-bottom:.4rem}
+.yearnav a{color:var(--muted);text-decoration:none;margin:0 .15rem}
+.yearnav a:hover{color:var(--accent)}
+.crumb{text-align:center;font-size:.9rem}
+.yearhead{text-align:center;margin:1.2rem 0 1rem}
+.yearhead h1{font-weight:normal;font-size:1.7rem;margin:.2rem 0}
+.theme,.frame,.status,.intro,.place{text-align:center;color:var(--muted);margin:.25rem 0}
+.status{font-style:italic;font-size:.95rem}
+.frame{font-size:.95rem}
+.years{padding-left:1.2rem}
+.years li{margin:.55rem 0}
+.years .status,.years .count{display:block;color:var(--muted);font-size:.9rem;font-style:italic}
+.toc{font-size:.88rem;line-height:1.7;color:var(--muted);margin:1rem 0 1.5rem;text-align:center}
+.toc a{color:var(--muted)}
+h2{font-weight:normal;font-variant:small-caps;letter-spacing:.06em;font-size:1.05rem;color:var(--accent);text-align:center;margin:2.2rem 0 .4rem}
+.service{margin:1.6rem 0 2rem}
+.service-title{font-weight:normal;font-size:1.2rem;text-align:center;margin:.2rem 0 .6rem}
+.tablewrap{overflow-x:auto;margin:.4rem 0}
+table.lection{border-collapse:collapse;width:100%;min-width:40rem;background:transparent}
+table.lection th,table.lection td{border:1px solid var(--ink);padding:.45rem .4rem;text-align:center;vertical-align:middle;font-weight:normal}
+table.lection th{font-variant:small-caps;letter-spacing:.04em;font-size:.92rem}
+table.lection tr.titles td{font-size:.95rem}
+table.lection td.cite{font-size:.95rem}
+.alt{display:block;margin-top:.25rem;color:var(--muted);font-style:italic;font-size:.85rem}
+.role{font-style:italic;color:var(--muted);font-size:.85rem}
+.quiet-note{text-align:center;color:var(--muted);font-style:italic}
+.vigil h3{font-weight:normal;text-align:center;font-size:1rem;color:var(--muted);font-variant:small-caps}
+.vigil ol{max-width:28rem;margin:.2rem auto 1rem}
+.stack{display:none}
+footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:1rem;padding-bottom:2rem;font-size:.85rem;color:var(--muted);text-align:center}
+@media (max-width:40rem){
+  .tablewrap{display:none}
+  .stack{display:block;border:1px solid var(--ink)}
+  .slot{border-top:1px solid var(--ink);padding:.55rem .7rem;text-align:center}
+  .slot:first-child{border-top:0}
+  .slot-name{margin:0;font-variant:small-caps;letter-spacing:.04em;color:var(--muted);font-size:.85rem}
+  .slot-title{margin:.15rem 0;font-size:.98rem}
+  .slot-cite{margin:.1rem 0 0}
+}
+"""
+
+
+def collect_untitled(meta, services):
+    missing = []
+    slot_names = {
+        "first": "First Testament",
+        "psalm": "Psalm",
+        "epistle": "Epistle",
+        "canticle": "Canticle",
+        "wisdom": "Wisdom",
+        "gospel": "Gospel",
+    }
+    for svc in services:
+        if svc.get("no_set"):
+            missing.append(f"Year {meta['n']}: {svc['title']} — service has no set")
+            continue
+        if svc.get("vigil"):
+            v = svc["vigil"]
+            for row in (v.get("word") or []) + (v.get("responses") or []):
+                if not row.get("title"):
+                    missing.append(f"Year {meta['n']}: {svc['title']} — vigil {row['cite']}")
+            for key in ("epistle", "canticle", "gospel"):
+                reading = v.get(key)
+                if reading and not reading.get("title"):
+                    missing.append(f"Year {meta['n']}: {svc['title']} — {key} {reading.get('cite')}")
+            continue
+        slots = svc.get("slots") or {}
+        for key, reading in slots.items():
+            if not reading:
+                missing.append(f"Year {meta['n']}: {svc['title']} — {slot_names[key]} missing")
+                continue
+            if "pair" in reading:
+                for p in reading["pair"]:
+                    if not p.get("title") and p.get("role") not in ("palms", "passion"):
+                        missing.append(f"Year {meta['n']}: {svc['title']} — {slot_names[key]} {p.get('cite')}")
+                continue
+            if not reading.get("title"):
+                missing.append(
+                    f"Year {meta['n']}: {svc['title']} — {slot_names[key]} {reading.get('cite')}"
+                )
+    return missing
+
+
+def main():
+    os.makedirs(OUT, exist_ok=True)
+    year_a_vigil = None
+    all_services = {}
+    report = []
+    untitled = []
+    leftovers = []
+    for meta in YEARS:
+        path = os.path.join(SRC, meta["file"])
+        services, unused, displaced = parse_file(path, meta, year_a_vigil)
+        if meta["n"] == 1:
+            for svc in services:
+                if svc.get("vigil"):
+                    year_a_vigil = svc["vigil"]
+                    break
+        # Re-parse years 2 and 3 now that Year 1 vigil is known.
+        if meta["n"] in (2, 3):
+            services, unused, displaced = parse_file(path, meta, year_a_vigil)
+        all_services[meta["n"]] = services
+        html_out = render_year(meta, services)
+        out_path = os.path.join(OUT, f"year-{meta['n']}.html")
+        with open(out_path, "w", encoding="utf-8") as fh:
+            fh.write(html_out)
+        untitled.extend(collect_untitled(meta, services))
+        for svc in services:
+            if svc.get("leftovers"):
+                leftovers.append(f"Year {meta['n']} {svc['title']}: {svc['leftovers']}")
+            if not svc.get("slots") and not svc.get("vigil") and not svc.get("no_set"):
+                leftovers.append(f"Year {meta['n']} {svc['title']}: no parsed readings")
+        report.append(f"Year {meta['n']}: {len(services)} services")
+        if unused:
+            report.append("  unused: " + " | ".join(unused))
+        if displaced:
+            report.append(f"  displaced First Testament notes omitted from tables: {len(displaced)}")
+
+    with open(os.path.join(OUT, "index.html"), "w", encoding="utf-8") as fh:
+        fh.write(render_index(all_services))
+    with open(os.path.join(OUT, "principal.css"), "w", encoding="utf-8") as fh:
+        fh.write(CSS)
+
+    # Stable link list for the report.
+    links = ["principal/", "principal/index.html"]
+    for meta in YEARS:
+        links.append(f"principal/year-{meta['n']}.html")
+        links.append(f"principal/year-{meta['n']}.html#year-{meta['n']}")
+        for svc in all_services[meta["n"]]:
+            links.append(f"principal/year-{meta['n']}.html#{svc['anchor']}")
+    with open(os.path.join(ROOT, "reports", "principal-links.txt"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(links) + "\n")
+    with open(os.path.join(ROOT, "reports", "principal-untitled.txt"), "w", encoding="utf-8") as fh:
+        fh.write("\n".join(untitled) + "\n")
+
+    report.append(f"Untitled slots: {len(untitled)}")
+    report.append(f"Parse leftovers: {len(leftovers)}")
+    report.extend(leftovers)
+    os.makedirs(os.path.dirname(REPORT), exist_ok=True)
+    with open(REPORT, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(report) + "\n")
+    # Machine-readable dump for verification.
+    dump = {}
+    for n, services in all_services.items():
+        dump[str(n)] = [
+            {
+                "title": s["title"],
+                "anchor": s.get("anchor"),
+                "code": s["code"],
+                "line": s["line"],
+                "no_set": s["no_set"],
+            }
+            for s in services
+        ]
+    with open(os.path.join(ROOT, "reports", "principal-services.json"), "w", encoding="utf-8") as fh:
+        json.dump(dump, fh, ensure_ascii=False, indent=2)
+    print("\n".join(report))
+
+
+if __name__ == "__main__":
+    main()

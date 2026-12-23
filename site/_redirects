@@ -3,3 +3,4 @@
 /v2/       /          301!
 /v2/*      /:splat    301!
 /feasts    /feasts/   301
+/principal    /principal/   301
