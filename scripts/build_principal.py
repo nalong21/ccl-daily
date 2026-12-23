@@ -847,7 +847,10 @@ def render_year(meta, services):
   {date_note}
   <p class="frame">{esc(frame)}</p>
 </header>
-<nav class="toc" aria-label="Services">{' · '.join(toc)}</nav>
+<details class="toc">
+<summary>Services</summary>
+<nav aria-label="Services">{' · '.join(toc)}</nav>
+</details>
 {''.join(blocks)}
 </main>
 """
@@ -904,7 +907,13 @@ a{color:var(--accent)}
 .years{padding-left:1.2rem}
 .years li{margin:.55rem 0}
 .years .status,.years .count{display:block;color:var(--muted);font-size:.9rem;font-style:italic}
-.toc{font-size:.88rem;line-height:1.7;color:var(--muted);margin:1rem 0 1.5rem;text-align:center}
+.toc{margin:.5rem 0 1.5rem;text-align:center}
+.toc summary{display:block;cursor:pointer;list-style:none;font-variant:small-caps;letter-spacing:.06em;font-size:.95rem;color:var(--muted);padding:.4rem .6rem;min-height:2.4rem}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::before{content:"+\2002"}
+.toc[open]>summary::before{content:"\2013\2002"}
+.toc[open]>summary{color:var(--accent)}
+.toc nav{font-size:.88rem;line-height:1.7;color:var(--muted);margin:.2rem 0 0;text-align:center}
 .toc a{color:var(--muted)}
 h2{font-weight:normal;font-variant:small-caps;letter-spacing:.06em;font-size:1.05rem;color:var(--accent);text-align:center;margin:2.2rem 0 .4rem}
 .service{margin:1.6rem 0 2rem}
