@@ -143,6 +143,11 @@ def esc(s: str) -> str:
     return html.escape(s, quote=True)
 
 
+def display_text(text: str) -> str:
+    """Visible wording only. Anchor ids stay based on the source text."""
+    return (text or "").replace("Booths", "Tabernacles")
+
+
 def slugify(text: str) -> str:
     text = text.lower().replace("′", "").replace("'", "")
     text = re.sub(r"[^a-z0-9]+", "-", text).strip("-")
@@ -692,7 +697,7 @@ def alt_html(alts):
     for alt in alts:
         label = alt["kind"]
         cite = alt["cite"]
-        title = f" — {esc(alt['title'])}" if alt.get("title") else ""
+        title = f" — {esc(display_text(alt['title']))}" if alt.get("title") else ""
         bits.append(f'<span class="alt">{esc(label)}: {esc(cite)}{title}</span>')
     return "".join(bits)
 
@@ -701,8 +706,8 @@ def cell_title(reading):
     if not reading:
         return ""
     if "pair" in reading:
-        return "<br>".join(esc(p["title"]) for p in reading["pair"] if p.get("title"))
-    return esc(reading.get("title") or "")
+        return "<br>".join(esc(display_text(p["title"])) for p in reading["pair"] if p.get("title"))
+    return esc(display_text(reading.get("title") or ""))
 
 
 def cell_cite(reading):
@@ -751,7 +756,7 @@ def vigil_html(vigil):
     def items(rows):
         out = []
         for row in rows:
-            title = f" — {esc(row['title'])}" if row.get("title") else ""
+            title = f" — {esc(display_text(row['title']))}" if row.get("title") else ""
             out.append(f"<li>{esc(row['cite'])}{title}</li>")
         return "".join(out)
 
@@ -767,7 +772,7 @@ def vigil_html(vigil):
         + "<h3>Vigil of the Word</h3><ol>" + items(vigil.get("word") or []) + "</ol>"
         + "<h3>Responses</h3><ol>" + items(vigil.get("responses") or []) + "</ol>"
         + "<table class=\"lection\"><thead><tr><th>Epistle</th><th>Canticle</th><th>Gospel</th></tr></thead><tbody>"
-        + f"<tr class=\"titles\"><td>{esc(ep.get('title') or '')}</td><td>{esc(ca.get('title') or '')}</td><td>{esc(go.get('title') or '')}</td></tr>"
+        + f"<tr class=\"titles\"><td>{esc(display_text(ep.get('title') or ''))}</td><td>{esc(display_text(ca.get('title') or ''))}</td><td>{esc(display_text(go.get('title') or ''))}</td></tr>"
         + f"<tr class=\"cites\"><td class=\"cite\">{esc(ep.get('cite') or '')}</td><td class=\"cite\">{esc(ca.get('cite') or '')}</td><td class=\"cite\">{esc(go.get('cite') or '')}</td></tr>"
         + "</tbody></table></div>"
     )
@@ -1283,8 +1288,8 @@ def render_year(meta, services):
             heading = current_section
             if heading.startswith("Tishrei — "):
                 heading = "The Fall Festivals — " + heading[len("Tishrei — "):]
-            blocks.append(f'<h2 id="{esc(slugify(current_section))}">{esc(heading)}</h2>')
-        toc.append(f'<a href="#{esc(anchor)}">{esc(svc["title"])}</a>')
+            blocks.append(f'<h2 id="{esc(slugify(current_section))}">{esc(display_text(heading))}</h2>')
+        toc.append(f'<a href="#{esc(anchor)}">{esc(display_text(svc["title"]))}</a>')
         place = f'<p class="place">{esc(svc["placement"])}</p>' if svc["placement"] else ""
         opt = '<p class="place">Optional feast-day proper</p>' if svc["optional"] else ""
         if svc["no_set"]:
@@ -1297,7 +1302,7 @@ def render_year(meta, services):
             body = '<p class="quiet-note">No reading line was found for this service.</p>'
         blocks.append(
             f'<article class="service" id="{esc(anchor)}">'
-            f'<h3 class="service-title">{esc(svc["title"])}</h3>'
+            f'<h3 class="service-title">{esc(display_text(svc["title"]))}</h3>'
             f"{opt}{place}{body}</article>"
         )
     status = year_status(meta)

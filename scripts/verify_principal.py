@@ -9,7 +9,7 @@ import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_principal import clean_heading
+from build_principal import clean_heading, display_text
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "data", "principal")
@@ -88,7 +88,7 @@ def citations(text):
 
 def article_html(page, title):
     # Find the article whose heading matches the service title.
-    needle = f'<h3 class="service-title">{html.escape(title)}</h3>'
+    needle = f'<h3 class="service-title">{html.escape(display_text(title))}</h3>'
     i = page.find(needle)
     if i < 0:
         return None
