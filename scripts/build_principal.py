@@ -910,8 +910,8 @@ a{color:var(--accent)}
 .toc{margin:.5rem 0 1.5rem;text-align:center}
 .toc summary{display:block;cursor:pointer;list-style:none;font-variant:small-caps;letter-spacing:.06em;font-size:.95rem;color:var(--muted);padding:.4rem .6rem;min-height:2.4rem}
 .toc summary::-webkit-details-marker{display:none}
-.toc summary::before{content:"+\2002"}
-.toc[open]>summary::before{content:"\2013\2002"}
+.toc summary::before{content:"+ "}
+.toc[open]>summary::before{content:"– "}
 .toc[open]>summary{color:var(--accent)}
 .toc nav{font-size:.88rem;line-height:1.7;color:var(--muted);margin:.2rem 0 0;text-align:center}
 .toc a{color:var(--muted)}
