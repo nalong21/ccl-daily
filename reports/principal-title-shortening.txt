@@ -2,9 +2,9 @@ Principal Service reading titles: shortening report
 Titles are trimmed in scripts/build_principal.py. No words are added.
 A flag means the trim dropped a clause or phrase, so the shorter title should be reviewed.
 
-Distinct titles shortened: 549
-Of those, flagged as dropping meaning: 538
-Titles left long: 66
+Distinct titles shortened: 543
+Of those, flagged as dropping meaning: 532
+Titles left long: 67
 
 Changed titles (before -> after)
 
@@ -16,7 +16,7 @@ The Two Goats; the Scapegoat Bears Away Iniquity -> The Two Goats  [drops meanin
     dropped later clause: the Scapegoat Bears Away Iniquity
 Song of the Servant (1 Peter) -> Song of the Servant
     dropped parenthetical (1 Peter)
-No More "the LORD Liveth, That Brought Up Israel Out of Egypt," but "out of the Land of the North, and from All the Lands"; the Gentiles Shall Come from the Ends of the Earth — the Cycle's Spine, Read at Its Tabernacles -> No More "the LORD Liveth, That Brought Up Israel Out of Egypt," but "out of the Land of the North, and from All the Lands"  [drops meaning]
+No More "the LORD Liveth, That Brought Up Israel Out of Egypt," but "Out of the Land of the North, and from All the Lands"; the Gentiles Shall Come from the Ends of the Earth — the Cycle's Spine, Read at Its Tabernacles -> No More "the LORD Liveth, That Brought Up Israel Out of Egypt," but "Out of the Land of the North, and from All the Lands"  [drops meaning]
     dropped dash tail: the Cycle's Spine, Read at Its Tabernacles; dropped later clause: the Gentiles Shall Come from the Ends of the Earth
 The Multitude with Palms; He That Sitteth on the Throne Shall Dwell Among Them -> The Multitude with Palms  [drops meaning]
     dropped later clause: He That Sitteth on the Throne Shall Dwell Among Them
@@ -48,8 +48,8 @@ He That Soweth Bountifully; Thanks Be unto God for His Unspeakable Gift -> He Th
     dropped later clause: Thanks Be unto God for His Unspeakable Gift
 Consider the Lilies; Seek Ye First the Kingdom -> Consider the Lilies  [drops meaning]
     dropped later clause: Seek Ye First the Kingdom
-Woe to the Shepherds That Scatter; I Will Gather the Remnant of My Flock Out of All Countries; the Righteous Branch; and Again: No More "out of the Land of Egypt," but "out of the North Country, and from All Countries" — the Spine Completed -> Woe to the Shepherds That Scatter  [drops meaning]
-    dropped dash tail: the Spine Completed; dropped later clause: I Will Gather the Remnant of My Flock Out of All Countries; the Righteous Branch; and Again: No More "out of the Land of Egypt," but "out of the North Country, and from All Countries"
+Woe to the Shepherds That Scatter; I Will Gather the Remnant of My Flock Out of All Countries; the Righteous Branch; and Again: No More "Out of the Land of Egypt," but "Out of the North Country, and from All Countries" — the Spine Completed -> Woe to the Shepherds That Scatter  [drops meaning]
+    dropped dash tail: the Spine Completed; dropped later clause: I Will Gather the Remnant of My Flock Out of All Countries; the Righteous Branch; and Again: No More "Out of the Land of Egypt," but "Out of the North Country, and from All Countries"
 Song of Christ (Philippians) -> Song of Christ
     dropped parenthetical (Philippians)
 The Root of Jesse; an Ensign for the People; He Shall Gather the Dispersed of Judah from the Four Corners of the Earth -> The Root of Jesse  [drops meaning]
@@ -146,8 +146,8 @@ Not Willing That Any Should Perish, but That All Should Come to Repentance; New 
     dropped later clause: New Heavens and a New Earth; dropped relative clause: That All Should Come to Repentance
 Go into the Highways, and as Many as Ye Shall Find, Bid to the Marriage -> Go into the Highways  [drops meaning]
     dropped text after comma: and as Many as Ye Shall Find, Bid to the Marriage
-The Golden Candlestick: "not by Might, nor by Power, but by My Spirit" -> The Golden Candlestick  [drops meaning]
-    dropped later clause: "not by Might, nor by Power, but by My Spirit"
+The Golden Candlestick: "Not by Might, nor by Power, but by My Spirit" -> The Golden Candlestick  [drops meaning]
+    dropped later clause: "Not by Might, nor by Power, but by My Spirit"
 Fear Them Not; Nothing Covered That Shall Not Be Revealed -> Fear Them Not  [drops meaning]
     dropped later clause: Nothing Covered That Shall Not Be Revealed
 Behold the Lamb of God Who Takes Away the Sin of the World -> Behold the Lamb of God  [drops meaning]
@@ -286,7 +286,7 @@ A Propitiation by His Blood; for All Who Believe, No Distinction -> A Propitiati
     dropped later clause: for All Who Believe, No Distinction
 The Tax Collector: "God, Be Merciful to Me, a Sinner" — He Went Home Justified -> The Tax Collector  [drops meaning]
     dropped dash tail: He Went Home Justified; dropped later clause: "God, Be Merciful to Me, a Sinner"
-No Longer "as the LORD Lives Who Brought Israel Out of Egypt," but "who Brought Them from the North Country and All the Lands" — the Ingathering That Surpasses the Exodus -> No Longer "as the LORD Lives Who Brought Israel Out of Egypt," but "who Brought Them from the North Country and All the Lands"  [drops meaning]
+No Longer "as the LORD Lives Who Brought Israel Out of Egypt," but "Who Brought Them from the North Country and All the Lands" — the Ingathering That Surpasses the Exodus -> No Longer "as the LORD Lives Who Brought Israel Out of Egypt," but "Who Brought Them from the North Country and All the Lands"  [drops meaning]
     dropped dash tail: the Ingathering That Surpasses the Exodus
 The Keystone: Chosen Before the Foundation; to Gather Up All Things in Christ, in Heaven and on Earth; the Gentiles Also Sealed with the Spirit -> The Keystone: Chosen Before the Foundation  [drops meaning]
     dropped later clause: to Gather Up All Things in Christ, in Heaven and on Earth; the Gentiles Also Sealed with the Spirit
@@ -310,14 +310,14 @@ To Him Which Led His People Through the Wilderness… Who Giveth Food to All Fle
     dropped relative clause: Who Giveth Food to All Flesh; dropped text after ellipsis
 We Are Here in a Desert Place; He Blessed Them, and Brake; and They Did Eat, and Were All Filled -> We Are Here in a Desert Place  [drops meaning]
     dropped later clause: He Blessed Them, and Brake; and They Did Eat, and Were All Filled
-The Righteous Branch Shall Reign; and Again: No Longer "who Brought Israel Out of Egypt," but "who Brought Them from the North Country and All the Lands" — the Spine Completed -> The Righteous Branch Shall Reign  [drops meaning]
-    dropped dash tail: the Spine Completed; dropped later clause: and Again: No Longer "who Brought Israel Out of Egypt," but "who Brought Them from the North Country and All the Lands"
+The Righteous Branch Shall Reign; and Again: No Longer "Who Brought Israel Out of Egypt," but "Who Brought Them from the North Country and All the Lands" — the Spine Completed -> The Righteous Branch Shall Reign  [drops meaning]
+    dropped dash tail: the Spine Completed; dropped later clause: and Again: No Longer "Who Brought Israel Out of Egypt," but "Who Brought Them from the North Country and All the Lands"
 Seated Far Above All Rule; Head Over All Things for the Church -> Seated Far Above All Rule  [drops meaning]
     dropped later clause: Head Over All Things for the Church
 He Has Transferred Us into the Kingdom of His Beloved Son; Through Him to Reconcile All Things, Making Peace by the Blood of His Cross -> He Has Transferred Us into the Kingdom of His Beloved Son  [drops meaning]
     dropped later clause: Through Him to Reconcile All Things, Making Peace by the Blood of His Cross
-The King's First Act of Ingathering, from the Cross: "today You Will Be with Me in Paradise" -> The King's First Act of Ingathering, from the Cross  [drops meaning]
-    dropped later clause: "today You Will Be with Me in Paradise"
+The King's First Act of Ingathering, from the Cross: "Today You Will Be with Me in Paradise" -> The King's First Act of Ingathering, from the Cross  [drops meaning]
+    dropped later clause: "Today You Will Be with Me in Paradise"
 The Son of Man Coming; Stand Up, Your Redemption Draws Near -> The Son of Man Coming  [drops meaning]
     dropped later clause: Stand Up, Your Redemption Draws Near
 The Messenger Who Prepares the Way; the Refiner -> The Messenger Who Prepares the Way  [drops meaning]
@@ -340,8 +340,8 @@ As the Bridegroom Rejoices Over the Bride, So Shall Your God Rejoice Over You ->
     dropped text after comma: So Shall Your God Rejoice Over You
 Ezra Reads the Law; This Day Is Holy; the Joy of the LORD Is Your Strength -> Ezra Reads the Law  [drops meaning]
     dropped later clause: This Day Is Holy; the Joy of the LORD Is Your Strength
-The Nazareth Sermon; the Jubilee; "today This Scripture Is Fulfilled" -> The Nazareth Sermon  [drops meaning]
-    dropped later clause: the Jubilee; "today This Scripture Is Fulfilled"
+The Nazareth Sermon; the Jubilee; "Today This Scripture Is Fulfilled" -> The Nazareth Sermon  [drops meaning]
+    dropped later clause: the Jubilee; "Today This Scripture Is Fulfilled"
 Before I Formed You I Knew You; a Prophet to the Nations -> Before I Formed You I Knew You  [drops meaning]
     dropped later clause: a Prophet to the Nations
 Elijah to the Widow of Zarephath, Elisha to Naaman the Syrian — the Gospel to the Gentiles -> Elijah to the Widow of Zarephath  [drops meaning]
@@ -356,11 +356,11 @@ Joseph Reveals Himself; the Scattered Family Gathered and Forgiven -> Joseph Rev
     dropped later clause: the Scattered Family Gathered and Forgiven
 The Servant a Light to the Nations; Kings Shall See and Arise -> The Servant a Light to the Nations  [drops meaning]
     dropped later clause: Kings Shall See and Arise
-The Centurion; "not Even in Israel Have I Found Such Faith" -> The Centurion  [drops meaning]
-    dropped later clause: "not Even in Israel Have I Found Such Faith"
+The Centurion; "Not Even in Israel Have I Found Such Faith" -> The Centurion  [drops meaning]
+    dropped later clause: "Not Even in Israel Have I Found Such Faith"
 The Veil Removed; Transformed from Glory to Glory -> The Veil Removed  [drops meaning]
     dropped later clause: Transformed from Glory to Glory
-They Spoke of His "exodus," Which He Was to Accomplish at Jerusalem -> They Spoke of His "exodus,"  [drops meaning]
+They Spoke of His "Exodus," Which He Was to Accomplish at Jerusalem -> They Spoke of His "Exodus,"  [drops meaning]
     dropped relative clause: Which He Was to Accomplish at Jerusalem
 The Gospel Preached Beforehand to Abraham: in You All Nations Blessed -> The Gospel Preached Beforehand to Abraham  [drops meaning]
     dropped later clause: in You All Nations Blessed
@@ -418,8 +418,6 @@ Rejoice with Jerusalem; I Will Extend Prosperity to Her Like a River -> Rejoice 
     dropped later clause: I Will Extend Prosperity to Her Like a River
 Bear One Another's Burdens; a New Creation Is Everything -> Bear One Another's Burdens  [drops meaning]
     dropped later clause: a New Creation Is Everything
-The Seventy[-two] Sent; the Harvest Is Plentiful -> The Seventy[-two] Sent  [drops meaning]
-    dropped later clause: the Harvest Is Plentiful
 In Him All Things Hold Together; the Mystery — Christ in You, the Hope of Glory -> In Him All Things Hold Together; the Mystery  [drops meaning]
     dropped dash tail: Christ in You, the Hope of Glory
 The Record of Debt Nailed to the Cross; the Rulers Disarmed -> The Record of Debt Nailed to the Cross  [drops meaning]
@@ -468,8 +466,6 @@ No Temple; the Lamb Is Its Lamp; the Nations Walk by Its Light -> No Temple  [dr
     dropped later clause: the Lamb Is Its Lamp; the Nations Walk by Its Light
 Song of the Great Multitude (Revelation 7) -> Song of the Great Multitude
     dropped parenthetical (Revelation 7)
-With 7:2, 10: at the Feast, "I Am the Light of the World" -> With 7:2, 10  [drops meaning]
-    dropped later clause: at the Feast, "I Am the Light of the World"
 Blessed Is He Who Comes in the Name of the LORD -> Blessed Is He  [drops meaning]
     dropped relative clause: Who Comes in the Name of the LORD
 See That You Do Not Refuse Him Who Is Speaking -> See That You Do Not Refuse Him  [drops meaning]
@@ -558,10 +554,8 @@ One Prisoner Restored, One Condemned; Then Joseph Opens the Storehouses, and All
     dropped later clause: Then Joseph Opens the Storehouses, and All the Earth Comes for Bread
 He Learned Obedience; the Source of Salvation -> He Learned Obedience  [drops meaning]
     dropped later clause: the Source of Salvation
-Two Criminals Crucified with Him: "today You Will Be with Me in Paradise" -> Two Criminals Crucified with Him  [drops meaning]
-    dropped later clause: "today You Will Be with Me in Paradise"
-Esp. V.6: Isaac Carries the Wood Up the Mountain -> Esp. V.6  [drops meaning]
-    dropped later clause: Isaac Carries the Wood Up the Mountain
+Two Criminals Crucified with Him: "Today You Will Be with Me in Paradise" -> Two Criminals Crucified with Him  [drops meaning]
+    dropped later clause: "Today You Will Be with Me in Paradise"
 Abraham Justified When He Offered Isaac; Faith Completed by Works -> Abraham Justified When He Offered Isaac  [drops meaning]
     dropped later clause: Faith Completed by Works
 Strive for the Holiness Without Which No One Will See the Lord -> Strive for the Holiness Without  [drops meaning]
@@ -672,8 +666,8 @@ I Will Signal and Gather Them; They Shall Return -> I Will Signal and Gather The
     dropped later clause: They Shall Return
 The Multitude from Every Nation; the Lamb Shall Shelter Them -> The Multitude from Every Nation  [drops meaning]
     dropped later clause: the Lamb Shall Shelter Them
-At the Feast: "if You Abide in My Word, the Truth Will Set You Free" -> At the Feast  [drops meaning]
-    dropped later clause: "if You Abide in My Word, the Truth Will Set You Free"
+At the Feast: "If You Abide in My Word, the Truth Will Set You Free" -> At the Feast  [drops meaning]
+    dropped later clause: "If You Abide in My Word, the Truth Will Set You Free"
 Herod Feared John, Knowing Him to Be Righteous; John Beheaded -> Herod Feared John, Knowing Him to Be Righteous  [drops meaning]
     dropped later clause: John Beheaded
 The Horn Made War with the Saints; the Kingdom Given to the Saints of the Most High -> The Horn Made War with the Saints  [drops meaning]
@@ -722,8 +716,8 @@ The Song of Mary (Magnificat) -> The Song of Mary
     dropped parenthetical (Magnificat)
 Clothe Yourselves with Humility; God Exalts the Humble -> Clothe Yourselves with Humility  [drops meaning]
     dropped later clause: God Exalts the Humble
-The Visitation; "blessed Is She Who Believed" -> The Visitation  [drops meaning]
-    dropped later clause: "blessed Is She Who Believed"
+The Visitation; "Blessed Is She Who Believed" -> The Visitation  [drops meaning]
+    dropped later clause: "Blessed Is She Who Believed"
 In This the Love of God Was Made Manifest: He Sent His Son -> In This the Love of God Was Made Manifest  [drops meaning]
     dropped later clause: He Sent His Son
 My Servant; a Covenant to the People, a Light to the Nations -> My Servant  [drops meaning]
@@ -746,8 +740,8 @@ I Was Ready to Be Sought by Those Who Did Not Ask -> I Was Ready to Be Sought by
     dropped relative clause: Who Did Not Ask
 Always Be Prepared to Make a Defense; Keep a Good Conscience -> Always Be Prepared to Make a Defense  [drops meaning]
     dropped later clause: Keep a Good Conscience
-The Gerasene Healed in Gentile Country; "go and Tell How Much the Lord Has Done for You" -> The Gerasene Healed in Gentile Country  [drops meaning]
-    dropped later clause: "go and Tell How Much the Lord Has Done for You"
+The Gerasene Healed in Gentile Country; "Go and Tell How Much the Lord Has Done for You" -> The Gerasene Healed in Gentile Country  [drops meaning]
+    dropped later clause: "Go and Tell How Much the Lord Has Done for You"
 The Vision of the Glorious Man; "O Man Greatly Loved," and He Is Strengthened -> The Vision of the Glorious Man  [drops meaning]
     dropped later clause: "O Man Greatly Loved," and He Is Strengthened
 Jacob Wrestles Until Daybreak; Renamed Israel; He Limps Away Blessed -> Jacob Wrestles Until Daybreak  [drops meaning]
@@ -756,14 +750,12 @@ You Trained My Hands; Your Gentleness Made Me Great -> You Trained My Hands  [dr
     dropped later clause: Your Gentleness Made Me Great
 The Testing of Your Faith, More Precious Than Gold Tried by Fire -> The Testing of Your Faith  [drops meaning]
     dropped text after comma: More Precious Than Gold Tried by Fire
-Gethsemane: the True Israel Wrestling — "not What I Will" -> Gethsemane: the True Israel Wrestling  [drops meaning]
-    dropped dash tail: "not What I Will"
+Gethsemane: the True Israel Wrestling — "Not What I Will" -> Gethsemane: the True Israel Wrestling  [drops meaning]
+    dropped dash tail: "Not What I Will"
 The Highways to Zion; Through the Valley of Weeping, a Place of Springs -> The Highways to Zion  [drops meaning]
     dropped later clause: Through the Valley of Weeping, a Place of Springs
 As Sojourners and Exiles, Keep Your Conduct Honorable -> As Sojourners and Exiles  [drops meaning]
     dropped text after comma: Keep Your Conduct Honorable
-Esp. V.4: "on the Third Day Abraham Lifted Up His Eyes" -> Esp. V.4  [drops meaning]
-    dropped later clause: "on the Third Day Abraham Lifted Up His Eyes"
 Abraham Received Isaac Back, Figuratively, from the Dead -> Abraham Received Isaac Back  [drops meaning]
     dropped text after comma: Figuratively, from the Dead
 The Son of Man Will Be Killed, and After Three Days Rise -> The Son of Man Will Be Killed  [drops meaning]
@@ -782,8 +774,8 @@ Afflict Yourselves; on This Day You Shall Be Clean -> Afflict Yourselves  [drops
     dropped later clause: on This Day You Shall Be Clean
 The New and Living Way Opened Through the Curtain, His Flesh -> The New and Living Way Opened Through the Curtain  [drops meaning]
     dropped text after comma: His Flesh
-The Curtain Torn; the Centurion: "truly This Man Was the Son of God" -> The Curtain Torn  [drops meaning]
-    dropped later clause: the Centurion: "truly This Man Was the Son of God"
+The Curtain Torn; the Centurion: "Truly This Man Was the Son of God" -> The Curtain Torn  [drops meaning]
+    dropped later clause: the Centurion: "Truly This Man Was the Son of God"
 Who Is a God Like You, Pardoning Iniquity? You Will Cast Our Sins into the Sea -> Who Is a God Like You  [drops meaning]
     dropped text after comma: Pardoning Iniquity? You Will Cast Our Sins into the Sea
 Woe to the Shepherds Who Scatter; I Will Raise Up Shepherds Who Will Care for Them -> Woe to the Shepherds Who Scatter  [drops meaning]
@@ -846,8 +838,8 @@ Put Away Malice and Guile; Long for the Pure Spiritual Milk -> Put Away Malice a
     dropped later clause: Long for the Pure Spiritual Milk
 I Will Lead the Blind; Turn the Darkness Before Them to Light -> I Will Lead the Blind  [drops meaning]
     dropped later clause: Turn the Darkness Before Them to Light
-The Three in the Furnace: "our God Is Able to Deliver — but If Not" -> The Three in the Furnace  [drops meaning]
-    dropped later clause: "our God Is Able to Deliver — but If Not"
+The Three in the Furnace: "Our God Is Able to Deliver — but If Not" -> The Three in the Furnace  [drops meaning]
+    dropped later clause: "Our God Is Able to Deliver — but If Not"
 Tested by Fire, You Rejoice; the Outcome of Your Faith -> Tested by Fire, You Rejoice  [drops meaning]
     dropped later clause: the Outcome of Your Faith
 "I Believe; Help My Unbelief"; This Kind Comes Out Only by Prayer -> "I Believe; Help My Unbelief"  [drops meaning]
@@ -926,14 +918,12 @@ He Who Began a Good Work Will Bring It to Completion; Love Abounding -> He Who B
     dropped later clause: Love Abounding
 The Desert Blooms; the Ransomed Return with Singing -> The Desert Blooms  [drops meaning]
     dropped later clause: the Ransomed Return with Singing
-The Canticle: Shout Aloud, O Inhabitant of Zion -> The Canticle  [drops meaning]
-    dropped later clause: Shout Aloud, O Inhabitant of Zion
 The Song of Zechariah (Benedictus): to Guide Our Feet into the Way of Peace -> The Song of Zechariah (Benedictus)  [drops meaning]
     dropped later clause: to Guide Our Feet into the Way of Peace
 Born of Woman, Born Under the Law; the Spirit of Adoption -> Born of Woman, Born Under the Law  [drops meaning]
     dropped later clause: the Spirit of Adoption
-The Birth and Naming of John; "what Then Will This Child Be?" -> The Birth and Naming of John  [drops meaning]
-    dropped later clause: "what Then Will This Child Be?"
+The Birth and Naming of John; "What Then Will This Child Be?" -> The Birth and Naming of John  [drops meaning]
+    dropped later clause: "What Then Will This Child Be?"
 The Herald; the Ends of the Earth See the Salvation of Our God -> The Herald  [drops meaning]
     dropped later clause: the Ends of the Earth See the Salvation of Our God
 The Grace of God Appeared, Training Us to Live Godly Lives -> The Grace of God Appeared  [drops meaning]
@@ -944,8 +934,8 @@ Put on Compassion; Let the Peace of Christ Rule; Let the Word Dwell Richly -> Pu
     dropped later clause: Let the Peace of Christ Rule; Let the Word Dwell Richly
 Simeon: a Light for the Gentiles; Anna the Prophetess -> Simeon: a Light for the Gentiles  [drops meaning]
     dropped later clause: Anna the Prophetess
-I Will Pour Water on the Thirsty; My Spirit on Your Offspring; "this One Will Say, I Am the LORD's" -> I Will Pour Water on the Thirsty  [drops meaning]
-    dropped later clause: My Spirit on Your Offspring; "this One Will Say, I Am the LORD's"
+I Will Pour Water on the Thirsty; My Spirit on Your Offspring; "This One Will Say, I Am the LORD's" -> I Will Pour Water on the Thirsty  [drops meaning]
+    dropped later clause: My Spirit on Your Offspring; "This One Will Say, I Am the LORD's"
 Welcome the Weak; Do Not Despise; We Will All Stand Before God -> Welcome the Weak  [drops meaning]
     dropped later clause: Do Not Despise; We Will All Stand Before God
 The Call of Levi; the Great Feast; "I Came to Call Sinners to Repentance" -> The Call of Levi  [drops meaning]
@@ -984,16 +974,14 @@ Hoping Against Hope, Abraham Believed; Reckoned to Him, and to Us -> Hoping Agai
     dropped later clause: Reckoned to Him, and to Us
 Abraham Rejoiced to See My Day; Before Abraham Was, I AM -> Abraham Rejoiced to See My Day  [drops meaning]
     dropped later clause: Before Abraham Was, I AM
-Esp. V.18: "in Your Offspring Shall All the Nations of the Earth Be Blessed" -> Esp. V.18  [drops meaning]
-    dropped later clause: "in Your Offspring Shall All the Nations of the Earth Be Blessed"
 Christ Became a Curse for Us, That the Blessing of Abraham Might Come to the Gentiles -> Christ Became a Curse for Us  [drops meaning]
     dropped relative clause: That the Blessing of Abraham Might Come to the Gentiles
 Present Your Bodies as a Living Sacrifice, Holy and Acceptable — Your Spiritual Worship -> Present Your Bodies as a Living Sacrifice  [drops meaning]
     dropped dash tail: Your Spiritual Worship; dropped text after comma: Holy and Acceptable
 The Cup of Blessing, a Participation in the Blood; Those Who Eat the Sacrifices Share the Altar -> The Cup of Blessing, a Participation in the Blood  [drops meaning]
     dropped later clause: Those Who Eat the Sacrifices Share the Altar
-The Great Banquet; "compel Them to Come in, That My House May Be Filled" -> The Great Banquet  [drops meaning]
-    dropped later clause: "compel Them to Come in, That My House May Be Filled"
+The Great Banquet; "Compel Them to Come in, That My House May Be Filled" -> The Great Banquet  [drops meaning]
+    dropped later clause: "Compel Them to Come in, That My House May Be Filled"
 Count the Cost; Whoever Does Not Bear His Cross -> Count the Cost  [drops meaning]
     dropped later clause: Whoever Does Not Bear His Cross
 The Feast of Booths: Rejoice Before the LORD; the Ingathering -> The Feast of Booths: Rejoice Before the LORD  [drops meaning]
@@ -1074,8 +1062,8 @@ Treasure in Jars of Clay; Afflicted, but Not Crushed -> Treasure in Jars of Clay
     dropped later clause: Afflicted, but Not Crushed
 God Loves a Cheerful Giver; Your Generosity Overflows in Thanksgiving -> God Loves a Cheerful Giver  [drops meaning]
     dropped later clause: Your Generosity Overflows in Thanksgiving
-The Five Thousand Fed; "you Give Them Something to Eat" -> The Five Thousand Fed  [drops meaning]
-    dropped later clause: "you Give Them Something to Eat"
+The Five Thousand Fed; "You Give Them Something to Eat" -> The Five Thousand Fed  [drops meaning]
+    dropped later clause: "You Give Them Something to Eat"
 Far Be It from Me to Boast Except in the Cross; a New Creation -> Far Be It from Me to Boast Except in the Cross  [drops meaning]
     dropped later clause: a New Creation
 With All Humility and Gentleness, Bearing with One Another; One Body -> With All Humility and Gentleness  [drops meaning]
@@ -1098,8 +1086,8 @@ Sell All and Follow; the Camel and the Needle; Those Who Have Left Everything ->
     dropped later clause: the Camel and the Needle; Those Who Have Left Everything
 The Vision Awaits; the Righteous Shall Live by Faith -> The Vision Awaits  [drops meaning]
     dropped later clause: the Righteous Shall Live by Faith
-The Ten Minas; "engage in Business Until I Come" -> The Ten Minas  [drops meaning]
-    dropped later clause: "engage in Business Until I Come"
+The Ten Minas; "Engage in Business Until I Come" -> The Ten Minas  [drops meaning]
+    dropped later clause: "Engage in Business Until I Come"
 Walk as Children of Light; Christ Will Shine on You -> Walk as Children of Light  [drops meaning]
     dropped later clause: Christ Will Shine on You
 Jesus at the Feast of Dedication; I and the Father Are One -> Jesus at the Feast of Dedication  [drops meaning]
@@ -1109,11 +1097,11 @@ You Will Be Brought Before Kings; by Your Endurance You Will Gain Your Lives -> 
 
 Shortened, but still longer than 70 characters
 
-No More "the LORD Liveth, That Brought Up Israel Out of Egypt," but "out of the Land of the North, and from All the Lands"
+No More "the LORD Liveth, That Brought Up Israel Out of Egypt," but "Out of the Land of the North, and from All the Lands"
     Kept this long because the rest of the phrase is inside a quotation or a single clause, and a further cut would break it.
 The LORD Will Gather Thee from All the Nations Whither He Hath Scattered Thee
     Kept this long because the rest of the phrase is inside a quotation or a single clause, and a further cut would break it.
-No Longer "as the LORD Lives Who Brought Israel Out of Egypt," but "who Brought Them from the North Country and All the Lands"
+No Longer "as the LORD Lives Who Brought Israel Out of Egypt," but "Who Brought Them from the North Country and All the Lands"
     Kept this long because the rest of the phrase is inside a quotation or a single clause, and a further cut would break it.
 God Desires Everyone to Be Saved and to Come to the Knowledge of the Truth
     Kept this long because the rest of the phrase is inside a quotation or a single clause, and a further cut would break it.
@@ -1134,7 +1122,7 @@ They Shall Put My Name upon the Children of Israel
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
 All People, Nations, and Languages Should Serve Him
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
-"would God That All the LORD's People Were Prophets"
+"Would God That All the LORD's People Were Prophets"
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
 How Good and How Pleasant It Is for Brethren to Dwell Together in Unity
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
@@ -1228,7 +1216,7 @@ How Good and Pleasant When Brothers Dwell in Unity
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
 The Dedication of the Wall with Thanksgiving and Great Joy
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
-No Longer "who Brought Them Out of Egypt," but "who Brought Them from All the Countries Where He Had Driven Them"
+No Longer "Who Brought Them Out of Egypt," but "Who Brought Them from All the Countries Where He Had Driven Them"
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
 I Have Great Sorrow and Unceasing Anguish in My Heart
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
@@ -1241,6 +1229,8 @@ The Washing of Regeneration and Renewal by the Spirit
 The Light of the Glory of God in the Face of Christ
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
 He Was Known to Them in the Breaking of the Bread
+    Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
+"In Your Offspring Shall All the Nations of the Earth Be Blessed"
     Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact.
 Emmaus; He Was Known to Them in the Breaking of the Bread
     Left long: the opening clause is too short to stand as the whole title, and cutting further would drop the rest of the sentence.

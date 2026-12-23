@@ -271,7 +271,20 @@ def shorten_title(title: str) -> str:
     return text
 
 
+def clean_gloss_for_title(text: str) -> str:
+    """Drop note prefixes so the title is the descriptive phrase, not the note."""
+    text = (text or "").strip()
+    if re.match(r"^alt\s+", text, re.I):
+        return ""
+    text = re.sub(r"^(?:festal proper|seasonal proper|(?:the\s+)?canticle):\s*", "", text, flags=re.I)
+    text = re.sub(r"^esp\.\s*v\.\s*\d+\s*:\s*", "", text, flags=re.I)
+    text = re.sub(r"^with\s+\d[\d\s:,.\-–]*:\s*", "", text, flags=re.I)
+    text = text.replace("[-two]", "").replace("[-Two]", "")
+    return text.strip(" .")
+
+
 def title_case_gloss(text: str) -> str:
+    text = clean_gloss_for_title(text)
     text = text.strip()
     text = re.sub(r"^(festal proper|seasonal proper|canticle):\s*", "", text, flags=re.I)
     text = text.strip(" .")
@@ -281,8 +294,12 @@ def title_case_gloss(text: str) -> str:
     out = []
     for i, word in enumerate(words):
         bare = re.sub(r"^[^A-Za-z0-9]+|[^A-Za-z0-9]+$", "", word)
+        lead = re.match(r'^["“]+', word)
         if i > 0 and bare.lower() in SMALL and not word[:1].isupper():
             out.append(word)
+        elif lead and len(word) > len(lead.group(0)) and word[len(lead.group(0))].islower():
+            n = len(lead.group(0))
+            out.append(word[:n] + word[n].upper() + word[n + 1 :])
         elif word[:1].islower():
             out.append(word[:1].upper() + word[1:])
         else:
@@ -682,7 +699,7 @@ def cell_title(reading):
     if not reading:
         return ""
     if "pair" in reading:
-        return "<br>".join(esc(p["title"] or "—") for p in reading["pair"])
+        return "<br>".join(esc(p["title"]) for p in reading["pair"] if p.get("title"))
     return esc(reading.get("title") or "")
 
 
@@ -715,7 +732,7 @@ def table_html(svc, columns):
         stacked.append(
             "<div class=\"slot\">"
             f"<p class=\"slot-name\">{esc(label)}</p>"
-            f"<p class=\"slot-title\">{cell_title(reading) or '—'}</p>"
+            f"<p class=\"slot-title\">{cell_title(reading)}</p>"
             f"<p class=\"slot-cite\">{cell_cite(reading)}</p>"
             "</div>"
         )
@@ -795,6 +812,247 @@ def year_status(meta):
     if meta["dates"]:
         bits.append(meta["dates"])
     return " · ".join(bits)
+
+
+# Approved reading-title updates. Keys are year, citation, and the title as rendered
+# before this fix. Values are the replacement title and, for KJV updates, the WEBU verse.
+TITLE_FIXES = {
+    (1, "Psalm 81", "Blow Up the Trumpet in the New Moon"): (
+        "Blow the Trumpet at the New Moon",
+        "Psalm 81:3 WEBU: Blow the trumpet at the New Moon, at the full moon, on our feast day.",
+    ),
+    (1, "Hebrews 4:12–13", "The Word of God Is Quick, and Powerful"): (
+        "The Word of God Is Living and Active",
+        "Hebrews 4:12 WEBU: For the word of God is living and active, and sharper than any two-edged sword.",
+    ),
+    (3, "Hebrews 7:23–28", "Those Priests Were Many, Prevented by Death"): (
+        "Many Priests, Hindered by Death",
+        "Hebrews 7:23 WEBU: Many, indeed, have been made priests, because they are hindered from continuing by death.",
+    ),
+    (1, "Matthew 9:1–8", "The Son of Man Hath Power on Earth to Forgive Sins"): (
+        "The Son of Man Has Authority on Earth to Forgive Sins",
+        "Matthew 9:6 WEBU: the Son of Man has authority on earth to forgive sins.",
+    ),
+    (1, "Jeremiah 16:14–21", "No More \"the LORD Liveth, That Brought Up Israel Out of Egypt,\" but \"Out of the Land of the North, and from All the Lands\""): (
+        "No More \"As the LORD Lives\"",
+        "Jeremiah 16:14–15 WEBU: it will no more be said, 'As the LORD lives, who brought up the children of Israel out of the land of Egypt;' but, 'As the LORD lives, who brought up the children of Israel from the land of the north, and from all the countries where he had driven them.'",
+    ),
+    (1, "Hebrews 13:9–16", "Let Us Go Forth unto Him Without the Camp"): (
+        "Let Us Go Out to Him Outside the Camp",
+        "Hebrews 13:13 WEBU: Let's therefore go out to him outside of the camp, bearing his reproach.",
+    ),
+    (1, "James 3:1–12", "Be Not Many Masters; the Tongue"): (
+        "Let Not Many of You Be Teachers",
+        "James 3:1 WEBU: Let not many of you be teachers, my brothers, knowing that we will receive heavier judgment.",
+    ),
+    (1, "Hebrews 12:18–29", "Ye Are Come unto Mount Sion"): (
+        "You Have Come to Mount Zion",
+        "Hebrews 12:22 WEBU: But you have come to Mount Zion and to the city of the living God, the heavenly Jerusalem.",
+    ),
+    (1, "Hebrews 2:5–9", "We See Jesus Crowned with Glory and Honour"): (
+        "We See Jesus Crowned with Glory and Honor",
+        "Hebrews 2:9 WEBU: we see him who has been made a little lower than the angels, Jesus, because of the suffering of death crowned with glory and honor.",
+    ),
+    (1, "Psalm 147:1–14", "He Gathereth Together the Outcasts of Israel"): (
+        "He Gathers Together the Outcasts of Israel",
+        "Psalm 147:2 WEBU: He gathers together the outcasts of Israel.",
+    ),
+    (1, "2 Corinthians 9:6–15", "He That Soweth Bountifully"): (
+        "He Who Sows Bountifully",
+        "2 Corinthians 9:6 WEBU: He who sows bountifully will also reap bountifully.",
+    ),
+    (1, "Isaiah 2:1–5", "All Nations Shall Flow unto It"): (
+        "All Nations Shall Flow to It",
+        "Isaiah 2:2 WEBU: all nations shall flow to it.",
+    ),
+    (1, "James 5:7–10", "Be Patient unto the Coming of the Lord"): (
+        "Be Patient Until the Coming of the Lord",
+        "James 5:7 WEBU: Be patient therefore, brothers, until the coming of the Lord.",
+    ),
+    (1, "Hebrews 2:10–18", "Bringing Many Sons unto Glory"): (
+        "Bringing Many Children to Glory",
+        "Hebrews 2:10 WEBU: in bringing many children to glory.",
+    ),
+    (1, "Isaiah 60:1–6", "The Gentiles Shall Come to Thy Light"): (
+        "Nations Will Come to Your Light",
+        "Isaiah 60:3 WEBU: Nations will come to your light, and kings to the brightness of your rising.",
+    ),
+    (1, "Isaiah 49:1–7", "I Will Also Give Thee for a Light to the Gentiles"): (
+        "I Will Also Give You as a Light to the Nations",
+        "Isaiah 49:6 WEBU: I will also give you as a light to the nations, that you may be my salvation to the end of the earth.",
+    ),
+    (1, "Hebrews 1:1–4", "God Spake in Time Past by the Prophets"): (
+        "God Spoke to the Fathers Through the Prophets",
+        "Hebrews 1:1 WEBU: God, having in the past spoken to the fathers through the prophets at many times and in various ways.",
+    ),
+    (1, "James 1:19–27", "Be Ye Doers of the Word"): (
+        "Be Doers of the Word",
+        "James 1:22 WEBU: But be doers of the word, and not only hearers, deluding your own selves.",
+    ),
+    (1, "Joel 2:1–2, 12–17", "Blow Ye the Trumpet"): (
+        "Blow the Trumpet in Zion",
+        "Joel 2:1 WEBU: Blow the trumpet in Zion, and sound an alarm in my holy mountain!",
+    ),
+    (1, "2 Corinthians 5:20b–6:10", "Be Ye Reconciled to God"): (
+        "Be Reconciled to God",
+        "2 Corinthians 5:20 WEBU: we beg you on behalf of Christ, be reconciled to God.",
+    ),
+    (1, "Isaiah 43:16–21", "Which Maketh a Way in the Sea"): (
+        "Who Makes a Way in the Sea",
+        "Isaiah 43:16 WEBU: The LORD, who makes a way in the sea, and a path in the mighty waters.",
+    ),
+    (1, "Isaiah 51:9–11", "Art Thou Not It Which Hath Dried the Sea"): (
+        "Isn't It You Who Dried Up the Sea",
+        "Isaiah 51:10 WEBU: Isn't it you who dried up the sea, the waters of the great deep; who made the depths of the sea a way for the redeemed to pass over?",
+    ),
+    (1, "Deuteronomy 30:1–6", "The LORD Will Gather Thee from All the Nations Whither He Hath Scattered Thee"): (
+        "The LORD Will Gather You from All the Peoples",
+        "Deuteronomy 30:3 WEBU: the LORD your God will return and gather you from all the peoples where the LORD your God has scattered you.",
+    ),
+    (1, "Acts 17:22–31", "He Hath Made of One Blood All Nations"): (
+        "He Made from One Blood Every Nation",
+        "Acts 17:26 WEBU: He made from one blood every nation of men to dwell on all the surface of the earth.",
+    ),
+    (1, "Acts 1:1–11", "Unto the Uttermost Part of the Earth"): (
+        "To the Uttermost Parts of the Earth",
+        "Acts 1:8 WEBU: You will be witnesses to me in Jerusalem, in all Judea and Samaria, and to the uttermost parts of the earth.",
+    ),
+    (1, "Zechariah 9:9–12", "Thy King Cometh"): (
+        "Your King Comes to You",
+        "Zechariah 9:9 WEBU: Behold, your King comes to you!",
+    ),
+    (1, "Isaiah 55:10–13", "My Word Shall Not Return unto Me Void"): (
+        "My Word Will Not Return to Me Void",
+        "Isaiah 55:11 WEBU: so is my word that goes out of my mouth: it will not return to me void.",
+    ),
+    (1, "2 Peter 1:3–8", "His Divine Power Hath Given unto Us All Things"): (
+        "His Divine Power Has Granted to Us All Things",
+        "2 Peter 1:3 WEBU: his divine power has granted to us all things that pertain to life and godliness.",
+    ),
+    (1, "Isaiah 51:1–6", "Look unto the Rock Whence Ye Are Hewn"): (
+        "Look to the Rock You Were Cut From",
+        "Isaiah 51:1 WEBU: Look to the rock you were cut from, and to the quarry you were dug from.",
+    ),
+    (1, "Psalm 133", "How Good and How Pleasant It Is for Brethren to Dwell Together in Unity"): (
+        "How Good and Pleasant for Brothers to Live Together",
+        "Psalm 133:1 WEBU: See how good and how pleasant it is for brothers to live together in unity!",
+    ),
+    (1, "Genesis 50:15–21", "Ye Thought Evil Against Me"): (
+        "You Meant Evil Against Me",
+        "Genesis 50:20 WEBU: As for you, you meant evil against me, but God meant it for good.",
+    ),
+    (1, "James 4:13–17", "Ye Know Not What Shall Be on the Morrow"): (
+        "You Don't Know What Your Life Will Be Like Tomorrow",
+        "James 4:14 WEBU: Yet you don't know what your life will be like tomorrow.",
+    ),
+    (1, "Ezekiel 18:1–4, 25–32", "Turn Yourselves, and Live Ye"): (
+        "Turn Yourselves, and Live",
+        "Ezekiel 18:32 WEBU: Therefore turn yourselves, and live!",
+    ),
+    (1, "James 5:1–6", "The Hire of the Labourers Kept Back by Fraud Crieth"): (
+        "The Wages of the Laborers Cry Out",
+        "James 5:4 WEBU: Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out.",
+    ),
+    (2, "Psalm 39:4–7, 12–13", "I Am a Stranger with Thee"): (
+        "I Am a Stranger with You",
+        "Psalm 39:12 WEBU: For I am a stranger with you, a foreigner, as all my fathers were.",
+    ),
+    (2, "Ruth 2:8–12", "Why Have I Found Grace in Thine Eyes"): (
+        "Why Have I Found Favor in Your Sight",
+        "Ruth 2:10 WEBU: Why have I found favor in your sight, that you should take knowledge of me, since I am a foreigner?",
+    ),
+    (2, "Psalm 104:10–15", "Wine That Maketh Glad the Heart of Man"): (
+        "Wine That Makes the Heart of Man Glad",
+        "Psalm 104:15 WEBU: wine that makes the heart of man glad.",
+    ),
+    (2, "Deuteronomy 10:17–22", "He… Loveth the Stranger"): (
+        "He Loves the Foreigner",
+        "Deuteronomy 10:18 WEBU: He executes justice for the fatherless and widow and loves the foreigner in giving him food and clothing.",
+    ),
+    (2, "John 3:31–36", "He That Cometh from Above Is Above All"): (
+        "He Who Comes from Above Is Above All",
+        "John 3:31 WEBU: He who comes from above is above all.",
+    ),
+    (5, "Esther 9:20–28", "The Institution"): (
+        "The Institution of Purim",
+        "Source gloss: the institution: days of feasting and gladness, and gifts to the poor. Year 4 uses The Institution of Purim for Esther 9:20–28.",
+    ),
+    (6, "Isaiah 12:2–6", "Shout Aloud, O Inhabitant of Zion"): (
+        "Cry Aloud and Shout, You Inhabitant of Zion",
+        "Isaiah 12:6 WEBU: Cry aloud and shout, you inhabitant of Zion, for the Holy One of Israel is great among you!",
+    ),
+    (6, "Isaiah 12:2–6", "The Canticle"): (
+        "Cry Aloud and Shout, You Inhabitant of Zion",
+        "Isaiah 12:6 WEBU: Cry aloud and shout, you inhabitant of Zion, for the Holy One of Israel is great among you!",
+    ),
+    (3, "Luke 10:1–11, 16–20", "The Seventy Sent; the Harvest Is Plentiful"): (
+        "The Seventy Sent",
+        "Source gloss: the seventy[-two] sent; the harvest is plentiful. Nate asked for The Seventy Sent. Luke 10:1 WEBU: the Lord also appointed seventy others, and sent them two by two.",
+    ),
+    (4, "John 8:12", "At the Feast, \"I Am the Light of the World\""): (
+        "At the Feast, \"I Am the Light of the World\"",
+        "Source gloss: with 7:2, 10: at the Feast, \"I am the light of the world\". John 8:12 WEBU: I am the light of the world.",
+    ),
+    (1, "Romans 1:1–7", "Promised Afore by His Prophets"): (
+        "Promised Before Through His Prophets",
+        "Romans 1:2 WEBU: which he promised before through his prophets in the holy Scriptures.",
+    ),
+    (1, "Numbers 11:24–30", "\"Would God That All the LORD's People Were Prophets\""): (
+        "I Wish That All the LORD's People Were Prophets",
+        "Numbers 11:29 WEBU: I wish that all the LORD's people were prophets, that the LORD would put his Spirit on them!",
+    ),
+    (2, "Isaiah 64:1–9", "O That You Would Rend the Heavens and Come Down"): (
+        "Oh That You Would Tear the Heavens",
+        "Isaiah 64:1 WEBU: Oh that you would tear the heavens, that you would come down, that the mountains might quake at your presence!",
+    ),
+    (6, "Genesis 22:1–18", "\"In Your Offspring Shall All the Nations of the Earth Be Blessed\""): (
+        "All the Nations of the Earth Will Be Blessed",
+        "Genesis 22:18 WEBU: All the nations of the earth will be blessed by your offspring.",
+    ),
+}
+
+TITLE_FIX_LOG = []
+
+
+def fix_reading_title(year_n, cite, title):
+    if not title:
+        return title
+    key = (year_n, cite, title)
+    if key not in TITLE_FIXES:
+        return title
+    new, basis = TITLE_FIXES[key]
+    TITLE_FIX_LOG.append({
+        "year": year_n,
+        "cite": cite,
+        "old": title,
+        "new": new,
+        "basis": basis,
+    })
+    return new
+
+
+def apply_title_fixes(year_n, services):
+    def fix_one(reading):
+        if not reading:
+            return
+        if "pair" in reading:
+            for part in reading["pair"]:
+                part["title"] = fix_reading_title(year_n, part.get("cite") or "", part.get("title") or "")
+            return
+        reading["title"] = fix_reading_title(year_n, reading.get("cite") or "", reading.get("title") or "")
+        for alt in reading.get("alts") or []:
+            alt["title"] = fix_reading_title(year_n, alt.get("cite") or "", alt.get("title") or "")
+
+    for svc in services:
+        if svc.get("slots"):
+            for reading in svc["slots"].values():
+                fix_one(reading)
+        vigil = svc.get("vigil")
+        if vigil:
+            for row in (vigil.get("word") or []) + (vigil.get("responses") or []):
+                row["title"] = fix_reading_title(year_n, row.get("cite") or "", row.get("title") or "")
+            for key in ("epistle", "canticle", "gospel"):
+                fix_one(vigil.get(key))
 
 
 def render_year(meta, services):
@@ -1040,6 +1298,7 @@ def write_title_report():
 
 def main():
     TITLE_LOG.clear()
+    TITLE_FIX_LOG.clear()
     os.makedirs(OUT, exist_ok=True)
     year_a_vigil = None
     all_services = {}
@@ -1057,6 +1316,7 @@ def main():
         # Re-parse years 2 and 3 now that Year 1 vigil is known.
         if meta["n"] in (2, 3):
             services, unused, displaced = parse_file(path, meta, year_a_vigil)
+        apply_title_fixes(meta["n"], services)
         all_services[meta["n"]] = services
         html_out = render_year(meta, services)
         out_path = os.path.join(OUT, f"year-{meta['n']}.html")
