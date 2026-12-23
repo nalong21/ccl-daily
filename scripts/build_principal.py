@@ -147,6 +147,130 @@ def slugify(text: str) -> str:
     return text or "service"
 
 
+# Titles longer than this are trimmed. Shorter titles stay as the source gives them,
+# unless a parenthetical identifier or an editorial dash-tail can be removed.
+BRIEF_TITLE = 44
+TITLE_LOG = []  # filled while pages are built
+
+
+def quotes_balanced(text: str) -> bool:
+    return text.count('"') % 2 == 0 and text.count("“") == text.count("”")
+
+
+def split_outside_quotes(text: str, sep: str):
+    """Split on the first separator that is not inside quotation marks."""
+    in_quote = False
+    i = 0
+    while i <= len(text) - len(sep):
+        ch = text[i]
+        if ch in '"“”':
+            in_quote = not in_quote if ch != "”" else False
+            if ch == "“":
+                in_quote = True
+        if not in_quote and text.startswith(sep, i):
+            return text[:i], text[i + len(sep) :]
+        i += 1
+    return None
+
+
+def shorten_title(title: str) -> str:
+    """Trim a reading title. Never add words. Empty stays empty."""
+    original = (title or "").strip()
+    if not original:
+        return ""
+    text = original
+    notes = []
+    dropped_meaning = False
+
+    def accept(candidate, note, meaning_drop):
+        nonlocal text, dropped_meaning
+        candidate = candidate.strip(" ,;:—")
+        if len(candidate) < 8 or not quotes_balanced(candidate):
+            return False
+        notes.append(note)
+        if meaning_drop:
+            dropped_meaning = True
+        text = candidate
+        return True
+
+    # Parenthetical identifiers, e.g. "Song of the Servant (1 Peter)".
+    m = re.search(r"\s*\(([^)]+)\)\s*$", text)
+    if m and text[: m.start()].strip():
+        accept(text[: m.start()], f"dropped parenthetical ({m.group(1)})", False)
+
+    # Editorial tails after an em dash.
+    parts = split_outside_quotes(text, " — ")
+    if parts and len(parts[0].strip()) >= 12:
+        head, tail = parts
+        editorial = bool(re.search(
+            r"spine|cycle|opens the|spoken at|facet|keynote|autumn run|festival illumination",
+            tail,
+            re.I,
+        ))
+        accept(head, "dropped dash tail: " + tail.strip(), not editorial)
+
+    # Later clauses after a semicolon or colon.
+    if len(text) > BRIEF_TITLE:
+        for sep in ("; ", ": "):
+            parts = split_outside_quotes(text, sep)
+            if parts and accept(parts[0], "dropped later clause: " + parts[1].strip(), True):
+                break
+
+    # Relative clause, only outside quotation marks.
+    if len(text) > BRIEF_TITLE:
+        in_quote = False
+        cut_at = None
+        for m in re.finditer(r"\s+(Who|Which|That|Whose)\s+", text):
+            before = text[: m.start()]
+            if before.count('"') % 2 == 0 and m.start() >= 12:
+                cut_at = m.start()
+                break
+        if cut_at:
+            accept(text[:cut_at], "dropped relative clause: " + text[cut_at:].strip(), True)
+
+    # Lists broken by an ellipsis, if the opening phrase is usable.
+    if len(text) > BRIEF_TITLE and ("…" in text or "..." in text):
+        head = re.split(r"…|\.\.\.", text, 1)[0]
+        accept(head, "dropped text after ellipsis", True)
+
+    # Still long: cut at a comma outside quotation marks.
+    if len(text) > 52:
+        cut = None
+        in_quote = False
+        for i, ch in enumerate(text):
+            if ch == '"':
+                in_quote = not in_quote
+            elif not in_quote and text.startswith(", ", i) and i >= 16:
+                cut = i
+                if i <= 48:
+                    break
+        if cut:
+            accept(text[:cut], "dropped text after comma: " + text[cut + 2 :].strip(), True)
+
+    if not text or not quotes_balanced(text):
+        text = original
+        notes = ["shortening would have broken the title; left unchanged"]
+        dropped_meaning = False
+
+    why = ""
+    if text == original and len(original) > 48:
+        if ";" in original or ": " in original:
+            why = "Left long: the opening clause is too short to stand as the whole title, and cutting further would drop the rest of the sentence."
+        else:
+            why = "Left long: one clause, with no semicolon, colon, or other trim point that keeps the sentence intact."
+
+    TITLE_LOG.append({
+        "before": original,
+        "after": text,
+        "changed": text != original,
+        "notes": notes,
+        "dropped_meaning": dropped_meaning and text != original,
+        "left_long": bool(why),
+        "why": why,
+    })
+    return text
+
+
 def title_case_gloss(text: str) -> str:
     text = text.strip()
     text = re.sub(r"^(festal proper|seasonal proper|canticle):\s*", "", text, flags=re.I)
@@ -163,7 +287,7 @@ def title_case_gloss(text: str) -> str:
             out.append(word[:1].upper() + word[1:])
         else:
             out.append(word)
-    return " ".join(out)
+    return shorten_title(" ".join(out))
 
 
 def clean_heading(raw: str, year_n: int = 0) -> str:
@@ -281,7 +405,7 @@ def reading_from_chunk(chunk: str, slot: str):
     main, alts = split_alts(chunk)
     if slot == "canticle":
         name, cite, gloss = parse_canticle(main)
-        title = name or title_case_gloss(gloss)
+        title = shorten_title(name) if name else title_case_gloss(gloss)
         alt_items = []
         for kind, alt in alts:
             alt_items.append({"kind": kind, "cite": citation_text(alt), "title": title_case_gloss(first_gloss(alt))})
@@ -398,6 +522,10 @@ def parse_vigil(line: str, year_a_vigil: dict | None):
     m = re.search(r"Gospel:\s*(.+)$", line)
     if m:
         vigil["gospel"] = reading_from_chunk(m.group(1), "gospel")
+    # Great Vigil alternates are not shown, even if a source line marked one.
+    for key in ("epistle", "canticle", "gospel"):
+        if vigil.get(key):
+            vigil[key]["alts"] = []
     return vigil
 
 
@@ -847,7 +975,62 @@ def collect_untitled(meta, services):
     return missing
 
 
+def write_title_report():
+    """Record every shortened title, and titles deliberately left long."""
+    changed = []
+    seen = set()
+    left = []
+    left_seen = set()
+    for row in TITLE_LOG:
+        key = (row["before"], row["after"])
+        if row["changed"] and key not in seen:
+            seen.add(key)
+            changed.append(row)
+        if row["left_long"] and row["before"] not in left_seen:
+            left_seen.add(row["before"])
+            left.append(row)
+    lines = [
+        "Principal Service reading titles: shortening report",
+        "Titles are trimmed in scripts/build_principal.py. No words are added.",
+        "A flag means the trim dropped a clause or phrase, so the shorter title should be reviewed.",
+        "",
+        f"Distinct titles shortened: {len(changed)}",
+        f"Of those, flagged as dropping meaning: {sum(1 for r in changed if r['dropped_meaning'])}",
+        f"Titles left long: {len(left)}",
+        "",
+        "Changed titles (before -> after)",
+        "",
+    ]
+    for row in changed:
+        flag = "  [drops meaning]" if row["dropped_meaning"] else ""
+        lines.append(f"{row['before']} -> {row['after']}{flag}")
+        if row["notes"]:
+            lines.append("    " + "; ".join(row["notes"]))
+    still = []
+    still_seen = set()
+    for row in TITLE_LOG:
+        if row["changed"] and len(row["after"]) > 70 and row["after"] not in still_seen:
+            still_seen.add(row["after"])
+            still.append(row)
+    lines += ["", "Shortened, but still longer than 70 characters", ""]
+    if not still:
+        lines.append("(none)")
+    for row in still:
+        lines.append(row["after"])
+        lines.append("    Kept this long because the rest of the phrase is inside a quotation or a single clause, and a further cut would break it.")
+    lines += ["", "Titles deliberately left long", ""]
+    if not left:
+        lines.append("(none)")
+    for row in left:
+        lines.append(row["before"])
+        lines.append("    " + row.get("why", "Left long."))
+    path = os.path.join(ROOT, "reports", "principal-title-shortening.txt")
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write("\n".join(lines) + "\n")
+
+
 def main():
+    TITLE_LOG.clear()
     os.makedirs(OUT, exist_ok=True)
     year_a_vigil = None
     all_services = {}
@@ -899,6 +1082,7 @@ def main():
     with open(os.path.join(ROOT, "reports", "principal-untitled.txt"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(untitled) + "\n")
 
+    write_title_report()
     report.append(f"Untitled slots: {len(untitled)}")
     report.append(f"Parse leftovers: {len(leftovers)}")
     report.extend(leftovers)

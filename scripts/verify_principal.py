@@ -143,6 +143,21 @@ def main():
                 if col not in page:
                     errors.append(f"Year {n}: missing column {col}")
 
+    # Other services keep their alternates. The Great Vigil does not show alternates.
+    y1 = open(os.path.join(SITE, "year-1.html"), encoding="utf-8").read()
+    tru1 = article_html(y1, "The Feast of Trumpets — The Great Trumpet Gathers")
+    if not tru1 or "Joel 2:1, 12–17" not in tru1 or "alt:" not in tru1:
+        errors.append("Year 1 Trumpets should still show its alternate reading")
+    for n, title in (
+        (1, "Holy Saturday / The Great Vigil — From Death to Firstfruits"),
+        (2, "Holy Saturday / The Great Vigil — From Death to Firstfruits"),
+        (3, "Holy Saturday / The Great Vigil — From Death to Firstfruits"),
+    ):
+        page = open(os.path.join(SITE, f"year-{n}.html"), encoding="utf-8").read()
+        art = article_html(page, title) or ""
+        if re.search(r"\balt\b|alternative|optional", art, re.I):
+            errors.append(f"Year {n} Great Vigil shows an alternate reading")
+
     # Year 2 Trumpets and Atonement must follow the year file, not the layout screenshot.
     y2 = open(os.path.join(SITE, "year-2.html"), encoding="utf-8").read()
     tru = article_html(y2, "The Feast of Trumpets")
