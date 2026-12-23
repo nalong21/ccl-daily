@@ -113,6 +113,9 @@ YEARS = [
     },
 ]
 
+# Present year first. Build order stays 1–7 so Year 1's vigil is parsed before Years 2 and 3.
+NAV_ORDER = (5, 6, 7, 1, 2, 3, 4)
+
 SMALL = {
     "a", "an", "the", "and", "or", "of", "to", "in", "on", "for", "from",
     "with", "by", "at", "as", "but", "nor", "into", "unto", "upon",
@@ -781,8 +784,9 @@ def vigil_html(vigil):
 def page_shell(title, body, year_nav=True):
     nav = ""
     if year_nav:
+        by_n = {y["n"]: y for y in YEARS}
         links = " · ".join(
-            f'<a href="year-{y["n"]}.html">{esc(y["label"])}</a>' for y in YEARS
+            f'<a href="year-{n}.html">{esc(by_n[n]["label"])}</a>' for n in NAV_ORDER
         )
         nav = f'<nav class="yearnav" aria-label="Years">{links}</nav>'
     return f"""<!doctype html>
@@ -1288,6 +1292,10 @@ def render_year(meta, services):
             heading = current_section
             if heading.startswith("Tishrei — "):
                 heading = "The Fall Festivals — " + heading[len("Tishrei — "):]
+            if heading == "Christmas / Nativity — Tabernacles fulfilled":
+                heading = "Christmas / Nativity"
+            if heading == "Easter — Firstfruits → toward Shavuot":
+                heading = "Easter — Firstfruits → toward Pentecost"
             blocks.append(f'<h2 id="{esc(slugify(current_section))}">{esc(display_text(heading))}</h2>')
         toc.append(f'<a href="#{esc(anchor)}">{esc(display_text(svc["title"]))}</a>')
         place = f'<p class="place">{esc(svc["placement"])}</p>' if svc["placement"] else ""
@@ -1335,7 +1343,8 @@ def render_year(meta, services):
 
 def render_index(all_services):
     cards = []
-    for meta in YEARS:
+    by_n = {meta["n"]: meta for meta in YEARS}
+    for meta in (by_n[n] for n in NAV_ORDER):
         status = year_status(meta)
         status_html = f'<span class="status">{esc(status)}</span>' if status else ""
         n = len(all_services[meta["n"]])
