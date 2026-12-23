@@ -148,7 +148,14 @@ def esc(s: str) -> str:
 
 def display_text(text: str) -> str:
     """Visible wording only. Anchor ids stay based on the source text."""
-    return (text or "").replace("Booths", "Tabernacles")
+    text = (text or "").replace("Booths", "Tabernacles")
+    text = text.replace(
+        "Elul — the month of return, toward the Trumpet",
+        "The Weeks of Return — toward the Trumpet",
+    )
+    for n in (1, 2, 3, 4):
+        text = text.replace(f"Elul {n}", f"Return {n}")
+    return text
 
 
 def slugify(text: str) -> str:
@@ -1298,7 +1305,7 @@ def render_year(meta, services):
                 heading = "Easter — Firstfruits → toward Pentecost"
             blocks.append(f'<h2 id="{esc(slugify(current_section))}">{esc(display_text(heading))}</h2>')
         toc.append(f'<a href="#{esc(anchor)}">{esc(display_text(svc["title"]))}</a>')
-        place = f'<p class="place">{esc(svc["placement"])}</p>' if svc["placement"] else ""
+        place = f'<p class="place">{esc(display_text(svc["placement"]))}</p>' if svc["placement"] else ""
         opt = '<p class="place">Optional feast-day proper</p>' if svc["optional"] else ""
         if svc["no_set"]:
             body = '<p class="quiet-note">No set is appointed for this slot.</p>'
