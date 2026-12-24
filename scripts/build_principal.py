@@ -1281,6 +1281,37 @@ def apply_title_fixes(year_n, services):
                 fix_one(vigil.get(key))
 
 
+# Year 7 is shown from Trumpets, then the rest of the church year.
+YEAR7_SECTION_ORDER = (
+    "The Autumn Feasts — Trumpets, Atonement, Tabernacles",
+    "Toward Christ the King",
+    "Advent",
+    "Christmas",
+    "Epiphany",
+    "The Transfiguration",
+    "Lent — the Forty Days",
+    "Holy Week",
+    "Easter",
+    "Pentecost and Trinity",
+    "The Season after Pentecost",
+)
+
+
+def year7_page_order(services):
+    grouped = {name: [] for name in YEAR7_SECTION_ORDER}
+    for svc in services:
+        section = svc.get("section") or ""
+        if section not in grouped:
+            raise SystemExit(f"Year 7 section not in the page order: {section}")
+        grouped[section].append(svc)
+    ordered = []
+    for name in YEAR7_SECTION_ORDER:
+        if not grouped[name]:
+            raise SystemExit(f"Year 7 section missing: {name}")
+        ordered.extend(grouped[name])
+    return ordered
+
+
 def render_year(meta, services):
     columns = (
         [("first", "First Testament"), ("psalm", "Psalm"), ("wisdom", "Wisdom"), ("gospel", "Gospel")]
@@ -1552,7 +1583,8 @@ def main():
             services, unused, displaced = parse_file(path, meta, year_a_vigil)
         apply_title_fixes(meta["n"], services)
         all_services[meta["n"]] = services
-        html_out = render_year(meta, services)
+        page_services = year7_page_order(services) if meta["n"] == 7 else services
+        html_out = render_year(meta, page_services)
         out_path = os.path.join(OUT, f"year-{meta['n']}.html")
         with open(out_path, "w", encoding="utf-8") as fh:
             fh.write(html_out)
