@@ -443,6 +443,9 @@ def main():
             day['title'] = f'{WD[wd]} in the week of {short(title_of(y, week_code))}'
             if feast_row:
                 day['feast'] = title_of(y, target)
+                # Weekday Christmas Day is the feast itself; the heading is the feast name, not the Advent weekday.
+                if target == 'NATDAY':
+                    day['title'] = 'Christmas Day'
             else:
                 day['orientation'] = ('Reflecting on ' if wd in ('Mon', 'Tue') else 'Preparing for ') + title_of(y, target)
             day['offices'] = {}
