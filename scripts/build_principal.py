@@ -108,7 +108,7 @@ YEARS = [
         "draft": True,
         "tentative": True,
         "dates": "First instance 2028–29",
-        "date_note": "Runs from Advent to Christ the King. Placeholder dates from an earlier draft are not shown.",
+        "date_note": "Begins at the Feast of Trumpets, like Years 1–6. Placeholder dates from an earlier draft are not shown.",
         "frame": "advent",
     },
 ]
@@ -155,6 +155,10 @@ def display_text(text: str) -> str:
     )
     for n in (1, 2, 3, 4):
         text = text.replace(f"Elul {n}", f"Return {n}")
+    if text == "The Feast of Tabernacles — The Foretaste of the Feast: the Hakhel Service of the Word":
+        text = "The Feast of Tabernacles — The Foretaste of the Feast"
+    if text == "The Feast of Tabernacles — No Longer Egypt, but All the Lands":
+        text = "The Feast of Tabernacles — No Longer Egypt, but All the Lands: the Hakhel Service of the Word"
     return text
 
 
@@ -1398,7 +1402,7 @@ def render_index(all_services):
   <p class="theme">Lections for each service of the seven-year lectionary</p>
   <p class="status">Draft. Years 4–6 and Year Seven are still drafts. Year Seven is tentative.</p>
 </header>
-<p class="intro">Each year lists its Principal Service propers. Years 1–6 begin with the autumn feasts. Year Seven runs from Advent to Christ the King, and its columns are First Testament, Psalm, Wisdom, and Gospel.</p>
+<p class="intro">Each year lists its Principal Service propers. Every year, including Year Seven, begins with the autumn feasts. Year Seven's columns are First Testament, Psalm, Wisdom, and Gospel.</p>
 <ol class="years">
 {''.join(cards)}
 </ol>
