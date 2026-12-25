@@ -1,0 +1,69 @@
+# Preview the daily site and the Principal Service draft on GitHub Pages.
+# Does not deploy to Netlify and does not publish from main.
+#
+# Daily pages come from cursor/daily-preview-d38b (site/, except /principal/).
+# Principal pages come from cursor/principal-service-tables-3794 (site/principal/).
+# A push to either branch rebuilds the combined preview.
+
+name: Preview on GitHub Pages
+
+on:
+  push:
+    branches:
+      - cursor/daily-preview-d38b
+      - cursor/principal-service-tables-3794
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages-preview
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out daily preview
+        uses: actions/checkout@v4
+        with:
+          ref: cursor/daily-preview-d38b
+          path: daily
+          persist-credentials: false
+
+      - name: Check out Principal Service draft
+        uses: actions/checkout@v4
+        with:
+          ref: cursor/principal-service-tables-3794
+          path: principal
+          persist-credentials: false
+
+      - name: Assemble site from both preview branches
+        run: |
+          set -euo pipefail
+          test -f daily/site/index.html
+          test -f principal/site/principal/index.html
+          rm -rf _site
+          mkdir -p _site
+          cp -a daily/site/. _site/
+          rm -rf _site/principal
+          cp -a principal/site/principal _site/principal
+          touch _site/.nojekyll
+          test -f _site/index.html
+          test -f _site/principal/index.html
+          test -f _site/principal/year-1.html
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
