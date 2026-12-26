@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 15:24–35",
+   "appointed_label": null,
+   "excerpt": "Acts 15:32–35",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> Judas and Silas, also being prophets themselves, encouraged the brothers with many words and strengthened them.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> After they had spent some time there, they were dismissed in peace from the brothers to the apostles.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> <span class=\"omit\">[WEB note: Some manuscripts add: But it seemed good to Silas to stay there.]</span></p>\n<p class=\"p\"><sup class=\"v\">35</sup> But Paul and Barnabas stayed in Antioch, teaching and preaching the word of the Lord, with many others also.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 15:24–35, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

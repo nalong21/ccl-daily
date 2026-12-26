@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 2:29–37",
+   "appointed_label": null,
+   "excerpt": "Acts 2:32–36",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> This Jesus God raised up, to which we all are witnesses.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> Being therefore exalted by the right hand of God, and having received from the Father the promise of the Holy Spirit, he has poured out this which you now see and hear.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> For David didn’t ascend into the heavens, but he says himself,</p>\n<p class=\"q1\">‘The Lord said to my Lord, “Sit by my right hand</p>\n<p class=\"q2\"><sup class=\"v\">35</sup> until I make your enemies a footstool for your feet.”’</p>\n<p class=\"p\"><sup class=\"v\">36</sup> “Let all the house of Israel therefore know certainly that God has made him both Lord and Christ, this Jesus whom you crucified.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 2:29–37, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

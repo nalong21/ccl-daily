@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 17:32–18:6",
+   "appointed_label": null,
+   "excerpt": "Acts 18:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After these things Paul departed from Athens and came to Corinth.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> He found a certain Jew named Aquila, a man of Pontus by race, who had recently come from Italy with his wife Priscilla, because Claudius had commanded all the Jews to depart from Rome. He came to them,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> and because he practiced the same trade, he lived with them and worked, for by trade they were tent makers.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> He reasoned in the synagogue every Sabbath and persuaded Jews and Greeks.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> When Silas and Timothy came down from Macedonia, Paul was compelled by the Spirit, testifying to the Jews that Jesus was the Christ.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -127,11 +139,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 17:32–18:6, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

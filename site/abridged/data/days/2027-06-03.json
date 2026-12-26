@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 14:8–17",
+   "appointed_label": null,
+   "excerpt": "Acts 14:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> They called Barnabas “Jupiter”, and Paul “Mercury”, because he was the chief speaker.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> The priest of Jupiter, whose temple was in front of their city, brought oxen and garlands to the gates, and would have made a sacrifice along with the multitudes.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But when the apostles, Barnabas and Paul, heard of it, they tore their clothes and sprang into the multitude, crying out,</p>\n<p class=\"p\"><sup class=\"v\">15</sup> “Men, why are you doing these things? We also are men of the same nature as you, and bring you good news, that you should turn from these vain things to the living God, who made the sky, the earth, the sea, and all that is in them;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 14:8–17, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

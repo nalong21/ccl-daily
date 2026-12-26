@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 8:9–23",
+   "appointed_label": null,
+   "excerpt": "Acts 8:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> But when they believed Philip preaching good news concerning God’s Kingdom and the name of Jesus Christ, they were baptized, both men and women.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Simon himself also believed. Being baptized, he continued with Philip. Seeing signs and great miracles occurring, he was amazed.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Now when the apostles who were at Jerusalem heard that Samaria had received the word of God, they sent Peter and John to them,</p>\n<p class=\"p\"><sup class=\"v\">15</sup> who, when they had come down, prayed for them, that they might receive the Holy Spirit;</p>\n<p class=\"p\"><sup class=\"v\">16</sup> for as yet he had fallen on none of them. They had only been baptized in the name of Christ Jesus.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 8:9–23, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

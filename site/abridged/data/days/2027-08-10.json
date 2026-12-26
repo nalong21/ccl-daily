@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 28:7–16",
+   "appointed_label": null,
+   "excerpt": "Acts 28:11–15",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> After three months, we set sail in a ship of Alexandria which had wintered in the island, whose figurehead was “The Twin Brothers.”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Touching at Syracuse, we stayed there three days.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> From there we circled around and arrived at Rhegium. After one day, a south wind sprang up, and on the second day we came to Puteoli,</p>\n<p class=\"p\"><sup class=\"v\">14</sup> where we found brothers, and were entreated to stay with them for seven days. So we came to Rome.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> From there the brothers, when they heard of us, came to meet us as far as The Market of Appius and The Three Taverns. When Paul saw them, he thanked God and took courage.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 28:7–16, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

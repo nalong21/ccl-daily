@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 9:5–14",
+   "appointed_label": null,
+   "excerpt": "Acts 9:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> The men who traveled with him stood speechless, hearing the sound, but seeing no one.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Saul arose from the ground, and when his eyes were opened, he saw no one. They led him by the hand and brought him into Damascus.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> He was without sight for three days, and neither ate nor drank.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Now there was a certain disciple at Damascus named Ananias. The Lord said to him in a vision, “Ananias!”</p>\n<p class=\"p\">He said, “Behold, it’s me, Lord.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The Lord said to him, “Arise and go to the street which is called Straight, and inquire in the house of Judah for one named Saul, a man of Tarsus. For behold, he is praying,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 9:5–14, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

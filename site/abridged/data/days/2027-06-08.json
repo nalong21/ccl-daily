@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 15:12–23",
+   "appointed_label": null,
+   "excerpt": "Acts 15:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> After they were silent, James answered, “Brothers, listen to me.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Simeon has reported how God first visited the nations to take out of them a people for his name.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> This agrees with the words of the prophets. As it is written,</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> ‘After these things I will return.</p>\n<p class=\"q1\">I will again build the tabernacle of David, which has fallen.</p>\n<p class=\"q1\">I will again build its ruins.</p>\n<p class=\"q1\">I will set it up</p>\n<p class=\"p\"><sup class=\"v\">17</sup> that the rest of men may seek after the Lord:</p>\n<p class=\"q1\">all the Gentiles who are called by my name,</p>\n<p class=\"q1\">says the Lord, who does all these things.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 15:12–23, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

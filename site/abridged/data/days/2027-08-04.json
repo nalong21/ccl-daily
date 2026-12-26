@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 27:9–20",
+   "appointed_label": null,
+   "excerpt": "Acts 27:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> But before long, a stormy wind beat down from shore, which is called Euroclydon.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> When the ship was caught and couldn’t face the wind, we gave way to it and were driven along.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Running under the lee of a small island called Clauda, we were able, with difficulty, to secure the boat.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> After they had hoisted it up, they used cables to help reinforce the ship. Fearing that they would run aground on the Syrtis sand bars, they lowered the sea anchor, and so were driven along.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 27:9–20, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

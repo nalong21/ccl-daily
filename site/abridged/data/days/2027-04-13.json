@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 4:13–22",
+   "appointed_label": null,
+   "excerpt": "Acts 4:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> They called them, and commanded them not to speak at all nor teach in the name of Jesus.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> But Peter and John answered them, “Whether it is right in the sight of God to listen to you rather than to God, judge for yourselves,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> for we can’t help telling the things which we saw and heard.”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> When they had further threatened them, they let them go, finding no way to punish them, because of the people; for everyone glorified God for that which was done.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 4:13–22, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

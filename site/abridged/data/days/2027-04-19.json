@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 5:17–28",
+   "appointed_label": null,
+   "excerpt": "Acts 5:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> But the high priest rose up, and all those who were with him (which is the sect of the Sadducees), and they were filled with jealousy</p>\n<p class=\"p\"><sup class=\"v\">18</sup> and laid hands on the apostles, then put them in public custody.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> But an angel of the Lord opened the prison doors by night, and brought them out and said,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> “Go stand and speak in the temple to the people all the words of this life.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 5:17–28, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

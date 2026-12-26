@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 25:12–21",
+   "appointed_label": null,
+   "excerpt": "Acts 25:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> I answered them that it is not the custom of the Romans to give up any man to destruction before the accused has met the accusers face to face and has had opportunity to make his defense concerning the matter laid against him.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> When therefore they had come together here, I didn’t delay, but on the next day sat on the judgment seat and commanded the man to be brought.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> When the accusers stood up, they brought no charges against him of such things as I supposed;</p>\n<p class=\"p\"><sup class=\"v\">19</sup> but had certain questions against him about their own religion and about one Jesus, who was dead, whom Paul affirmed to be alive.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 25:12–21, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

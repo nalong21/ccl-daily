@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 25:1–11",
+   "appointed_label": null,
+   "excerpt": "Acts 25:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Festus therefore, having come into the province, after three days went up to Jerusalem from Caesarea.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Then the high priest and the principal men of the Jews informed him against Paul, and they begged him,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> asking a favor against him, that he would summon him to Jerusalem, plotting to kill him on the way.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> However Festus answered that Paul should be kept in custody at Caesarea, and that he himself was about to depart shortly.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 25:1–11, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

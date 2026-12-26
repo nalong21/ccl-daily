@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 18:27–19:10",
+   "appointed_label": null,
+   "excerpt": "Acts 19:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> Paul said, “John indeed baptized with the baptism of repentance, saying to the people that they should believe in the one who would come after him, that is, in Christ Jesus.”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> When they heard this, they were baptized in the name of the Lord Jesus.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> When Paul had laid his hands on them, the Holy Spirit came on them and they spoke with other languages and prophesied.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> They were about twelve men in all.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He entered into the synagogue and spoke boldly for a period of three months, reasoning and persuading about the things concerning God’s Kingdom.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 18:27–19:10, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

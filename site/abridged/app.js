@@ -50,13 +50,19 @@
     h += '<p class="orient">Lectionary Year ' + day.year + (day.week ? ' · Week ' + day.week : '') + '</p></div>';
     var gaps = {};
     (day.gaps || []).forEach(function (g) { gaps[g.section] = g.reason; });
-    var order = ['First Testament', 'Epistle', 'Gospel', 'Psalm', 'Proverbs'];
     var by = {};
     (day.excerpts || []).forEach(function (ex) { by[ex.section] = ex; });
-    order.forEach(function (name, i) {
+    var slots = [
+      ['First Testament', by['First Testament']],
+      ['Epistle', by['Epistle'] || by['Acts']],
+      ['Gospel', by['Gospel']],
+      ['Psalm', by['Psalm']],
+      ['Proverbs', by['Proverbs']]
+    ];
+    slots.forEach(function (slot, i) {
       if (i) h += '<hr class="rule">';
-      if (by[name]) h += renderExcerpt(by[name]);
-      else h += '<section class="part"><h2>' + esc(name) + '</h2><p class="gap">' + esc(gaps[name] || 'No reading is appointed for this section.') + '</p></section>';
+      if (slot[1]) h += renderExcerpt(slot[1]);
+      else h += '<section class="part"><h2>' + esc(slot[0]) + '</h2><p class="gap">' + esc(gaps[slot[0]] || 'No reading is appointed for this section.') + '</p></section>';
     });
     $('main').innerHTML = h;
     document.title = 'Inhabit Readings for 2027';

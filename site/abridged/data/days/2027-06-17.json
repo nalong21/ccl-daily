@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 17:11–21",
+   "appointed_label": null,
+   "excerpt": "Acts 17:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> But when the Jews of Thessalonica had knowledge that the word of God was proclaimed by Paul at Beroea also, they came there likewise, agitating the multitudes.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Then the brothers immediately sent out Paul to go as far as to the sea, and Silas and Timothy still stayed there.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> But those who escorted Paul brought him as far as Athens. Receiving a commandment to Silas and Timothy that they should come to him very quickly, they departed.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Now while Paul waited for them at Athens, his spirit was provoked within him as he saw the city full of idols.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 17:11–21, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

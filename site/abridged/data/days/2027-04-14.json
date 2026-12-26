@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 4:23–31",
+   "appointed_label": null,
+   "excerpt": "Acts 4:24–27",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> When they heard it, they lifted up their voice to God with one accord and said, “O Lord, you are God, who made the sky, the earth, the sea, and all that is in them;</p>\n<p class=\"p\"><sup class=\"v\">25</sup> who by the mouth of your servant David, said,</p>\n<p class=\"q1\">‘Why do the nations rage,</p>\n<p class=\"q2\">and the peoples plot a vain thing?</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> The kings of the earth take a stand,</p>\n<p class=\"q2\">and the rulers plot together,</p>\n<p class=\"q2\">against the Lord, and against his Christ.’</p>\n<p class=\"p\"><sup class=\"v\">27</sup> “For truly, both Herod and Pontius Pilate, with the Gentiles and the people of Israel, were gathered together against your holy servant Jesus, whom you anointed,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 4:23–31, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 12:1–10",
+   "appointed_label": null,
+   "excerpt": "Acts 12:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> When he had arrested him, he put him in prison and delivered him to four squads of four soldiers each to guard him, intending to bring him out to the people after the Passover.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Peter therefore was kept in the prison, but constant prayer was made by the assembly to God for him.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> The same night when Herod was about to bring him out, Peter was sleeping between two soldiers, bound with two chains. Guards in front of the door kept the prison.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> And behold, an angel of the Lord stood by him, and a light shone in the cell. He struck Peter on the side and woke him up, saying, “Stand up quickly!” His chains fell off his hands.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 12:1–10, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

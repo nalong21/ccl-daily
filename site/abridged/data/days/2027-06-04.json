@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 14:18–28",
+   "appointed_label": null,
+   "excerpt": "Acts 14:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> But as the disciples stood around him, he rose up, and entered into the city. On the next day he went out with Barnabas to Derbe.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> When they had preached the Good News to that city and had made many disciples, they returned to Lystra, Iconium, and Antioch,</p>\n<p class=\"p\"><sup class=\"v\">22</sup> strengthening the souls of the disciples, exhorting them to continue in the faith, and that through many afflictions we must enter into God’s Kingdom.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> When they had appointed elders for them in every assembly, and had prayed with fasting, they commended them to the Lord on whom they had believed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 14:18–28, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

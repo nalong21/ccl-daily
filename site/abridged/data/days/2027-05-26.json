@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 12:18–13:2",
+   "appointed_label": null,
+   "excerpt": "Acts 12:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> On an appointed day, Herod dressed himself in royal clothing, sat on the throne, and gave a speech to them.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> The people shouted, “The voice of a god, and not of a man!”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Immediately an angel of the Lord struck him, because he didn’t give God the glory. Then he was eaten by worms and died.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But the word of God grew and multiplied.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -127,11 +139,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 12:18–13:2, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -354,20 +354,11 @@ def select_sections(day: dict) -> dict:
             lambda r: r["heading"] == "New Testament" and book_of(r["reading"]["cite"]) in EPISTLE_BOOKS,
         )
     if ep is None:
-        acts = [
-            r for r in rows
-            if r["heading"] == "New Testament" and book_of(r["reading"]["cite"]) == "Acts"
-        ]
-        if acts:
-            gaps.append({
-                "section": "Epistle",
-                "reason": (
-                    "No Epistle is appointed. The evening New Testament is "
-                    + acts[0]["reading"]["cite"]
-                    + ", which is Acts rather than an Epistle, so it was not substituted."
-                ),
-            })
-        else:
+        ep = pick_first(
+            rows,
+            lambda r: r["heading"] == "New Testament" and book_of(r["reading"]["cite"]) == "Acts",
+        )
+        if ep is None:
             gaps.append({
                 "section": "Epistle",
                 "reason": "No Epistle is appointed this day.",
@@ -476,13 +467,17 @@ def excerpt_section(row: dict | None, theme: str, kind: str) -> dict | None:
         if v["text"] and v["text"] not in source_plain:
             raise RuntimeError(f"excerpt text drifted from source for {reading['cite']}: {v['text'][:80]}")
     return {
-        "section": {
-            "ft": "First Testament",
-            "ep": "Epistle",
-            "gos": "Gospel",
-            "psalm": "Psalm",
-            "proverb": "Proverbs",
-        }[kind],
+        "section": (
+            "Acts"
+            if kind == "ep" and row["heading"] == "New Testament" and book_of(reading["cite"]) == "Acts"
+            else {
+                "ft": "First Testament",
+                "ep": "Epistle",
+                "gos": "Gospel",
+                "psalm": "Psalm",
+                "proverb": "Proverbs",
+            }[kind]
+        ),
         "office": row["office"],
         "heading": row["heading"],
         "appointed": reading["cite"],
@@ -532,6 +527,8 @@ def validate_day(src: dict, built: dict) -> list[str]:
     if built["year"] != src["year"]:
         errors.append("lectionary year changed")
     by_section = {e["section"]: e for e in built["excerpts"]}
+    if "Acts" in by_section and "Epistle" not in by_section:
+        by_section["Epistle"] = by_section["Acts"]
     limits = {
         "First Testament": (2, 5),
         "Epistle": (2, 5),
@@ -542,7 +539,7 @@ def validate_day(src: dict, built: dict) -> list[str]:
     gap_sections = {g["section"] for g in built["gaps"]}
     for section, (lo, hi) in limits.items():
         if section in gap_sections:
-            if section in by_section:
+            if section in by_section or (section == "Epistle" and "Acts" in {e["section"] for e in built["excerpts"]}):
                 errors.append(f"{section} marked gap but excerpt present")
             continue
         if section not in by_section:

@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 13:16–25",
+   "appointed_label": null,
+   "excerpt": "Acts 13:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> After these things, he gave them judges until Samuel the prophet.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Afterward they asked for a king, and God gave to them Saul the son of Kish, a man of the tribe of Benjamin, for forty years.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> When he had removed him, he raised up David to be their king, to whom he also testified, ‘I have found David the son of Jesse, a man after my heart, who will do all my will.’</p>\n<p class=\"p\"><sup class=\"v\">23</sup> From this man’s offspring, God has brought salvation to Israel according to his promise,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 13:16–25, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

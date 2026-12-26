@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 7:2–8",
+   "appointed_label": null,
+   "excerpt": "Acts 7:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> Then he came out of the land of the Chaldaeans and lived in Haran. From there, when his father was dead, God moved him into this land where you are now living.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> He gave him no inheritance in it, no, not so much as to set his foot on. He promised that he would give it to him for a possession, and to his offspring after him, when he still had no child.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> God spoke in this way: that his offspring would live as aliens in a strange land, and that they would be enslaved and mistreated for four hundred years.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> ‘I will judge the nation to which they will be in bondage,’ said God, ‘and after that they will come out and serve me in this place.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -127,11 +139,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 7:2–8, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

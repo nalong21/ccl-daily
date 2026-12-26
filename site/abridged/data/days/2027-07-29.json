@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 26:2–11",
+   "appointed_label": null,
+   "excerpt": "Acts 26:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> having known me from the first, if they are willing to testify, that after the strictest sect of our religion I lived a Pharisee.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Now I stand here to be judged for the hope of the promise made by God to our fathers,</p>\n<p class=\"p\"><sup class=\"v\">7</sup> which our twelve tribes, earnestly serving night and day, hope to attain. Concerning this hope I am accused by the Jews, King Agrippa!</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Why is it judged incredible with you if God does raise the dead?</p>\n<p class=\"p\"><sup class=\"v\">9</sup> “I myself most certainly thought that I ought to do many things contrary to the name of Jesus of Nazareth.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 26:2–11, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 9:26–35",
+   "appointed_label": null,
+   "excerpt": "Acts 9:27–31",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> But Barnabas took him and brought him to the apostles, and declared to them how he had seen the Lord on the way, and that he had spoken to him, and how at Damascus he had preached boldly in the name of Jesus.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> He was with them entering into Jerusalem,</p>\n<p class=\"p\"><sup class=\"v\">29</sup> preaching boldly in the name of the Lord Jesus. He spoke and disputed against the Hellenists, but they were seeking to kill him.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> When the brothers knew it, they brought him down to Caesarea and sent him off to Tarsus.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> So the assemblies throughout all Judea, Galilee, and Samaria had peace and were built up. They were multiplied, walking in the fear of the Lord and in the comfort of the Holy Spirit.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 9:26–35, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

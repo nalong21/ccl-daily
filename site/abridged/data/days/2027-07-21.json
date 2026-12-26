@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 24:1–9",
+   "appointed_label": null,
+   "excerpt": "Acts 24:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After five days, the high priest, Ananias, came down with certain elders and an orator, one Tertullus. They informed the governor against Paul.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> When he was called, Tertullus began to accuse him, saying, “Seeing that by you we enjoy much peace, and that prosperity is coming to this nation by your foresight,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> we accept it in all ways and in all places, most excellent Felix, with all thankfulness.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But that I don’t delay you, I entreat you to bear with us and hear a few words.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 24:1–9, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

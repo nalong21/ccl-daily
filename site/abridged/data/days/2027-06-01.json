@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 13:34–45",
+   "appointed_label": null,
+   "excerpt": "Acts 13:34–37",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">34</sup> “Concerning that he raised him up from the dead, now no more to return to corruption, he has spoken thus: ‘I will give you the holy and sure blessings of David.’</p>\n<p class=\"p\"><sup class=\"v\">35</sup> Therefore he says also in another psalm, ‘You will not allow your Holy One to see decay.’</p>\n<p class=\"p\"><sup class=\"v\">36</sup> For David, after he had in his own generation served the counsel of God, fell asleep, was laid with his fathers, and saw decay.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> But he whom God raised up saw no decay.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 13:34–45, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

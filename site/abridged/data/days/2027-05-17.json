@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 10:24–33",
+   "appointed_label": null,
+   "excerpt": "Acts 10:24–27",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> On the next day they entered into Caesarea. Cornelius was waiting for them, having called together his relatives and his near friends.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> When Peter entered, Cornelius met him, fell down at his feet, and worshiped him.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> But Peter raised him up, saying, “Stand up! I myself am also a man.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> As he talked with him, he went in and found many gathered together.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 10:24–33, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

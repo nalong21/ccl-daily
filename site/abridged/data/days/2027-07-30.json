@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 26:12–18",
+   "appointed_label": null,
+   "excerpt": "Acts 26:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> “I said, ‘Who are you, Lord?’</p>\n<p class=\"p\">“He said, ‘I am Jesus, whom you are persecuting.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> But arise, and stand on your feet, for I have appeared to you for this purpose: to appoint you a servant and a witness both of the things which you have seen and of the things which I will reveal to you;</p>\n<p class=\"p\"><sup class=\"v\">17</sup> delivering you from the people and from the Gentiles, to whom I send you,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> to open their eyes, that they may turn from darkness to light and from the power of Satan to God, that they may receive remission of sins and an inheritance among those who are sanctified by faith in me.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 26:12–18, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

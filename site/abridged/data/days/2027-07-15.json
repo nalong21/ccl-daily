@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 23:3–10",
+   "appointed_label": null,
+   "excerpt": "Acts 23:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> But when Paul perceived that the one part were Sadducees and the other Pharisees, he cried out in the council, “Men and brothers, I am a Pharisee, a son of Pharisees. Concerning the hope and resurrection of the dead I am being judged!”</p>\n<p class=\"p\"><sup class=\"v\">7</sup> When he had said this, an argument arose between the Pharisees and Sadducees, and the crowd was divided.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> For the Sadducees say that there is no resurrection, nor angel, nor spirit; but the Pharisees confess all of these.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> A great clamor arose, and some of the scribes of the Pharisees’ part stood up, and contended, saying, “We find no evil in this man. But if a spirit or angel has spoken to him, let’s not fight against God!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 23:3–10, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

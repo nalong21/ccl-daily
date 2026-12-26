@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 7:44–56",
+   "appointed_label": null,
+   "excerpt": "Acts 7:53–56",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">53</sup> You received the law as it was ordained by angels, and didn’t keep it!”</p>\n<p class=\"p\"><sup class=\"v\">54</sup> Now when they heard these things, they were cut to the heart, and they gnashed at him with their teeth.</p>\n<p class=\"p\"><sup class=\"v\">55</sup> But he, being full of the Holy Spirit, looked up steadfastly into heaven and saw the glory of God, and Jesus standing on the right hand of God,</p>\n<p class=\"p\"><sup class=\"v\">56</sup> and said, “Behold, I see the heavens opened and the Son of Man standing at the right hand of God!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 7:44–56, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

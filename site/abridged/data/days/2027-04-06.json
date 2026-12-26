@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 2:38–47",
+   "appointed_label": null,
+   "excerpt": "Acts 2:38–41",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">38</sup> Peter said to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> For the promise is to you and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”</p>\n<p class=\"p\"><sup class=\"v\">40</sup> With many other words he testified and exhorted them, saying, “Save yourselves from this crooked generation!”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Then those who gladly received his word were baptized. There were added that day about three thousand souls.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 2:38–47, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 2:22–28",
+   "appointed_label": null,
+   "excerpt": "Acts 2:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> “Men of Israel, hear these words! Jesus of Nazareth, a man approved by God to you by mighty works and wonders and signs which God did by him among you, even as you yourselves know,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> him, being delivered up by the determined counsel and foreknowledge of God, you have taken by the hand of lawless men, crucified and killed;</p>\n<p class=\"p\"><sup class=\"v\">24</sup> whom God raised up, having freed him from the agony of death, because it was not possible that he should be held by it.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> For David says concerning him,</p>\n<p class=\"q1\">‘I saw the Lord always before my face,</p>\n<p class=\"q2\">for he is on my right hand, that I should not be moved.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -121,11 +133,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 2:22–28, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

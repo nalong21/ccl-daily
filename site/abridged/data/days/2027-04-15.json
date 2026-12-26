@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 4:32–5:4",
+   "appointed_label": null,
+   "excerpt": "Acts 4:32–35",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> The multitude of those who believed were of one heart and soul. Not one of them claimed that anything of the things which he possessed was his own, but they had all things in common.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> With great power, the apostles gave their testimony of the resurrection of the Lord Jesus. Great grace was on them all.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> For neither was there among them any who lacked, for as many as were owners of lands or houses sold them, and brought the proceeds of the things that were sold,</p>\n<p class=\"p\"><sup class=\"v\">35</sup> and laid them at the apostles’ feet; and distribution was made to each, according as anyone had need.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 4:32–5:4, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

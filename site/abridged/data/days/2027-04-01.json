@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 2:14–21",
+   "appointed_label": null,
+   "excerpt": "Acts 2:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> ‘It will be in the last days, says God,</p>\n<p class=\"q2\">that I will pour out my Spirit on all flesh.</p>\n<p class=\"q1\">Your sons and your daughters will prophesy.</p>\n<p class=\"q2\">Your young men will see visions.</p>\n<p class=\"q2\">Your old men will dream dreams.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> Yes, and on my servants and on my handmaidens in those days,</p>\n<p class=\"q2\">I will pour out my Spirit, and they will prophesy.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> I will show wonders in the sky above,</p>\n<p class=\"q2\">and signs on the earth beneath:</p>\n<p class=\"q2\">blood, and fire, and billows of smoke.</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> The sun will be turned into darkness,</p>\n<p class=\"q2\">and the moon into blood,</p>\n<p class=\"q2\">before the great and glorious day of the Lord comes.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> It will be that whoever will call on the name of the Lord will be saved.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 2:14–21, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 17:1–10",
+   "appointed_label": null,
+   "excerpt": "Acts 17:3–7",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> explaining and demonstrating that the Christ had to suffer and rise again from the dead, and saying, “This Jesus, whom I proclaim to you, is the Christ.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Some of them were persuaded and joined Paul and Silas: of the devout Greeks a great multitude, and not a few of the chief women.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But the unpersuaded Jews took along some wicked men from the marketplace and gathering a crowd, set the city in an uproar. Assaulting the house of Jason, they sought to bring them out to the people.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> When they didn’t find them, they dragged Jason and certain brothers before the rulers of the city, crying, “These who have turned the world upside down have come here also,</p>\n<p class=\"p\"><sup class=\"v\">7</sup> whom Jason has received. These all act contrary to the decrees of Caesar, saying that there is another king, Jesus!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 17:1–10, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

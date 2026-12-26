@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 16:29–40",
+   "appointed_label": null,
+   "excerpt": "Acts 16:31–34",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">31</sup> They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.”</p>\n<p class=\"p\"><sup class=\"v\">32</sup> They spoke the word of the Lord to him, and to all who were in his house.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> He took them the same hour of the night and washed their stripes, and was immediately baptized, he and all his household.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> He brought them up into his house and set food before them, and rejoiced greatly with all his household, having believed in God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -133,11 +145,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 16:29–40, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

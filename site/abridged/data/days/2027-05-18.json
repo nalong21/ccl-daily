@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 10:34–43",
+   "appointed_label": null,
+   "excerpt": "Acts 10:36–40",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> The word which he sent to the children of Israel, preaching good news of peace by Jesus Christ—he is Lord of all—</p>\n<p class=\"p\"><sup class=\"v\">37</sup> you yourselves know what happened, which was proclaimed throughout all Judea, beginning from Galilee, after the baptism which John preached;</p>\n<p class=\"p\"><sup class=\"v\">38</sup> how God anointed Jesus of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> We are witnesses of everything he did both in the country of the Jews and in Jerusalem; whom they also killed, hanging him on a tree.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> God raised him up the third day and gave him to be revealed,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -121,11 +133,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 10:34–43, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

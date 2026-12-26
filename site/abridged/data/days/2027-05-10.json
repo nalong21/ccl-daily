@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 9:15–25",
+   "appointed_label": null,
+   "excerpt": "Acts 9:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> Ananias departed and entered into the house. Laying his hands on him, he said, “Brother Saul, the Lord, who appeared to you on the road by which you came, has sent me that you may receive your sight and be filled with the Holy Spirit.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Immediately something like scales fell from his eyes, and he received his sight. He arose and was baptized.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> He took food and was strengthened.</p>\n<p class=\"p\">Saul stayed several days with the disciples who were at Damascus.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Immediately in the synagogues he proclaimed the Christ, that he is the Son of God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 9:15–25, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

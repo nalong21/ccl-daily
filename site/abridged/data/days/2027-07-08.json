@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 21:26–34",
+   "appointed_label": null,
+   "excerpt": "Acts 21:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> Then Paul took the men, and the next day purified himself and went with them into the temple, declaring the fulfillment of the days of purification, until the offering was offered for every one of them.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> When the seven days were almost completed, the Jews from Asia, when they saw him in the temple, stirred up all the multitude and laid hands on him,</p>\n<p class=\"p\"><sup class=\"v\">28</sup> crying out, “Men of Israel, help! This is the man who teaches all men everywhere against the people, and the law, and this place. Moreover, he also brought Greeks into the temple and has defiled this holy place!”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> For they had seen Trophimus the Ephesian with him in the city, and they supposed that Paul had brought him into the temple.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 21:26–34, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

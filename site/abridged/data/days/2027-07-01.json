@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 20:17–24",
+   "appointed_label": null,
+   "excerpt": "Acts 20:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> testifying both to Jews and to Greeks repentance toward God and faith toward our Lord Jesus.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Now, behold, I go bound by the Spirit to Jerusalem, not knowing what will happen to me there;</p>\n<p class=\"p\"><sup class=\"v\">23</sup> except that the Holy Spirit testifies in every city, saying that bonds and afflictions wait for me.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But these things don’t count; nor do I hold my life dear to myself, so that I may finish my race with joy, and the ministry which I received from the Lord Jesus, to fully testify to the Good News of the grace of God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 20:17–24, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

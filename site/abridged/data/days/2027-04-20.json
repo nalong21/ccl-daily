@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 5:29–39",
+   "appointed_label": null,
+   "excerpt": "Acts 5:29–32",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> But Peter and the apostles answered, “We must obey God rather than men.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> The God of our fathers raised up Jesus, whom you killed, hanging him on a tree.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> God exalted him with his right hand to be a Prince and a Savior, to give repentance to Israel, and remission of sins.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> We are his witnesses of these things; and so also is the Holy Spirit, whom God has given to those who obey him.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 5:29–39, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

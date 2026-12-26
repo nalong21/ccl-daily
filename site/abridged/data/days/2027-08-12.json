@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 28:23–31",
+   "appointed_label": null,
+   "excerpt": "Acts 28:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> “Be it known therefore to you that the salvation of God is sent to the nations, and they will listen.”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> When he had said these words, the Jews departed, having a great dispute among themselves.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Paul stayed two whole years in his own rented house and received all who were coming to him,</p>\n<p class=\"p\"><sup class=\"v\">31</sup> preaching God’s Kingdom and teaching the things concerning the Lord Jesus Christ with all boldness, without hindrance.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 28:23–31, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

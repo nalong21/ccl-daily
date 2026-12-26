@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 1:23–2:13",
+   "appointed_label": null,
+   "excerpt": "Acts 2:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now when the day of Pentecost had come, they were all with one accord in one place.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Suddenly there came from the sky a sound like the rushing of a mighty wind, and it filled all the house where they were sitting.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Tongues like fire appeared and were distributed to them, and one sat on each of them.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> They were all filled with the Holy Spirit and began to speak with other languages, as the Spirit gave them the ability to speak.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -121,11 +133,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 1:23–2:13, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

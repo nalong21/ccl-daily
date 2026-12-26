@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 27:33–41",
+   "appointed_label": null,
+   "excerpt": "Acts 27:33–36",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">33</sup> While the day was coming on, Paul begged them all to take some food, saying, “Today is the fourteenth day that you wait and continue fasting, having taken nothing.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> Therefore I beg you to take some food, for this is for your safety; for not a hair will perish from any of your heads.”</p>\n<p class=\"p\"><sup class=\"v\">35</sup> When he had said this and had taken bread, he gave thanks to God in the presence of all; then he broke it and began to eat.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> Then they all cheered up, and they also took food.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 27:33–41, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

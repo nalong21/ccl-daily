@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 20:36–21:6",
+   "appointed_label": null,
+   "excerpt": "Acts 21:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> When we had come in sight of Cyprus, leaving it on the left hand, we sailed to Syria and landed at Tyre, for the ship was there to unload her cargo.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Having found disciples, we stayed there seven days. These said to Paul through the Spirit that he should not go up to Jerusalem.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> When those days were over, we departed and went on our journey. They all, with wives and children, brought us on our way until we were out of the city. Kneeling down on the beach, we prayed.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> After saying goodbye to each other, we went on board the ship, and they returned home again.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 20:36–21:6, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

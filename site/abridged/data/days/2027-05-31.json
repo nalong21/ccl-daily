@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 13:26–33",
+   "appointed_label": null,
+   "excerpt": "Acts 13:30–33",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">30</sup> But God raised him from the dead,</p>\n<p class=\"p\"><sup class=\"v\">31</sup> and he was seen for many days by those who came up with him from Galilee to Jerusalem, who are his witnesses to the people.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> We bring you good news of the promise made to the fathers,</p>\n<p class=\"p\"><sup class=\"v\">33</sup> that God has fulfilled this to us, their children, in that he raised up Jesus. As it is also written in the second psalm,</p>\n<p class=\"q1\">‘You are my Son.</p>\n<p class=\"q2\">Today I have become your father.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -121,11 +133,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 13:26–33, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

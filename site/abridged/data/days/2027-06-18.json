@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 17:22–31",
+   "appointed_label": null,
+   "excerpt": "Acts 17:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> Paul stood in the middle of the Areopagus and said, “You men of Athens, I perceive that you are very religious in all things.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> For as I passed along and observed the objects of your worship, I also found an altar with this inscription: ‘TO AN UNKNOWN GOD.’ What therefore you worship in ignorance, I announce to you.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> The God who made the world and all things in it, he, being Lord of heaven and earth, doesn’t dwell in temples made with hands.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> He isn’t served by men’s hands, as though he needed anything, seeing he himself gives to all life and breath and all things.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 17:22–31, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

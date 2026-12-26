@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 10:14–23",
+   "appointed_label": null,
+   "excerpt": "Acts 10:19–23",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> While Peter was pondering the vision, the Spirit said to him, “Behold, three men seek you.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> But arise, get down, and go with them, doubting nothing; for I have sent them.”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Peter went down to the men, and said, “Behold, I am he whom you seek. Why have you come?”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> They said, “Cornelius, a centurion, a righteous man and one who fears God, and well spoken of by all the nation of the Jews, was directed by a holy angel to invite you to his house, and to listen to what you say.”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> So he called them in and provided a place to stay.</p>\n<p class=\"p\">On the next day Peter arose and went out with them, and some of the brothers from Joppa accompanied him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 10:14–23, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

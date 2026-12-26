@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 22:3–11",
+   "appointed_label": null,
+   "excerpt": "Acts 22:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> I fell to the ground and heard a voice saying to me, ‘Saul, Saul, why are you persecuting me?’</p>\n<p class=\"p\"><sup class=\"v\">8</sup> I answered, ‘Who are you, Lord?’ He said to me, ‘I am Jesus of Nazareth, whom you persecute.’</p>\n<p class=\"p\"><sup class=\"v\">9</sup> “Those who were with me indeed saw the light and were afraid, but they didn’t understand the voice of him who spoke to me.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> I said, ‘What shall I do, Lord?’ The Lord said to me, ‘Arise, and go into Damascus. There you will be told about all things which are appointed for you to do.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 22:3–11, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

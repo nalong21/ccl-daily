@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 13:46–14:7",
+   "appointed_label": null,
+   "excerpt": "Acts 13:46–49",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">46</sup> Paul and Barnabas spoke out boldly, and said, “It was necessary that God’s word should be spoken to you first. Since indeed you thrust it from yourselves, and judge yourselves unworthy of eternal life, behold, we turn to the Gentiles.</p>\n<p class=\"p\"><sup class=\"v\">47</sup> For so has the Lord commanded us, saying,</p>\n<p class=\"q1\">‘I have set you as a light for the Gentiles,</p>\n<p class=\"q2\">that you should bring salvation to the uttermost parts of the earth.’”</p>\n<p class=\"p\"><sup class=\"v\">48</sup> As the Gentiles heard this, they were glad and glorified the word of God. As many as were appointed to eternal life believed.</p>\n<p class=\"p\"><sup class=\"v\">49</sup> The Lord’s word was spread abroad throughout all the region.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 13:46–14:7, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

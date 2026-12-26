@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 23:27–35",
+   "appointed_label": null,
+   "excerpt": "Acts 23:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> “This man was seized by the Jews, and was about to be killed by them when I came with the soldiers and rescued him, having learned that he was a Roman.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Desiring to know the cause why they accused him, I brought him down to their council.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> I found him to be accused about questions of their law, but not to be charged with anything worthy of death or of imprisonment.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> When I was told that the Jews lay in wait for the man, I sent him to you immediately, charging his accusers also to bring their accusations against him before you. Farewell.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 23:27–35, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

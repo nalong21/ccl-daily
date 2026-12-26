@@ -1816,12 +1816,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 18:7–9
   Chosen excerpts:
     First Testament: Leviticus 16:29–32  (from Leviticus 16:29–17:7; 4 verses)
+    Acts: Acts 1:2–6  (from Acts 1:1–11; 5 verses)
     Gospel: Matthew 28:1–4  (from Matthew 28; 4 verses)
     Psalm: Psalm 2:1–4  (from Psalm 2; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 18:9  (from Proverbs 18:7–9; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 1:1–11, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-03-30  Tuesday  lectionary Year 1  Tuesday in the week of Easter Day
   Appointed:
@@ -1838,13 +1837,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 18:10–12
   Chosen excerpts:
     First Testament: Leviticus 18:1–5  (from Leviticus 17:8–18:5; 5 verses)
+    Acts: Acts 1:12–16  (from Acts 1:12–22; 5 verses)
     Gospel: John 1:17–20  (from John 1:1–21; 4 verses)
     Psalm: Psalm 1:2–6  (from Psalm 1; 150; 5 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 1; 150); kept Psalm 1 only, the first psalm of that morning reading.
     Proverbs: Proverbs 18:10  (from Proverbs 18:10–12; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 1:12–22, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-03-31  Wednesday  lectionary Year 1  Wednesday in the week of Easter Day
   Appointed:
@@ -1860,13 +1858,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 18:13–15
   Chosen excerpts:
     First Testament: Leviticus 18:18–21  (from Leviticus 18:6–23; 4 verses)
+    Acts: Acts 2:1–4  (from Acts 1:23–2:13; 4 verses)
     Gospel: John 1:35–39  (from John 1:22–39; 5 verses)
     Psalm: Psalm 3:1–5  (from Psalm 3; 4; 5 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 3; 4); kept Psalm 3 only, the first psalm of that morning reading.
     Proverbs: Proverbs 18:14  (from Proverbs 18:13–15; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 1:23–2:13, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-01  Thursday  lectionary Year 1  Thursday in the week of Easter Day
   Appointed:
@@ -1882,12 +1879,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 18:16–18
   Chosen excerpts:
     First Testament: Leviticus 19:4–8  (from Leviticus 18:24–19:12; 5 verses)
+    Acts: Acts 2:17–21  (from Acts 2:14–21; 5 verses)
     Gospel: John 1:42–46  (from John 1:40–2:4; 5 verses)
     Psalm: Psalm 5:1–4  (from Psalm 5; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 18:18  (from Proverbs 18:16–18; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 2:14–21, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-02  Friday  lectionary Year 1  Friday in the week of Easter Day
   Appointed:
@@ -1903,13 +1899,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 18:19–20
   Chosen excerpts:
     First Testament: Leviticus 19:21–25  (from Leviticus 19:13–27; 5 verses)
+    Acts: Acts 2:22–25  (from Acts 2:22–28; 4 verses)
     Gospel: John 2:10–13  (from John 2:5–18; 4 verses)
     Psalm: Psalm 6:1–4  (from Psalm 6; 7:1–5; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 6; 7:1–5); kept Psalm 6 only, the first psalm of that morning reading.
     Proverbs: Proverbs 18:20  (from Proverbs 18:19–20; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 2:22–28, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-03  Saturday  lectionary Year 1  Saturday in the week of Easter Day
   Appointed:
@@ -1967,12 +1962,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 18:24–19:1
   Chosen excerpts:
     First Testament: Leviticus 19:31–34  (from Leviticus 19:28–20:6; 4 verses)
+    Acts: Acts 2:32–36  (from Acts 2:29–37; 5 verses)
     Gospel: John 3:2–5  (from John 2:19–3:8; 4 verses)
     Psalm: Psalm 8:1–4  (from Psalm 8; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 18:24  (from Proverbs 18:24–19:1; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 2:29–37, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-06  Tuesday  lectionary Year 1  Tuesday in the week of Easter 2
   Appointed:
@@ -1988,12 +1982,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:2–4
   Chosen excerpts:
     First Testament: Leviticus 20:14–17  (from Leviticus 20:7–21; 4 verses)
+    Acts: Acts 2:38–41  (from Acts 2:38–47; 4 verses)
     Gospel: John 3:15–18  (from John 3:9–21; 4 verses)
     Psalm: Psalm 9:7–10  (from Psalm 9; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 19:3  (from Proverbs 19:2–4; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 2:38–47, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-07  Wednesday  lectionary Year 1  Wednesday in the week of Easter 2
   Appointed:
@@ -2010,12 +2003,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:5–6
   Chosen excerpts:
     First Testament: Leviticus 20:23–26  (from Leviticus 20:22–21:6; 4 verses)
+    Acts: Acts 3:6–9  (from Acts 3:1–11; 4 verses)
     Gospel: John 3:33–36  (from John 3:22–4:6; 4 verses)
     Psalm: Psalm 10:10–13  (from Psalm 10; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 19:6  (from Proverbs 19:5–6; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 3:1–11, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-08  Thursday  lectionary Year 1  Thursday in the week of Easter 2
   Appointed:
@@ -2031,13 +2023,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:7–8
   Chosen excerpts:
     First Testament: Leviticus 21:20–23  (from Leviticus 21:7–22:2; 4 verses)
+    Acts: Acts 3:12–15  (from Acts 3:12–18; 4 verses)
     Gospel: John 4:21–24  (from John 4:7–24; 4 verses)
     Psalm: Psalm 11:4–7  (from Psalm 11; 12; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 11; 12); kept Psalm 11 only, the first psalm of that morning reading.
     Proverbs: Proverbs 19:8  (from Proverbs 19:7–8; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 3:12–18, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-09  Friday  lectionary Year 1  Friday in the week of Easter 2
   Appointed:
@@ -2053,13 +2044,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:9–11
   Chosen excerpts:
     First Testament: Leviticus 22:6–9  (from Leviticus 22:3–16; 4 verses)
+    Acts: Acts 3:19–22  (from Acts 3:19–26; 4 verses)
     Gospel: John 4:25–29  (from John 4:25–42; 5 verses)
     Psalm: Psalm 13:1–4  (from Psalm 13; 14; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 13; 14); kept Psalm 13 only, the first psalm of that morning reading.
     Proverbs: Proverbs 19:11  (from Proverbs 19:9–11; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 3:19–26, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-10  Saturday  lectionary Year 1  Saturday in the week of Easter 2
   Appointed:
@@ -2117,13 +2107,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:14–16
   Chosen excerpts:
     First Testament: Leviticus 22:29–33  (from Leviticus 22:17–23:3; 5 verses)
+    Acts: Acts 4:7–10  (from Acts 4:1–12; 4 verses)
     Gospel: John 4:44–47  (from John 4:43–5:6; 4 verses)
     Psalm: Psalm 15:1–5  (from Psalm 15; 16; 5 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 15; 16); kept Psalm 15 only, the first psalm of that morning reading.
     Proverbs: Proverbs 19:14  (from Proverbs 19:14–16; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 4:1–12, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-13  Tuesday  lectionary Year 1  Tuesday in the week of Easter 3
   Appointed:
@@ -2140,12 +2129,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:17–18
   Chosen excerpts:
     First Testament: Leviticus 23:11–14  (from Leviticus 23:4–21; 4 verses)
+    Acts: Acts 4:18–21  (from Acts 4:13–22; 4 verses)
     Gospel: John 5:13–17  (from John 5:7–23; 5 verses)
     Psalm: Psalm 18:2–6  (from Psalm 18:1–16; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 19:17  (from Proverbs 19:17–18; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 4:13–22, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-14  Wednesday  lectionary Year 1  Wednesday in the week of Easter 3
   Appointed:
@@ -2162,12 +2150,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:19–21
   Chosen excerpts:
     First Testament: Leviticus 23:25–28  (from Leviticus 23:22–38; 4 verses)
+    Acts: Acts 4:24–27  (from Acts 4:23–31; 4 verses)
     Gospel: John 5:26–29  (from John 5:24–38; 4 verses)
     Psalm: Psalm 18:28–32  (from Psalm 18:17–34; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 19:21  (from Proverbs 19:19–21; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 4:23–31, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-15  Thursday  lectionary Year 1  Thursday in the week of Easter 3
   Appointed:
@@ -2184,12 +2171,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:22–23
   Chosen excerpts:
     First Testament: Leviticus 23:39–43  (from Leviticus 23:39–24:9; 5 verses)
+    Acts: Acts 4:32–35  (from Acts 4:32–5:4; 4 verses)
     Gospel: John 6:1–5  (from John 5:39–6:9; 5 verses)
     Psalm: Psalm 18:46–49  (from Psalm 18:35–50; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 19:23  (from Proverbs 19:22–23; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 4:32–5:4, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-16  Friday  lectionary Year 1  Friday in the week of Easter 3
   Appointed:
@@ -2205,12 +2191,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:24–25
   Chosen excerpts:
     First Testament: Leviticus 24:18–22  (from Leviticus 24:10–25:7; 5 verses)
+    Acts: Acts 5:6–9  (from Acts 5:5–16; 4 verses)
     Gospel: John 6:14–17  (from John 6:10–25; 4 verses)
     Psalm: Psalm 19:6–9  (from Psalm 19; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 19:25  (from Proverbs 19:24–25; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 5:5–16, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-17  Saturday  lectionary Year 1  Saturday in the week of Easter 3
   Appointed:
@@ -2265,12 +2250,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 19:28–20:1
   Chosen excerpts:
     First Testament: Leviticus 25:14–17  (from Leviticus 25:8–24; 4 verses)
+    Acts: Acts 5:17–20  (from Acts 5:17–28; 4 verses)
     Gospel: John 6:26–29  (from John 6:26–40; 4 verses)
     Psalm: Psalm 21:6–9  (from Psalm 21; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 19:29  (from Proverbs 19:28–20:1; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 5:17–28, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-20  Tuesday  lectionary Year 1  Tuesday in the week of Easter 4
   Appointed:
@@ -2286,12 +2270,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:2–3
   Chosen excerpts:
     First Testament: Leviticus 25:35–38  (from Leviticus 25:25–43; 4 verses)
+    Acts: Acts 5:29–32  (from Acts 5:29–39; 4 verses)
     Gospel: John 6:42–45  (from John 6:41–59; 4 verses)
     Psalm: Psalm 22:1–4  (from Psalm 22:1–16; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 20:3  (from Proverbs 20:2–3; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 5:29–39, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-21  Wednesday  lectionary Year 1  Wednesday in the week of Easter 4
   Appointed:
@@ -2307,12 +2290,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:4–5
   Chosen excerpts:
     First Testament: Leviticus 25:52–55  (from Leviticus 25:44–26:2; 4 verses)
+    Acts: Acts 6:2–5  (from Acts 5:40–6:6; 4 verses)
     Gospel: John 6:67–70  (from John 6:60–7:8; 4 verses)
     Psalm: Psalm 22:19–23  (from Psalm 22:17–31; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 20:5  (from Proverbs 20:4–5; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 5:40–6:6, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-22  Thursday  lectionary Year 1  Thursday in the week of Easter 4
   Appointed:
@@ -2328,12 +2310,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:6–8
   Chosen excerpts:
     First Testament: Leviticus 26:12–15  (from Leviticus 26:3–20; 4 verses)
+    Acts: Acts 6:7–11  (from Acts 6:7–7:1; 5 verses)
     Gospel: John 7:14–17  (from John 7:9–27; 4 verses)
     Psalm: Psalm 25:8–12  (from Psalm 25; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 20:8  (from Proverbs 20:6–8; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 6:7–7:1, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-23  Friday  lectionary Year 1  Friday in the week of Easter 4
   Appointed:
@@ -2350,13 +2331,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:9–11
   Chosen excerpts:
     First Testament: Leviticus 26:22–25  (from Leviticus 26:21–39; 4 verses)
+    Acts: Acts 7:4–7  (from Acts 7:2–8; 4 verses)
     Gospel: John 7:39–42  (from John 7:28–45; 4 verses)
     Psalm: Psalm 23:3–6  (from Psalm 23; 24; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 23; 24); kept Psalm 23 only, the first psalm of that morning reading.
     Proverbs: Proverbs 20:10  (from Proverbs 20:9–11; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 7:2–8, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-24  Saturday  lectionary Year 1  Saturday in the week of Easter 4
   Appointed:
@@ -2411,12 +2391,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:15–17
   Chosen excerpts:
     First Testament: Leviticus 26:42–46  (from Leviticus 26:40–27:8; 5 verses)
+    Acts: Acts 7:17–20  (from Acts 7:9–25; 4 verses)
     Gospel: John 8:9–12  (from John 7:46–8:12; 4 verses)
     Psalm: Psalm 27:1–4  (from Psalm 27; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 20:17  (from Proverbs 20:15–17; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 7:9–25, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-27  Tuesday  lectionary Year 1  Tuesday in the week of Easter 5
   Appointed:
@@ -2433,12 +2412,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:18–20
   Chosen excerpts:
     First Testament: Leviticus 27:9–12  (from Leviticus 27:9–21; 4 verses)
+    Acts: Acts 7:30–33  (from Acts 7:26–34; 4 verses)
     Gospel: John 8:18–21  (from John 8:13–26; 4 verses)
     Psalm: Psalm 28:5–8  (from Psalm 28; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 20:20  (from Proverbs 20:18–20; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 7:26–34, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-28  Wednesday  lectionary Year 1  Wednesday in the week of Easter 5
   Appointed:
@@ -2455,12 +2433,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:21–23
   Chosen excerpts:
     First Testament: Leviticus 27:22–26  (from Leviticus 27:22–34; 5 verses)
+    Acts: Acts 7:35–38  (from Acts 7:35–43; 4 verses)
     Gospel: John 8:38–41  (from John 8:27–41; 4 verses)
     Psalm: Psalm 29:1–5  (from Psalm 29; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 20:23  (from Proverbs 20:21–23; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 7:35–43, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-29  Thursday  lectionary Year 1  Thursday in the week of Easter 5
   Appointed:
@@ -2476,12 +2453,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:24–26
   Chosen excerpts:
     First Testament: Numbers 1:1–4  (from Numbers 1:1–19, 47–53; 4 verses)
+    Acts: Acts 7:53–56  (from Acts 7:44–56; 4 verses)
     Gospel: John 8:54–58  (from John 8:42–58; 5 verses)
     Psalm: Psalm 30:1–4  (from Psalm 30; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 20:24  (from Proverbs 20:24–26; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 7:44–56, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-04-30  Friday  lectionary Year 1  Friday in the week of Easter 5
   Appointed:
@@ -2499,12 +2475,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 20:27–29
   Chosen excerpts:
     First Testament: Numbers 2:1–4  (from Numbers 1:54–2:17; 4 verses)
+    Acts: Acts 7:57–60  (from Acts 7:57–8:8; 4 verses)
     Gospel: John 9:1–4  (from John 8:59–9:16; 4 verses)
     Psalm: Psalm 31:5–9  (from Psalm 31:1–12; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 20:27  (from Proverbs 20:27–29; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 7:57–8:8, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-01  Saturday  lectionary Year 1  Saturday in the week of Easter 5
   Appointed:
@@ -2559,12 +2534,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:2–4
   Chosen excerpts:
     First Testament: Numbers 2:31–34  (from Numbers 2:18–3:2; 4 verses)
+    Acts: Acts 8:12–16  (from Acts 8:9–23; 5 verses)
     Gospel: John 9:29–33  (from John 9:17–34; 5 verses)
     Psalm: Psalm 34:15–19  (from Psalm 34; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:3  (from Proverbs 21:2–4; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 8:9–23, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-04  Tuesday  lectionary Year 1  Tuesday in the week of Easter 6
   Appointed:
@@ -2581,12 +2555,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:5–6
   Chosen excerpts:
     First Testament: Numbers 3:11–14  (from Numbers 3:3–21; 4 verses)
+    Acts: Acts 8:24–27  (from Acts 8:24–34; 4 verses)
     Gospel: John 9:35–39  (from John 9:35–10:10; 5 verses)
     Psalm: Psalm 32:2–5  (from Psalm 32; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:6  (from Proverbs 21:5–6; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 8:24–34, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-05  Wednesday  lectionary Year 1  Wednesday in the week of Easter 6
   Appointed:
@@ -2604,12 +2577,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:7–9
   Chosen excerpts:
     First Testament: Numbers 3:22–25  (from Numbers 3:22–37; 4 verses)
+    Acts: Acts 8:35–39  (from Acts 8:35–9:4; 5 verses)
     Gospel: John 10:22–25  (from John 10:11–30; 4 verses)
     Psalm: Psalm 33:12–16  (from Psalm 33; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:9  (from Proverbs 21:7–9; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 8:35–9:4, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-06  Thursday  lectionary Year 1  Thursday in the week of Easter 6
   Feast: The Ascension — The Enthroned King
@@ -2647,12 +2619,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:12–13
   Chosen excerpts:
     First Testament: Numbers 3:47–51  (from Numbers 3:38–4:3; 5 verses)
+    Acts: Acts 9:7–11  (from Acts 9:5–14; 5 verses)
     Gospel: John 11:2–5  (from John 10:31–11:7; 4 verses)
     Psalm: Psalm 35:23–27  (from Psalm 35:15–28; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:12  (from Proverbs 21:12–13; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 9:5–14, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-08  Saturday  lectionary Year 1  Saturday in the week of Easter 6
   Appointed:
@@ -2708,12 +2679,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:17–18
   Chosen excerpts:
     First Testament: Numbers 4:4–7  (from Numbers 4:4–15; 4 verses)
+    Acts: Acts 9:17–20  (from Acts 9:15–25; 4 verses)
     Gospel: John 11:11–15  (from John 11:8–28; 5 verses)
     Psalm: Psalm 37:2–5  (from Psalm 37:1–20; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:18  (from Proverbs 21:17–18; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 9:15–25, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-11  Tuesday  lectionary Year 1  Tuesday in the week of Easter 7
   Appointed:
@@ -2730,12 +2700,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:19–20
   Chosen excerpts:
     First Testament: Numbers 4:17–21  (from Numbers 4:16–28; 5 verses)
+    Acts: Acts 9:27–31  (from Acts 9:26–35; 5 verses)
     Gospel: John 11:38–42  (from John 11:29–44; 5 verses)
     Psalm: Psalm 37:31–34  (from Psalm 37:21–40; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:20  (from Proverbs 21:19–20; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 9:26–35, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-12  Wednesday  lectionary Year 1  Wednesday in the week of Easter 7
   Appointed:
@@ -2752,12 +2721,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:21–23
   Chosen excerpts:
     First Testament: Numbers 4:37–41  (from Numbers 4:29–45; 5 verses)
+    Acts: Acts 9:39–42  (from Acts 9:36–43; 4 verses)
     Gospel: John 11:51–54  (from John 11:45–12:8; 4 verses)
     Psalm: Psalm 38:6–10  (from Psalm 38; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:23  (from Proverbs 21:21–23; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 9:36–43, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-13  Thursday  lectionary Year 1  Thursday in the week of Easter 7
   Appointed:
@@ -2773,12 +2741,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:24–26
   Chosen excerpts:
     First Testament: Numbers 5:3–6  (from Numbers 4:46–5:10; 4 verses)
+    Acts: Acts 10:7–10  (from Acts 10:1–13; 4 verses)
     Gospel: John 12:12–16  (from John 12:9–26; 5 verses)
     Psalm: Psalm 39:3–7  (from Psalm 39; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:26  (from Proverbs 21:24–26; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 10:1–13, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-14  Friday  lectionary Year 1  Friday in the week of Easter 7
   Appointed:
@@ -2794,12 +2761,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 21:27–29
   Chosen excerpts:
     First Testament: Numbers 5:14–18  (from Numbers 5:11–22; 5 verses)
+    Acts: Acts 10:19–23  (from Acts 10:14–23; 5 verses)
     Gospel: John 12:36–40  (from John 12:27–43; 5 verses)
     Psalm: Psalm 41:1–4  (from Psalm 41; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 21:29  (from Proverbs 21:27–29; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 10:14–23, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-15  Saturday  lectionary Year 1  Saturday in the week of Easter 7
   Appointed:
@@ -2857,12 +2823,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:2–4
   Chosen excerpts:
     First Testament: Numbers 5:27–30  (from Numbers 5:23–6:5; 4 verses)
+    Acts: Acts 10:24–27  (from Acts 10:24–33; 4 verses)
     Gospel: John 13:1–5  (from John 12:44–13:8; 5 verses)
     Psalm: Psalm 42:1–5  (from Psalm 42; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 22:4  (from Proverbs 22:2–4; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 10:24–33, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-18  Tuesday  lectionary Year 1  Tuesday in the week of The Day of Pentecost
   Appointed:
@@ -2878,13 +2843,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:5–6
   Chosen excerpts:
     First Testament: Numbers 6:7–11  (from Numbers 6:6–20; 5 verses)
+    Acts: Acts 10:36–40  (from Acts 10:34–43; 5 verses)
     Gospel: John 13:21–25  (from John 13:9–27; 5 verses)
     Psalm: Psalm 43:1–5  (from Psalm 43; 44:1–8; 5 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 43; 44:1–8); kept Psalm 43 only, the first psalm of that morning reading.
     Proverbs: Proverbs 22:6  (from Proverbs 22:5–6; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 10:34–43, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-19  Wednesday  lectionary Year 1  Wednesday in the week of The Day of Pentecost
   Appointed:
@@ -2900,12 +2864,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:7–9
   Chosen excerpts:
     First Testament: Numbers 7:9–12  (from Numbers 6:21–7:17; 4 verses)
+    Acts: Acts 10:44–48  (from Acts 10:44–11:3; 5 verses)
     Gospel: John 13:29–32  (from John 13:28–14:8; 4 verses)
     Psalm: Psalm 44:20–23  (from Psalm 44:9–26; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 22:9  (from Proverbs 22:7–9; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 10:44–11:3, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-20  Thursday  lectionary Year 1  Thursday in the week of The Day of Pentecost
   Appointed:
@@ -2922,12 +2885,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:10–12
   Chosen excerpts:
     First Testament: Numbers 7:84–87  (from Numbers 7:84–8:11; 4 verses)
+    Acts: Acts 11:14–17  (from Acts 11:4–17; 4 verses)
     Gospel: John 14:13–17  (from John 14:9–24; 5 verses)
     Psalm: Psalm 45:14–17  (from Psalm 45; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 22:12  (from Proverbs 22:10–12; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 11:4–17, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-21  Friday  lectionary Year 1  Friday in the week of The Day of Pentecost
   Appointed:
@@ -2943,12 +2905,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:13–14
   Chosen excerpts:
     First Testament: Numbers 8:17–21  (from Numbers 8:12–26; 5 verses)
+    Acts: Acts 11:20–24  (from Acts 11:18–30; 5 verses)
     Gospel: John 14:25–28  (from John 14:25–15:11; 4 verses)
     Psalm: Psalm 47:5–9  (from Psalm 47; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 22:14  (from Proverbs 22:13–14; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 11:18–30, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-22  Saturday  lectionary Year 1  Saturday in the week of The Day of Pentecost
   Appointed:
@@ -3004,12 +2965,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:17–19
   Chosen excerpts:
     First Testament: Numbers 9:7–10  (from Numbers 9:1–14; 4 verses)
+    Acts: Acts 12:4–7  (from Acts 12:1–10; 4 verses)
     Gospel: John 15:13–16  (from John 15:12–27; 4 verses)
     Psalm: Psalm 48:7–10  (from Psalm 48; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 22:19  (from Proverbs 22:17–19; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 12:1–10, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-25  Tuesday  lectionary Year 1  Tuesday in the week of Trinity Sunday
   Appointed:
@@ -3026,12 +2986,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:20–21
   Chosen excerpts:
     First Testament: Numbers 9:17–20  (from Numbers 9:15–10:9; 4 verses)
+    Acts: Acts 12:11–14  (from Acts 12:11–17; 4 verses)
     Gospel: John 16:1–4  (from John 16:1–15; 4 verses)
     Psalm: Psalm 49:8–11  (from Psalm 49:1–13; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 22:21  (from Proverbs 22:20–21; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 12:11–17, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-26  Wednesday  lectionary Year 1  Wednesday in the week of Trinity Sunday
   Appointed:
@@ -3048,13 +3007,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:22–23
   Chosen excerpts:
     First Testament: Numbers 10:10–13  (from Numbers 10:10–28; 4 verses)
+    Acts: Acts 12:21–24  (from Acts 12:18–13:2; 4 verses)
     Gospel: John 16:16–19  (from John 16:16–24; 4 verses)
     Psalm: Psalm 49:14–17  (from Psalm 49:14–20; 50:1–6; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 49:14–20; 50:1–6); kept Psalm 49 only, the first psalm of that morning reading.
     Proverbs: Proverbs 22:23  (from Proverbs 22:22–23; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 12:18–13:2, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-27  Thursday  lectionary Year 1  Thursday in the week of Trinity Sunday
   Appointed:
@@ -3071,12 +3029,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:24–26
   Chosen excerpts:
     First Testament: Numbers 10:32–36  (from Numbers 10:29–11:9; 5 verses)
+    Acts: Acts 13:11–15  (from Acts 13:3–15; 5 verses)
     Gospel: John 17:1–4  (from John 16:25–17:5; 4 verses)
     Psalm: Psalm 50:13–16  (from Psalm 50:7–23; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 22:26  (from Proverbs 22:24–26; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 13:3–15, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-28  Friday  lectionary Year 1  Friday in the week of Trinity Sunday
   Appointed:
@@ -3093,12 +3050,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 22:27–29
   Chosen excerpts:
     First Testament: Numbers 11:15–18  (from Numbers 11:10–22; 4 verses)
+    Acts: Acts 13:20–23  (from Acts 13:16–25; 4 verses)
     Gospel: John 17:6–9  (from John 17:6–19; 4 verses)
     Psalm: Psalm 51:10–14  (from Psalm 51; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 22:29  (from Proverbs 22:27–29; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 13:16–25, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-05-29  Saturday  lectionary Year 1  Saturday in the week of Trinity Sunday
   Appointed:
@@ -3154,13 +3110,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:4–5
   Chosen excerpts:
     First Testament: Numbers 11:25–29  (from Numbers 11:23–34; 5 verses)
+    Acts: Acts 13:30–33  (from Acts 13:26–33; 4 verses)
     Gospel: John 18:1–4  (from John 17:20–18:9; 4 verses)
     Psalm: Psalm 54:1–4  (from Psalm 54; 55:1–7; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 54; 55:1–7); kept Psalm 54 only, the first psalm of that morning reading.
     Proverbs: Proverbs 23:5  (from Proverbs 23:4–5; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 13:26–33, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-01  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 1
   Appointed:
@@ -3176,12 +3131,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:6–8
   Chosen excerpts:
     First Testament: Numbers 12:11–14  (from Numbers 11:35–12:14; 4 verses)
+    Acts: Acts 13:34–37  (from Acts 13:34–45; 4 verses)
     Gospel: John 18:19–22  (from John 18:10–25; 4 verses)
     Psalm: Psalm 55:13–16  (from Psalm 55:8–23; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 23:8  (from Proverbs 23:6–8; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 13:34–45, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-02  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 1
   Appointed:
@@ -3198,12 +3152,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:9–11
   Chosen excerpts:
     First Testament: Numbers 13:1–4  (from Numbers 12:15–13:20; 4 verses)
+    Acts: Acts 13:46–49  (from Acts 13:46–14:7; 4 verses)
     Gospel: John 18:32–36  (from John 18:26–39; 5 verses)
     Psalm: Psalm 56:9–13  (from Psalm 56; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 23:11  (from Proverbs 23:9–11; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 13:46–14:7, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-03  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 1
   Appointed:
@@ -3221,12 +3174,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:12–13
   Chosen excerpts:
     First Testament: Numbers 14:1–4  (from Numbers 13:21–14:4; 4 verses)
+    Acts: Acts 14:12–15  (from Acts 14:8–17; 4 verses)
     Gospel: John 19:5–9  (from John 18:40–19:15; 5 verses)
     Psalm: Psalm 57:1–4  (from Psalm 57; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 23:13  (from Proverbs 23:12–13; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 14:8–17, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-04  Friday  lectionary Year 1  Friday in the week of After Pentecost 1
   Appointed:
@@ -3242,12 +3194,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:14–16
   Chosen excerpts:
     First Testament: Numbers 14:8–11  (from Numbers 14:5–19; 4 verses)
+    Acts: Acts 14:20–23  (from Acts 14:18–28; 4 verses)
     Gospel: John 19:25–28  (from John 19:16–30; 4 verses)
     Psalm: Psalm 58:3–6  (from Psalm 58; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 23:16  (from Proverbs 23:14–16; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 14:18–28, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-05  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 1
   Appointed:
@@ -3304,13 +3255,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:20–22
   Chosen excerpts:
     First Testament: Numbers 14:34–37  (from Numbers 14:20–38; 4 verses)
+    Acts: Acts 15:1–4  (from Acts 15:1–11; 4 verses)
     Gospel: John 19:38–42  (from John 19:31–20:2; 5 verses)
     Psalm: Psalm 59:14–17  (from Psalm 59:14–17; 60; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 59:14–17; 60); kept Psalm 59 only, the first psalm of that morning reading.
     Proverbs: Proverbs 23:22  (from Proverbs 23:20–22; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 15:1–11, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-08  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 2
   Appointed:
@@ -3327,12 +3277,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:23–25
   Chosen excerpts:
     First Testament: Numbers 14:40–44  (from Numbers 14:39–15:12; 5 verses)
+    Acts: Acts 15:13–17  (from Acts 15:12–23; 5 verses)
     Gospel: John 20:13–17  (from John 20:3–17; 5 verses)
     Psalm: Psalm 63:1–4  (from Psalm 63; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 23:25  (from Proverbs 23:23–25; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 15:12–23, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-09  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 2
   Appointed:
@@ -3349,12 +3298,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:26–28
   Chosen excerpts:
     First Testament: Numbers 15:21–25  (from Numbers 15:13–26; 5 verses)
+    Acts: Acts 15:32–35  (from Acts 15:24–35; 4 verses)
     Gospel: John 20:18–22  (from John 20:18–31; 5 verses)
     Psalm: Psalm 61:4–7  (from Psalm 61; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 23:28  (from Proverbs 23:26–28; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 15:24–35, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-10  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 2
   Appointed:
@@ -3372,12 +3320,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 23:29–35
   Chosen excerpts:
     First Testament: Numbers 15:37–41  (from Numbers 15:27–41; 5 verses)
+    Acts: Acts 15:36–40  (from Acts 15:36–16:5; 5 verses)
     Gospel: John 21:1–5  (from John 21:1–12; 5 verses)
     Psalm: Psalm 62:5–8  (from Psalm 62; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 23:35  (from Proverbs 23:29–35; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 15:36–16:5, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-11  Friday  lectionary Year 1  Friday in the week of After Pentecost 2
   Appointed:
@@ -3395,12 +3342,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:1–2
   Chosen excerpts:
     First Testament: Numbers 16:6–9  (from Numbers 16:1–14; 4 verses)
+    Acts: Acts 16:12–15  (from Acts 16:6–15; 4 verses)
     Gospel: John 21:14–17  (from John 21:13–25; 4 verses)
     Psalm: Psalm 65:1–5  (from Psalm 65; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:2  (from Proverbs 24:1–2; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 16:6–15, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-12  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 2
   Appointed:
@@ -3456,12 +3402,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:5–7
   Chosen excerpts:
     First Testament: Numbers 16:15–18  (from Numbers 16:15–30; 4 verses)
+    Acts: Acts 16:16–19  (from Acts 16:16–28; 4 verses)
     Gospel: Luke 1:14–17  (from Luke 1:1–17; 4 verses)
     Psalm: Psalm 66:16–19  (from Psalm 66; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:7  (from Proverbs 24:5–7; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 16:16–28, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-15  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 3
   Appointed:
@@ -3479,13 +3424,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:8–10
   Chosen excerpts:
     First Testament: Numbers 16:35–38  (from Numbers 16:31–46; 4 verses)
+    Acts: Acts 16:31–34  (from Acts 16:29–40; 4 verses)
     Gospel: Luke 1:24–28  (from Luke 1:18–34; 5 verses)
     Psalm: Psalm 67:3–6  (from Psalm 67; 68:1–7; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 67; 68:1–7); kept Psalm 67 only, the first psalm of that morning reading.
     Proverbs: Proverbs 24:10  (from Proverbs 24:8–10; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 16:29–40, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-16  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 3
   Appointed:
@@ -3503,12 +3447,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:11–12
   Chosen excerpts:
     First Testament: Numbers 17:7–11  (from Numbers 16:47–17:13; 5 verses)
+    Acts: Acts 17:3–7  (from Acts 17:1–10; 5 verses)
     Gospel: Luke 1:43–47  (from Luke 1:35–56; 5 verses)
     Psalm: Psalm 68:16–19  (from Psalm 68:8–19; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:12  (from Proverbs 24:11–12; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 17:1–10, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-17  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 3
   Appointed:
@@ -3525,12 +3468,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:13–14
   Chosen excerpts:
     First Testament: Numbers 18:5–8  (from Numbers 18:1–11; 4 verses)
+    Acts: Acts 17:13–16  (from Acts 17:11–21; 4 verses)
     Gospel: Luke 1:57–60  (from Luke 1:57–79; 4 verses)
     Psalm: Psalm 68:23–26  (from Psalm 68:20–35; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:14  (from Proverbs 24:13–14; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 17:11–21, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-18  Friday  lectionary Year 1  Friday in the week of After Pentecost 3
   Appointed:
@@ -3546,12 +3488,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:15–16
   Chosen excerpts:
     First Testament: Numbers 18:17–20  (from Numbers 18:12–24; 4 verses)
+    Acts: Acts 17:22–25  (from Acts 17:22–31; 4 verses)
     Gospel: Luke 2:11–14  (from Luke 1:80–2:14; 4 verses)
     Psalm: Psalm 69:3–6  (from Psalm 69:1–16; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:16  (from Proverbs 24:15–16; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 17:22–31, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-19  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 3
   Appointed:
@@ -3607,13 +3548,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:19–20
   Chosen excerpts:
     First Testament: Numbers 18:25–28  (from Numbers 18:25–19:10; 4 verses)
+    Acts: Acts 18:1–5  (from Acts 17:32–18:6; 5 verses)
     Gospel: Luke 2:23–27  (from Luke 2:15–32; 5 verses)
     Psalm: Psalm 70:1–5  (from Psalm 70; 71:1–10; 5 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 70; 71:1–10); kept Psalm 70 only, the first psalm of that morning reading.
     Proverbs: Proverbs 24:20  (from Proverbs 24:19–20; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 17:32–18:6, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-22  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 4
   Appointed:
@@ -3630,12 +3570,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:21–23
   Chosen excerpts:
     First Testament: Numbers 19:11–14  (from Numbers 19:11–22; 4 verses)
+    Acts: Acts 18:7–10  (from Acts 18:7–16; 4 verses)
     Gospel: Luke 2:43–46  (from Luke 2:33–48; 4 verses)
     Psalm: Psalm 71:16–19  (from Psalm 71:11–24; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:21  (from Proverbs 24:21–23; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 18:7–16, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-23  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 4
   Appointed:
@@ -3653,12 +3592,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:24–26
   Chosen excerpts:
     First Testament: Numbers 20:3–6  (from Numbers 20:1–14; 4 verses)
+    Acts: Acts 18:18–21  (from Acts 18:17–26; 4 verses)
     Gospel: Luke 3:2–6  (from Luke 2:49–3:10; 5 verses)
     Psalm: Psalm 72:15–18  (from Psalm 72; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:26  (from Proverbs 24:24–26; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 18:17–26, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-24  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 4
   Appointed:
@@ -3675,12 +3613,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:27–29
   Chosen excerpts:
     First Testament: Numbers 20:23–27  (from Numbers 20:15–29; 5 verses)
+    Acts: Acts 19:4–8  (from Acts 18:27–19:10; 5 verses)
     Gospel: Luke 3:14–17  (from Luke 3:11–22; 4 verses)
     Psalm: Psalm 73:1–4  (from Psalm 73:1–15; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:29  (from Proverbs 24:27–29; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 18:27–19:10, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-25  Friday  lectionary Year 1  Friday in the week of After Pentecost 4
   Appointed:
@@ -3698,12 +3635,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 24:30–34
   Chosen excerpts:
     First Testament: Numbers 21:5–8  (from Numbers 21:1–16; 4 verses)
+    Acts: Acts 19:17–21  (from Acts 19:11–21; 5 verses)
     Gospel: Luke 3:23–26  (from Luke 3:23–38; 4 verses)
     Psalm: Psalm 73:25–28  (from Psalm 73:16–28; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 24:34  (from Proverbs 24:30–34; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 19:11–21, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-26  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 4
   Appointed:
@@ -3759,12 +3695,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:3–5
   Chosen excerpts:
     First Testament: Numbers 21:31–34  (from Numbers 21:17–34; 4 verses)
+    Acts: Acts 19:22–25  (from Acts 19:22–34; 4 verses)
     Gospel: Luke 4:8–12  (from Luke 4:1–15; 5 verses)
     Psalm: Psalm 74:18–22  (from Psalm 74:12–23; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:5  (from Proverbs 25:3–5; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 19:22–34, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-29  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 5
   Appointed:
@@ -3782,12 +3717,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:6–7
   Chosen excerpts:
     First Testament: Numbers 22:7–10  (from Numbers 21:35–22:14; 4 verses)
+    Acts: Acts 20:1–4  (from Acts 19:35–20:6; 4 verses)
     Gospel: Luke 4:16–19  (from Luke 4:16–30; 4 verses)
     Psalm: Psalm 75:6–9  (from Psalm 75; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:7  (from Proverbs 25:6–7; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 19:35–20:6, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-06-30  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 5
   Appointed:
@@ -3805,13 +3739,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:8–10
   Chosen excerpts:
     First Testament: Numbers 22:18–22  (from Numbers 22:15–30; 5 verses)
+    Acts: Acts 20:13–16  (from Acts 20:7–16; 4 verses)
     Gospel: Luke 4:32–35  (from Luke 4:31–5:3; 4 verses)
     Psalm: Psalm 76:9–12  (from Psalm 76; 77:1–3; 4 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 76; 77:1–3); kept Psalm 76 only, the first psalm of that morning reading.
     Proverbs: Proverbs 25:10  (from Proverbs 25:8–10; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 20:7–16, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-01  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 5
   Appointed:
@@ -3827,12 +3760,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:11–12
   Chosen excerpts:
     First Testament: Numbers 22:31–34  (from Numbers 22:31–23:5; 4 verses)
+    Acts: Acts 20:21–24  (from Acts 20:17–24; 4 verses)
     Gospel: Luke 5:8–12  (from Luke 5:4–16; 5 verses)
     Psalm: Psalm 77:6–9  (from Psalm 77:4–20; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:12  (from Proverbs 25:11–12; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 20:17–24, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-02  Friday  lectionary Year 1  Friday in the week of After Pentecost 5
   Appointed:
@@ -3848,12 +3780,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:13–14
   Chosen excerpts:
     First Testament: Numbers 23:19–23  (from Numbers 23:6–24; 5 verses)
+    Acts: Acts 20:27–30  (from Acts 20:25–35; 4 verses)
     Gospel: Luke 5:24–27  (from Luke 5:17–30; 4 verses)
     Psalm: Psalm 78:7–10  (from Psalm 78:1–16; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:14  (from Proverbs 25:13–14; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 20:25–35, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-03  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 5
   Appointed:
@@ -3913,12 +3844,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:17–18
   Chosen excerpts:
     First Testament: Numbers 24:4–7  (from Numbers 23:25–24:11; 4 verses)
+    Acts: Acts 21:3–6  (from Acts 20:36–21:6; 4 verses)
     Gospel: Luke 6:1–5  (from Luke 5:31–6:5; 5 verses)
     Psalm: Psalm 78:37–41  (from Psalm 78:36–53; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:18  (from Proverbs 25:17–18; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 20:36–21:6, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-06  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 6
   Appointed:
@@ -3936,12 +3866,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:19–20
   Chosen excerpts:
     First Testament: Numbers 24:13–16  (from Numbers 24:12–25:5; 4 verses)
+    Acts: Acts 21:12–15  (from Acts 21:7–16; 4 verses)
     Gospel: Luke 6:9–12  (from Luke 6:6–19; 4 verses)
     Psalm: Psalm 78:56–59  (from Psalm 78:54–72; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:20  (from Proverbs 25:19–20; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 21:7–16, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-07  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 6
   Appointed:
@@ -3959,12 +3888,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:21–23
   Chosen excerpts:
     First Testament: Numbers 25:10–13  (from Numbers 25:6–26:4; 4 verses)
+    Acts: Acts 21:18–21  (from Acts 21:17–25; 4 verses)
     Gospel: Luke 6:20–23  (from Luke 6:20–37; 4 verses)
     Psalm: Psalm 79:9–12  (from Psalm 79; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:22  (from Proverbs 25:21–23; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 21:17–25, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-08  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 6
   Appointed:
@@ -3981,12 +3909,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:24–26
   Chosen excerpts:
     First Testament: Numbers 26:62–65  (from Numbers 26:52–65; 4 verses)
+    Acts: Acts 21:26–29  (from Acts 21:26–34; 4 verses)
     Gospel: Luke 6:43–46  (from Luke 6:38–49; 4 verses)
     Psalm: Psalm 80:2–5  (from Psalm 80; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:26  (from Proverbs 25:24–26; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 21:26–34, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-09  Friday  lectionary Year 1  Friday in the week of After Pentecost 6
   Appointed:
@@ -4003,12 +3930,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 25:27–28
   Chosen excerpts:
     First Testament: Numbers 27:14–17  (from Numbers 27:1–17; 4 verses)
+    Acts: Acts 21:35–38  (from Acts 21:35–22:2; 4 verses)
     Gospel: Luke 7:1–4  (from Luke 7:1–15; 4 verses)
     Psalm: Psalm 81:9–12  (from Psalm 81; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 25:28  (from Proverbs 25:27–28; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 21:35–22:2, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-10  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 6
   Appointed:
@@ -4066,12 +3992,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:3–5
   Chosen excerpts:
     First Testament: Numbers 27:18–21  (from Numbers 27:18–28:8; 4 verses)
+    Acts: Acts 22:7–10  (from Acts 22:3–11; 4 verses)
     Gospel: Luke 7:24–28  (from Luke 7:16–28; 5 verses)
     Psalm: Psalm 83:12–16  (from Psalm 83:9–18; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 26:5  (from Proverbs 26:3–5; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 22:3–11, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-13  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 7
   Appointed:
@@ -4089,12 +4014,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:6–7
   Chosen excerpts:
     First Testament: Numbers 28:13–17  (from Numbers 28:9–25; 5 verses)
+    Acts: Acts 22:13–16  (from Acts 22:12–22; 4 verses)
     Gospel: Luke 7:29–33  (from Luke 7:29–43; 5 verses)
     Psalm: Psalm 84:8–11  (from Psalm 84; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 26:7  (from Proverbs 26:6–7; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 22:12–22, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-14  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 7
   Appointed:
@@ -4111,12 +4035,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:8–9
   Chosen excerpts:
     First Testament: Numbers 28:26–29  (from Numbers 28:26–29:11; 4 verses)
+    Acts: Acts 22:23–26  (from Acts 22:23–23:2; 4 verses)
     Gospel: Luke 8:1–4  (from Luke 7:44–8:10; 4 verses)
     Psalm: Psalm 85:5–8  (from Psalm 85; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 26:9  (from Proverbs 26:8–9; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 22:23–23:2, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-15  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 7
   Appointed:
@@ -4134,12 +4057,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:10–12
   Chosen excerpts:
     First Testament: Numbers 29:18–21  (from Numbers 29:12–28; 4 verses)
+    Acts: Acts 23:6–9  (from Acts 23:3–10; 4 verses)
     Gospel: Luke 8:11–14  (from Luke 8:11–21; 4 verses)
     Psalm: Psalm 86:11–15  (from Psalm 86; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 26:12  (from Proverbs 26:10–12; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 23:3–10, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-16  Friday  lectionary Year 1  Friday in the week of After Pentecost 7
   Appointed:
@@ -4155,13 +4077,12 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:13–15
   Chosen excerpts:
     First Testament: Numbers 29:33–37  (from Numbers 29:29–30:2; 5 verses)
+    Acts: Acts 23:11–14  (from Acts 23:11–18; 4 verses)
     Gospel: Luke 8:27–30  (from Luke 8:22–33; 4 verses)
     Psalm: Psalm 87:2–6  (from Psalm 87; 88:1–7; 5 verses)
       note: Morning Psalm belonging with the day's readings.
       note: Appointed reading names more than one psalm (Psalm 87; 88:1–7); kept Psalm 87 only, the first psalm of that morning reading.
     Proverbs: Proverbs 26:15  (from Proverbs 26:13–15; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 23:11–18, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-17  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 7
   Appointed:
@@ -4221,12 +4142,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:18–20
   Chosen excerpts:
     First Testament: Numbers 30:12–15  (from Numbers 30:3–15; 4 verses)
+    Acts: Acts 23:19–22  (from Acts 23:19–26; 4 verses)
     Gospel: Luke 8:38–41  (from Luke 8:34–45; 4 verses)
     Psalm: Psalm 89:5–9  (from Psalm 89:5–19; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 26:20  (from Proverbs 26:18–20; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 23:19–26, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-20  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 8
   Appointed:
@@ -4244,12 +4164,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:21–22
   Chosen excerpts:
     First Testament: Numbers 31:1–4  (from Numbers 30:16–31:18; 4 verses)
+    Acts: Acts 23:27–30  (from Acts 23:27–35; 4 verses)
     Gospel: Luke 9:1–4  (from Luke 8:46–9:6; 4 verses)
     Psalm: Psalm 89:25–28  (from Psalm 89:20–37; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 26:22  (from Proverbs 26:21–22; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 23:27–35, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-21  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 8
   Appointed:
@@ -4266,12 +4185,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:23–25
   Chosen excerpts:
     First Testament: Numbers 31:28–31  (from Numbers 31:19–31; 4 verses)
+    Acts: Acts 24:1–4  (from Acts 24:1–9; 4 verses)
     Gospel: Luke 9:8–11  (from Luke 9:7–19; 4 verses)
     Psalm: Psalm 89:49–52  (from Psalm 89:38–52; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 26:25  (from Proverbs 26:23–25; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 24:1–9, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-22  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 8
   Appointed:
@@ -4289,12 +4207,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 26:26–28
   Chosen excerpts:
     First Testament: Numbers 31:37–41  (from Numbers 31:32–54; 5 verses)
+    Acts: Acts 24:14–17  (from Acts 24:10–21; 4 verses)
     Gospel: Luke 9:20–23  (from Luke 9:20–33; 4 verses)
     Psalm: Psalm 90:13–17  (from Psalm 90; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 26:28  (from Proverbs 26:26–28; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 24:10–21, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-23  Friday  lectionary Year 1  Friday in the week of After Pentecost 8
   Appointed:
@@ -4311,12 +4228,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 27:1–3
   Chosen excerpts:
     First Testament: Numbers 32:7–10  (from Numbers 32:1–13; 4 verses)
+    Acts: Acts 24:22–25  (from Acts 24:22–27; 4 verses)
     Gospel: Luke 9:39–43  (from Luke 9:34–45; 5 verses)
     Psalm: Psalm 91:1–4  (from Psalm 91; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 27:3  (from Proverbs 27:1–3; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 24:22–27, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-24  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 8
   Appointed:
@@ -4374,12 +4290,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 27:7–9
   Chosen excerpts:
     First Testament: Numbers 32:14–17  (from Numbers 32:14–30; 4 verses)
+    Acts: Acts 25:1–4  (from Acts 25:1–11; 4 verses)
     Gospel: Luke 9:54–57  (from Luke 9:46–59; 4 verses)
     Psalm: Psalm 94:20–23  (from Psalm 94; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 27:9  (from Proverbs 27:7–9; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 25:1–11, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-27  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 9
   Appointed:
@@ -4397,12 +4312,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 27:10–11
   Chosen excerpts:
     First Testament: Numbers 33:1–4  (from Numbers 32:31–33:4; 4 verses)
+    Acts: Acts 25:16–19  (from Acts 25:12–21; 4 verses)
     Gospel: Luke 10:1–5  (from Luke 9:60–10:12; 5 verses)
     Psalm: Psalm 95:1–4  (from Psalm 95; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 27:10  (from Proverbs 27:10–11; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 25:12–21, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-28  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 9
   Appointed:
@@ -4419,12 +4333,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 27:12–13
   Chosen excerpts:
     First Testament: Numbers 33:50–53  (from Numbers 33:50–34:9; 4 verses)
+    Acts: Acts 25:23–26  (from Acts 25:22–26:1; 4 verses)
     Gospel: Luke 10:18–21  (from Luke 10:13–24; 4 verses)
     Psalm: Psalm 96:7–10  (from Psalm 96; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 27:13  (from Proverbs 27:12–13; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 25:22–26:1, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-29  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 9
   Appointed:
@@ -4442,12 +4355,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 27:14–16
   Chosen excerpts:
     First Testament: Numbers 34:13–16  (from Numbers 34:10–29; 4 verses)
+    Acts: Acts 26:5–9  (from Acts 26:2–11; 5 verses)
     Gospel: Luke 10:27–30  (from Luke 10:25–37; 4 verses)
     Psalm: Psalm 97:7–10  (from Psalm 97; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 27:16  (from Proverbs 27:14–16; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 26:2–11, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-30  Friday  lectionary Year 1  Friday in the week of After Pentecost 9
   Appointed:
@@ -4465,12 +4377,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 27:17–19
   Chosen excerpts:
     First Testament: Numbers 35:1–4  (from Numbers 35:1–15; 4 verses)
+    Acts: Acts 26:15–18  (from Acts 26:12–18; 4 verses)
     Gospel: Luke 10:38–41  (from Luke 10:38–11:10; 4 verses)
     Psalm: Psalm 98:1–5  (from Psalm 98; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 27:18  (from Proverbs 27:17–19; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 26:12–18, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-07-31  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 9
   Appointed:
@@ -4527,12 +4438,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 27:23–27
   Chosen excerpts:
     First Testament: Numbers 35:25–28  (from Numbers 35:16–32; 4 verses)
+    Acts: Acts 26:20–23  (from Acts 26:19–27; 4 verses)
     Gospel: Luke 11:17–20  (from Luke 11:11–22; 4 verses)
     Psalm: Psalm 101:1–4  (from Psalm 101; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 27:27  (from Proverbs 27:23–27; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 26:19–27, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-03  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 10
   Appointed:
@@ -4549,12 +4459,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 28:1–2
   Chosen excerpts:
     First Testament: Numbers 36:2–6  (from Numbers 35:33–36:13; 5 verses)
+    Acts: Acts 26:28–31  (from Acts 26:28–27:8; 4 verses)
     Gospel: Luke 11:26–29  (from Luke 11:23–32; 4 verses)
     Psalm: Psalm 102:1–4  (from Psalm 102:1–14; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 28:2  (from Proverbs 28:1–2; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 26:28–27:8, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-04  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 10
   Appointed:
@@ -4571,12 +4480,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 28:3–5
   Chosen excerpts:
     First Testament: Joshua 1:1–4  (from Joshua 1:1–15; 4 verses)
+    Acts: Acts 27:14–17  (from Acts 27:9–20; 4 verses)
     Gospel: Luke 11:39–42  (from Luke 11:33–45; 4 verses)
     Psalm: Psalm 102:21–24  (from Psalm 102:15–28; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 28:5  (from Proverbs 28:3–5; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 27:9–20, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-05  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 10
   Appointed:
@@ -4594,12 +4502,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 28:6–8
   Chosen excerpts:
     First Testament: Joshua 2:9–12  (from Joshua 1:16–2:14; 4 verses)
+    Acts: Acts 27:24–28  (from Acts 27:21–32; 5 verses)
     Gospel: Luke 12:2–5  (from Luke 11:46–12:5; 4 verses)
     Psalm: Psalm 103:17–21  (from Psalm 103; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 28:8  (from Proverbs 28:6–8; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 27:21–32, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-06  Friday  lectionary Year 1  Friday in the week of After Pentecost 10
   Appointed:
@@ -4615,12 +4522,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 28:9–10
   Chosen excerpts:
     First Testament: Joshua 3:2–6  (from Joshua 2:15–3:6; 5 verses)
+    Acts: Acts 27:33–36  (from Acts 27:33–41; 4 verses)
     Gospel: Luke 12:16–19  (from Luke 12:6–19; 4 verses)
     Psalm: Psalm 104:1–4  (from Psalm 104:1–17; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 28:10  (from Proverbs 28:9–10; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 27:33–41, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-07  Saturday  lectionary Year 1  Saturday in the week of After Pentecost 10
   Appointed:
@@ -4676,12 +4582,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 28:13–14
   Chosen excerpts:
     First Testament: Joshua 4:1–3  (from Joshua 3:7–4:3; 3 verses)
+    Acts: Acts 28:3–6  (from Acts 27:42–28:6; 4 verses)
     Gospel: Luke 12:28–31  (from Luke 12:20–34; 4 verses)
     Psalm: Psalm 105:7–10  (from Psalm 105:1–22; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 28:14  (from Proverbs 28:13–14; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 27:42–28:6, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-10  Tuesday  lectionary Year 1  Tuesday in the week of After Pentecost 11
   Appointed:
@@ -4699,12 +4604,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 28:15–16
   Chosen excerpts:
     First Testament: Joshua 4:5–9  (from Joshua 4:4–16; 5 verses)
+    Acts: Acts 28:11–15  (from Acts 28:7–16; 5 verses)
     Gospel: Luke 12:40–43  (from Luke 12:35–48; 4 verses)
     Psalm: Psalm 105:42–45  (from Psalm 105:23–45; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 28:16  (from Proverbs 28:15–16; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 28:7–16, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-11  Wednesday  lectionary Year 1  Wednesday in the week of After Pentecost 11
   Appointed:
@@ -4721,12 +4625,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 28:17–18
   Chosen excerpts:
     First Testament: Joshua 5:1–4  (from Joshua 4:17–5:8; 4 verses)
+    Acts: Acts 28:17–20  (from Acts 28:17–22; 4 verses)
     Gospel: Luke 12:49–52  (from Luke 12:49–13:5; 4 verses)
     Psalm: Psalm 106:1–4  (from Psalm 106:1–15; 4 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 28:18  (from Proverbs 28:17–18; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 28:17–22, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-12  Thursday  lectionary Year 1  Thursday in the week of After Pentecost 11
   Appointed:
@@ -4744,12 +4647,11 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 28:19–20
   Chosen excerpts:
     First Testament: Joshua 5:9–12  (from Joshua 5:9–6:6; 4 verses)
+    Acts: Acts 28:28–31  (from Acts 28:23–31; 4 verses)
     Gospel: Luke 13:6–9  (from Luke 13:6–19; 4 verses)
     Psalm: Psalm 106:21–25  (from Psalm 106:16–32; 5 verses)
       note: Morning Psalm belonging with the day's readings.
     Proverbs: Proverbs 28:20  (from Proverbs 28:19–20; 1 verse)
-  Gaps:
-    Epistle: No Epistle is appointed. The evening New Testament is Acts 28:23–31, which is Acts rather than an Epistle, so it was not substituted.
 
 2027-08-13  Friday  lectionary Year 1  Friday in the week of After Pentecost 11
   Appointed:
@@ -7718,5 +7620,5 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
 Days covered: 365
 First day: 2027-01-01
 Last day: 2027-12-31
-Recorded section gaps: 150
+Recorded section gaps: 52
 Short-reading notes: 5

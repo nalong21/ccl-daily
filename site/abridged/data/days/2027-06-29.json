@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 19:35–20:6",
+   "appointed_label": null,
+   "excerpt": "Acts 20:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After the uproar had ceased, Paul sent for the disciples, took leave of them, and departed to go into Macedonia.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> When he had gone through those parts and had encouraged them with many words, he came into Greece.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> When he had spent three months there, and a plot was made against him by Jews as he was about to set sail for Syria, he determined to return through Macedonia.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> These accompanied him as far as Asia: Sopater of Beroea, Aristarchus and Secundus of the Thessalonians, Gaius of Derbe, Timothy, and Tychicus and Trophimus of Asia.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 19:35–20:6, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

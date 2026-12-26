@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 22:12–22",
+   "appointed_label": null,
+   "excerpt": "Acts 22:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> came to me, and standing by me said to me, ‘Brother Saul, receive your sight!’ In that very hour I looked up at him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> He said, ‘The God of our fathers has appointed you to know his will, and to see the Righteous One, and to hear a voice from his mouth.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For you will be a witness for him to all men of what you have seen and heard.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Now why do you wait? Arise, be baptized, and wash away your sins, calling on the name of the Lord.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 22:12–22, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

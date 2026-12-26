@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 3:19–26",
+   "appointed_label": null,
+   "excerpt": "Acts 3:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> “Repent therefore, and turn again, that your sins may be blotted out, so that there may come times of refreshing from the presence of the Lord,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> and that he may send Christ Jesus, who was ordained for you before,</p>\n<p class=\"p\"><sup class=\"v\">21</sup> whom heaven must receive until the times of restoration of all things, which God spoke long ago by the mouth of his holy prophets.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> For Moses indeed said to the fathers, ‘The Lord God will raise up a prophet for you from among your brothers, like me. You shall listen to him in all things whatever he says to you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -121,11 +133,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 3:19–26, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 16:16–28",
+   "appointed_label": null,
+   "excerpt": "Acts 16:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> As we were going to prayer, a certain girl having a spirit of divination met us, who brought her masters much gain by fortune telling.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Following Paul and us, she cried out, “These men are servants of the Most High God, who proclaim to us a way of salvation!”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> She was doing this for many days.</p>\n<p class=\"p\">But Paul, becoming greatly annoyed, turned and said to the spirit, “I command you in the name of Jesus Christ to come out of her!” It came out that very hour.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> But when her masters saw that the hope of their gain was gone, they seized Paul and Silas and dragged them into the marketplace before the rulers.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 16:16–28, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

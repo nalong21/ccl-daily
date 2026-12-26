@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 19:22–34",
+   "appointed_label": null,
+   "excerpt": "Acts 19:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> Having sent into Macedonia two of those who served him, Timothy and Erastus, he himself stayed in Asia for a while.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> About that time there arose no small disturbance concerning the Way.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> For a certain man named Demetrius, a silversmith who made silver shrines of Artemis, brought no little business to the craftsmen,</p>\n<p class=\"p\"><sup class=\"v\">25</sup> whom he gathered together with the workmen of like occupation, and said, “Sirs, you know that by this business we have our wealth.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 19:22–34, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

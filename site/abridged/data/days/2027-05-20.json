@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 11:4–17",
+   "appointed_label": null,
+   "excerpt": "Acts 11:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> who will speak to you words by which you will be saved, you and all your house.’</p>\n<p class=\"p\"><sup class=\"v\">15</sup> As I began to speak, the Holy Spirit fell on them, even as on us at the beginning.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> I remembered the word of the Lord, how he said, ‘John indeed baptized in water, but you will be baptized in the Holy Spirit.’</p>\n<p class=\"p\"><sup class=\"v\">17</sup> If then God gave to them the same gift as us when we believed in the Lord Jesus Christ, who was I, that I could withstand God?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 11:4–17, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

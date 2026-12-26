@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 13:3–15",
+   "appointed_label": null,
+   "excerpt": "Acts 13:11–15",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> Now, behold, the hand of the Lord is on you, and you will be blind, not seeing the sun for a season!”</p>\n<p class=\"p\">Immediately a mist and darkness fell on him. He went around seeking someone to lead him by the hand.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Then the proconsul, when he saw what was done, believed, being astonished at the teaching of the Lord.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Now Paul and his company set sail from Paphos and came to Perga in Pamphylia. John departed from them and returned to Jerusalem.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But they, passing on from Perga, came to Antioch of Pisidia. They went into the synagogue on the Sabbath day and sat down.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> After the reading of the law and the prophets, the rulers of the synagogue sent to them, saying, “Brothers, if you have any word of exhortation for the people, speak.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 13:3–15, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

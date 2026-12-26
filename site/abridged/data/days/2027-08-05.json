@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 27:21–32",
+   "appointed_label": null,
+   "excerpt": "Acts 27:24–28",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> saying, ‘Don’t be afraid, Paul. You must stand before Caesar. Behold, God has granted you all those who sail with you.’</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Therefore, sirs, cheer up! For I believe God, that it will be just as it has been spoken to me.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> But we must run aground on a certain island.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> But when the fourteenth night had come, as we were driven back and forth in the Adriatic Sea, about midnight the sailors surmised that they were drawing near to some land.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> They took soundings and found twenty fathoms. After a little while, they took soundings again, and found fifteen fathoms.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 27:21–32, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 9:36–43",
+   "appointed_label": null,
+   "excerpt": "Acts 9:39–42",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> Peter got up and went with them. When he had come, they brought him into the upper room. All the widows stood by him weeping, and showing the tunics and other garments which Dorcas had made while she was with them.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> Peter sent them all out, and knelt down and prayed. Turning to the body, he said, “Tabitha, get up!” She opened her eyes, and when she saw Peter, she sat up.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> He gave her his hand and raised her up. Calling the saints and widows, he presented her alive.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> This became known throughout all Joppa, and many believed in the Lord.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 9:36–43, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

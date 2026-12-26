@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 5:5–16",
+   "appointed_label": null,
+   "excerpt": "Acts 5:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> The young men arose and wrapped him up, and they carried him out and buried him.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> About three hours later, his wife, not knowing what had happened, came in.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Peter answered her, “Tell me whether you sold the land for so much.”</p>\n<p class=\"p\">She said, “Yes, for so much.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> But Peter asked her, “How is it that you have agreed together to tempt the Spirit of the Lord? Behold, the feet of those who have buried your husband are at the door, and they will carry you out.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 5:5–16, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

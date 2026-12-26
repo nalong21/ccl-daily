@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 8:24–34",
+   "appointed_label": null,
+   "excerpt": "Acts 8:24–27",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> Simon answered, “Pray for me to the Lord, that none of the things which you have spoken happen to me.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> They therefore, when they had testified and spoken the word of the Lord, returned to Jerusalem, and preached the Good News to many villages of the Samaritans.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Then an angel of the Lord spoke to Philip, saying, “Arise, and go toward the south to the way that goes down from Jerusalem to Gaza. This is a desert.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> He arose and went; and behold, there was a man of Ethiopia, a eunuch of great authority under Candace, queen of the Ethiopians, who was over all her treasure, who had come to Jerusalem to worship.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 8:24–34, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

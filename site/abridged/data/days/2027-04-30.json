@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 7:57–8:8",
+   "appointed_label": null,
+   "excerpt": "Acts 7:57–60",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">57</sup> But they cried out with a loud voice and stopped their ears, then rushed at him with one accord.</p>\n<p class=\"p\"><sup class=\"v\">58</sup> They threw him out of the city and stoned him. The witnesses placed their garments at the feet of a young man named Saul.</p>\n<p class=\"p\"><sup class=\"v\">59</sup> They stoned Stephen as he called out, saying, “Lord Jesus, receive my spirit!”</p>\n<p class=\"p\"><sup class=\"v\">60</sup> He kneeled down and cried with a loud voice, “Lord, don’t hold this sin against them!” When he had said this, he fell asleep.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 7:57–8:8, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

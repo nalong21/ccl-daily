@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 26:28–27:8",
+   "appointed_label": null,
+   "excerpt": "Acts 26:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> Agrippa said to Paul, “With a little persuasion are you trying to make me a Christian?”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Paul said, “I pray to God, that whether with little or with much, not only you, but also all that hear me today, might become such as I am, except for these bonds.”</p>\n<p class=\"p\"><sup class=\"v\">30</sup> The king rose up with the governor and Bernice, and those who sat with them.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> When they had withdrawn, they spoke to one another, saying, “This man does nothing worthy of death or of bonds.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 26:28–27:8, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

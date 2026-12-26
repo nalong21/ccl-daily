@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 21:7–16",
+   "appointed_label": null,
+   "excerpt": "Acts 21:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> When we heard these things, both we and the people of that place begged him not to go up to Jerusalem.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Then Paul answered, “What are you doing, weeping and breaking my heart? For I am ready not only to be bound, but also to die at Jerusalem for the name of the Lord Jesus.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> When he would not be persuaded, we ceased, saying, “The Lord’s will be done.”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> After these days we took up our baggage and went up to Jerusalem.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 21:7–16, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

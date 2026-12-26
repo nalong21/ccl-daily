@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 10:1–13",
+   "appointed_label": null,
+   "excerpt": "Acts 10:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> When the angel who spoke to him had departed, Cornelius called two of his household servants and a devout soldier of those who waited on him continually.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Having explained everything to them, he sent them to Joppa.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Now on the next day as they were on their journey and got close to the city, Peter went up on the housetop to pray at about noon.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> He became hungry and desired to eat, but while they were preparing, he fell into a trance.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -120,11 +132,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 10:1–13, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

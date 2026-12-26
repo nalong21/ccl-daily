@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 28:17–22",
+   "appointed_label": null,
+   "excerpt": "Acts 28:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> After three days Paul called together those who were the leaders of the Jews. When they had come together, he said to them, “I, brothers, though I had done nothing against the people or the customs of our fathers, still was delivered prisoner from Jerusalem into the hands of the Romans,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> who, when they had examined me, desired to set me free, because there was no cause of death in me.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> But when the Jews spoke against it, I was constrained to appeal to Caesar, not that I had anything about which to accuse my nation.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> For this cause therefore I asked to see you and to speak with you. For because of the hope of Israel I am bound with this chain.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 28:17–22, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -88,6 +88,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 7:26–34",
+   "appointed_label": null,
+   "excerpt": "Acts 7:30–33",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">30</sup> “When forty years were fulfilled, an angel of the Lord appeared to him in the wilderness of Mount Sinai, in a flame of fire in a bush.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> When Moses saw it, he wondered at the sight. As he came close to see, the voice of the Lord came to him,</p>\n<p class=\"p\"><sup class=\"v\">32</sup> ‘I am the God of your fathers: the God of Abraham, the God of Isaac, and the God of Jacob.’ Moses trembled and dared not look.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> The Lord said to him, ‘Take off your sandals, for the place where you stand is holy ground.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -126,11 +138,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 7:26–34, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

@@ -94,6 +94,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 8:35–9:4",
+   "appointed_label": null,
+   "excerpt": "Acts 8:35–39",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> As they went on the way, they came to some water; and the eunuch said, “Behold, here is water. What is keeping me from being baptized?”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> <span class=\"omit\">[WEB note: TR adds Philip said, “If you believe with all your heart, you may.” He answered, “I believe that Jesus Christ is the Son of God.”]</span></p>\n<p class=\"p\"><sup class=\"v\">38</sup> He commanded the chariot to stand still, and they both went down into the water, both Philip and the eunuch, and he baptized him.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> When they came up out of the water, the Spirit of the Lord caught Philip away, and the eunuch didn’t see him any more, for he went on his way rejoicing.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -132,11 +144,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 8:35–9:4, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }

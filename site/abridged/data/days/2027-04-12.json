@@ -82,6 +82,18 @@
    "gloss": null
   },
   {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 4:1–12",
+   "appointed_label": null,
+   "excerpt": "Acts 4:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> When they had stood Peter and John in the middle of them, they inquired, “By what power, or in what name, have you done this?”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Then Peter, filled with the Holy Spirit, said to them, “You rulers of the people and elders of Israel,</p>\n<p class=\"p\"><sup class=\"v\">9</sup> if we are examined today concerning a good deed done to a crippled man, by what means this man has been healed,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> may it be known to you all, and to all the people of Israel, that in the name of Jesus Christ of Nazareth, whom you crucified, whom God raised from the dead, this man stands here before you whole in him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
    "section": "Gospel",
    "office": "morning",
    "heading": "New Testament",
@@ -121,11 +133,6 @@
    "gloss": null
   }
  ],
- "gaps": [
-  {
-   "section": "Epistle",
-   "reason": "No Epistle is appointed. The evening New Testament is Acts 4:1–12, which is Acts rather than an Epistle, so it was not substituted."
-  }
- ],
+ "gaps": [],
  "notes": []
 }
