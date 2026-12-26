@@ -39,8 +39,67 @@
     h += '<p class="fromline">from ' + esc(ex.appointed) + '</p>';
     (ex.notes || []).forEach(function (n) { h += '<p class="excerpt-note">' + esc(n) + '</p>'; });
     h += '<div class="text">' + (ex.html || '<p class="note">Text unavailable.</p>') + '</div>';
+    if (speechReady()) h += '<button type="button" class="readone">Read aloud</button>';
     h += '</div></section>';
     return h;
+  }
+
+  function speechReady() {
+    return !!(window.speechSynthesis && window.SpeechSynthesisUtterance);
+  }
+  function scriptureFrom(section) {
+    var text = section.querySelector('.text');
+    if (!text) return '';
+    var clone = text.cloneNode(true);
+    clone.querySelectorAll('sup.v').forEach(function (n) { n.remove(); });
+    return clone.textContent.replace(/\s+/g, ' ').trim();
+  }
+  function portionSpeech(section) {
+    var cite = section.querySelector('.cite');
+    var words = scriptureFrom(section);
+    if (!words) return '';
+    return (cite ? cite.textContent.trim() + '. ' : '') + words;
+  }
+  var speakQueue = [];
+  function stopSpeech() {
+    speakQueue = [];
+    if (speechReady()) window.speechSynthesis.cancel();
+  }
+  function speakNext() {
+    if (!speakQueue.length || !speechReady()) return;
+    var utter = new SpeechSynthesisUtterance(speakQueue.shift());
+    utter.onend = speakNext;
+    utter.onerror = speakNext;
+    window.speechSynthesis.speak(utter);
+  }
+  function speakLines(lines) {
+    if (!speechReady()) return;
+    stopSpeech();
+    speakQueue = lines.filter(Boolean);
+    speakNext();
+  }
+  function setupReader() {
+    if (window.InhabitTheme) window.InhabitTheme.apply(window.InhabitTheme.read());
+    document.querySelectorAll('[data-bg-choice]').forEach(function (btn) {
+      btn.onclick = function () {
+        if (window.InhabitTheme) window.InhabitTheme.apply(btn.getAttribute('data-bg-choice'));
+      };
+    });
+    if (!speechReady()) {
+      $('read-day').hidden = true;
+      $('stop-read').hidden = true;
+      $('speak-note').hidden = false;
+      return;
+    }
+    $('read-day').onclick = function () {
+      var lines = [];
+      document.querySelectorAll('main section.part').forEach(function (section) {
+        var line = portionSpeech(section);
+        if (line) lines.push(line);
+      });
+      speakLines(lines);
+    };
+    $('stop-read').onclick = stopSpeech;
   }
 
   function render(day) {
@@ -66,6 +125,7 @@
     });
     $('main').innerHTML = h;
     document.title = 'Inhabit Readings for 2027';
+    stopSpeech();
   }
 
   function outOfRange() {
@@ -92,14 +152,20 @@
   $('date').onchange = function () { if (this.value) go(this.value, true); };
   $('main').addEventListener('click', function (e) {
     var a = e.target.closest('a[data-date]');
-    if (a) { e.preventDefault(); go(a.getAttribute('data-date'), true); window.scrollTo(0, 0); }
+    if (a) { e.preventDefault(); go(a.getAttribute('data-date'), true); window.scrollTo(0, 0); return; }
+    var btn = e.target.closest('.readone');
+    if (!btn) return;
+    var section = btn.closest('section.part');
+    speakLines([portionSpeech(section)]);
   });
+  window.addEventListener('pagehide', stopSpeech);
   window.onpopstate = function () { readState(); show(); };
   document.addEventListener('keydown', function (e) {
     if (e.target.tagName === 'INPUT') return;
     if (e.key === 'ArrowLeft') $('prev').click(); else if (e.key === 'ArrowRight') $('next').click();
   });
 
+  setupReader();
   readState();
   fetch('data/index.json').then(function (r) { return r.json(); }).then(function (j) {
     idx = j;

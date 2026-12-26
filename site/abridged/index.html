@@ -7,6 +7,7 @@
 <meta name="description" content="Abridged daily readings for 2027, with the heart of each appointed First Testament, Epistle, Gospel, Psalm, and Proverbs portion in the World English Bible (Updated).">
 <link rel="stylesheet" href="../style.css">
 <link rel="stylesheet" href="abridged.css">
+<script src="theme.js"></script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M7 1h2v4h4v2H9v8H7V7H3V5h4z' fill='%237a2e2e'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -15,6 +16,20 @@
   <p class="sub">Abridged daily readings</p>
 </header>
 <p class="crumb"><a href="review.html">Citation review</a></p>
+<div class="readerbar">
+  <div class="bgpick" role="group" aria-label="Page background">
+    <span class="barlabel">Background</span>
+    <button type="button" data-bg-choice="parchment" aria-pressed="true">Parchment</button>
+    <button type="button" data-bg-choice="white" aria-pressed="false">White</button>
+    <button type="button" data-bg-choice="sage" aria-pressed="false">Sage</button>
+    <button type="button" data-bg-choice="night" aria-pressed="false">Night</button>
+  </div>
+  <div class="speakbar">
+    <button type="button" id="read-day">Read the day</button>
+    <button type="button" id="stop-read">Stop</button>
+  </div>
+  <p class="speak-note" id="speak-note" hidden>Read-aloud is not available in this browser.</p>
+</div>
 <nav class="datebar" aria-label="Choose a day">
   <button id="prev" type="button" aria-label="Previous day">‹</button>
   <label class="picker"><span class="sr">Date</span><input type="date" id="date" min="2027-01-01" max="2027-12-31"></label>

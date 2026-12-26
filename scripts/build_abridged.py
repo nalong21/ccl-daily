@@ -629,6 +629,7 @@ def write_review(days: list[dict]) -> None:
         "<title>Inhabit Readings for 2027</title>",
         "<link rel='stylesheet' href='../style.css'>",
         "<link rel='stylesheet' href='abridged.css'>",
+        "<script src='theme.js'></script>",
         "</head><body>",
         "<header class='masthead'><p class='series'><a href='./'>Inhabit Readings for 2027</a></p>",
         "<p class='sub'>Citation review</p></header>",
