@@ -48,255 +48,10 @@
     h += '<p class="fromline">from ' + esc(ex.appointed) + '</p>';
     (ex.notes || []).forEach(function (n) { h += '<p class="excerpt-note">' + esc(n) + '</p>'; });
     h += '<div class="text">' + (ex.html || '<p class="note">Text unavailable.</p>') + '</div>';
-    if (speechReady()) h += '<button type="button" class="readone">Read aloud</button>';
     h += '</div></section>';
     return h;
   }
 
-  function speechReady() {
-    return !!(window.speechSynthesis && window.SpeechSynthesisUtterance) || !!window.AudioContext || !!window.webkitAudioContext;
-  }
-  var VOICE_KEY = 'inhabit-2027-voice';
-  var chosenVoice = 'heart';
-  var deviceVoices = [];
-  var kokoroPromise = null;
-  var audioCtx = null;
-  var currentSource = null;
-  var speakGen = 0;
-  function readVoiceChoice() {
-    try {
-      var saved = localStorage.getItem(VOICE_KEY);
-      if (saved) return saved;
-    } catch (e) {}
-    return 'heart';
-  }
-  function saveVoiceChoice(value) {
-    chosenVoice = value || 'heart';
-    try { localStorage.setItem(VOICE_KEY, chosenVoice); } catch (e) {}
-  }
-  function voiceScore(v) {
-    var label = ((v.name || '') + ' ' + (v.voiceURI || '')).toLowerCase();
-    if (!/^en/i.test(v.lang || '')) return -1;
-    if (/novelty|whisper|bells|bad news|good news|zarvox|trinoids|cellos|bubbles|boing|superstar|organ|jester/.test(label)) return -1;
-    var score = 0;
-    if (/natural|neural/.test(label)) score += 100;
-    if (/premium/.test(label)) score += 90;
-    if (/enhanced/.test(label)) score += 80;
-    if (/google/.test(label)) score += 70;
-    if (/samantha|ava|zoe|allison|susan|karen|moira|daniel|aria|jenny|guy|sonia/.test(label)) score += 20;
-    if (/en-us|en_us/.test((v.lang || '').toLowerCase())) score += 5;
-    if (/super-compact|compact/.test(label)) score -= 10;
-    return score;
-  }
-  function refreshDeviceVoices() {
-    if (!window.speechSynthesis) return;
-    var seen = {};
-    deviceVoices = window.speechSynthesis.getVoices().filter(function (v) {
-      if (voiceScore(v) < 0 || seen[v.voiceURI]) return false;
-      seen[v.voiceURI] = 1;
-      return true;
-    }).sort(function (a, b) { return voiceScore(b) - voiceScore(a) || a.name.localeCompare(b.name); });
-    fillVoiceSelect();
-  }
-  function fillVoiceSelect() {
-    var sel = $('voice-choice');
-    if (!sel) return;
-    var keep = chosenVoice;
-    sel.innerHTML = '';
-    function add(value, label) {
-      var opt = document.createElement('option');
-      opt.value = value;
-      opt.textContent = label;
-      sel.appendChild(opt);
-    }
-    add('heart', 'Heart, warmer voice');
-    add('auto', 'Best device voice');
-    deviceVoices.slice(0, 8).forEach(function (v) {
-      add('device:' + v.voiceURI, v.name);
-    });
-    var ok = Array.prototype.some.call(sel.options, function (o) { return o.value === keep; });
-    sel.value = ok ? keep : 'heart';
-    chosenVoice = sel.value;
-  }
-  function bestDeviceVoice() {
-    return deviceVoices[0] || null;
-  }
-  function selectedDeviceVoice() {
-    if (chosenVoice.indexOf('device:') === 0) {
-      var uri = chosenVoice.slice(7);
-      for (var i = 0; i < deviceVoices.length; i++) if (deviceVoices[i].voiceURI === uri) return deviceVoices[i];
-    }
-    return bestDeviceVoice();
-  }
-  var heartWorker = null;
-  var heartWait = {};
-  var heartSeq = 0;
-  function loadKokoro() {
-    if (!kokoroPromise) {
-      kokoroPromise = new Promise(function (resolve, reject) {
-        try {
-          heartWorker = new Worker('voice-worker.js', { type: 'module' });
-        } catch (err) {
-          reject(err);
-          return;
-        }
-        heartWorker.onmessage = function (event) {
-          var pending = heartWait[event.data.id];
-          if (!pending) return;
-          delete heartWait[event.data.id];
-          if (event.data.error) pending.reject(new Error(event.data.error));
-          else pending.resolve(event.data);
-        };
-        heartWorker.onerror = function () {
-          kokoroPromise = null;
-          reject(new Error('Heart voice worker failed'));
-        };
-        resolve(heartWorker);
-      }).catch(function (err) {
-        kokoroPromise = null;
-        throw err;
-      });
-    }
-    return kokoroPromise;
-  }
-  function generateHeart(text) {
-    return loadKokoro().then(function () {
-      return new Promise(function (resolve, reject) {
-        var id = ++heartSeq;
-        heartWait[id] = { resolve: resolve, reject: reject };
-        heartWorker.postMessage({ id: id, text: text });
-      });
-    });
-  }
-  function playSamples(samples, rate, gen) {
-    return new Promise(function (resolve) {
-      if (gen !== speakGen) return resolve();
-      var Ctx = window.AudioContext || window.webkitAudioContext;
-      if (!Ctx) return resolve();
-      if (!audioCtx) audioCtx = new Ctx();
-      var start = function () {
-        if (gen !== speakGen) return resolve();
-        var buf = audioCtx.createBuffer(1, samples.length, rate);
-        buf.copyToChannel(samples, 0);
-        var src = audioCtx.createBufferSource();
-        src.buffer = buf;
-        src.connect(audioCtx.destination);
-        src.onended = function () { if (currentSource === src) currentSource = null; resolve(); };
-        currentSource = src;
-        src.start();
-      };
-      if (audioCtx.state === 'suspended') audioCtx.resume().then(start).catch(resolve);
-      else start();
-    });
-  }
-  function splitSpeech(text) {
-    var parts = text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) || [text];
-    var chunks = [];
-    var buf = '';
-    parts.forEach(function (part) {
-      var next = (buf + ' ' + part).trim();
-      if (next.length > 280 && buf) { chunks.push(buf); buf = part.trim(); }
-      else buf = next;
-    });
-    if (buf) chunks.push(buf);
-    return chunks;
-  }
-  function scriptureFrom(section) {
-    var text = section.querySelector('.text');
-    if (!text) return '';
-    var clone = text.cloneNode(true);
-    clone.querySelectorAll('sup.v').forEach(function (n) { n.remove(); });
-    return clone.textContent.replace(/\s+/g, ' ').trim();
-  }
-  function portionSpeech(section) {
-    var cite = section.querySelector('.cite');
-    var words = scriptureFrom(section);
-    if (!words) return '';
-    return (cite ? cite.textContent.trim() + '. ' : '') + words;
-  }
-  var speakQueue = [];
-  function stopSpeech() {
-    speakGen += 1;
-    speakQueue = [];
-    var note = $('voice-note');
-    if (note) note.textContent = 'Heart is a warmer in-browser voice, not a studio narrator. The first reading downloads the voice model. Device voices depend on this phone or computer.';
-    if (window.speechSynthesis) window.speechSynthesis.cancel();
-    if (currentSource) {
-      try { currentSource.stop(); } catch (e) {}
-      currentSource = null;
-    }
-    heartWait = {};
-  }
-  function speakDevice(text, gen) {
-    return new Promise(function (resolve) {
-      if (!window.speechSynthesis || gen !== speakGen) return resolve();
-      var utter = new SpeechSynthesisUtterance(text);
-      var voice = selectedDeviceVoice();
-      if (voice) utter.voice = voice;
-      utter.onend = resolve;
-      utter.onerror = resolve;
-      window.speechSynthesis.speak(utter);
-    });
-  }
-  async function speakHeart(text, gen) {
-    var note = $('voice-note');
-    if (note) note.textContent = 'Preparing the Heart voice. The first reading downloads the voice model.';
-    var chunks = splitSpeech(text);
-    for (var i = 0; i < chunks.length; i++) {
-      if (gen !== speakGen) return;
-      var audio = await generateHeart(chunks[i]);
-      if (gen !== speakGen) return;
-      if (note) note.textContent = 'Reading with the Heart voice.';
-      await playSamples(audio.samples, audio.rate, gen);
-    }
-    if (note && gen === speakGen) note.textContent = 'Heart is a warmer in-browser voice, not a studio narrator. The first reading downloads the voice model. Device voices depend on this phone or computer.';
-  }
-  async function speakNext() {
-    if (!speakQueue.length) return;
-    var gen = speakGen;
-    var text = speakQueue.shift();
-    try {
-      if (chosenVoice === 'heart') await speakHeart(text, gen);
-      else await speakDevice(text, gen);
-    } catch (err) {
-      if (gen !== speakGen) return;
-      var note = $('voice-note');
-      if (note) note.textContent = 'The Heart voice could not be prepared, so this reading uses the best device voice.';
-      await speakDevice(text, gen);
-    }
-    if (gen === speakGen) speakNext();
-  }
-  function speakLines(lines) {
-    stopSpeech();
-    speakQueue = lines.filter(Boolean);
-    speakNext();
-  }
-  function visibleText(node) {
-    return node ? node.textContent.replace(/\s+/g, ' ').trim() : '';
-  }
-  function passageSpeech() {
-    var lines = [];
-    var office = state.office === 'evening' ? 'Evening.' : 'Morning.';
-    lines.push(office);
-    document.querySelectorAll('.passagelist .passages, .passagelist .placeholder').forEach(function (node) {
-      var text = visibleText(node);
-      if (text) lines.push(text);
-    });
-    return lines;
-  }
-  function reflectionSpeech() {
-    var reflection = document.querySelector('.reflection');
-    if (!reflection) return '';
-    var parts = [];
-    reflection.querySelectorAll('p').forEach(function (node) {
-      var text = visibleText(node);
-      if (text) parts.push(text);
-    });
-    return parts.length ? 'Reflection. ' + parts.join(' ') : '';
-  }
-  function defaultViewSpeech() {
-    return passageSpeech().concat([reflectionSpeech()]);
-  }
   function setupReader() {
     if (window.InhabitTheme) window.InhabitTheme.apply(window.InhabitTheme.read());
     document.querySelectorAll('[data-bg-choice]').forEach(function (btn) {
@@ -304,26 +59,8 @@
         if (window.InhabitTheme) window.InhabitTheme.apply(btn.getAttribute('data-bg-choice'));
       };
     });
-    chosenVoice = readVoiceChoice();
-    fillVoiceSelect();
-    if (window.speechSynthesis) {
-      refreshDeviceVoices();
-      window.speechSynthesis.addEventListener('voiceschanged', refreshDeviceVoices);
-    }
-    if ($('voice-choice')) {
-      $('voice-choice').onchange = function () { saveVoiceChoice(this.value); stopSpeech(); };
-    }
-    if (!speechReady() && !window.speechSynthesis) {
-      $('read-day').hidden = true;
-      $('stop-read').hidden = true;
-      $('speak-note').hidden = false;
-      return;
-    }
-    $('read-day').onclick = function () {
-      speakLines(defaultViewSpeech());
-    };
-    $('stop-read').onclick = stopSpeech;
   }
+
 
   function officeFromClock() {
     return new Date().getHours() >= 16 ? 'evening' : 'morning';
@@ -390,7 +127,6 @@
     } else {
       h += '<p class="placeholder">Reflection coming soon.</p>';
     }
-    if (speechReady()) h += '<button type="button" class="readone readreflection">Read aloud</button>';
     return h + '</section>';
   }
   function renderDig(day) {
@@ -426,7 +162,6 @@
     h += '<p class="fulllink"><a href="https://nalong21.github.io/ccl-daily/?date=' + esc(day.date) + '">Read the full readings</a></p>';
     $('main').innerHTML = h;
     document.title = 'Inhabit Readings for 2027';
-    stopSpeech();
   }
 
   function outOfRange() {
@@ -466,17 +201,7 @@
       }
       return;
     }
-    var reflectionBtn = e.target.closest('.readreflection');
-    if (reflectionBtn) {
-      speakLines([reflectionSpeech()]);
-      return;
-    }
-    var btn = e.target.closest('.readone');
-    if (!btn) return;
-    var section = btn.closest('section.part');
-    speakLines([portionSpeech(section)]);
   });
-  window.addEventListener('pagehide', stopSpeech);
   window.onpopstate = function () { readState(); show(); };
   document.addEventListener('keydown', function (e) {
     if (e.target.tagName === 'INPUT') return;
