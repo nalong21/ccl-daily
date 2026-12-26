@@ -210,7 +210,7 @@
     speakGen += 1;
     speakQueue = [];
     var note = $('voice-note');
-    if (note) note.textContent = 'Heart is a warmer in-browser voice, not a studio narrator. Device voices depend on this phone or computer.';
+    if (note) note.textContent = 'Heart is a warmer in-browser voice, not a studio narrator. The first reading downloads the voice model. Device voices depend on this phone or computer.';
     if (window.speechSynthesis) window.speechSynthesis.cancel();
     if (currentSource) {
       try { currentSource.stop(); } catch (e) {}
@@ -240,7 +240,7 @@
       if (note) note.textContent = 'Reading with the Heart voice.';
       await playSamples(audio.samples, audio.rate, gen);
     }
-    if (note && gen === speakGen) note.textContent = 'Heart is a warmer in-browser voice, not a studio narrator. Device voices depend on this phone or computer.';
+    if (note && gen === speakGen) note.textContent = 'Heart is a warmer in-browser voice, not a studio narrator. The first reading downloads the voice model. Device voices depend on this phone or computer.';
   }
   async function speakNext() {
     if (!speakQueue.length) return;
