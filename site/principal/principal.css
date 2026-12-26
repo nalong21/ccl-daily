@@ -1,0 +1,55 @@
+:root{--ink:#2a2622;--muted:#7a716a;--rule:#e4ddd3;--paper:#fbf8f3;--accent:#7a2e2e;--measure:52rem}
+@media (prefers-color-scheme:dark){:root{--ink:#e8e2d9;--muted:#a39a90;--rule:#3a352f;--paper:#1c1a17;--accent:#d49a8a}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;font-size:1.05rem;line-height:1.55}
+a{color:var(--accent)}
+.masthead,main,footer,.yearnav{max-width:var(--measure);margin:0 auto;padding:0 1.1rem}
+.masthead{text-align:center;padding-top:1.6rem}
+.series{margin:0;font-variant:small-caps;letter-spacing:.08em;font-size:1.1rem}
+.sub{margin:.1rem 0 .6rem;color:var(--muted);font-style:italic}
+.yearnav{text-align:center;font-size:.92rem;color:var(--muted);padding-bottom:.4rem}
+.yearnav a{color:var(--muted);text-decoration:none;margin:0 .15rem}
+.yearnav a:hover{color:var(--accent)}
+.crumb{text-align:center;font-size:.9rem}
+.yearhead{text-align:center;margin:1.2rem 0 1rem}
+.yearhead h1{font-weight:normal;font-size:1.7rem;margin:.2rem 0}
+.theme,.frame,.status,.intro,.place{text-align:center;color:var(--muted);margin:.25rem 0}
+.status{font-style:italic;font-size:.95rem}
+.frame{font-size:.95rem}
+.years{padding-left:1.2rem}
+.years li{margin:.55rem 0}
+.years .status,.years .count{display:block;color:var(--muted);font-size:.9rem;font-style:italic}
+.toc{margin:.5rem 0 1.5rem;text-align:center}
+.toc summary{display:block;cursor:pointer;list-style:none;font-variant:small-caps;letter-spacing:.06em;font-size:.95rem;color:var(--muted);padding:.4rem .6rem;min-height:2.4rem}
+.toc summary::-webkit-details-marker{display:none}
+.toc summary::before{content:"+ "}
+.toc[open]>summary::before{content:"– "}
+.toc[open]>summary{color:var(--accent)}
+.toc nav{font-size:.88rem;line-height:1.7;color:var(--muted);margin:.2rem 0 0;text-align:center}
+.toc a{color:var(--muted)}
+h2{font-weight:normal;font-variant:small-caps;letter-spacing:.06em;font-size:1.05rem;color:var(--accent);text-align:center;margin:2.2rem 0 .4rem}
+.service{margin:1.6rem 0 2rem}
+.service-title{font-weight:normal;font-size:1.2rem;text-align:center;margin:.2rem 0 .6rem}
+.tablewrap{overflow-x:auto;margin:.4rem 0}
+table.lection{border-collapse:collapse;width:100%;min-width:40rem;background:transparent}
+table.lection th,table.lection td{border:1px solid var(--ink);padding:.45rem .4rem;text-align:center;vertical-align:middle;font-weight:normal}
+table.lection th{font-variant:small-caps;letter-spacing:.04em;font-size:.92rem}
+table.lection tr.titles td{font-size:.95rem}
+table.lection td.cite{font-size:.95rem}
+.alt{display:block;margin-top:.25rem;color:var(--muted);font-style:italic;font-size:.85rem}
+.role{font-style:italic;color:var(--muted);font-size:.85rem}
+.quiet-note{text-align:center;color:var(--muted);font-style:italic}
+.vigil h3{font-weight:normal;text-align:center;font-size:1rem;color:var(--muted);font-variant:small-caps}
+.vigil ol{max-width:28rem;margin:.2rem auto 1rem}
+.stack{display:none}
+footer{border-top:1px solid var(--rule);margin-top:2.5rem;padding-top:1rem;padding-bottom:2rem;font-size:.85rem;color:var(--muted);text-align:center}
+@media (max-width:40rem){
+  .tablewrap{display:none}
+  .stack{display:block;border:1px solid var(--ink)}
+  .slot{border-top:1px solid var(--ink);padding:.55rem .7rem;text-align:center}
+  .slot:first-child{border-top:0}
+  .slot-name{margin:0;font-variant:small-caps;letter-spacing:.04em;color:var(--muted);font-size:.85rem}
+  .slot-title{margin:.15rem 0;font-size:.98rem}
+  .slot-cite{margin:.1rem 0 0}
+}
