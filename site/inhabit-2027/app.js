@@ -3,6 +3,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var idx = null;
   var reflections = {};
+  var keyPhrases = {};
   var currentDay = null;
   var state = { date: null, office: null, officeChosen: false };
   var GOSPEL_BOOKS = { Matthew: 1, Mark: 1, Luke: 1, John: 1 };
@@ -206,6 +207,17 @@
     if (draft.paragraphs && draft.paragraphs.length) return draft.paragraphs;
     return null;
   }
+  function renderKeyPhrase(day) {
+    var choice = ((keyPhrases[day.date] || {})[state.office]) || null;
+    var h = '<section class="keyphrase">';
+    if (choice && choice.text) {
+      h += '<blockquote><p>“' + esc(choice.text) + '”</p></blockquote>';
+      h += '<p class="keycite">' + esc(choice.cite) + '</p>';
+    } else {
+      h += '<p class="placeholder">No abridged excerpt is appointed for this office.</p>';
+    }
+    return h + '</section>';
+  }
   function renderReflection(draft) {
     var paragraphs = reflectionParagraphs(draft, state.office);
     var h = '<section class="reflection"><h2>Reflection</h2>';
@@ -244,6 +256,7 @@
     if (day.orientation) h += '<p class="orient">' + esc(day.orientation) + '</p>';
     h += '<p class="orient">Lectionary Year ' + day.year + (day.week ? ' · Week ' + day.week : '') + '</p></div>';
     h += renderPassages(day);
+    h += renderKeyPhrase(day);
     h += renderReflection(draft);
     h += renderDig(day);
     h += renderFullSection();
@@ -283,6 +296,8 @@
       if (currentDay) {
         var list = document.querySelector('.passagelist');
         if (list) list.outerHTML = renderPassages(currentDay);
+        var phrase = document.querySelector('.keyphrase');
+        if (phrase) phrase.outerHTML = renderKeyPhrase(currentDay);
         var reflection = document.querySelector('.reflection');
         if (reflection) reflection.outerHTML = renderReflection(reflections[currentDay.date] || null);
         fillFullReadings();
@@ -304,10 +319,12 @@
   state.office = officeFromClock();
   Promise.all([
     fetch('data/index.json').then(function (r) { return r.json(); }),
-    fetch('data/reflections.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+    fetch('data/reflections.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }),
+    fetch('data/key-phrases.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
   ]).then(function (res) {
     idx = res[0];
     reflections = res[1] || {};
+    keyPhrases = res[2] || {};
     if (state.date < idx.first || state.date > idx.last) state.date = clamp(localToday());
     show();
   }).catch(function () { $('main').innerHTML = '<p class="quiet">The readings could not be loaded.</p>'; });
