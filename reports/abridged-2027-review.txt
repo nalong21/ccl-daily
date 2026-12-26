@@ -637,7 +637,7 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Psalm: Psalm 91
     evening: Canticle: Luke 2:29–32 [Song of Simeon (Nunc Dimittis)]
   Chosen excerpts:
-    First Testament: Genesis 45:19–21  (from Genesis 45:3–8; 50:19–21; 3 verses)
+    First Testament: Genesis 50:19–21  (from Genesis 45:3–8; 50:19–21; 3 verses)
     Epistle: Hebrews 2:9–10  (from Hebrews 2:9–10; 2 verses)
     Gospel: Luke 24:25–27  (from Luke 24:25–27; 3 verses)
     Psalm: Psalm 105:20–24  (from Psalm 105:20–24; 5 verses)
@@ -948,7 +948,7 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Psalm: Psalm 40 [Related psalm]
     evening: Proverbs: Proverbs 15:2–4
   Chosen excerpts:
-    First Testament: Genesis 2:1–4  (from Genesis 2:15–17; 3:1–7; 4 verses)
+    First Testament: Genesis 3:1–4  (from Genesis 2:15–17; 3:1–7; 4 verses)
     Epistle: Romans 6:8–11  (from Romans 6:1–11; 4 verses)
     Gospel: Matthew 20:30–34  (from Matthew 20:29–21:5; 5 verses)
     Psalm: Psalm 107:28–31  (from Psalm 107:22–43; 4 verses)
@@ -5533,7 +5533,7 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 31:24–26
   Chosen excerpts:
     First Testament: Joshua 24:15–18  (from Joshua 24:5–18; 4 verses)
-    Epistle: Jude 5:9–12  (from Jude 5–16; 4 verses)
+    Epistle: Jude 1:9–12  (from Jude 5–16; 4 verses)
     Gospel: Luke 24:19–22  (from Luke 24:19–35; 4 verses)
     Psalm: Psalm 147:4–7  (from Psalm 147; 4 verses)
       note: Morning Psalm belonging with the day's readings.
@@ -5555,7 +5555,7 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 31:27–29
   Chosen excerpts:
     First Testament: Joshua 24:23–27  (from Joshua 24:19–33; 5 verses)
-    Epistle: Jude 17:17–21  (from Jude 17–25; 5 verses)
+    Epistle: Jude 1:17–21  (from Jude 17–25; 5 verses)
     Gospel: Luke 24:36–39  (from Luke 24:36–53; 4 verses)
     Psalm: Psalm 148:4–7  (from Psalm 148; 4 verses)
       note: Morning Psalm belonging with the day's readings.
@@ -6121,7 +6121,7 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 3:31–35
   Chosen excerpts:
     First Testament: Genesis 24:1–4  (from Genesis 23:10–24:4; 4 verses)
-    Epistle: Jude 5:5–9  (from Jude 5–16; 5 verses)
+    Epistle: Jude 1:5–9  (from Jude 5–16; 5 verses)
     Gospel: Luke 5:16–19  (from Luke 5:15–26; 4 verses)
     Psalm: Psalm 23:1–4  (from Psalm 23; 24; 4 verses)
       note: Morning Psalm belonging with the day's readings.
@@ -6143,7 +6143,7 @@ Scripture text is the World English Bible (Updated), copied from the daily JSON.
     evening: Proverbs: Proverbs 4:1–4
   Chosen excerpts:
     First Testament: Genesis 24:5–8  (from Genesis 24:5–17; 4 verses)
-    Epistle: Jude 17:17–21  (from Jude 17–25; 5 verses)
+    Epistle: Jude 1:17–21  (from Jude 17–25; 5 verses)
     Gospel: Luke 5:28–31  (from Luke 5:27–39; 4 verses)
     Psalm: Psalm 25:10–14  (from Psalm 25; 5 verses)
       note: Morning Psalm belonging with the day's readings.

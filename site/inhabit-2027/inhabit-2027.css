@@ -23,6 +23,11 @@ main.review{max-width:var(--measure);margin:0 auto;padding:0 1.25rem 2rem}
 .passagelist h2,.reflection h2{font-variant:small-caps;letter-spacing:.08em;font-weight:normal;font-size:1rem;color:var(--muted);text-align:center;margin:0 0 .5rem}
 .passages{margin:.35rem 0;line-height:1.55;text-align:center}
 .passlabel{font-variant:small-caps;letter-spacing:.04em;color:var(--muted)}
+.keyphrase{margin:1.2rem 0 0.4rem;text-align:center}
+.keyphrase blockquote{margin:0}
+.keyphrase blockquote p{margin:0;font-style:italic}
+.keyphrase .keycite{margin:.35rem 0 0;color:var(--muted);font-size:.95rem}
+.keyphrase .placeholder{color:var(--muted);font-style:italic}
 .reflection p{margin:0 0 .9rem}
 .reflection .placeholder{text-align:center;color:var(--muted);font-style:italic}
 details.dig,details.full{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:1.6rem 0;padding:.4rem 0}

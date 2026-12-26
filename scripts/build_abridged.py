@@ -37,6 +37,8 @@ EPISTLE_BOOKS = {
     "1 Timothy", "2 Timothy", "Titus", "Philemon", "Hebrews", "James",
     "1 Peter", "2 Peter", "1 John", "2 John", "3 John", "Jude", "Revelation",
 }
+ONE_CHAPTER_BOOKS = {"Obadiah", "Philemon", "2 John", "3 John", "Jude"}
+
 BOOKS = sorted(
     GOSPEL_BOOKS
     | EPISTLE_BOOKS
@@ -86,9 +88,63 @@ def book_of(cite: str) -> str:
 
 
 def start_chapter(cite: str) -> int | None:
-    rest = cite[len(book_of(cite)):].strip()
+    book = book_of(cite)
+    if book in ONE_CHAPTER_BOOKS:
+        return 1
+    rest = cite[len(book):].strip()
     m = re.match(r"(\d+)", rest)
     return int(m.group(1)) if m else None
+
+
+def citation_segments(cite: str) -> list[tuple[int, int | None, int | None]]:
+    """Chapter and verse bounds for each semicolon-separated part of a citation."""
+    book = book_of(cite)
+    rest = cite[len(book):].strip().replace("–", "-").replace("—", "-")
+    segments: list[tuple[int, int | None, int | None]] = []
+    for part in rest.split(";"):
+        part = part.strip()
+        match = re.fullmatch(r"(\d+):(\d+)(?:-(\d+))?", part)
+        if match:
+            chapter = int(match.group(1))
+            start = int(match.group(2))
+            end = int(match.group(3) or start)
+            segments.append((chapter, start, end))
+            continue
+        match = re.fullmatch(r"(\d+)", part)
+        if match:
+            segments.append((int(match.group(1)), None, None))
+    return segments
+
+
+def assign_unmarked_chapters(verses: list[dict], cite: str, html: str) -> None:
+    """Daily HTML sometimes omits the chapter heading between discontinuous portions."""
+    if 'class="chap"' in html or ";" not in cite or not verses:
+        return
+    segments = citation_segments(cite)
+    if len(segments) < 2:
+        return
+    index = 0
+    previous = None
+    for verse in verses:
+        while index < len(segments) - 1:
+            _chapter, start, end = segments[index]
+            number = verse["verse"]
+            if end is not None and number > end:
+                index += 1
+                previous = None
+                continue
+            if previous is not None and number < previous:
+                index += 1
+                previous = None
+                continue
+            if start is not None and number < start and previous is None:
+                index += 1
+                continue
+            break
+        verse["chapter"] = segments[index][0]
+        if verse.get("psalm") is not None:
+            verse["psalm"] = segments[index][0]
+        previous = verse["verse"]
 
 
 def plain(html: str) -> str:
@@ -149,6 +205,11 @@ def parse_verses(html: str, cite: str) -> list[dict]:
             "html": frag,
             "text": plain(frag),
         })
+    if book in ONE_CHAPTER_BOOKS:
+        for verse in verses:
+            verse["chapter"] = 1
+    else:
+        assign_unmarked_chapters(verses, cite, html)
     return verses
 
 
