@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-08",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 15,
+ "title": "Friday in the week of The Epiphany",
+ "feast": null,
+ "orientation": "Preparing for Baptism of the Lord — Beloved Son",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 32:31–33:11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 81",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 12:25–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 93",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:5–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 38:9–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 69:9–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Galatians 2:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 30",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:5–7",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 32:31–33:11",
+   "appointed_label": null,
+   "excerpt": "Exodus 33:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Now Moses used to take the tent and pitch it outside the camp, far away from the camp, and he called it “The Tent of Meeting.” Everyone who sought the LORD went out to the Tent of Meeting, which was outside the camp.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> When Moses went out to the Tent, all the people rose up, and stood, everyone at their tent door, and watched Moses, until he had gone into the Tent.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> When Moses entered into the Tent, the pillar of cloud descended, stood at the door of the Tent, and the LORD spoke with Moses.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> All the people saw the pillar of cloud stand at the door of the Tent, and all the people rose up and worshiped, everyone at their tent door.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The LORD spoke to Moses face to face, as a man speaks to his friend. He turned again into the camp, but his servant Joshua, the son of Nun, a young man, didn’t depart from the Tent.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Galatians 2:1–10",
+   "appointed_label": null,
+   "excerpt": "Galatians 2:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> But not even Titus, who was with me, being a Greek, was compelled to be circumcised.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> This was because of the false brothers secretly brought in, who stole in to spy out our liberty which we have in Christ Jesus, that they might bring us into bondage,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> to whom we gave no place in the way of subjection, not for an hour, that the truth of the Good News might continue with you.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> But from those who were reputed to be important—whatever they were, it makes no difference to me; God doesn’t show partiality to man—they, I say, who were respected imparted nothing to me,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 12:25–37",
+   "appointed_label": null,
+   "excerpt": "Matthew 12:28–32",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> But if I by the Spirit of God cast out demons, then God’s Kingdom has come upon you.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Or how can one enter into the house of the strong man and plunder his goods, unless he first bind the strong man? Then he will plunder his house.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> “He who is not with me is against me, and he who doesn’t gather with me, scatters.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> Therefore I tell you, every sin and blasphemy will be forgiven men, but the blasphemy against the Spirit will not be forgiven men.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> Whoever speaks a word against the Son of Man, it will be forgiven him; but whoever speaks against the Holy Spirit, it will not be forgiven him, either in this age, or in that which is to come.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 81",
+   "appointed_label": null,
+   "excerpt": "Psalm 81:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> You called in trouble, and I delivered you.</p>\n<p class=\"q2\">I answered you in the secret place of thunder.</p>\n<p class=\"q2\">I tested you at the waters of Meribah.” <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">8</sup> “Hear, my people, and I will testify to you,</p>\n<p class=\"q2\">Israel, if you would listen to me!</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> There shall be no strange god in you,</p>\n<p class=\"q2\">neither shall you worship any foreign god.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> I am the LORD, your God,</p>\n<p class=\"q2\">who brought you up out of the land of Egypt.</p>\n<p class=\"q2\">Open your mouth wide, and I will fill it.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 12:5–7",
+   "appointed_label": null,
+   "excerpt": "Proverbs 12:7",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> The wicked are overthrown, and are no more,</p>\n<p class=\"q2\">but the house of the righteous shall stand.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,149 @@
+{
+ "date": "2027-09-24",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 52,
+ "title": "Friday in the week of Elul 4",
+ "feast": null,
+ "orientation": "Preparing for The Feast of Trumpets",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 24:19–33",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 148",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 24:36–53",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Romans 13:11–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 40",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 31:27–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 12:9–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Jude 17–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Thessalonians 5:1–2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 45",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 31:27–29",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 24:19–33",
+   "appointed_label": null,
+   "excerpt": "Joshua 24:23–27",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> “Now therefore put away the foreign gods which are among you, and incline your heart to the LORD, the God of Israel.”</p>\n<p class=\"p\"><sup class=\"v\">24</sup> The people said to Joshua, “We will serve the LORD our God, and we will listen to his voice.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> So Joshua made a covenant with the people that day, and made for them a statute and an ordinance in Shechem.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Joshua wrote these words in the book of the law of God; and he took a great stone, and set it up there under the oak that was by the sanctuary of the LORD.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Joshua said to all the people, “Behold, this stone shall be a witness against us, for it has heard all the LORD’s words which he spoke to us. It shall be therefore a witness against you, lest you deny your God.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Jude 17–25",
+   "appointed_label": null,
+   "excerpt": "Jude 17:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> But you, beloved, remember the words which have been spoken before by the apostles of our Lord Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> They said to you, “In the last time there will be mockers, walking after their own ungodly lusts.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> These are those who cause divisions and are sensual, not having the Spirit.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> But you, beloved, keep building up yourselves on your most holy faith, praying in the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Keep yourselves in God’s love, looking for the mercy of our Lord Jesus Christ to eternal life.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 24:36–53",
+   "appointed_label": null,
+   "excerpt": "Luke 24:36–39",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> As they said these things, Jesus himself stood among them, and said to them, “Peace be to you.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> But they were terrified and filled with fear, and supposed that they had seen a spirit.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> He said to them, “Why are you troubled? Why do doubts arise in your hearts?</p>\n<p class=\"p\"><sup class=\"v\">39</sup> See my hands and my feet, that it is truly me. Touch me and see, for a spirit doesn’t have flesh and bones, as you see that I have.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 148",
+   "appointed_label": null,
+   "excerpt": "Psalm 148:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> Praise him, you heavens of heavens,</p>\n<p class=\"q2\">you waters that are above the heavens.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Let them praise the LORD’s name,</p>\n<p class=\"q2\">for he commanded, and they were created.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> He has also established them forever and ever.</p>\n<p class=\"q2\">He has made a decree which will not pass away.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Praise the LORD from the earth,</p>\n<p class=\"q2\">you great sea creatures, and all depths,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 31:27–29",
+   "appointed_label": null,
+   "excerpt": "Proverbs 31:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> “Many women do noble things,</p>\n<p class=\"q2\">but you excel them all.”</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

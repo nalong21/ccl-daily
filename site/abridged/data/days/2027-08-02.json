@@ -1,0 +1,143 @@
+{
+ "date": "2027-08-02",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 45,
+ "title": "Monday in the week of After Pentecost 10",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 10 — You Are the Christ",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 35:16–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 101",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 11:11–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Philippians 3:12–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 48",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:23–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 3:5–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 26:19–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 58",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:23–27",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 35:16–32",
+   "appointed_label": null,
+   "excerpt": "Numbers 35:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> The congregation shall deliver the man slayer out of the hand of the avenger of blood, and the congregation shall restore him to his city of refuge, where he had fled. He shall dwell therein until the death of the high priest, who was anointed with the holy oil.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> “‘But if the man slayer shall at any time go beyond the border of his city of refuge where he flees,</p>\n<p class=\"p\"><sup class=\"v\">27</sup> and the avenger of blood finds him outside of the border of his city of refuge, and the avenger of blood kills the man slayer, he shall not be guilty of blood,</p>\n<p class=\"p\"><sup class=\"v\">28</sup> because he should have remained in his city of refuge until the death of the high priest. But after the death of the high priest, the man slayer shall return into the land of his possession.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 26:19–27",
+   "appointed_label": null,
+   "excerpt": "Acts 26:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> but declared first to them of Damascus, at Jerusalem, and throughout all the country of Judea, and also to the Gentiles, that they should repent and turn to God, doing works worthy of repentance.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> For this reason the Jews seized me in the temple and tried to kill me.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Having therefore obtained the help that is from God, I stand to this day testifying both to small and great, saying nothing but what the prophets and Moses said would happen,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> how the Christ must suffer, and how, by the resurrection of the dead, he would be first to proclaim light both to these people and to the Gentiles.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 11:11–22",
+   "appointed_label": null,
+   "excerpt": "Luke 11:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> But he, knowing their thoughts, said to them, “Every kingdom divided against itself is brought to desolation. A house divided against itself falls.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> If Satan also is divided against himself, how will his kingdom stand? For you say that I cast out demons by Beelzebul.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> But if I cast out demons by Beelzebul, by whom do your children cast them out? Therefore they will be your judges.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> But if I by God’s finger cast out demons, then God’s Kingdom has come to you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 101",
+   "appointed_label": null,
+   "excerpt": "Psalm 101:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> I will sing of loving kindness and justice.</p>\n<p class=\"q2\">To you, LORD, I will sing praises.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> I will be careful to live a blameless life.</p>\n<p class=\"q2\">When will you come to me?</p>\n<p class=\"q2\">I will walk within my house with a blameless heart.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> I will set no vile thing before my eyes.</p>\n<p class=\"q2\">I hate the deeds of faithless men.</p>\n<p class=\"q2\">They will not cling to me.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> A perverse heart will be far from me.</p>\n<p class=\"q2\">I will have nothing to do with evil.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 27:23–27",
+   "appointed_label": null,
+   "excerpt": "Proverbs 27:27",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">27</sup> There will be plenty of goats’ milk for your food,</p>\n<p class=\"q2\">for your family’s food,</p>\n<p class=\"q2\">and for the nourishment of your servant girls.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

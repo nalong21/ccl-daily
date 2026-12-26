@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-13",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 24,
+ "title": "Saturday in the week of Lent 4",
+ "feast": null,
+ "orientation": "Preparing for Lent 5 — Be Holy; Love: the Answering Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 19:1–2, 17–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 138",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:19–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 26",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:32–33",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Leviticus 19:1–2, 17–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 26:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:19–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Philippians 2:6–11",
+   "label": "Song of Christ (Philippians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 11:1–45",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 19:1–2, 17–18",
+   "appointed_label": null,
+   "excerpt": "Leviticus 19:1–2, 17–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “Speak to all the congregation of the children of Israel, and tell them, ‘You shall be holy; for I, the LORD your God, am holy.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> “‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> “‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 10:19–25",
+   "appointed_label": null,
+   "excerpt": "Hebrews 10:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> Having therefore, brothers, boldness to enter into the holy place by the blood of Jesus,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> by the way which he dedicated for us, a new and living way, through the veil, that is to say, his flesh,</p>\n<p class=\"p\"><sup class=\"v\">21</sup> and having a great priest over God’s house,</p>\n<p class=\"p\"><sup class=\"v\">22</sup> let’s draw near with a true heart in fullness of faith, having our hearts sprinkled from an evil conscience and having our body washed with pure water,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 11:1–45",
+   "appointed_label": null,
+   "excerpt": "John 11:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Therefore Martha said to Jesus, “Lord, if you would have been here, my brother wouldn’t have died.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Even now I know that whatever you ask of God, God will give you.”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Jesus said to her, “Your brother will rise again.”</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Martha said to him, “I know that he will rise again in the resurrection at the last day.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 138",
+   "appointed_label": null,
+   "excerpt": "Psalm 138:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> I will bow down toward your holy temple,</p>\n<p class=\"q2\">and give thanks to your Name for your loving kindness and for your truth;</p>\n<p class=\"q2\">for you have exalted your Name and your Word above all.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> In the day that I called, you answered me.</p>\n<p class=\"q2\">You encouraged me with strength in my soul.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> All the kings of the earth will give you thanks, LORD,</p>\n<p class=\"q2\">for they have heard the words of your mouth.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Yes, they will sing of the ways of the LORD,</p>\n<p class=\"q2\">for the LORD’s glory is great!</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> For though the LORD is high, yet he looks after the lowly;</p>\n<p class=\"q2\">but he knows the proud from afar.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:32–33",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:33",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">33</sup> The lot is cast into the lap,</p>\n<p class=\"q2\">but its every decision is from the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

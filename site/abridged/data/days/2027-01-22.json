@@ -1,0 +1,150 @@
+{
+ "date": "2027-01-22",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 17,
+ "title": "Friday in the week of Epiphany 2",
+ "feast": null,
+ "orientation": "Preparing for The Transfiguration",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 38:8–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 92; 93",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 15:12–27",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 1:1–5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:8–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 43:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 73:11–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Galatians 5:25–6:10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Mark 9:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:8–10",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 38:8–23",
+   "appointed_label": null,
+   "excerpt": "Exodus 38:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> Their pillars were four, and their sockets four, of bronze; their hooks of silver, and the overlaying of their capitals, and their fillets, of silver.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> All the pins of the tabernacle, and around the court, were of bronze.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> These are the amounts of materials used for the tabernacle, even the Tabernacle of the Testimony, as they were counted, according to the commandment of Moses, for the service of the Levites, by the hand of Ithamar, the son of Aaron the priest.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Bezalel the son of Uri, the son of Hur, of the tribe of Judah, made all that the LORD commanded Moses.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Galatians 5:25–6:10",
+   "appointed_label": null,
+   "excerpt": "Galatians 6:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Brothers, even if a man is caught in some fault, you who are spiritual must restore such a one in a spirit of gentleness, looking to yourself so that you also aren’t tempted.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Bear one another’s burdens, and so fulfill the law of Christ.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For if a man thinks himself to be something when he is nothing, he deceives himself.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But let each man examine his own work, and then he will have reason to boast in himself, and not in someone else.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 15:12–27",
+   "appointed_label": null,
+   "excerpt": "Matthew 15:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Jesus went out from there and withdrew into the region of Tyre and Sidon.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> But he answered her not a word.</p>\n<p class=\"p\">His disciples came and begged him, saying, “Send her away; for she cries after us.”</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But he answered, “I wasn’t sent to anyone but the lost sheep of the house of Israel.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> But she came and worshiped him, saying, “Lord, help me.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 92; 93",
+   "appointed_label": null,
+   "excerpt": "Psalm 92:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> The righteous shall flourish like the palm tree.</p>\n<p class=\"q2\">He will grow like a cedar in Lebanon.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> They are planted in the LORD’s house.</p>\n<p class=\"q2\">They will flourish in our God’s courts.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> They will still produce fruit in old age.</p>\n<p class=\"q2\">They will be full of sap and green,</p>\n<p class=\"q2\"><sup class=\"v\">15</sup> to show that the LORD is upright.</p>\n<p class=\"q1\">He is my rock,</p>\n<p class=\"q2\">and there is no unrighteousness in him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 92; 93); kept Psalm 92 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 13:8–10",
+   "appointed_label": null,
+   "excerpt": "Proverbs 13:10",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> Pride only breeds quarrels,</p>\n<p class=\"q2\">but wisdom is with people who take advice.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

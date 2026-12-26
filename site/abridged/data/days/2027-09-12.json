@@ -1,0 +1,118 @@
+{
+ "date": "2027-09-12",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 51,
+ "title": "Elul 3 — The Song of the Vineyard",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 5:1–7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 80:7–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "James 5:1–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Isaiah 26:1–9",
+   "label": "Second Song of Isaiah (Quaerite Dominum)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 21:33–46",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 14:9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 5:1–7",
+   "appointed_label": null,
+   "excerpt": "Isaiah 5:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Let me sing for my well beloved a song of my beloved about his vineyard.</p>\n<p class=\"q2\">My beloved had a vineyard on a very fruitful hill.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> He dug it up,</p>\n<p class=\"q2\">gathered out its stones,</p>\n<p class=\"q2\">planted it with the choicest vine,</p>\n<p class=\"q2\">built a tower in the middle of it,</p>\n<p class=\"q2\">and also cut out a wine press in it.</p>\n<p class=\"q1\">He looked for it to yield grapes,</p>\n<p class=\"q2\">but it yielded wild grapes.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> “Now, inhabitants of Jerusalem and men of Judah,</p>\n<p class=\"q2\">please judge between me and my vineyard.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> What could have been done more to my vineyard, that I have not done in it?</p>\n<p class=\"q2\">Why, when I looked for it to yield grapes, did it yield wild grapes?</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Now I will tell you what I will do to my vineyard.</p>\n<p class=\"q2\">I will take away its hedge, and it will be eaten up.</p>\n<p class=\"q2\">I will break down its wall, and it will be trampled down.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "James 5:1–6",
+   "appointed_label": null,
+   "excerpt": "James 5:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Come now, you rich, weep and howl for your miseries that are coming on you.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Your riches are corrupted and your garments are moth-eaten.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Your gold and your silver are corroded, and their corrosion will be for a testimony against you and will eat your flesh like fire. You have laid up your treasure in the last days.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out; and the cries of those who reaped have entered into the ears of the Lord of Armies.</p>",
+   "notes": [],
+   "gloss": "the hire of the labourers kept back by fraud crieth"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 21:33–46",
+   "appointed_label": null,
+   "excerpt": "Matthew 21:39–43",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> So they took him and threw him out of the vineyard, then killed him.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> When therefore the lord of the vineyard comes, what will he do to those farmers?”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> They told him, “He will miserably destroy those miserable men, and will lease out the vineyard to other farmers who will give him the fruit in its season.”</p>\n<p class=\"p\"><sup class=\"v\">42</sup> Jesus said to them, “Did you never read in the Scriptures,</p>\n<p class=\"q1\">‘The stone which the builders rejected</p>\n<p class=\"q2\">was made the head of the corner.</p>\n<p class=\"q1\">This was from the Lord.</p>\n<p class=\"q2\">It is marvelous in our eyes’?</p>\n<p class=\"p\"><sup class=\"v\">43</sup> “Therefore I tell you, God’s Kingdom will be taken away from you and will be given to a nation producing its fruit.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 80:7–15",
+   "appointed_label": null,
+   "excerpt": "Psalm 80:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> Turn us again, God of Armies.</p>\n<p class=\"q2\">Cause your face to shine,</p>\n<p class=\"q2\">and we will be saved.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> You brought a vine out of Egypt.</p>\n<p class=\"q2\">You drove out the nations, and planted it.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> You cleared the ground for it.</p>\n<p class=\"q2\">It took deep root, and filled the land.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> The mountains were covered with its shadow.</p>\n<p class=\"q2\">Its boughs were like God’s cedars.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

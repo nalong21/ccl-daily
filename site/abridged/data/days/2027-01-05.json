@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-05",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 15,
+ "title": "Tuesday in the week of The Epiphany",
+ "feast": null,
+ "orientation": "Reflecting on The Epiphany — Light to the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 31:1–32:1",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:54–72",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 11:16–27",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 82",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:29–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 37:21–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:26–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Philippians 4:10–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:29–30",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 31:1–32:1",
+   "appointed_label": null,
+   "excerpt": "Exodus 31:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> Six days shall work be done, but on the seventh day is a Sabbath of solemn rest, holy to the LORD. Whoever does any work on the Sabbath day shall surely be put to death.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Therefore the children of Israel shall keep the Sabbath, to observe the Sabbath throughout their generations, for a perpetual covenant.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> It is a sign between me and the children of Israel forever; for in six days the LORD made heaven and earth, and on the seventh day he rested, and was refreshed.’”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> When he finished speaking with him on Mount Sinai, he gave Moses the two tablets of the covenant, stone tablets, written with God’s finger.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Philippians 4:10–23",
+   "appointed_label": null,
+   "excerpt": "Philippians 4:19–23",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> My God will supply every need of yours according to his riches in glory in Christ Jesus.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Now to our God and Father be the glory forever and ever! Amen.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Greet every saint in Christ Jesus. The brothers who are with me greet you.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> All the saints greet you, especially those who are of Caesar’s household.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> The grace of the Lord Jesus Christ be with you all. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 11:16–27",
+   "appointed_label": null,
+   "excerpt": "Matthew 11:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> But I tell you, it will be more tolerable for Tyre and Sidon on the day of judgment than for you.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> You, Capernaum, who are exalted to heaven, you will go down to Hades. For if the mighty works had been done in Sodom which were done in you, it would have remained until today.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But I tell you that it will be more tolerable for the land of Sodom on the day of judgment, than for you.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> At that time, Jesus answered, “I thank you, Father, Lord of heaven and earth, that you hid these things from the wise and understanding, and revealed them to infants.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 78:54–72",
+   "appointed_label": null,
+   "excerpt": "Psalm 78:55–59",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">55</sup> He also drove out the nations before them,</p>\n<p class=\"q2\">allotted them for an inheritance by line,</p>\n<p class=\"q2\">and made the tribes of Israel to dwell in their tents.</p>\n<p class=\"q1\"><sup class=\"v\">56</sup> Yet they tempted and rebelled against the Most High God,</p>\n<p class=\"q2\">and didn’t keep his testimonies,</p>\n<p class=\"q1\"><sup class=\"v\">57</sup> but turned back, and dealt treacherously like their fathers.</p>\n<p class=\"q2\">They were twisted like a deceitful bow.</p>\n<p class=\"q1\"><sup class=\"v\">58</sup> For they provoked him to anger with their high places,</p>\n<p class=\"q2\">and moved him to jealousy with their engraved images.</p>\n<p class=\"q1\"><sup class=\"v\">59</sup> When God heard this, he was angry,</p>\n<p class=\"q2\">and greatly abhorred Israel,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:29–30",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:30",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">30</sup> The fruit of the righteous is a tree of life.</p>\n<p class=\"q2\">He who is wise wins souls.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,149 @@
+{
+ "date": "2027-12-16",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 12,
+ "title": "Thursday in the week of Advent III",
+ "feast": null,
+ "orientation": "Preparing for Advent IV — The House and the Throne",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 41:14–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 68:20–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 15:11–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 1:20–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:21–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 16:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 61",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 11:25–36",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Acts 2:30–33",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:21–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 41:14–32",
+   "appointed_label": null,
+   "excerpt": "Genesis 41:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> Joseph said to Pharaoh, “The dream of Pharaoh is one. What God is about to do he has declared to Pharaoh.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> The seven good cattle are seven years; and the seven good heads of grain are seven years. The dream is one.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> The seven thin and ugly cattle that came up after them are seven years, and also the seven empty heads of grain blasted with the east wind; they will be seven years of famine.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> That is the thing which I have spoken to Pharaoh. God has shown Pharaoh what he is about to do.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 11:25–36",
+   "appointed_label": null,
+   "excerpt": "Romans 11:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">27</sup> This is my covenant with them,</p>\n<p class=\"q2\">when I will take away their sins.”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Concerning the Good News, they are enemies for your sake. But concerning the election, they are beloved for the fathers’ sake.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> For the gifts and the calling of God are irrevocable.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> For as you in time past were disobedient to God, but now have obtained mercy by their disobedience,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 15:11–24",
+   "appointed_label": null,
+   "excerpt": "Luke 15:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> He said, “A certain man had two sons.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> The younger of them said to his father, ‘Father, give me my share of your property.’ So he divided his livelihood between them.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Not many days after, the younger son gathered all of this together and traveled into a far country. There he wasted his property with riotous living.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> When he had spent all of it, there arose a severe famine in that country, and he began to be in need.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 68:20–35",
+   "appointed_label": null,
+   "excerpt": "Psalm 68:20–24",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> God is to us a God of deliverance.</p>\n<p class=\"q2\">To GOD, the Lord, belongs escape from death.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> But God will strike through the head of his enemies,</p>\n<p class=\"q2\">the hairy scalp of such a one as still continues in his guiltiness.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> The Lord said, “I will bring you again from Bashan,</p>\n<p class=\"q2\">I will bring you again from the depths of the sea,</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> that you may crush them, dipping your foot in blood,</p>\n<p class=\"q2\">that the tongues of your dogs may have their portion from your enemies.”</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> They have seen your processions, God,</p>\n<p class=\"q2\">even the processions of my God, my King, into the sanctuary.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 10:21–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 10:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> The LORD’s blessing brings wealth,</p>\n<p class=\"q2\">and he adds no trouble to it.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

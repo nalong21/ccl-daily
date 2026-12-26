@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-26",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 26,
+ "title": "Friday in the week of Palm / Passion Sunday",
+ "feast": "Good Friday — Christ Our Passover",
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 52:13–53:12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 149",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:16–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 22",
+   "label": "Feast psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 18:1–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 66:15–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 92:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 18–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 65",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 18:1–3",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 52:13–53:12",
+   "appointed_label": null,
+   "excerpt": "Isaiah 53:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Who has believed our message?</p>\n<p class=\"q2\">To whom has the LORD’s arm been revealed?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> For he grew up before him as a tender plant,</p>\n<p class=\"q2\">and as a root out of dry ground.</p>\n<p class=\"q1\">He has no good looks or majesty.</p>\n<p class=\"q2\">When we see him, there is no beauty that we should desire him.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> He was despised</p>\n<p class=\"q2\">and rejected by men,</p>\n<p class=\"q1\">a man of suffering</p>\n<p class=\"q2\">and acquainted with disease.</p>\n<p class=\"q1\">He was despised as one from whom men hide their face;</p>\n<p class=\"q2\">and we didn’t respect him.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Surely he has borne our sickness</p>\n<p class=\"q2\">and carried our suffering;</p>\n<p class=\"q1\">yet we considered him plagued,</p>\n<p class=\"q2\">struck by God, and afflicted.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 10:16–25",
+   "appointed_label": null,
+   "excerpt": "Hebrews 10:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> and having a great priest over God’s house,</p>\n<p class=\"p\"><sup class=\"v\">22</sup> let’s draw near with a true heart in fullness of faith, having our hearts sprinkled from an evil conscience and having our body washed with pure water,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> let’s hold fast the confession of our hope without wavering; for he who promised is faithful.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Let’s consider how to provoke one another to love and good works,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 18–19",
+   "appointed_label": null,
+   "excerpt": "John 18:36–39",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> Jesus answered, “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight, that I wouldn’t be delivered to the Jews. But now my Kingdom is not from here.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> Pilate therefore said to him, “Are you a king then?”</p>\n<p class=\"p\">Jesus answered, “You say that I am a king. For this reason I have been born, and for this reason I have come into the world, that I should testify to the truth. Everyone who is of the truth listens to my voice.”</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Pilate said to him, “What is truth?”</p>\n<p class=\"p\">When he had said this, he went out again to the Jews, and said to them, “I find no basis for a charge against him.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> But you have a custom that I should release someone to you at the Passover. Therefore, do you want me to release to you the King of the Jews?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 22",
+   "appointed_label": "Feast psalm",
+   "excerpt": "Psalm 22:26–30",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> The humble shall eat and be satisfied.</p>\n<p class=\"q2\">They shall praise the LORD who seek after him.</p>\n<p class=\"q2\">Let your hearts live forever.</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> All the ends of the earth shall remember and turn to the LORD.</p>\n<p class=\"q2\">All the relatives of the nations shall worship before you.</p>\n<p class=\"q1\"><sup class=\"v\">28</sup> For the kingdom is the LORD’s.</p>\n<p class=\"q2\">He is the ruler over the nations.</p>\n<p class=\"q1\"><sup class=\"v\">29</sup> All the rich ones of the earth shall eat and worship.</p>\n<p class=\"q2\">All those who go down to the dust shall bow before him,</p>\n<p class=\"q2\">even he who can’t keep his soul alive.</p>\n<p class=\"q1\"><sup class=\"v\">30</sup> Posterity shall serve him.</p>\n<p class=\"q2\">Future generations shall be told about the Lord.</p>",
+   "notes": [
+    "Chose the morning feast psalm rather than the first morning psalm, because it belongs with this day's feast readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 18:1–3",
+   "appointed_label": null,
+   "excerpt": "Proverbs 18:3",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> When wickedness comes, contempt also comes,</p>\n<p class=\"q2\">and with shame comes disgrace.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

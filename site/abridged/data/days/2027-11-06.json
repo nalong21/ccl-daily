@@ -1,0 +1,137 @@
+{
+ "date": "2027-11-06",
+ "weekday": "Saturday",
+ "year": 2,
+ "week": 6,
+ "title": "Saturday in the week of All Saints",
+ "feast": null,
+ "orientation": "Preparing for The Temple Thrown Down",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Daniel 7:9–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 36",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:11–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 72",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:5–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Daniel 7:9–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 113",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:11–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "1 Chronicles 29:10–13",
+   "label": "Song of Praise (1 Chronicles 29)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Mark 13:1–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Daniel 7:9–14",
+   "appointed_label": null,
+   "excerpt": "Daniel 7:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> “I watched at that time because of the voice of the arrogant words which the horn spoke. I watched even until the animal was slain, and its body destroyed, and it was given to be burned with fire.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> As for the rest of the animals, their dominion was taken away; yet their lives were prolonged for a season and a time.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> “I saw in the night visions, and behold, there came with the clouds of the sky one like a son of man, and he came even to the Ancient of Days, and they brought him near before him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Dominion was given him, and glory, and a kingdom, that all the peoples, nations, and languages should serve him. His dominion is an everlasting dominion, which will not pass away, and his kingdom one that will not be destroyed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 10:11–25",
+   "appointed_label": null,
+   "excerpt": "Hebrews 10:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> but he, when he had offered one sacrifice for sins forever, sat down on the right hand of God,</p>\n<p class=\"p\"><sup class=\"v\">13</sup> from that time waiting until his enemies are made the footstool of his feet.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> For by one offering he has perfected forever those who are being sanctified.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> The Holy Spirit also testifies to us, for after saying,</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> “This is the covenant that I will make with them</p>\n<p class=\"q2\">after those days,” says the Lord,</p>\n<p class=\"q1\">“I will put my laws on their heart,</p>\n<p class=\"q2\">I will also write them on their mind;”</p>\n<p class=\"p\">then he says,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Mark 13:1–8",
+   "appointed_label": null,
+   "excerpt": "Mark 13:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> As he went out of the temple, one of his disciples said to him, “Teacher, see what kind of stones and what kind of buildings!”</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Jesus said to him, “Do you see these great buildings? There will not be left here one stone on another, which will not be thrown down.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> As he sat on the Mount of Olives opposite the temple, Peter, James, John, and Andrew asked him privately,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> “Tell us, when will these things be? What is the sign that these things are all about to be fulfilled?”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Jesus, answering, began to tell them, “Be careful that no one leads you astray.</p>",
+   "notes": [],
+   "gloss": "not one stone left; the birth pangs"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 36",
+   "appointed_label": null,
+   "excerpt": "Psalm 36:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> For with you is the spring of life.</p>\n<p class=\"q2\">In your light we will see light.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Oh continue your loving kindness to those who know you,</p>\n<p class=\"q2\">your righteousness to the upright in heart.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Don’t let the foot of pride come against me.</p>\n<p class=\"q2\">Don’t let the hand of the wicked drive me away.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> There the workers of iniquity are fallen.</p>\n<p class=\"q2\">They are thrust down, and shall not be able to rise.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 6:5–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 6:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> How long will you sleep, sluggard?</p>\n<p class=\"q2\">When will you arise out of your sleep?</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

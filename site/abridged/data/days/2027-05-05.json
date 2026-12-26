@@ -1,0 +1,149 @@
+{
+ "date": "2027-05-05",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 32,
+ "title": "Wednesday in the week of Easter 6",
+ "feast": null,
+ "orientation": "Preparing for The Ascension — The Enthroned King",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 3:22–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 33",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 10:11–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 28:18–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 1",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 7:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 106:30–39",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 8:35–9:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Acts 10:38–42",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:7–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 3:22–37",
+   "appointed_label": null,
+   "excerpt": "Numbers 3:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> Those who were counted of them, according to the number of all the males from a month old and upward, even those who were counted of them were seven thousand five hundred.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> The families of the Gershonites shall encamp behind the tabernacle westward.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Eliasaph the son of Lael shall be the prince of the fathers’ house of the Gershonites.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> The duty of the sons of Gershon in the Tent of Meeting shall be the tabernacle, the tent, its covering, the screen for the door of the Tent of Meeting,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 8:35–9:4",
+   "appointed_label": null,
+   "excerpt": "Acts 8:35–39",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> Philip opened his mouth, and beginning from this Scripture, preached to him about Jesus.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> As they went on the way, they came to some water; and the eunuch said, “Behold, here is water. What is keeping me from being baptized?”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> <span class=\"omit\">[WEB note: TR adds Philip said, “If you believe with all your heart, you may.” He answered, “I believe that Jesus Christ is the Son of God.”]</span></p>\n<p class=\"p\"><sup class=\"v\">38</sup> He commanded the chariot to stand still, and they both went down into the water, both Philip and the eunuch, and he baptized him.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> When they came up out of the water, the Spirit of the Lord caught Philip away, and the eunuch didn’t see him any more, for he went on his way rejoicing.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 10:11–30",
+   "appointed_label": null,
+   "excerpt": "John 10:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> It was the Feast of the Dedication at Jerusalem.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> It was winter, and Jesus was walking in the temple, in Solomon’s porch.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> The Jews therefore came around him and said to him, “How long will you hold us in suspense? If you are the Christ, tell us plainly.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Jesus answered them, “I told you, and you don’t believe. The works that I do in my Father’s name, these testify about me.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 33",
+   "appointed_label": null,
+   "excerpt": "Psalm 33:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> Blessed is the nation whose God is the LORD,</p>\n<p class=\"q2\">the people whom he has chosen for his own inheritance.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> The LORD looks from heaven.</p>\n<p class=\"q2\">He sees all the sons of men.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> From the place of his habitation he looks out on all the inhabitants of the earth,</p>\n<p class=\"q2\"><sup class=\"v\">15</sup> he who fashions all of their hearts;</p>\n<p class=\"q2\">and he considers all of their works.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> There is no king saved by the multitude of an army.</p>\n<p class=\"q2\">A mighty man is not delivered by great strength.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:7–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> It is better to dwell in the corner of the housetop</p>\n<p class=\"q2\">than to share a house with a contentious woman.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

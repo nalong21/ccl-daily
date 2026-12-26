@@ -1,0 +1,151 @@
+{
+ "date": "2027-09-08",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 50,
+ "title": "Wednesday in the week of Elul 2",
+ "feast": null,
+ "orientation": "Preparing for Elul 3 — The Song of the Vineyard",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 15:13–20; 15:63–16:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 137",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 20:39–21:9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 20:14–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 110",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 7:15–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 John 2:14–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Mark 11:13–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 37:21–30",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 15:13–20; 15:63–16:10",
+   "appointed_label": null,
+   "excerpt": "Joshua 15:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> He gave to Caleb the son of Jephunneh a portion among the children of Judah, according to the commandment of the LORD to Joshua, even Kiriath Arba, named after the father of Anak (also called Hebron).</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Caleb drove out the three sons of Anak: Sheshai, and Ahiman, and Talmai, the children of Anak.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> He went up against the inhabitants of Debir: now the name of Debir before was Kiriath Sepher.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Caleb said, “He who strikes Kiriath Sepher, and takes it, to him I will give Achsah my daughter as wife.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 John 2:14–23",
+   "appointed_label": null,
+   "excerpt": "1 John 2:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> I have written to you, fathers, because you know him who is from the beginning.</p>\n<p class=\"p\">I have written to you, young men, because you are strong, and the word of God remains in you, and you have overcome the evil one.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Don’t love the world or the things that are in the world. If anyone loves the world, the Father’s love isn’t in him.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> For all that is in the world—the lust of the flesh, the lust of the eyes, and the pride of life—isn’t the Father’s, but is the world’s.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> The world is passing away with its lusts, but he who does God’s will remains forever.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 20:39–21:9",
+   "appointed_label": null,
+   "excerpt": "Luke 20:41–44",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">41</sup> He said to them, “Why do they say that the Christ is David’s son?</p>\n<p class=\"p\"><sup class=\"v\">42</sup> David himself says in the book of Psalms,</p>\n<p class=\"q1\">‘The Lord said to my Lord,</p>\n<p class=\"q2\">“Sit at my right hand,</p>\n<p class=\"q2\"><sup class=\"v\">43</sup> until I make your enemies the footstool of your feet.”’</p>\n<p class=\"p\"><sup class=\"v\">44</sup> “David therefore calls him Lord, so how is he his son?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 137",
+   "appointed_label": null,
+   "excerpt": "Psalm 137:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> How can we sing the LORD’s song in a foreign land?</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> If I forget you, Jerusalem,</p>\n<p class=\"q2\">let my right hand forget its skill.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Let my tongue stick to the roof of my mouth if I don’t remember you,</p>\n<p class=\"q2\">if I don’t prefer Jerusalem above my chief joy.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Remember, LORD, against the children of Edom in the day of Jerusalem,</p>\n<p class=\"q2\">who said, “Raze it!</p>\n<p class=\"q2\">Raze it even to its foundation!”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 30:20",
+   "appointed_label": null,
+   "excerpt": "Proverbs 30:20",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> “So is the way of an adulterous woman:</p>\n<p class=\"q2\">She eats and wipes her mouth,</p>\n<p class=\"q2\">and says, ‘I have done nothing wrong.’</p>",
+   "notes": [
+    "appointed Proverbs reading is a single verse; kept that verse"
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

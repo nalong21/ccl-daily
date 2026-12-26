@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-24",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 22,
+ "title": "Wednesday in the week of Lent 2",
+ "feast": null,
+ "orientation": "Preparing for Lent 3 — The Fire Never Out: Holy Insufficiency",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 8:31–9:7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 115",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 22:41–23:13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 21",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:23–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 54:11–55:5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 82",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 8:35–9:5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 71:13–24",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:23–24",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 8:31–9:7",
+   "appointed_label": null,
+   "excerpt": "Leviticus 8:32–36",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> What remains of the meat and of the bread you shall burn with fire.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> You shall not go out from the door of the Tent of Meeting for seven days, until the days of your consecration are fulfilled: for he shall consecrate you seven days.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> What has been done today, so the LORD has commanded to do, to make atonement for you.</p>\n<p class=\"p\"><sup class=\"v\">35</sup> You shall stay at the door of the Tent of Meeting day and night seven days, and keep the LORD’s command, that you don’t die: for so I am commanded.”</p>\n<p class=\"p\"><sup class=\"v\">36</sup> Aaron and his sons did all the things which the LORD commanded by Moses.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 8:35–9:5",
+   "appointed_label": null,
+   "excerpt": "Romans 9:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> I tell the truth in Christ. I am not lying, my conscience testifying with me in the Holy Spirit</p>\n<p class=\"p\"><sup class=\"v\">2</sup> that I have great sorrow and unceasing pain in my heart.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For I could wish that I myself were accursed from Christ for my brothers’ sake, my relatives according to the flesh</p>\n<p class=\"p\"><sup class=\"v\">4</sup> who are Israelites; whose is the adoption, the glory, the covenants, the giving of the law, the service, and the promises;</p>\n<p class=\"p\"><sup class=\"v\">5</sup> of whom are the fathers, and from whom is Christ as concerning the flesh, who is over all, God, blessed forever. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 22:41–23:13",
+   "appointed_label": null,
+   "excerpt": "Matthew 22:41–45",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">41</sup> Now while the Pharisees were gathered together, Jesus asked them a question,</p>\n<p class=\"p\"><sup class=\"v\">42</sup> saying, “What do you think of the Christ? Whose son is he?”</p>\n<p class=\"p\">They said to him, “Of David.”</p>\n<p class=\"p\"><sup class=\"v\">43</sup> He said to them, “How then does David in the Spirit call him Lord, saying,</p>\n<p class=\"q1\"><sup class=\"v\">44</sup> ‘The Lord said to my Lord,</p>\n<p class=\"q2\">sit on my right hand,</p>\n<p class=\"q2\">until I make your enemies a footstool for your feet’?</p>\n<p class=\"p\"><sup class=\"v\">45</sup> “If then David calls him Lord, how is he his son?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 115",
+   "appointed_label": null,
+   "excerpt": "Psalm 115:9–13",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Israel, trust in the LORD!</p>\n<p class=\"q2\">He is their help and their shield.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> House of Aaron, trust in the LORD!</p>\n<p class=\"q2\">He is their help and their shield.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> You who fear the LORD, trust in the LORD!</p>\n<p class=\"q2\">He is their help and their shield.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> The LORD remembers us. He will bless us.</p>\n<p class=\"q2\">He will bless the house of Israel.</p>\n<p class=\"q2\">He will bless the house of Aaron.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> He will bless those who fear the LORD,</p>\n<p class=\"q2\">both small and great.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:23–24",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:24",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> The path of life leads upward for the wise,</p>\n<p class=\"q2\">to keep him from going downward to Sheol.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

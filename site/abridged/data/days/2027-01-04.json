@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-04",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 15,
+ "title": "Monday in the week of The Epiphany",
+ "feast": null,
+ "orientation": "Reflecting on The Epiphany — Light to the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 30:17–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:36–53",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 11:2–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 48",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:27–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 37:8–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:20–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Philippians 4:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Galatians 1:15–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:27–28",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 30:17–38",
+   "appointed_label": null,
+   "excerpt": "Exodus 30:34–37",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">34</sup> The LORD said to Moses, “Take to yourself sweet spices, gum resin, onycha, and galbanum: sweet spices with pure frankincense. There shall be an equal weight of each.</p>\n<p class=\"p\"><sup class=\"v\">35</sup> You shall make incense of it, a perfume after the art of the perfumer, seasoned with salt, pure and holy.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> You shall beat some of it very small, and put some of it before the covenant in the Tent of Meeting, where I will meet with you. It shall be to you most holy.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> You shall not make this incense, according to its composition, for yourselves: it shall be to you holy for the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Philippians 4:1–9",
+   "appointed_label": null,
+   "excerpt": "Philippians 4:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> Rejoice in the Lord always! Again I will say, “Rejoice!”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Let your gentleness be known to all men. The Lord is at hand.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> In nothing be anxious, but in everything, by prayer and petition with thanksgiving, let your requests be made known to God.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> And the peace of God, which surpasses all understanding, will guard your hearts and your thoughts in Christ Jesus.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 11:2–15",
+   "appointed_label": null,
+   "excerpt": "Matthew 11:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> Now when John heard in the prison the works of Christ, he sent two of his disciples</p>\n<p class=\"p\"><sup class=\"v\">3</sup> and said to him, “Are you he who comes, or should we look for another?”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Jesus answered them, “Go and tell John the things which you hear and see:</p>\n<p class=\"p\"><sup class=\"v\">5</sup> the blind receive their sight, the lame walk, the lepers are cleansed, the deaf hear, the dead are raised up, and the poor have good news preached to them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 78:36–53",
+   "appointed_label": null,
+   "excerpt": "Psalm 78:37–41",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">37</sup> For their heart was not right with him,</p>\n<p class=\"q2\">neither were they faithful in his covenant.</p>\n<p class=\"q1\"><sup class=\"v\">38</sup> But he, being merciful, forgave iniquity, and didn’t destroy them.</p>\n<p class=\"q2\">Yes, many times he turned his anger away,</p>\n<p class=\"q2\">and didn’t stir up all his wrath.</p>\n<p class=\"q1\"><sup class=\"v\">39</sup> He remembered that they were but flesh,</p>\n<p class=\"q2\">a wind that passes away, and doesn’t come again.</p>\n<p class=\"q1\"><sup class=\"v\">40</sup> How often they rebelled against him in the wilderness,</p>\n<p class=\"q2\">and grieved him in the desert!</p>\n<p class=\"q1\"><sup class=\"v\">41</sup> They turned again and tempted God,</p>\n<p class=\"q2\">and provoked the Holy One of Israel.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:27–28",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:28",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> He who trusts in his riches will fall,</p>\n<p class=\"q2\">but the righteous shall flourish as the green leaf.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

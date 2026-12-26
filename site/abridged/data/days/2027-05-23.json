@@ -1,0 +1,118 @@
+{
+ "date": "2027-05-23",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 35,
+ "title": "Trinity Sunday — Baptize in the Triune Name",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 1:1–2:4a",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "2 Corinthians 13:11–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Colossians 1:15–20",
+   "label": "Song of Christ (Colossians)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 28:16–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Hebrews 13:20–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 1:1–2:4a",
+   "appointed_label": null,
+   "excerpt": "Genesis 1:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> In the beginning, God created the heavens and the earth.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> The earth was formless and empty. Darkness was on the surface of the deep and God’s Spirit was hovering over the surface of the waters.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> God said, “Let there be light,” and there was light.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> God saw the light, and saw that it was good. God divided the light from the darkness.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> God called the light “day”, and the darkness he called “night”. There was evening and there was morning, the first day.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "2 Corinthians 13:11–14",
+   "appointed_label": null,
+   "excerpt": "2 Corinthians 13:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> Finally, brothers, rejoice! Be perfected. Be comforted. Be of the same mind. Live in peace, and the God of love and peace will be with you.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Greet one another with a holy kiss.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> All the saints greet you.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all. Amen.</p>",
+   "notes": [],
+   "gloss": "festal proper: the Trinitarian benediction"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 28:16–20",
+   "appointed_label": null,
+   "excerpt": "Matthew 28:16–20",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> When they saw him, they bowed down to him; but some doubted.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Jesus came to them and spoke to them, saying, “All authority has been given to me in heaven and on earth.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.</p>",
+   "notes": [],
+   "gloss": "teach all nations"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 8",
+   "appointed_label": null,
+   "excerpt": "Psalm 8:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> LORD, our Lord, how majestic is your name in all the earth!</p>\n<p class=\"q2\">You have set your glory above the heavens!</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> From the lips of babes and infants you have established strength,</p>\n<p class=\"q2\">because of your adversaries, that you might silence the enemy and the avenger.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> When I consider your heavens, the work of your fingers,</p>\n<p class=\"q2\">the moon and the stars, which you have ordained,</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> what is man, that you think of him?</p>\n<p class=\"q2\">What is the son of man, that you care for him?</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

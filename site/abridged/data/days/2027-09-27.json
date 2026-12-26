@@ -1,0 +1,143 @@
+{
+ "date": "2027-09-27",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 1,
+ "title": "Monday in the week of The Feast of Trumpets",
+ "feast": null,
+ "orientation": "Reflecting on The Feast of Trumpets",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 12:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 1",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 1:1–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 21:32–36",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 105:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Nahum 1:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 1:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 97",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:1–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 12:1–13",
+   "appointed_label": null,
+   "excerpt": "Genesis 12:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> So Abram went, as the LORD had told him. Lot went with him. Abram was seventy-five years old when he departed from Haran.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Abram took Sarai his wife, Lot his brother’s son, all their possessions that they had gathered, and the people whom they had acquired in Haran, and they went to go into the land of Canaan. They entered into the land of Canaan.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Abram passed through the land to the place of Shechem, to the oak of Moreh. At that time, Canaanites were in the land.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> The LORD appeared to Abram and said, “I will give this land to your offspring.”</p>\n<p class=\"p\">He built an altar there to the LORD, who had appeared to him.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He left from there to go to the mountain on the east of Bethel and pitched his tent, having Bethel on the west, and Ai on the east. There he built an altar to the LORD and called on the LORD’s name.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 1:1–9",
+   "appointed_label": null,
+   "excerpt": "1 Peter 1:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> according to the foreknowledge of God the Father, in sanctification of the Spirit, that you may obey Jesus Christ and be sprinkled with his blood: Grace to you and peace be multiplied.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Blessed be the God and Father of our Lord Jesus Christ, who according to his great mercy caused us to be born again to a living hope through the resurrection of Jesus Christ from the dead,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> to an incorruptible and undefiled inheritance that doesn’t fade away, reserved in Heaven for you,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> who by the power of God are guarded through faith for a salvation ready to be revealed in the last time.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 1:1–10",
+   "appointed_label": null,
+   "excerpt": "Luke 1:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> They were both righteous before God, walking blamelessly in all the commandments and ordinances of the Lord.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> But they had no child, because Elizabeth was barren, and they both were well advanced in years.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Now while he executed the priest’s office before God in the order of his division</p>\n<p class=\"p\"><sup class=\"v\">9</sup> according to the custom of the priest’s office, his lot was to enter into the temple of the Lord and burn incense.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 1",
+   "appointed_label": null,
+   "excerpt": "Psalm 1:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> but his delight is in the LORD’s law.</p>\n<p class=\"q2\">On his law he meditates day and night.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> He will be like a tree planted by the streams of water,</p>\n<p class=\"q2\">that produces its fruit in its season,</p>\n<p class=\"q2\">whose leaf also does not wither.</p>\n<p class=\"q2\">Whatever he does shall prosper.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> The wicked are not so,</p>\n<p class=\"q2\">but are like the chaff which the wind drives away.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Therefore the wicked shall not stand in the judgment,</p>\n<p class=\"q2\">nor sinners in the congregation of the righteous.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> For the LORD knows the way of the righteous,</p>\n<p class=\"q2\">but the way of the wicked shall perish.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 1:1–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 1:4",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> to give prudence to the simple,</p>\n<p class=\"q2\">knowledge and discretion to the young man—</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

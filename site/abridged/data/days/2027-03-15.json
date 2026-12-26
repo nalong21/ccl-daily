@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-15",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 25,
+ "title": "Monday in the week of Lent 5",
+ "feast": null,
+ "orientation": "Reflecting on Lent 5 — Be Holy; Love: the Answering Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 14:8–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 139:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 26:42–54",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 69:1–9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:1–2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ezekiel 37:1–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 89:12–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 13:8–14:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:13–24",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:1–2",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 14:8–18",
+   "appointed_label": null,
+   "excerpt": "Leviticus 14:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> “On the eighth day he shall take two male lambs without defect, one ewe lamb a year old without defect, three tenths of an ephah of fine flour for a meal offering, mixed with oil, and one log of oil.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The priest who cleanses him shall set the man who is to be cleansed, and those things, before the LORD, at the door of the Tent of Meeting.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> “The priest shall take one of the male lambs, and offer him for a trespass offering, with the log of oil, and wave them for a wave offering before the LORD.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> He shall kill the male lamb in the place where they kill the sin offering and the burnt offering, in the place of the sanctuary; for as the sin offering is the priest’s, so is the trespass offering. It is most holy.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 13:8–14:4",
+   "appointed_label": null,
+   "excerpt": "Romans 13:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Owe no one anything, except to love one another; for he who loves his neighbor has fulfilled the law.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> For the commandments, “You shall not commit adultery,” “You shall not murder,” “You shall not steal,” “You shall not covet,” and whatever other commandments there are, are all summed up in this saying, namely, “You shall love your neighbor as yourself.”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Love doesn’t harm a neighbor. Love therefore is the fulfillment of the law.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Do this, knowing the time, that it is already time for you to awaken out of sleep, for salvation is now nearer to us than when we first believed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 26:42–54",
+   "appointed_label": null,
+   "excerpt": "Matthew 26:49–52",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">49</sup> Immediately he came to Jesus, and said, “Greetings, Rabbi!” and kissed him.</p>\n<p class=\"p\"><sup class=\"v\">50</sup> Jesus said to him, “Friend, why are you here?”</p>\n<p class=\"p\">Then they came and laid hands on Jesus, and took him.</p>\n<p class=\"p\"><sup class=\"v\">51</sup> Behold, one of those who were with Jesus stretched out his hand and drew his sword, and struck the servant of the high priest, and cut off his ear.</p>\n<p class=\"p\"><sup class=\"v\">52</sup> Then Jesus said to him, “Put your sword back into its place, for all those who take the sword will die by the sword.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 139:1–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 139:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> LORD, you have searched me,</p>\n<p class=\"q2\">and you know me.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> You know my sitting down and my rising up.</p>\n<p class=\"q2\">You perceive my thoughts from afar.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> You search out my path and my lying down,</p>\n<p class=\"q2\">and are acquainted with all my ways.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For there is not a word on my tongue,</p>\n<p class=\"q2\">but behold, LORD, you know it altogether.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:1–2",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:2",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> A servant who deals wisely will rule over a son who causes shame,</p>\n<p class=\"q2\">and shall have a part in the inheritance among the brothers.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

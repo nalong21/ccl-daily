@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-22",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 22,
+ "title": "Monday in the week of Lent 2",
+ "feast": null,
+ "orientation": "Reflecting on Lent 2 — The Sin Offering: Sin's Reach",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 12:1–4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 112",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 22:8–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 107:33–43",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:18–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 53:4–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 81:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 8:12–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 16",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:18–19",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 12:1–4",
+   "appointed_label": null,
+   "excerpt": "Genesis 12:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now the LORD said to Abram, “Leave your country, and your relatives, and your father’s house, and go to the land that I will show you.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> I will make of you a great nation. I will bless you and make your name great. You will be a blessing.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> I will bless those who bless you, and I will curse him who treats you with contempt. All the families of the earth will be blessed through you.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> So Abram went, as the LORD had told him. Lot went with him. Abram was seventy-five years old when he departed from Haran.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 8:12–25",
+   "appointed_label": null,
+   "excerpt": "Romans 8:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> For if you live after the flesh, you must die; but if by the Spirit you put to death the deeds of the body, you will live.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> For as many as are led by the Spirit of God, these are children of God.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For you didn’t receive the spirit of bondage again to fear, but you received the Spirit of adoption, by whom we cry, “Abba! Father!”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The Spirit himself testifies with our spirit that we are children of God;</p>\n<p class=\"p\"><sup class=\"v\">17</sup> and if children, then heirs—heirs of God and joint heirs with Christ, if indeed we suffer with him, that we may also be glorified with him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 22:8–22",
+   "appointed_label": null,
+   "excerpt": "Matthew 22:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> Then the Pharisees went and took counsel how they might entrap him in his talk.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> They sent their disciples to him, along with the Herodians, saying, “Teacher, we know that you are honest, and teach the way of God in truth, no matter whom you teach; for you aren’t partial to anyone.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Tell us therefore, what do you think? Is it lawful to pay taxes to Caesar, or not?”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> But Jesus perceived their wickedness, and said, “Why do you test me, you hypocrites?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 112",
+   "appointed_label": null,
+   "excerpt": "Psalm 112:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD!</p>\n<p class=\"q2\">Blessed is the man who fears the LORD,</p>\n<p class=\"q2\">who delights greatly in his commandments.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> His offspring will be mighty in the land.</p>\n<p class=\"q2\">The generation of the upright will be blessed.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Wealth and riches are in his house.</p>\n<p class=\"q2\">His righteousness endures forever.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Light dawns in the darkness for the upright,</p>\n<p class=\"q2\">gracious, merciful, and righteous.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:18–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:19",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> The way of the sluggard is like a thorn patch,</p>\n<p class=\"q2\">but the path of the upright is a highway.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

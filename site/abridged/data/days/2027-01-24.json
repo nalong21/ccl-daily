@@ -1,0 +1,118 @@
+{
+ "date": "2027-01-24",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 18,
+ "title": "The Transfiguration",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 24:12–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "2 Peter 1:16–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Philippians 2:6–11",
+   "label": "Song of Christ (Philippians)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 17:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Matthew 11:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 24:12–18",
+   "appointed_label": null,
+   "excerpt": "Exodus 24:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> Moses went up on the mountain, and the cloud covered the mountain.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The LORD’s glory settled on Mount Sinai, and the cloud covered it six days. The seventh day he called to Moses out of the middle of the cloud.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> The appearance of the LORD’s glory was like devouring fire on the top of the mountain in the eyes of the children of Israel.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Moses entered into the middle of the cloud, and went up on the mountain; and Moses was on the mountain forty days and forty nights.</p>",
+   "notes": [],
+   "gloss": "Moses on the mount; the glory; the cloud"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "2 Peter 1:16–21",
+   "appointed_label": null,
+   "excerpt": "2 Peter 1:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> For we didn’t follow cunningly devised fables when we made known to you the power and coming of our Lord Jesus Christ, but we were eyewitnesses of his majesty.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For he received from God the Father honor and glory when the voice came to him from the Majestic Glory, “This is my beloved Son, in whom I am well pleased.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> We heard this voice come out of heaven when we were with him on the holy mountain.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> We have the more sure word of prophecy; and you do well that you heed it as to a lamp shining in a dark place, until the day dawns and the morning star arises in your hearts,</p>",
+   "notes": [],
+   "gloss": "festal proper: eyewitnesses of his majesty in the holy mount"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 17:1–9",
+   "appointed_label": null,
+   "excerpt": "Matthew 17:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After six days, Jesus took with him Peter, James, and John his brother, and brought them up into a high mountain by themselves.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> He was changed before them. His face shone like the sun, and his garments became as white as the light.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Behold, Moses and Elijah appeared to them talking with him.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Peter answered and said to Jesus, “Lord, it is good for us to be here. If you want, let’s make three tents here: one for you, one for Moses, and one for Elijah.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 2",
+   "appointed_label": null,
+   "excerpt": "Psalm 2:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Why do the nations rage,</p>\n<p class=\"q2\">and the peoples plot a vain thing?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The kings of the earth take a stand,</p>\n<p class=\"q2\">and the rulers take counsel together,</p>\n<p class=\"q2\">against the LORD, and against his Anointed, saying,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> “Let’s break their bonds apart,</p>\n<p class=\"q2\">and cast their cords from us.”</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> He who sits in the heavens will laugh.</p>\n<p class=\"q2\">The Lord will have them in derision.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

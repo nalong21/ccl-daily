@@ -1,0 +1,124 @@
+{
+ "date": "2027-10-17",
+ "weekday": "Sunday",
+ "year": 2,
+ "week": 4,
+ "title": "Blind Bartimaeus",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Jeremiah 31:7–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 119:169–176",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 34:1–8, 19–22",
+   "label": "Alternative"
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 7:23–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "1 Chronicles 29:10–13",
+   "label": "Song of Praise (1 Chronicles 29)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Mark 10:46–52",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Matthew 11:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 134",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Jeremiah 31:7–9",
+   "appointed_label": null,
+   "excerpt": "Jeremiah 31:7–9",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> For the LORD says,</p>\n<p class=\"q1\">“Sing with gladness for Jacob,</p>\n<p class=\"q2\">and shout for the chief of the nations.</p>\n<p class=\"q1\">Publish, praise, and say,</p>\n<p class=\"q2\">‘LORD, save your people,</p>\n<p class=\"q2\">the remnant of Israel!’</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Behold, I will bring them from the north country,</p>\n<p class=\"q2\">and gather them from the uttermost parts of the earth,</p>\n<p class=\"q1\">along with the blind and the lame,</p>\n<p class=\"q2\">the woman with child and her who travails with child together.</p>\n<p class=\"q2\">They will return as a great company.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> They will come with weeping.</p>\n<p class=\"q2\">I will lead them with petitions.</p>\n<p class=\"q1\">I will cause them to walk by rivers of waters,</p>\n<p class=\"q2\">in a straight way in which they won’t stumble;</p>\n<p class=\"q1\">for I am a father to Israel.</p>\n<p class=\"q2\">Ephraim is my firstborn.</p>",
+   "notes": [],
+   "gloss": "I will gather them from the farthest parts of the earth, the blind and the lame among them"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 7:23–28",
+   "appointed_label": null,
+   "excerpt": "Hebrews 7:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> Many, indeed, have been made priests, because they are hindered from continuing by death.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But he, because he lives forever, has his priesthood unchangeable.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> For such a high priest was fitting for us: holy, guiltless, undefiled, separated from sinners, and made higher than the heavens;</p>",
+   "notes": [],
+   "gloss": "he always lives to intercede"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Mark 10:46–52",
+   "appointed_label": null,
+   "excerpt": "Mark 10:46–49",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">46</sup> They came to Jericho. As he went out from Jericho with his disciples and a great multitude, the son of Timaeus, Bartimaeus, a blind beggar, was sitting by the road.</p>\n<p class=\"p\"><sup class=\"v\">47</sup> When he heard that it was Jesus the Nazarene, he began to cry out and say, “Jesus, you son of David, have mercy on me!”</p>\n<p class=\"p\"><sup class=\"v\">48</sup> Many rebuked him, that he should be quiet, but he cried out much more, “You son of David, have mercy on me!”</p>\n<p class=\"p\"><sup class=\"v\">49</sup> Jesus stood still and said, “Call him.”</p>\n<p class=\"p\">They called the blind man, saying to him, “Cheer up! Get up. He is calling you!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 119:169–176",
+   "appointed_label": null,
+   "excerpt": "Psalm 119:169–172",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">169</sup> Let my cry come before you, LORD.</p>\n<p class=\"q2\">Give me understanding according to your word.</p>\n<p class=\"q1\"><sup class=\"v\">170</sup> Let my supplication come before you.</p>\n<p class=\"q2\">Deliver me according to your word.</p>\n<p class=\"q1\"><sup class=\"v\">171</sup> Let my lips utter praise,</p>\n<p class=\"q2\">for you teach me your statutes.</p>\n<p class=\"q1\"><sup class=\"v\">172</sup> Let my tongue sing of your word,</p>\n<p class=\"q2\">for all your commandments are righteousness.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-29",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 27,
+ "title": "Monday in the week of Easter Day",
+ "feast": null,
+ "orientation": "Reflecting on Easter Day — Christ the Firstfruits",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 16:29–17:7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Exodus 15:1–18",
+   "label": "Song of Moses (Easter week)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 18:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Song of Songs 1:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 92:9–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 1:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 118",
+   "label": "Psalm 118 (Easter week)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 18:7–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 16:29–17:7",
+   "appointed_label": null,
+   "excerpt": "Leviticus 16:29–32",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> “It shall be a statute to you forever: in the seventh month, on the tenth day of the month, you shall afflict your souls, and shall do no kind of work, whether native-born or a stranger who lives as a foreigner among you;</p>\n<p class=\"p\"><sup class=\"v\">30</sup> for on this day shall atonement be made for you, to cleanse you. You shall be clean from all your sins before the LORD.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> It is a Sabbath of solemn rest to you, and you shall afflict your souls. It is a statute forever.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> The priest, who is anointed and who is consecrated to be priest in his father’s place, shall make the atonement, and shall put on the linen garments, even the holy garments.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 1:1–11",
+   "appointed_label": null,
+   "excerpt": "Acts 1:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> until the day in which he was received up, after he had given commandment through the Holy Spirit to the apostles whom he had chosen.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> To these he also showed himself alive after he suffered, by many proofs, appearing to them over a period of forty days and speaking about God’s Kingdom.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Being assembled together with them, he commanded them, “Don’t depart from Jerusalem, but wait for the promise of the Father, which you heard from me.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> For John indeed baptized in water, but you will be baptized in the Holy Spirit not many days from now.”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Therefore, when they had come together, they asked him, “Lord, are you now restoring the kingdom to Israel?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 28",
+   "appointed_label": null,
+   "excerpt": "Matthew 28:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Behold, there was a great earthquake, for an angel of the Lord descended from the sky and came and rolled away the stone from the door and sat on it.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> His appearance was like lightning, and his clothing white as snow.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For fear of him, the guards shook, and became like dead men.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 2",
+   "appointed_label": null,
+   "excerpt": "Psalm 2:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Why do the nations rage,</p>\n<p class=\"q2\">and the peoples plot a vain thing?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The kings of the earth take a stand,</p>\n<p class=\"q2\">and the rulers take counsel together,</p>\n<p class=\"q2\">against the LORD, and against his Anointed, saying,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> “Let’s break their bonds apart,</p>\n<p class=\"q2\">and cast their cords from us.”</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> He who sits in the heavens will laugh.</p>\n<p class=\"q2\">The Lord will have them in derision.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 18:7–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 18:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> One who is slack in his work</p>\n<p class=\"q2\">is brother to him who is a master of destruction.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

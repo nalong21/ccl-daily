@@ -1,0 +1,149 @@
+{
+ "date": "2027-01-29",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 18,
+ "title": "Friday in the week of The Transfiguration",
+ "feast": null,
+ "orientation": "Preparing for Second Sunday before Lent — Descended, Then Exalted; the Forgiving Savior",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 40:17–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 98",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 17:5–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Acts 7:9–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 105:34–45",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:25–14:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 45:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 75",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 2:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Peter 1:10–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:25–14:2",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 40:17–38",
+   "appointed_label": null,
+   "excerpt": "Exodus 40:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> He set the bread in order on it before the LORD, as the LORD commanded Moses.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> He put the lamp stand in the Tent of Meeting, opposite the table, on the south side of the tabernacle.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> He lit the lamps before the LORD, as the LORD commanded Moses.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> He put the golden altar in the Tent of Meeting before the veil;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 2:1–9",
+   "appointed_label": null,
+   "excerpt": "Romans 2:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> We know that the judgment of God is according to truth against those who practice such things.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Do you think this, O man who judges those who practice such things, and do the same, that you will escape the judgment of God?</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Or do you despise the riches of his goodness, forbearance, and patience, not knowing that the goodness of God leads you to repentance?</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But according to your hardness and unrepentant heart you are treasuring up for yourself wrath in the day of wrath, revelation, and of the righteous judgment of God,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 17:5–16",
+   "appointed_label": null,
+   "excerpt": "Matthew 17:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> When the disciples heard it, they fell on their faces, and were very afraid.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Jesus came and touched them and said, “Get up, and don’t be afraid.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Lifting up their eyes, they saw no one, except Jesus alone.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> As they were coming down from the mountain, Jesus commanded them, saying, “Don’t tell anyone what you saw, until the Son of Man has risen from the dead.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 98",
+   "appointed_label": null,
+   "excerpt": "Psalm 98:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Sing praises to the LORD with the harp,</p>\n<p class=\"q2\">with the harp and the voice of melody.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> With trumpets and sound of the ram’s horn,</p>\n<p class=\"q2\">make a joyful noise before the King, the LORD.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Let the sea roar with its fullness;</p>\n<p class=\"q2\">the world, and those who dwell therein.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Let the rivers clap their hands.</p>\n<p class=\"q2\">Let the mountains sing for joy together.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Let them sing before the LORD,</p>\n<p class=\"q2\">for he comes to judge the earth.</p>\n<p class=\"q1\">He will judge the world with righteousness,</p>\n<p class=\"q2\">and the peoples with equity.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 13:25–14:2",
+   "appointed_label": null,
+   "excerpt": "Proverbs 14:2",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> He who walks in his uprightness fears the LORD,</p>\n<p class=\"q2\">but he who is perverse in his ways despises him.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

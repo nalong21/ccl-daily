@@ -1,0 +1,118 @@
+{
+ "date": "2027-03-14",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 25,
+ "title": "Lent 5 — Be Holy; Love: the Answering Life",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 19:1–2, 17–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 26:1–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:19–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Philippians 2:6–11",
+   "label": "Song of Christ (Philippians)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 11:1–45",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 14:9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 19:1–2, 17–18",
+   "appointed_label": null,
+   "excerpt": "Leviticus 19:1–2, 17–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “Speak to all the congregation of the children of Israel, and tell them, ‘You shall be holy; for I, the LORD your God, am holy.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> “‘You shall not hate your brother in your heart. You shall surely rebuke your neighbor, and not bear sin because of him.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> “‘You shall not take vengeance, nor bear any grudge against the children of your people; but you shall love your neighbor as yourself. I am the LORD.</p>",
+   "notes": [],
+   "gloss": "be holy; love your neighbor — with Rom 12:1, the living sacrifice"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 10:19–25",
+   "appointed_label": null,
+   "excerpt": "Hebrews 10:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> and having a great priest over God’s house,</p>\n<p class=\"p\"><sup class=\"v\">22</sup> let’s draw near with a true heart in fullness of faith, having our hearts sprinkled from an evil conscience and having our body washed with pure water,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> let’s hold fast the confession of our hope without wavering; for he who promised is faithful.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Let’s consider how to provoke one another to love and good works,</p>\n<p class=\"p\"><sup class=\"v\">25</sup> not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.</p>",
+   "notes": [],
+   "gloss": "by the blood, draw near; stir one another to love"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 11:1–45",
+   "appointed_label": null,
+   "excerpt": "John 11:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Therefore Martha said to Jesus, “Lord, if you would have been here, my brother wouldn’t have died.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Even now I know that whatever you ask of God, God will give you.”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Jesus said to her, “Your brother will rise again.”</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Martha said to him, “I know that he will rise again in the resurrection at the last day.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Jesus said to her, “I am the resurrection and the life. He who believes in me will still live, even if he dies.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 26:1–8",
+   "appointed_label": null,
+   "excerpt": "Psalm 26:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> I hate the assembly of evildoers,</p>\n<p class=\"q2\">and will not sit with the wicked.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> I will wash my hands in innocence,</p>\n<p class=\"q2\">so I will go about your altar, LORD,</p>\n<p class=\"q2\"><sup class=\"v\">7</sup> that I may make the voice of thanksgiving to be heard</p>\n<p class=\"q2\">and tell of all your wondrous deeds.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> LORD, I love the habitation of your house,</p>\n<p class=\"q2\">the place where your glory dwells.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

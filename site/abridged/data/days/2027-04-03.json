@@ -1,0 +1,149 @@
+{
+ "date": "2027-04-03",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 27,
+ "title": "Saturday in the week of Easter Day",
+ "feast": null,
+ "orientation": "Preparing for Easter 2 — A New Thing",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 14:10–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 43:16–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 7:6–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 2:14, 22–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 118",
+   "label": "Psalm 118 (Easter week)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 18:21–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 43:16–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Exodus 14:10–31",
+   "label": "Alternative"
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Acts 2:14a, 22–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Exodus 15:1–18",
+   "label": "Song of Moses (Cantemus Domino)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 20:19–31",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 14:10–31",
+   "appointed_label": null,
+   "excerpt": "Exodus 14:26–30",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> The LORD said to Moses, “Stretch out your hand over the sea, that the waters may come again on the Egyptians, on their chariots, and on their horsemen.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Moses stretched out his hand over the sea, and the sea returned to its strength when the morning appeared; and the Egyptians fled against it. The LORD overthrew the Egyptians in the middle of the sea.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> The waters returned, and covered the chariots and the horsemen, even all Pharaoh’s army that went in after them into the sea. There remained not so much as one of them.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> But the children of Israel walked on dry land in the middle of the sea, and the waters were a wall to them on their right hand and on their left.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Thus the LORD saved Israel that day out of the hand of the Egyptians; and Israel saw the Egyptians dead on the seashore.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 2:14, 22–32",
+   "appointed_label": null,
+   "excerpt": "Acts 2:29–32",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> “Brothers, I may tell you freely of the patriarch David, that he both died and was buried, and his tomb is with us to this day.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Therefore, being a prophet, and knowing that God had sworn with an oath to him that of the fruit of his body, according to the flesh, he would raise up the Christ to sit on his throne,</p>\n<p class=\"p\"><sup class=\"v\">31</sup> he foreseeing this, spoke about the resurrection of the Christ, that his soul wasn’t left in Hades, and his flesh didn’t see decay.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> This Jesus God raised up, to which we all are witnesses.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 20:19–31",
+   "appointed_label": null,
+   "excerpt": "John 20:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> When therefore it was evening on that day, the first day of the week, and when the doors were locked where the disciples were assembled, for fear of the Jews, Jesus came and stood in the middle and said to them, “Peace be to you.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> When he had said this, he showed them his hands and his side. The disciples therefore were glad when they saw the Lord.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Jesus therefore said to them again, “Peace be to you. As the Father has sent me, even so I send you.”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> When he had said this, he breathed on them, and said to them, “Receive the Holy Spirit!</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 7:6–17",
+   "appointed_label": null,
+   "excerpt": "Psalm 7:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> The LORD administers judgment to the peoples.</p>\n<p class=\"q2\">Judge me, LORD, according to my righteousness,</p>\n<p class=\"q2\">and to my integrity that is in me.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Oh let the wickedness of the wicked come to an end,</p>\n<p class=\"q2\">but establish the righteous;</p>\n<p class=\"q2\">their minds and hearts are searched by the righteous God.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> My shield is with God,</p>\n<p class=\"q2\">who saves the upright in heart.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> God is a righteous judge,</p>\n<p class=\"q2\">yes, a God who has indignation every day.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 18:21–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 18:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> Whoever finds a wife finds a good thing,</p>\n<p class=\"q2\">and obtains favor of the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

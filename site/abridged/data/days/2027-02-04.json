@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-04",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 19,
+ "title": "Thursday in the week of Second Sunday before Lent",
+ "feast": null,
+ "orientation": "Preparing for First Sunday before Lent — God Will Provide the Lamb",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 3:6–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 103",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 18:21–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 86",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:14–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 47:4–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 77:16–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 3:19–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 19",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:14–15",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 3:6–16",
+   "appointed_label": null,
+   "excerpt": "Leviticus 3:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> “‘If his offering for a sacrifice of peace offerings to the LORD is from the flock, either male or female, he shall offer it without defect.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> If he offers a lamb for his offering, then he shall offer it before the LORD;</p>\n<p class=\"p\"><sup class=\"v\">8</sup> and he shall lay his hand on the head of his offering, and kill it before the Tent of Meeting. Aaron’s sons shall sprinkle its blood around on the altar.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> He shall offer from the sacrifice of peace offerings an offering made by fire to the LORD; its fat, the entire tail fat, he shall take away close to the backbone; and the fat that covers the entrails, and all the fat that is on the entrails,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 3:19–26",
+   "appointed_label": null,
+   "excerpt": "Romans 3:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> But now apart from the law, a righteousness of God has been revealed, being testified by the law and the prophets;</p>\n<p class=\"p\"><sup class=\"v\">22</sup> even the righteousness of God through faith in Jesus Christ to all and on all those who believe. For there is no distinction,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> for all have sinned, and fall short of the glory of God;</p>\n<p class=\"p\"><sup class=\"v\">24</sup> being justified freely by his grace through the redemption that is in Christ Jesus,</p>\n<p class=\"p\"><sup class=\"v\">25</sup> whom God sent to be an atoning sacrifice through faith in his blood, for a demonstration of his righteousness through the passing over of prior sins, in God’s forbearance;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 18:21–35",
+   "appointed_label": null,
+   "excerpt": "Matthew 18:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> Therefore the Kingdom of Heaven is like a certain king who wanted to settle accounts with his servants.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> When he had begun to settle, one was brought to him who owed him ten thousand talents.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> But because he couldn’t pay, his lord commanded him to be sold, with his wife, his children, and all that he had, and payment to be made.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> The servant therefore fell down and knelt before him, saying, ‘Lord, have patience with me, and I will repay you all!’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 103",
+   "appointed_label": null,
+   "excerpt": "Psalm 103:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> But the LORD’s loving kindness is from everlasting to everlasting with those who fear him,</p>\n<p class=\"q2\">his righteousness to children’s children,</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> to those who keep his covenant,</p>\n<p class=\"q2\">to those who remember to obey his precepts.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> The LORD has established his throne in the heavens.</p>\n<p class=\"q2\">His kingdom rules over all.</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> Praise the LORD, you angels of his,</p>\n<p class=\"q2\">who are mighty in strength, who fulfill his word,</p>\n<p class=\"q2\">obeying the voice of his word.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> Praise the LORD, all you armies of his,</p>\n<p class=\"q2\">you servants of his, who do his pleasure.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 14:14–15",
+   "appointed_label": null,
+   "excerpt": "Proverbs 14:15",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">15</sup> A simple man believes everything,</p>\n<p class=\"q2\">but the prudent man carefully considers his ways.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,143 @@
+{
+ "date": "2027-03-22",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 26,
+ "title": "Monday in the week of Palm / Passion Sunday",
+ "feast": null,
+ "orientation": "Reflecting on Palm / Passion Sunday — Hosanna; the Passion",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 15:19–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 144",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 27:27–40",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 35:10–18",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:18–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 65:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 90:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 15:22–33",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 20:18–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 113; 114",
+   "label": "The Hallel (Holy Week)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:18–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 15:19–31",
+   "appointed_label": null,
+   "excerpt": "Leviticus 15:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> Whoever touches these things shall be unclean, and shall wash his clothes and bathe himself in water, and be unclean until the evening.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> “‘But if she is cleansed of her discharge, then she shall count to herself seven days, and after that she shall be clean.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> On the eighth day she shall take two turtledoves, or two young pigeons, and bring them to the priest, to the door of the Tent of Meeting.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> The priest shall offer the one for a sin offering, and the other for a burnt offering; and the priest shall make atonement for her before the LORD for the uncleanness of her discharge.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 15:22–33",
+   "appointed_label": null,
+   "excerpt": "Romans 15:29–33",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> I know that when I come to you, I will come in the fullness of the blessing of the Good News of Christ.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Now I beg you, brothers, by our Lord Jesus Christ and by the love of the Spirit, that you strive together with me in your prayers to God for me,</p>\n<p class=\"p\"><sup class=\"v\">31</sup> that I may be delivered from those who are disobedient in Judea, and that my service which I have for Jerusalem may be acceptable to the saints,</p>\n<p class=\"p\"><sup class=\"v\">32</sup> that I may come to you in joy through the will of God, and together with you, find rest.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> Now the God of peace be with you all. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 27:27–40",
+   "appointed_label": null,
+   "excerpt": "Matthew 27:37–40",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">37</sup> They set up over his head the accusation against him written, “THIS IS JESUS, THE KING OF THE JEWS.”</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Then there were two robbers crucified with him, one on his right hand and one on the left.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> Those who passed by blasphemed him, wagging their heads</p>\n<p class=\"p\"><sup class=\"v\">40</sup> and saying, “You who destroy the temple and build it in three days, save yourself! If you are the Son of God, come down from the cross!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 144",
+   "appointed_label": null,
+   "excerpt": "Psalm 144:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Blessed be the LORD, my rock,</p>\n<p class=\"q2\">who trains my hands to war,</p>\n<p class=\"q2\">and my fingers to battle—</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> my loving kindness, my fortress,</p>\n<p class=\"q2\">my high tower, my deliverer,</p>\n<p class=\"q2\">my shield, and he in whom I take refuge,</p>\n<p class=\"q2\">who subdues my people under me.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> LORD, what is man, that you care for him?</p>\n<p class=\"q2\">Or the son of man, that you think of him?</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Man is like a breath.</p>\n<p class=\"q2\">His days are like a shadow that passes away.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Part your heavens, LORD, and come down.</p>\n<p class=\"q2\">Touch the mountains, and they will smoke.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:18–20",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:20",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> One who has a perverse heart doesn’t find prosperity,</p>\n<p class=\"q2\">and one who has a deceitful tongue falls into trouble.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

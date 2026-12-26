@@ -1,0 +1,143 @@
+{
+ "date": "2027-08-04",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 45,
+ "title": "Wednesday in the week of After Pentecost 10",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 11 — Take Up Your Cross",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 1:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 102:15–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 11:33–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 20:17–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 94",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:3–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 4:9–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 27:9–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 33:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:3–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 1:1–15",
+   "appointed_label": null,
+   "excerpt": "Joshua 1:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now after the death of Moses the servant of the LORD, the LORD spoke to Joshua the son of Nun, Moses’ servant, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “Moses my servant is dead. Now therefore arise, go across this Jordan, you and all these people, to the land which I am giving to them, even to the children of Israel.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> I have given you every place that the sole of your foot will tread on, as I told Moses.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> From the wilderness and this Lebanon even to the great river, the river Euphrates, all the land of the Hittites, and to the great sea toward the going down of the sun, shall be your border.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 27:9–20",
+   "appointed_label": null,
+   "excerpt": "Acts 27:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> But before long, a stormy wind beat down from shore, which is called Euroclydon.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> When the ship was caught and couldn’t face the wind, we gave way to it and were driven along.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Running under the lee of a small island called Clauda, we were able, with difficulty, to secure the boat.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> After they had hoisted it up, they used cables to help reinforce the ship. Fearing that they would run aground on the Syrtis sand bars, they lowered the sea anchor, and so were driven along.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 11:33–45",
+   "appointed_label": null,
+   "excerpt": "Luke 11:39–42",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> The Lord said to him, “Now you Pharisees cleanse the outside of the cup and of the platter, but your inward part is full of extortion and wickedness.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> You foolish ones, didn’t he who made the outside make the inside also?</p>\n<p class=\"p\"><sup class=\"v\">41</sup> But give for gifts to the needy those things which are within, and behold, all things will be clean to you.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> But woe to you Pharisees! For you tithe mint and rue and every herb, but you bypass justice and God’s love. You ought to have done these, and not to have left the other undone.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 102:15–28",
+   "appointed_label": null,
+   "excerpt": "Psalm 102:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">21</sup> that men may declare the LORD’s name in Zion,</p>\n<p class=\"q2\">and his praise in Jerusalem,</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> when the peoples are gathered together,</p>\n<p class=\"q2\">the kingdoms, to serve the LORD.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> He weakened my strength along the course.</p>\n<p class=\"q2\">He shortened my days.</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> I said, “My God, don’t take me away in the middle of my days.</p>\n<p class=\"q2\">Your years are throughout all generations.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 28:3–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 28:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Evil men don’t understand justice;</p>\n<p class=\"q2\">but those who seek the LORD understand it fully.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

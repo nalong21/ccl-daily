@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-18",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 25,
+ "title": "Thursday in the week of Lent 5",
+ "feast": null,
+ "orientation": "Preparing for Palm / Passion Sunday — Hosanna; the Passion",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 14:46–15:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 141",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 27:3–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 15",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 63:11–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 89:38–45",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 15:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 80",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:9–11",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 14:46–15:3",
+   "appointed_label": null,
+   "excerpt": "Leviticus 14:46–49",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">46</sup> “Moreover he who goes into the house while it is shut up shall be unclean until the evening.</p>\n<p class=\"p\"><sup class=\"v\">47</sup> He who lies down in the house shall wash his clothes; and he who eats in the house shall wash his clothes.</p>\n<p class=\"p\"><sup class=\"v\">48</sup> “If the priest shall come in, and examine it, and behold, the plague hasn’t spread in the house, after the house was plastered, then the priest shall pronounce the house clean, because the plague is healed.</p>\n<p class=\"p\"><sup class=\"v\">49</sup> To cleanse the house he shall take two birds, cedar wood, scarlet, and hyssop.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 15:1–12",
+   "appointed_label": null,
+   "excerpt": "Romans 15:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> Now the God of perseverance and of encouragement grant you to be of the same mind with one another according to Christ Jesus,</p>\n<p class=\"p\"><sup class=\"v\">6</sup> that with one accord you may with one mouth glorify the God and Father of our Lord Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Therefore accept one another, even as Christ also accepted you, to the glory of God.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Now I say that Christ has been made a servant of the circumcision for the truth of God, that he might confirm the promises given to the fathers,</p>\n<p class=\"p\"><sup class=\"v\">9</sup> and that the Gentiles might glorify God for his mercy. As it is written,</p>\n<p class=\"q1\">“Therefore I will give praise to you among the Gentiles</p>\n<p class=\"q2\">and sing to your name.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 27:3–14",
+   "appointed_label": null,
+   "excerpt": "Matthew 27:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Therefore that field has been called “The Field of Blood” to this day.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Then that which was spoken through Jeremiah the prophet was fulfilled, saying,</p>\n<p class=\"q1\">“They took the thirty pieces of silver,</p>\n<p class=\"q2\">the price of him upon whom a price had been set,</p>\n<p class=\"q2\">whom some of the children of Israel priced,</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> and they gave them for the potter’s field,</p>\n<p class=\"q2\">as the Lord commanded me.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Now Jesus stood before the governor; and the governor asked him, saying, “Are you the King of the Jews?”</p>\n<p class=\"p\">Jesus said to him, “So you say.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 141",
+   "appointed_label": null,
+   "excerpt": "Psalm 141:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> LORD, I have called on you.</p>\n<p class=\"q2\">Come to me quickly!</p>\n<p class=\"q2\">Listen to my voice when I call to you.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Let my prayer be set before you like incense;</p>\n<p class=\"q2\">the lifting up of my hands like the evening sacrifice.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Set a watch, LORD, before my mouth.</p>\n<p class=\"q2\">Keep the door of my lips.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Don’t incline my heart to any evil thing,</p>\n<p class=\"q2\">to practice deeds of wickedness with men who work iniquity.</p>\n<p class=\"q2\">Don’t let me eat of their delicacies.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:9–11",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:11",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> An evil man seeks only rebellion;</p>\n<p class=\"q2\">therefore a cruel messenger shall be sent against him.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

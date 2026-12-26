@@ -1,0 +1,118 @@
+{
+ "date": "2027-07-11",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 42,
+ "title": "After Pentecost 7 — The Bread in the Wilderness",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 16:2–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 78:23–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "2 Peter 1:3–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Colossians 1:15–20",
+   "label": "Song of Christ (Colossians)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 14:13–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 5:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 16:2–15",
+   "appointed_label": null,
+   "excerpt": "Exodus 16:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> The whole congregation of the children of Israel murmured against Moses and against Aaron in the wilderness;</p>\n<p class=\"p\"><sup class=\"v\">3</sup> and the children of Israel said to them, “We wish that we had died by the LORD’s hand in the land of Egypt, when we sat by the meat pots, when we ate our fill of bread, for you have brought us out into this wilderness to kill this whole assembly with hunger.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Then the LORD said to Moses, “Behold, I will rain bread from the sky for you, and the people shall go out and gather a day’s portion every day, that I may test them, whether they will walk in my law or not.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> It shall come to pass on the sixth day, that they shall prepare that which they bring in, and it shall be twice as much as they gather daily.”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Moses and Aaron said to all the children of Israel, “At evening, you shall know that the LORD has brought you out from the land of Egypt.</p>",
+   "notes": [],
+   "gloss": "bread from heaven"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "2 Peter 1:3–8",
+   "appointed_label": null,
+   "excerpt": "2 Peter 1:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> seeing that his divine power has granted to us all things that pertain to life and godliness, through the knowledge of him who called us by his own glory and virtue,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> by which he has granted to us his precious and exceedingly great promises; that through these you may become partakers of the divine nature, having escaped from the corruption that is in the world by lust.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Yes, and for this very cause adding on your part all diligence, in your faith supply moral excellence; and in moral excellence, knowledge;</p>\n<p class=\"p\"><sup class=\"v\">6</sup> and in knowledge, self-control; and in self-control, perseverance; and in perseverance, godliness;</p>",
+   "notes": [],
+   "gloss": "his divine power hath given unto us all things that pertain unto life"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 14:13–21",
+   "appointed_label": null,
+   "excerpt": "Matthew 14:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Now when Jesus heard this, he withdrew from there in a boat to a deserted place apart. When the multitudes heard it, they followed him on foot from the cities.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Jesus went out, and he saw a great multitude. He had compassion on them and healed their sick.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> When evening had come, his disciples came to him, saying, “This place is deserted, and the hour is already late. Send the multitudes away, that they may go into the villages, and buy themselves food.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> But Jesus said to them, “They don’t need to go away. You give them something to eat.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 78:23–29",
+   "appointed_label": null,
+   "excerpt": "Psalm 78:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> Yet he commanded the skies above,</p>\n<p class=\"q2\">and opened the doors of heaven.</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> He rained down manna on them to eat,</p>\n<p class=\"q2\">and gave them food from the sky.</p>\n<p class=\"q1\"><sup class=\"v\">25</sup> Man ate the bread of angels.</p>\n<p class=\"q2\">He sent them food to the full.</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> He caused the east wind to blow in the sky.</p>\n<p class=\"q2\">By his power he guided the south wind.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": "man did eat angels' food"
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

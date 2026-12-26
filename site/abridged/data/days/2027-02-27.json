@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-27",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 22,
+ "title": "Saturday in the week of Lent 2",
+ "feast": null,
+ "orientation": "Preparing for Lent 3 — The Fire Never Out: Holy Insufficiency",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 6:8–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 118:14–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 9:6–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 50:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:30–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Leviticus 6:8–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 50:7–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 9:6–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 26:1–9",
+   "label": "Second Song of Isaiah (Quaerite Dominum)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 4:5–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 6:8–13",
+   "appointed_label": null,
+   "excerpt": "Leviticus 6:9–13",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> “Command Aaron and his sons, saying, ‘This is the law of the burnt offering: the burnt offering shall be on the hearth on the altar all night until the morning; and the fire of the altar shall be kept burning on it.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The priest shall put on his linen garment, and he shall put on his linen trousers upon his body; and he shall remove the ashes from where the fire has consumed the burnt offering on the altar, and he shall put them beside the altar.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> He shall take off his garments, and put on other garments, and carry the ashes outside the camp to a clean place.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> The fire on the altar shall be kept burning on it, it shall not go out; and the priest shall burn wood on it every morning. He shall lay the burnt offering in order upon it, and shall burn on it the fat of the peace offerings.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Fire shall be kept burning on the altar continually; it shall not go out.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 9:6–10",
+   "appointed_label": null,
+   "excerpt": "Hebrews 9:6–10",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> Now these things having been thus prepared, the priests go in continually into the first tabernacle, accomplishing the services,</p>\n<p class=\"p\"><sup class=\"v\">7</sup> but into the second the high priest alone, once in the year, not without blood, which he offers for himself and for the errors of the people.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> The Holy Spirit is indicating this, that the way into the Holy Place wasn’t yet revealed while the first tabernacle was still standing.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> This is a symbol of the present age, where gifts and sacrifices are offered that are incapable, concerning the conscience, of making the worshiper perfect,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> being only (with foods and drinks and various washings) fleshly ordinances, imposed until a time of reformation.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 4:5–26",
+   "appointed_label": null,
+   "excerpt": "John 4:10–14",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> Jesus answered her, “If you knew the gift of God, and who it is who says to you, ‘Give me a drink,’ you would have asked him, and he would have given you living water.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The woman said to him, “Sir, you have nothing to draw with, and the well is deep. So where do you get that living water?</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Are you greater than our father Jacob, who gave us the well and drank from it himself, as did his children and his livestock?”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Jesus answered her, “Everyone who drinks of this water will thirst again,</p>\n<p class=\"p\"><sup class=\"v\">14</sup> but whoever drinks of the water that I will give him will never thirst again; but the water that I will give him will become in him a well of water springing up to eternal life.”</p>",
+   "notes": [],
+   "gloss": "the living water the well cannot give"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 118:14–29",
+   "appointed_label": null,
+   "excerpt": "Psalm 118:23–27",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> This is the LORD’s doing.</p>\n<p class=\"q2\">It is marvelous in our eyes.</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> This is the day that the LORD has made.</p>\n<p class=\"q2\">We will rejoice and be glad in it!</p>\n<p class=\"q1\"><sup class=\"v\">25</sup> Save us now, we beg you, LORD!</p>\n<p class=\"q2\">LORD, we beg you, send prosperity now.</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> Blessed is he who comes in the LORD’s name!</p>\n<p class=\"q2\">We have blessed you out of the LORD’s house.</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> The LORD is God, and he has given us light.</p>\n<p class=\"q2\">Bind the sacrifice with cords, even to the horns of the altar.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:30–32",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:32",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">32</sup> He who refuses correction despises his own soul,</p>\n<p class=\"q2\">but he who listens to reproof gets understanding.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

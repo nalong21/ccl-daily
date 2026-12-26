@@ -1,0 +1,143 @@
+{
+ "date": "2027-07-21",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 43,
+ "title": "Wednesday in the week of After Pentecost 8",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 9 — A House of Prayer for All Peoples",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 31:19–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 89:38–52",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 9:7–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 73:19–28",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:23–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jonah 3:5–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 147:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 24:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Mark 7:24–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:23–25",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 31:19–31",
+   "appointed_label": null,
+   "excerpt": "Numbers 31:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> Levy a tribute to the LORD of the men of war who went out to battle: one soul of five hundred; of the persons, of the cattle, of the donkeys, and of the flocks.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Take it from their half, and give it to Eleazar the priest, for the LORD’s wave offering.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Of the children of Israel’s half, you shall take one drawn out of every fifty, of the persons, of the cattle, of the donkeys, and of the flocks, of all the livestock, and give them to the Levites, who perform the duty of the LORD’s tabernacle.”</p>\n<p class=\"p\"><sup class=\"v\">31</sup> Moses and Eleazar the priest did as the LORD commanded Moses.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 24:1–9",
+   "appointed_label": null,
+   "excerpt": "Acts 24:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After five days, the high priest, Ananias, came down with certain elders and an orator, one Tertullus. They informed the governor against Paul.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> When he was called, Tertullus began to accuse him, saying, “Seeing that by you we enjoy much peace, and that prosperity is coming to this nation by your foresight,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> we accept it in all ways and in all places, most excellent Felix, with all thankfulness.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But that I don’t delay you, I entreat you to bear with us and hear a few words.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 9:7–19",
+   "appointed_label": null,
+   "excerpt": "Luke 9:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> and by some that Elijah had appeared, and by others that one of the old prophets had risen again.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Herod said, “I beheaded John, but who is this about whom I hear such things?” He sought to see him.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The apostles, when they had returned, told him what things they had done.</p>\n<p class=\"p\">He took them and withdrew apart to a desert region of a city called Bethsaida.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> But the multitudes, perceiving it, followed him. He welcomed them, spoke to them of God’s Kingdom, and he cured those who needed healing.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 89:38–52",
+   "appointed_label": null,
+   "excerpt": "Psalm 89:49–52",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">49</sup> Lord, where are your former loving kindnesses,</p>\n<p class=\"q2\">which you swore to David in your faithfulness?</p>\n<p class=\"q1\"><sup class=\"v\">50</sup> Remember, Lord, the reproach of your servants,</p>\n<p class=\"q2\">how I bear in my heart the taunts of all the mighty peoples,</p>\n<p class=\"q1\"><sup class=\"v\">51</sup> With which your enemies have mocked, LORD,</p>\n<p class=\"q2\">with which they have mocked the footsteps of your anointed one.</p>\n<p class=\"q1\"><sup class=\"v\">52</sup> Blessed be the LORD forever more.</p>\n<p class=\"q1\">Amen, and Amen.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 26:23–25",
+   "appointed_label": null,
+   "excerpt": "Proverbs 26:25",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> When his speech is charming, don’t believe him,</p>\n<p class=\"q2\">for there are seven abominations in his heart.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

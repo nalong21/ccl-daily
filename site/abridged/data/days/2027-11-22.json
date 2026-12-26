@@ -1,0 +1,143 @@
+{
+ "date": "2027-11-22",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 9,
+ "title": "Monday in the week of Christ the King",
+ "feast": null,
+ "orientation": "Reflecting on Christ the King — The King of Truth; the Consummate Ingathering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 31:43–32:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 48",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 10:25–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 John 5:6–7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 48",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:24–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 8:14–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 50:7–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 4:16–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 58",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:24–27",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 31:43–32:2",
+   "appointed_label": null,
+   "excerpt": "Genesis 31:49–53",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">49</sup> and Mizpah, for he said, “The LORD watch between me and you, when we are absent one from another.</p>\n<p class=\"p\"><sup class=\"v\">50</sup> If you afflict my daughters, or if you take wives in addition to my daughters, no man is with us; behold, God is witness between me and you.”</p>\n<p class=\"p\"><sup class=\"v\">51</sup> Laban said to Jacob, “See this heap, and see the pillar, which I have set between me and you.</p>\n<p class=\"p\"><sup class=\"v\">52</sup> May this heap be a witness, and the pillar be a witness, that I will not pass over this heap to you, and that you will not pass over this heap and this pillar to me, for harm.</p>\n<p class=\"p\"><sup class=\"v\">53</sup> The God of Abraham, and the God of Nahor, the God of their father, judge between us.” Then Jacob swore by the fear of his father, Isaac.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 4:16–25",
+   "appointed_label": null,
+   "excerpt": "Romans 4:20–24",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> Yet, looking to the promise of God, he didn’t waver through unbelief, but grew strong through faith, giving glory to God,</p>\n<p class=\"p\"><sup class=\"v\">21</sup> and being fully assured that what he had promised, he was also able to perform.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Therefore it also was “credited to him for righteousness.”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Now it was not written that it was accounted to him for his sake alone,</p>\n<p class=\"p\"><sup class=\"v\">24</sup> but for our sake also, to whom it will be accounted, who believe in him who raised Jesus our Lord from the dead,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 10:25–37",
+   "appointed_label": null,
+   "excerpt": "Luke 10:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> He answered, “You shall love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind; and your neighbor as yourself.”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> He said to him, “You have answered correctly. Do this, and you will live.”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> But he, desiring to justify himself, asked Jesus, “Who is my neighbor?”</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Jesus answered, “A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 48",
+   "appointed_label": null,
+   "excerpt": "Psalm 48:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Great is the LORD, and greatly to be praised,</p>\n<p class=\"q2\">in the city of our God, in his holy mountain.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Beautiful in elevation, the joy of the whole earth,</p>\n<p class=\"q2\">is Mount Zion, on the north sides,</p>\n<p class=\"q2\">the city of the great King.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> God has shown himself in her citadels as a refuge.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For, behold, the kings assembled themselves,</p>\n<p class=\"q2\">they passed by together.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 7:24–27",
+   "appointed_label": null,
+   "excerpt": "Proverbs 7:27",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">27</sup> Her house is the way to Sheol,</p>\n<p class=\"q2\">going down to the rooms of death.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

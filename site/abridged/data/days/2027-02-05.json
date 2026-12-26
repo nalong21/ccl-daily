@@ -1,0 +1,143 @@
+{
+ "date": "2027-02-05",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 19,
+ "title": "Friday in the week of Second Sunday before Lent",
+ "feast": null,
+ "orientation": "Preparing for First Sunday before Lent — God Will Provide the Lamb",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 3:17–4:12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 104:1–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 19:1–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "2 Corinthians 1:8–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 45",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:16–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 47:12–48:6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 78:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 3:27–4:8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 32",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:16–18",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 3:17–4:12",
+   "appointed_label": null,
+   "excerpt": "Leviticus 4:3–7",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> if the anointed priest sins so as to bring guilt on the people, then let him offer for his sin which he has sinned a young bull without defect to the LORD for a sin offering.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> He shall bring the bull to the door of the Tent of Meeting before the LORD; and he shall lay his hand on the head of the bull, and kill the bull before the LORD.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> The anointed priest shall take some of the blood of the bull, and bring it to the Tent of Meeting.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> The priest shall dip his finger in the blood, and sprinkle some of the blood seven times before the LORD, before the veil of the sanctuary.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> The priest shall put some of the blood on the horns of the altar of sweet incense before the LORD, which is in the Tent of Meeting; and he shall pour out the rest of the blood of the bull at the base of the altar of burnt offering, which is at the door of the Tent of Meeting.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 3:27–4:8",
+   "appointed_label": null,
+   "excerpt": "Romans 4:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> For if Abraham was justified by works, he has something to boast about, but not toward God.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For what does the Scripture say? “Abraham believed God, and it was accounted to him for righteousness.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Now to him who works, the reward is not counted as grace, but as something owed.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But to him who doesn’t work, but believes in him who justifies the ungodly, his faith is accounted for righteousness.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Even as David also pronounces blessing on the man to whom God counts righteousness apart from works:</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 19:1–12",
+   "appointed_label": null,
+   "excerpt": "Matthew 19:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> Pharisees came to him, testing him and saying, “Is it lawful for a man to divorce his wife for any reason?”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> He answered, “Haven’t you read that he who made them from the beginning made them male and female,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> and said, ‘For this cause a man shall leave his father and mother, and shall be joined to his wife; and the two shall become one flesh’?</p>\n<p class=\"p\"><sup class=\"v\">6</sup> So that they are no more two, but one flesh. What therefore God has joined together, don’t let man tear apart.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 104:1–17",
+   "appointed_label": null,
+   "excerpt": "Psalm 104:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Bless the LORD, my soul.</p>\n<p class=\"q2\">The LORD, my God, you are very great.</p>\n<p class=\"q2\">You are clothed with honor and majesty.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> He covers himself with light as with a garment.</p>\n<p class=\"q2\">He stretches out the heavens like a curtain.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> He lays the beams of his rooms in the waters.</p>\n<p class=\"q2\">He makes the clouds his chariot.</p>\n<p class=\"q2\">He walks on the wings of the wind.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> He makes his messengers winds,</p>\n<p class=\"q2\">and his servants flames of fire.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 14:16–18",
+   "appointed_label": null,
+   "excerpt": "Proverbs 14:18",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> The simple inherit folly,</p>\n<p class=\"q2\">but the prudent are crowned with knowledge.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

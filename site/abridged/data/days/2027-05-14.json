@@ -1,0 +1,137 @@
+{
+ "date": "2027-05-14",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 33,
+ "title": "Friday in the week of Easter 7",
+ "feast": null,
+ "orientation": "Preparing for The Day of Pentecost — The Spirit Poured Out; Torah Written on the Heart",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 5:11–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 12:27–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:129–144",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:27–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 10:9–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 109:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 10:14–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:145–160",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:27–29",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 5:11–22",
+   "appointed_label": null,
+   "excerpt": "Numbers 5:14–18",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> and the spirit of jealousy comes on him, and he is jealous of his wife and she is defiled; or if the spirit of jealousy comes on him, and he is jealous of his wife and she isn’t defiled;</p>\n<p class=\"p\"><sup class=\"v\">15</sup> then the man shall bring his wife to the priest, and shall bring her offering for her: one tenth of an ephah of barley meal. He shall pour no oil on it, nor put frankincense on it, for it is a meal offering of jealousy, a meal offering of memorial, bringing iniquity to memory.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The priest shall bring her near, and set her before the LORD.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> The priest shall take holy water in an earthen vessel; and the priest shall take some of the dust that is on the floor of the tabernacle and put it into the water.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> The priest shall set the woman before the LORD, and let the hair of the woman’s head go loose, and put the meal offering of memorial in her hands, which is the meal offering of jealousy. The priest shall have in his hand the water of bitterness that brings a curse.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 10:14–23",
+   "appointed_label": null,
+   "excerpt": "Acts 10:19–23",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> While Peter was pondering the vision, the Spirit said to him, “Behold, three men seek you.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> But arise, get down, and go with them, doubting nothing; for I have sent them.”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Peter went down to the men, and said, “Behold, I am he whom you seek. Why have you come?”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> They said, “Cornelius, a centurion, a righteous man and one who fears God, and well spoken of by all the nation of the Jews, was directed by a holy angel to invite you to his house, and to listen to what you say.”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> So he called them in and provided a place to stay.</p>\n<p class=\"p\">On the next day Peter arose and went out with them, and some of the brothers from Joppa accompanied him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 12:27–43",
+   "appointed_label": null,
+   "excerpt": "John 12:36–40",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> While you have the light, believe in the light, that you may become children of light.” Jesus said these things, and he departed and hid himself from them.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> But though he had done so many signs before them, yet they didn’t believe in him,</p>\n<p class=\"p\"><sup class=\"v\">38</sup> that the word of Isaiah the prophet might be fulfilled, which he spoke:</p>\n<p class=\"q1\">“Lord, who has believed our report?</p>\n<p class=\"q2\">To whom has the arm of the Lord been revealed?”</p>\n<p class=\"p\"><sup class=\"v\">39</sup> For this cause they couldn’t believe, for Isaiah said again:</p>\n<p class=\"q1\"><sup class=\"v\">40</sup> “He has blinded their eyes and he hardened their heart,</p>\n<p class=\"q2\">lest they should see with their eyes,</p>\n<p class=\"q2\">and perceive with their heart,</p>\n<p class=\"q2\">and would turn,</p>\n<p class=\"q2\">and I would heal them.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 41",
+   "appointed_label": null,
+   "excerpt": "Psalm 41:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Blessed is he who considers the poor.</p>\n<p class=\"q2\">The LORD will deliver him in the day of evil.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The LORD will preserve him, and keep him alive.</p>\n<p class=\"q2\">He shall be blessed on the earth,</p>\n<p class=\"q2\">and he will not surrender him to the will of his enemies.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> The LORD will sustain him on his sickbed,</p>\n<p class=\"q2\">and restore him from his bed of illness.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> I said, “LORD, have mercy on me!</p>\n<p class=\"q2\">Heal me, for I have sinned against you.”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:27–29",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> A wicked man hardens his face;</p>\n<p class=\"q2\">but as for the upright, he establishes his ways.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

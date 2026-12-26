@@ -1,0 +1,150 @@
+{
+ "date": "2027-07-17",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 42,
+ "title": "Saturday in the week of After Pentecost 7",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 8 — I AM: The Burning Bush and the Sea",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 3:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "1 Kings 19:9–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 88:8–18; 89:1–4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 11:23–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 12",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:16–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Exodus 3:1–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "1 Kings 19:9–18",
+   "label": "Alternative"
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 85:8–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 11:23–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Colossians 1:15–20",
+   "label": "Song of Christ (Colossians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 14:22–33",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 3:1–15",
+   "appointed_label": null,
+   "excerpt": "Exodus 3:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now Moses was keeping the flock of Jethro, his father-in-law, the priest of Midian, and he led the flock to the back of the wilderness, and came to God’s mountain, to Horeb.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> The LORD’s angel appeared to him in a flame of fire out of the middle of a bush. He looked, and behold, the bush burned with fire, and the bush was not consumed.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Moses said, “I will go now, and see this great sight, why the bush is not burned.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> When the LORD saw that he came over to see, God called to him out of the middle of the bush, and said, “Moses! Moses!”</p>\n<p class=\"p\">He said, “Here I am.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 11:23–29",
+   "appointed_label": null,
+   "excerpt": "Hebrews 11:25–29",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> choosing rather to share ill treatment with God’s people than to enjoy the pleasures of sin for a time,</p>\n<p class=\"p\"><sup class=\"v\">26</sup> considering the reproach of Christ greater riches than the treasures of Egypt; for he looked to the reward.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> By faith he left Egypt, not fearing the wrath of the king; for he endured, as seeing him who is invisible.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> By faith he kept the Passover and the sprinkling of the blood, that the destroyer of the firstborn should not touch them.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> By faith they passed through the Red Sea as on dry land. When the Egyptians tried to do so, they were swallowed up.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 14:22–33",
+   "appointed_label": null,
+   "excerpt": "Matthew 14:23–27",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> After he had sent the multitudes away, he went up into the mountain by himself to pray. When evening had come, he was there alone.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But the boat was now in the middle of the sea, distressed by the waves, for the wind was contrary.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> In the fourth watch of the night, Jesus came to them, walking on the sea.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> When the disciples saw him walking on the sea, they were troubled, saying, “It’s a ghost!” and they cried out for fear.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”</p>",
+   "notes": [],
+   "gloss": "be of good cheer; it is I [egō eimi]; be not afraid"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 88:8–18; 89:1–4",
+   "appointed_label": null,
+   "excerpt": "Psalm 88:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> Is your loving kindness declared in the grave?</p>\n<p class=\"q2\">Or your faithfulness in Destruction?</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> Are your wonders made known in the dark?</p>\n<p class=\"q2\">Or your righteousness in the land of forgetfulness?</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> But to you, LORD, I have cried.</p>\n<p class=\"q2\">In the morning, my prayer comes before you.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> LORD, why do you reject my soul?</p>\n<p class=\"q2\">Why do you hide your face from me?</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 88:8–18; 89:1–4); kept Psalm 88 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 26:16–17",
+   "appointed_label": null,
+   "excerpt": "Proverbs 26:17",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> Like one who grabs a dog’s ears</p>\n<p class=\"q2\">is one who passes by and meddles in a quarrel not his own.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

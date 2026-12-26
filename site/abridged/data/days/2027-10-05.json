@@ -1,0 +1,137 @@
+{
+ "date": "2027-10-05",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 2,
+ "title": "Tuesday in the week of The Day of Atonement",
+ "feast": null,
+ "orientation": "Reflecting on The Day of Atonement",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 17:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 1:80–2:14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 85",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Habakkuk 1:12–2:5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 33:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 3:13–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 5",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:28–30",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 17:1–16",
+   "appointed_label": null,
+   "excerpt": "Genesis 17:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> I will establish my covenant between me and you and your offspring after you throughout their generations for an everlasting covenant, to be a God to you and to your offspring after you.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> I will give to you, and to your offspring after you, the land where you are traveling, all the land of Canaan, for an everlasting possession. I will be their God.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> God said to Abraham, “As for you, you shall keep my covenant, you and your offspring after you throughout their generations.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> This is my covenant, which you shall keep, between me and you and your offspring after you. Every male among you shall be circumcised.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 3:13–22",
+   "appointed_label": null,
+   "excerpt": "1 Peter 3:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> For it is better, if it is God’s will, that you suffer for doing what is right than for doing evil.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Because Christ also suffered for sins once, the righteous for the unrighteous, that he might bring you to God, being put to death in the flesh, but made alive in the Spirit,</p>\n<p class=\"p\"><sup class=\"v\">19</sup> in whom he also went and preached to the spirits in prison,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> who before were disobedient when God waited patiently in the days of Noah while the ship was being built. In it, few, that is, eight souls, were saved through water.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> This is a symbol of baptism, which now saves you—not the putting away of the filth of the flesh, but the answer of a good conscience toward God—through the resurrection of Jesus Christ,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 1:80–2:14",
+   "appointed_label": null,
+   "excerpt": "Luke 2:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> While they were there, the day had come for her to give birth.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> She gave birth to her firstborn son. She wrapped him in bands of cloth and laid him in a feeding trough, because there was no room for them in the inn.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> There were shepherds in the same country staying in the field, and keeping watch by night over their flock.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Behold, an angel of the Lord stood by them, and the glory of the Lord shone around them, and they were terrified.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 9",
+   "appointed_label": null,
+   "excerpt": "Psalm 9:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> But the LORD reigns forever.</p>\n<p class=\"q2\">He has prepared his throne for judgment.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> He will judge the world in righteousness.</p>\n<p class=\"q2\">He will administer judgment to the peoples in uprightness.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> The LORD will also be a high tower for the oppressed;</p>\n<p class=\"q2\">a high tower in times of trouble.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Those who know your name will put their trust in you,</p>\n<p class=\"q2\">for you, LORD, have not forsaken those who seek you.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 1:28–30",
+   "appointed_label": null,
+   "excerpt": "Proverbs 1:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> because they hated knowledge,</p>\n<p class=\"q2\">and didn’t choose the fear of the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

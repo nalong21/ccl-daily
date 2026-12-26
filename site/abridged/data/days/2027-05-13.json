@@ -1,0 +1,137 @@
+{
+ "date": "2027-05-13",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 33,
+ "title": "Thursday in the week of Easter 7",
+ "feast": null,
+ "orientation": "Preparing for The Day of Pentecost — The Spirit Poured Out; Torah Written on the Heart",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 4:46–5:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 39",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 12:9–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:97–112",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:24–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 10:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 108",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 10:1–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:113–128",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:24–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 4:46–5:10",
+   "appointed_label": null,
+   "excerpt": "Numbers 5:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> You shall put both male and female outside of the camp so that they don’t defile their camp, in the midst of which I dwell.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> The children of Israel did so, and put them outside of the camp; as the LORD spoke to Moses, so the children of Israel did.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">6</sup> “Speak to the children of Israel: ‘When a man or woman commits any sin that men commit, so as to trespass against the LORD, and that soul is guilty,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 10:1–13",
+   "appointed_label": null,
+   "excerpt": "Acts 10:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> When the angel who spoke to him had departed, Cornelius called two of his household servants and a devout soldier of those who waited on him continually.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Having explained everything to them, he sent them to Joppa.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Now on the next day as they were on their journey and got close to the city, Peter went up on the housetop to pray at about noon.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> He became hungry and desired to eat, but while they were preparing, he fell into a trance.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 12:9–26",
+   "appointed_label": null,
+   "excerpt": "John 12:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> On the next day a great multitude had come to the feast. When they heard that Jesus was coming to Jerusalem,</p>\n<p class=\"p\"><sup class=\"v\">13</sup> they took the branches of the palm trees and went out to meet him, and cried out, “Hosanna! Blessed is he who comes in the name of the Lord, the King of Israel!”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Jesus, having found a young donkey, sat on it. As it is written,</p>\n<p class=\"p\"><sup class=\"v\">15</sup> “Don’t be afraid, daughter of Zion. Behold, your King comes, sitting on a donkey’s colt.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> His disciples didn’t understand these things at first, but when Jesus was glorified, then they remembered that these things were written about him, and that they had done these things to him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 39",
+   "appointed_label": null,
+   "excerpt": "Psalm 39:3–7",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> My heart was hot within me.</p>\n<p class=\"q2\">While I meditated, the fire burned.</p>\n<p class=\"q1\">I spoke with my tongue:</p>\n<p class=\"q2\"><sup class=\"v\">4</sup> “LORD, show me my end,</p>\n<p class=\"q2\">what is the measure of my days.</p>\n<p class=\"q2\">Let me know how frail I am.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Behold, you have made my days hand widths.</p>\n<p class=\"q2\">My lifetime is as nothing before you.</p>\n<p class=\"q1\">Surely every man stands as a breath.” <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">6</sup> “Surely every man walks like a shadow.</p>\n<p class=\"q2\">Surely they busy themselves in vain.</p>\n<p class=\"q2\">He heaps up, and doesn’t know who shall gather.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Now, Lord, what do I wait for?</p>\n<p class=\"q2\">My hope is in you.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:24–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> There are those who covet greedily all day long;</p>\n<p class=\"q2\">but the righteous give and don’t withhold.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

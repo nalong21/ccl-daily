@@ -1,0 +1,118 @@
+{
+ "date": "2027-05-09",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 33,
+ "title": "Easter 7 — That They May Be One",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Ezekiel 39:21–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 68:1–10, 32–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 1:6–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Philippians 2:6–11",
+   "label": "Song of Christ (Philippians)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 17:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Matthew 11:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Ezekiel 39:21–29",
+   "appointed_label": null,
+   "excerpt": "Ezekiel 39:25–29",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> “Therefore the Lord GOD says: ‘Now I will reverse the captivity of Jacob and have mercy on the whole house of Israel. I will be jealous for my holy name.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> They will forget their shame and all their trespasses by which they have trespassed against me, when they dwell securely in their land. No one will make them afraid</p>\n<p class=\"p\"><sup class=\"v\">27</sup> when I have brought them back from the peoples, gathered them out of their enemies’ lands, and am shown holy among them in the sight of many nations.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> They will know that I am the LORD their God, in that I caused them to go into captivity among the nations, and have gathered them to their own land. Then I will leave none of them captive any more.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> I won’t hide my face from them any more, for I have poured out my Spirit on the house of Israel,’ says the Lord GOD.”</p>",
+   "notes": [],
+   "gloss": "when I have gathered them out of their enemies' lands; I have poured out my spirit"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 1:6–14",
+   "appointed_label": null,
+   "excerpt": "Acts 1:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> who also said, “You men of Galilee, why do you stand looking into the sky? This Jesus, who was received up from you into the sky, will come back in the same way as you saw him going into the sky.”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Then they returned to Jerusalem from the mountain called Olivet, which is near Jerusalem, a Sabbath day’s journey away.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> When they had come in, they went up into the upper room where they were staying, that is Peter, John, James, Andrew, Philip, Thomas, Bartholomew, Matthew, James the son of Alphaeus, Simon the Zealot, and Judas the son of James.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> All these with one accord continued steadfastly in prayer and supplication, along with the women and Mary the mother of Jesus, and with his brothers.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 17:1–11",
+   "appointed_label": null,
+   "excerpt": "John 17:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> for the words which you have given me I have given to them; and they received them, and knew for sure that I came from you. They have believed that you sent me.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> I pray for them. I don’t pray for the world, but for those whom you have given me, for they are yours.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> All things that are mine are yours, and yours are mine, and I am glorified in them.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> I am no more in the world, but these are in the world, and I am coming to you. Holy Father, keep them through your name which you have given me, that they may be one, even as we are.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 68:1–10, 32–35",
+   "appointed_label": null,
+   "excerpt": "Psalm 68:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Let God arise!</p>\n<p class=\"q2\">Let his enemies be scattered!</p>\n<p class=\"q2\">Let them who hate him also flee before him.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> As smoke is driven away,</p>\n<p class=\"q2\">so drive them away.</p>\n<p class=\"q1\">As wax melts before the fire,</p>\n<p class=\"q2\">so let the wicked perish at the presence of God.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> But let the righteous be glad.</p>\n<p class=\"q2\">Let them rejoice before God.</p>\n<p class=\"q2\">Yes, let them rejoice with gladness.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Sing to God! Sing praises to his name!</p>\n<p class=\"q2\">Extol him who rides on the clouds:</p>\n<p class=\"q1\">to the LORD, his name!</p>\n<p class=\"q2\">Rejoice before him!</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> A father of the fatherless, and a defender of the widows,</p>\n<p class=\"q2\">is God in his holy habitation.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

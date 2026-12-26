@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-12",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 24,
+ "title": "Friday in the week of Lent 4",
+ "feast": null,
+ "orientation": "Preparing for Lent 5 — Be Holy; Love: the Answering Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 13:53–14:7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 137",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 26:30–41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 42",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:29–31",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 61:10–62:5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 89:5–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 12:21–13:7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Psalm 51 (Lent Fridays)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:29–31",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 13:53–14:7",
+   "appointed_label": null,
+   "excerpt": "Leviticus 14:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “This shall be the law of the leper in the day of his cleansing: He shall be brought to the priest,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> and the priest shall go out of the camp. The priest shall examine him. Behold, if the plague of leprosy is healed in the leper,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> then the priest shall command them to take for him who is to be cleansed two living clean birds, cedar wood, scarlet, and hyssop.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 12:21–13:7",
+   "appointed_label": null,
+   "excerpt": "Romans 13:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Therefore he who resists the authority withstands the ordinance of God; and those who withstand will receive to themselves judgment.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For rulers are not a terror to the good work, but to the evil. Do you desire to have no fear of the authority? Do that which is good, and you will have praise from the authority,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> for he is a servant of God to you for good. But if you do that which is evil, be afraid, for he doesn’t bear the sword in vain; for he is a servant of God, an avenger for wrath to him who does evil.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 26:30–41",
+   "appointed_label": null,
+   "excerpt": "Matthew 26:34–38",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">34</sup> Jesus said to him, “Most certainly I tell you that tonight, before the rooster crows, you will deny me three times.”</p>\n<p class=\"p\"><sup class=\"v\">35</sup> Peter said to him, “Even if I must die with you, I will not deny you.” All of the disciples also said likewise.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> Then Jesus came with them to a place called Gethsemane, and said to his disciples, “Sit here, while I go there and pray.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> He took with him Peter and the two sons of Zebedee, and began to be sorrowful and severely troubled.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Then Jesus said to them, “My soul is exceedingly sorrowful, even to death. Stay here and watch with me.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 137",
+   "appointed_label": null,
+   "excerpt": "Psalm 137:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> How can we sing the LORD’s song in a foreign land?</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> If I forget you, Jerusalem,</p>\n<p class=\"q2\">let my right hand forget its skill.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Let my tongue stick to the roof of my mouth if I don’t remember you,</p>\n<p class=\"q2\">if I don’t prefer Jerusalem above my chief joy.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Remember, LORD, against the children of Edom in the day of Jerusalem,</p>\n<p class=\"q2\">who said, “Raze it!</p>\n<p class=\"q2\">Raze it even to its foundation!”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:29–31",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:31",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">31</sup> Gray hair is a crown of glory.</p>\n<p class=\"q2\">It is attained by a life of righteousness.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

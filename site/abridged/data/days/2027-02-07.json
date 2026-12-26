@@ -1,0 +1,120 @@
+{
+ "date": "2027-02-07",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 20,
+ "title": "First Sunday before Lent — God Will Provide the Lamb",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 22:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 130",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 11:17–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "1 Peter 2:21–25",
+   "label": "Song of the Servant (1 Peter)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 1:29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 5:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 134",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 22:1–14",
+   "appointed_label": null,
+   "excerpt": "Genesis 22:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> The LORD’s angel called to him out of the sky, and said, “Abraham, Abraham!”</p>\n<p class=\"p\">He said, “Here I am.”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> He said, “Don’t lay your hand on the boy or do anything to him. For now I know that you fear God, since you have not withheld your son, your only son, from me.”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Abraham lifted up his eyes, and looked, and saw that behind him was a ram caught in the thicket by his horns. Abraham went and took the ram, and offered him up for a burnt offering instead of his son.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Abraham called the name of that place “The LORD Will Provide”. As it is said to this day, “On the LORD’s mountain, it will be provided.”</p>",
+   "notes": [],
+   "gloss": "the Aqedah; the ram in the thicket"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 11:17–19",
+   "appointed_label": null,
+   "excerpt": "Hebrews 11:17–19",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> By faith, Abraham, being tested, offered up Isaac. Yes, he who had gladly received the promises was offering up his only born son,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> to whom it was said, “Your offspring will be accounted as from Isaac,”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> concluding that God is able to raise up even from the dead. Figuratively speaking, he also did receive him back from the dead.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 1:29",
+   "appointed_label": null,
+   "excerpt": "John 1:29",
+   "verse_count": 1,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!</p>",
+   "notes": [
+    "appointed reading is shorter than 2 verses; kept the whole appointed reading"
+   ],
+   "gloss": "behold, the Lamb of God"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 130",
+   "appointed_label": null,
+   "excerpt": "Psalm 130:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Out of the depths I have cried to you, LORD.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Lord, hear my voice.</p>\n<p class=\"q2\">Let your ears be attentive to the voice of my petitions.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> If you, LORD, kept a record of sins,</p>\n<p class=\"q2\">Lord, who could stand?</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> But there is forgiveness with you,</p>\n<p class=\"q2\">therefore you are feared.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

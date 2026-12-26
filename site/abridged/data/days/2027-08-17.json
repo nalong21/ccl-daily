@@ -1,0 +1,143 @@
+{
+ "date": "2027-08-17",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 47,
+ "title": "Tuesday in the week of After Pentecost 12",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 12 — Where Two or Three Gather",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 7:3–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 108",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 14:12–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Romans 14:10–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 44:9–17",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:27–29:1",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 1:12–2:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 10:10–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 1:22–2:6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 19",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:27–29:1",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 7:3–15",
+   "appointed_label": null,
+   "excerpt": "Joshua 7:3–7",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> They returned to Joshua, and said to him, “Don’t let all the people go up, but let about two or three thousand men go up and strike Ai. Don’t make all the people to toil there, for there are only a few of them.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> So about three thousand men of the people went up there, and they fled before the men of Ai.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> The men of Ai struck about thirty-six men of them. They chased them from before the gate even to Shebarim, and struck them at the descent. The hearts of the people melted, and became like water.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Joshua tore his clothes, and fell to the earth on his face before the LORD’s ark until the evening, he and the elders of Israel; and they put dust on their heads.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Joshua said, “Alas, Lord GOD, why have you brought this people over the Jordan at all, to deliver us into the hand of the Amorites, to cause us to perish? I wish that we had been content and lived beyond the Jordan!</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 1:22–2:6",
+   "appointed_label": null,
+   "excerpt": "1 Peter 2:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> as newborn babies, long for the pure spiritual milk, that with it you may grow,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> if indeed you have tasted that the Lord is gracious.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Come to him, a living stone, rejected indeed by men, but chosen by God, precious.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> You also as living stones are built up as a spiritual house, to be a holy priesthood, to offer up spiritual sacrifices, acceptable to God through Jesus Christ.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 14:12–24",
+   "appointed_label": null,
+   "excerpt": "Luke 14:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> “Another said, ‘I have married a wife, and therefore I can’t come.’</p>\n<p class=\"p\"><sup class=\"v\">21</sup> “That servant came, and told his lord these things. Then the master of the house, being angry, said to his servant, ‘Go out quickly into the streets and lanes of the city, and bring in the poor, maimed, blind, and lame.’</p>\n<p class=\"p\"><sup class=\"v\">22</sup> “The servant said, ‘Lord, it is done as you commanded, and there is still room.’</p>\n<p class=\"p\"><sup class=\"v\">23</sup> “The lord said to the servant, ‘Go out into the highways and hedges, and compel them to come in, that my house may be filled.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 108",
+   "appointed_label": null,
+   "excerpt": "Psalm 108:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> My heart is steadfast, God.</p>\n<p class=\"q2\">I will sing and I will make music with my soul.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Wake up, harp and lyre!</p>\n<p class=\"q2\">I will wake up the dawn.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> I will give thanks to you, LORD, among the nations.</p>\n<p class=\"q2\">I will sing praises to you among the peoples.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For your loving kindness is great above the heavens.</p>\n<p class=\"q2\">Your faithfulness reaches to the skies.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Be exalted, God, above the heavens!</p>\n<p class=\"q2\">Let your glory be over all the earth.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 28:27–29:1",
+   "appointed_label": null,
+   "excerpt": "Proverbs 28:28",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> When the wicked rise, men hide themselves;</p>\n<p class=\"q2\">but when they perish, the righteous thrive.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

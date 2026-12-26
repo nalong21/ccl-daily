@@ -1,0 +1,137 @@
+{
+ "date": "2027-08-20",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 47,
+ "title": "Friday in the week of After Pentecost 12",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 13 — Seventy Times Seven",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 8:18–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 110",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 15:22–16:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 132",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 29:8–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 2:20–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 3:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 127",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 29:8–10",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 8:18–29",
+   "appointed_label": null,
+   "excerpt": "Joshua 8:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> The LORD said to Joshua, “Stretch out the javelin that is in your hand toward Ai, for I will give it into your hand.”</p>\n<p class=\"p\">Joshua stretched out the javelin that was in his hand toward the city.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> The ambush arose quickly out of their place, and they ran as soon as he had stretched out his hand and entered into the city and took it. They hurried and set the city on fire.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> When the men of Ai looked behind them, they saw, and behold, the smoke of the city ascended up to heaven, and they had no power to flee this way or that way. The people who fled to the wilderness turned back on the pursuers.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> When Joshua and all Israel saw that the ambush had taken the city, and that the smoke of the city ascended, then they turned back and killed the men of Ai.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 3:1–12",
+   "appointed_label": null,
+   "excerpt": "1 Peter 3:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> Let your beauty come not from the outward adorning of braiding your hair, and of wearing gold ornaments or of putting on fine clothing,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> but from the hidden person of the heart, in the incorruptible adornment of a gentle and quiet spirit, which is very precious in God’s sight.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> For this is how in the past the holy women who hoped in God also adorned themselves, being in subjection to their own husbands.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> So Sarah obeyed Abraham, calling him lord, whose children you now are if you do well and are not put in fear by any terror.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 15:22–16:2",
+   "appointed_label": null,
+   "excerpt": "Luke 15:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> “But the father said to his servants, ‘Bring out the best robe and put it on him. Put a ring on his hand and sandals on his feet.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Bring the fattened calf, kill it, and let’s eat and celebrate;</p>\n<p class=\"p\"><sup class=\"v\">24</sup> for this, my son, was dead and is alive again. He was lost and is found.’ Then they began to celebrate.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> “Now his elder son was in the field. As he came near to the house, he heard music and dancing.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 110",
+   "appointed_label": null,
+   "excerpt": "Psalm 110:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> The LORD says to my Lord, “Sit at my right hand,</p>\n<p class=\"q2\">until I make your enemies your footstool for your feet.”</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The LORD will send out the rod of your strength out of Zion.</p>\n<p class=\"q2\">Rule among your enemies.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Your people offer themselves willingly in the day of your power, in holy array.</p>\n<p class=\"q2\">Out of the womb of the morning, you have the dew of your youth.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> The LORD has sworn, and will not change his mind:</p>\n<p class=\"q2\">“You are a priest forever in the order of Melchizedek.”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 29:8–10",
+   "appointed_label": null,
+   "excerpt": "Proverbs 29:10",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> The bloodthirsty hate a man of integrity;</p>\n<p class=\"q2\">and they seek the life of the upright.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

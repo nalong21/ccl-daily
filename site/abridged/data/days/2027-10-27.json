@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-27",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 5,
+ "title": "Wednesday in the week of The Widow's Offering",
+ "feast": null,
+ "orientation": "Preparing for All Saints — Before Abraham Was, I Am",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 24:50–67",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 6:24–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 37:21–30",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:17–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 3:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 39",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 1:26–2:7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 8:18–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 82",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:17–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 24:50–67",
+   "appointed_label": null,
+   "excerpt": "Genesis 24:50–53",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">50</sup> Then Laban and Bethuel answered, “The thing proceeds from the LORD. We can’t speak to you bad or good.</p>\n<p class=\"p\"><sup class=\"v\">51</sup> Behold, Rebekah is before you. Take her, and go, and let her be your master’s son’s wife, as the LORD has spoken.”</p>\n<p class=\"p\"><sup class=\"v\">52</sup> When Abraham’s servant heard their words, he bowed himself down to the earth to the LORD.</p>\n<p class=\"p\"><sup class=\"v\">53</sup> The servant brought out jewels of silver, and jewels of gold, and clothing, and gave them to Rebekah. He also gave precious things to her brother and her mother.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 1:26–2:7",
+   "appointed_label": null,
+   "excerpt": "James 2:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> and you pay special attention to him who wears the fine clothing and say, “Sit here in a good place;” and you tell the poor man, “Stand there,” or “Sit by my footstool”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> haven’t you shown partiality among yourselves, and become judges with evil thoughts?</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Listen, my beloved brothers. Didn’t God choose those who are poor in this world to be rich in faith and heirs of the Kingdom which he promised to those who love him?</p>\n<p class=\"p\"><sup class=\"v\">6</sup> But you have dishonored the poor man. Don’t the rich oppress you and personally drag you before the courts?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 6:24–37",
+   "appointed_label": null,
+   "excerpt": "Luke 6:24–27",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> “But woe to you who are rich!</p>\n<p class=\"q2\">For you have received your consolation.</p>\n<p class=\"q1\"><sup class=\"v\">25</sup> Woe to you, you who are full now,</p>\n<p class=\"q2\">for you will be hungry.</p>\n<p class=\"q1\">Woe to you who laugh now,</p>\n<p class=\"q2\">for you will mourn and weep.</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> Woe, when men speak well of you,</p>\n<p class=\"q2\">for their fathers did the same thing to the false prophets.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> “But I tell you who hear: love your enemies, do good to those who hate you,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 28",
+   "appointed_label": null,
+   "excerpt": "Psalm 28:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Because they don’t respect the works of the LORD,</p>\n<p class=\"q2\">nor the operation of his hands,</p>\n<p class=\"q2\">he will break them down and not build them up.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Blessed be the LORD,</p>\n<p class=\"q2\">because he has heard the voice of my petitions.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> The LORD is my strength and my shield.</p>\n<p class=\"q2\">My heart has trusted in him, and I am helped.</p>\n<p class=\"q1\">Therefore my heart greatly rejoices.</p>\n<p class=\"q2\">With my song I will thank him.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> The LORD is their strength.</p>\n<p class=\"q2\">He is a stronghold of salvation to his anointed.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 4:17–20",
+   "appointed_label": null,
+   "excerpt": "Proverbs 4:20",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> My son, attend to my words.</p>\n<p class=\"q2\">Turn your ear to my sayings.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

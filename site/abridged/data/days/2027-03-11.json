@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-11",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 24,
+ "title": "Thursday in the week of Lent 4",
+ "feast": null,
+ "orientation": "Preparing for Lent 5 — Be Holy; Love: the Answering Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 13:38–52",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 136",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 26:17–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 55:12–23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:26–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 61:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 89:1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 12:9–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 120",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:26–28",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 13:38–52",
+   "appointed_label": null,
+   "excerpt": "Leviticus 13:38–41",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">38</sup> “When a man or a woman has bright spots in the skin of the body, even white bright spots,</p>\n<p class=\"p\"><sup class=\"v\">39</sup> then the priest shall examine them. Behold, if the bright spots on the skin of their body are a dull white, it is a harmless rash. It has broken out in the skin. He is clean.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> “If a man’s hair has fallen from his head, he is bald. He is clean.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> If his hair has fallen off from the front part of his head, his forehead is bald. He is clean.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 12:9–20",
+   "appointed_label": null,
+   "excerpt": "Romans 12:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> Let love be without hypocrisy. Abhor that which is evil. Cling to that which is good.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> In love of the brothers be tenderly affectionate to one another; in honor prefer one another,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> not lagging in diligence, fervent in spirit, serving the Lord,</p>\n<p class=\"p\"><sup class=\"v\">12</sup> rejoicing in hope, enduring in troubles, continuing steadfastly in prayer,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 26:17–29",
+   "appointed_label": null,
+   "excerpt": "Matthew 26:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> As they were eating, Jesus took bread, gave thanks for it, and broke it. He gave to the disciples and said, “Take, eat; this is my body.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> He took the cup, gave thanks, and gave to them, saying, “All of you drink it,</p>\n<p class=\"p\"><sup class=\"v\">28</sup> for this is my blood of the new covenant, which is poured out for many for the remission of sins.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> But I tell you that I will not drink of this fruit of the vine from now on, until that day when I drink it anew with you in my Father’s Kingdom.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 136",
+   "appointed_label": null,
+   "excerpt": "Psalm 136:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Give thanks to the LORD, for he is good,</p>\n<p class=\"q2\">for his loving kindness endures forever.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Give thanks to the God of gods,</p>\n<p class=\"q2\">for his loving kindness endures forever.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Give thanks to the Lord of lords,</p>\n<p class=\"q2\">for his loving kindness endures forever;</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> to him who alone does great wonders,</p>\n<p class=\"q2\">for his loving kindness endures forever;</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:26–28",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:28",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> A perverse man stirs up strife.</p>\n<p class=\"q2\">A whisperer separates close friends.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

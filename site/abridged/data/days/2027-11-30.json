@@ -1,0 +1,143 @@
+{
+ "date": "2027-11-30",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 10,
+ "title": "Tuesday in the week of Advent I",
+ "feast": null,
+ "orientation": "Reflecting on Advent I — Keep Awake",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 35:2–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 55:8–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 12:4–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Thessalonians 5:5–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:27–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 11:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 54",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 7:13–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:27–29",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 35:2–12",
+   "appointed_label": null,
+   "excerpt": "Genesis 35:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> He built an altar there, and called the place El Beth El; because there God was revealed to him, when he fled from the face of his brother.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Deborah, Rebekah’s nurse, died, and she was buried below Bethel under the oak; and its name was called Allon Bacuth.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> God appeared to Jacob again, when he came from Paddan Aram, and blessed him.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> God said to him, “Your name is Jacob. Your name shall not be Jacob any more, but your name will be Israel.” He named him Israel.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 7:13–25",
+   "appointed_label": null,
+   "excerpt": "Romans 7:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> For I delight in God’s law after the inward person,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> but I see a different law in my members, warring against the law of my mind, and bringing me into captivity under the law of sin which is in my members.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> What a wretched man I am! Who will deliver me out of the body of this death?</p>\n<p class=\"p\"><sup class=\"v\">25</sup> I thank God through Jesus Christ, our Lord! So then with the mind, I myself serve God’s law, but with the flesh, sin’s law.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 12:4–15",
+   "appointed_label": null,
+   "excerpt": "Luke 12:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> for the Holy Spirit will teach you in that same hour what you must say.”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> One of the multitude said to him, “Teacher, tell my brother to divide the inheritance with me.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But he said to him, “Man, who made me a judge or an arbitrator over you?”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> He said to them, “Beware! Keep yourselves from covetousness, for a man’s life doesn’t consist of the abundance of the things which he possesses.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 55:8–23",
+   "appointed_label": null,
+   "excerpt": "Psalm 55:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> But it was you, a man like me,</p>\n<p class=\"q2\">my companion, and my familiar friend.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> We took sweet fellowship together.</p>\n<p class=\"q2\">We walked in God’s house with company.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> Let death come suddenly on them.</p>\n<p class=\"q2\">Let them go down alive into Sheol.</p>\n<p class=\"q2\">For wickedness is among them, in their dwelling.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> As for me, I will call on God.</p>\n<p class=\"q2\">The LORD will save me.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 8:27–29",
+   "appointed_label": null,
+   "excerpt": "Proverbs 8:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> when he gave to the sea its boundary,</p>\n<p class=\"q2\">that the waters should not violate his commandment,</p>\n<p class=\"q2\">when he marked out the foundations of the earth,</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

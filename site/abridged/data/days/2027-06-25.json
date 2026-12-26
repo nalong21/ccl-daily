@@ -1,0 +1,149 @@
+{
+ "date": "2027-06-25",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 39,
+ "title": "Friday in the week of After Pentecost 4",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 5 — Wheat and Tares",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 21:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 73:16–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 3:23–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "James 1:17–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 93",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:30–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 6:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 135:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 19:11–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 25:30–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:30–34",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 21:1–16",
+   "appointed_label": null,
+   "excerpt": "Numbers 21:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> The people spoke against God and against Moses: “Why have you brought us up out of Egypt to die in the wilderness? For there is no bread, there is no water, and our soul loathes this disgusting food!”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> The LORD sent venomous snakes among the people, and they bit the people. Many people of Israel died.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> The people came to Moses, and said, “We have sinned, because we have spoken against the LORD and against you. Pray to the LORD, that he take away the serpents from us.” Moses prayed for the people.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> The LORD said to Moses, “Make a venomous snake, and set it on a pole. It shall happen that everyone who is bitten, when he sees it, shall live.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 19:11–21",
+   "appointed_label": null,
+   "excerpt": "Acts 19:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> This became known to all, both Jews and Greeks, who lived at Ephesus. Fear fell on them all, and the name of the Lord Jesus was magnified.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Many also of those who had believed came, confessing and declaring their deeds.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Many of those who practiced magical arts brought their books together and burned them in the sight of all. They counted their price, and found it to be fifty thousand pieces of silver.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> So the word of the Lord was growing and becoming mighty.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Now after these things had ended, Paul determined in the Spirit, when he had passed through Macedonia and Achaia, to go to Jerusalem, saying, “After I have been there, I must also see Rome.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 3:23–38",
+   "appointed_label": null,
+   "excerpt": "Luke 3:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> Jesus himself, when he began to teach, was about thirty years old, being the son (as was supposed) of Joseph, the son of Heli,</p>\n<p class=\"p\"><sup class=\"v\">24</sup> the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph,</p>\n<p class=\"p\"><sup class=\"v\">25</sup> the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai,</p>\n<p class=\"p\"><sup class=\"v\">26</sup> the son of Maath, the son of Mattathias, the son of Semein, the son of Joseph, the son of Judah,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 73:16–28",
+   "appointed_label": null,
+   "excerpt": "Psalm 73:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> Whom do I have in heaven?</p>\n<p class=\"q2\">There is no one on earth whom I desire besides you.</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> My flesh and my heart fails,</p>\n<p class=\"q2\">but God is the strength of my heart and my portion forever.</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> For, behold, those who are far from you shall perish.</p>\n<p class=\"q2\">You have destroyed all those who are unfaithful to you.</p>\n<p class=\"q1\"><sup class=\"v\">28</sup> But it is good for me to come close to God.</p>\n<p class=\"q2\">I have made the Lord GOD my refuge,</p>\n<p class=\"q2\">that I may tell of all your works.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 24:30–34",
+   "appointed_label": null,
+   "excerpt": "Proverbs 24:34",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">34</sup> so your poverty will come as a robber</p>\n<p class=\"q2\">and your want as an armed man.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

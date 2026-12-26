@@ -1,0 +1,143 @@
+{
+ "date": "2027-12-31",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 14,
+ "title": "Friday in the week of First Sunday after Christmas",
+ "feast": null,
+ "orientation": "Preparing for The Epiphany — Light to the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 45:16–46:4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 19:11–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Galatians 1:15–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 99",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:23–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 20:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:14–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 16:17–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:23–24",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 45:16–46:4",
+   "appointed_label": null,
+   "excerpt": "Genesis 46:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Israel traveled with all that he had, and came to Beersheba, and offered sacrifices to the God of his father, Isaac.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> God spoke to Israel in the visions of the night, and said, “Jacob, Jacob!”</p>\n<p class=\"p\">He said, “Here I am.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> He said, “I am God, the God of your father. Don’t be afraid to go down into Egypt, for there I will make of you a great nation.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> I will go down with you into Egypt. I will also surely bring you up again. Joseph’s hand will close your eyes.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 16:17–27",
+   "appointed_label": null,
+   "excerpt": "Romans 16:24–27",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> The grace of our Lord Jesus Christ be with you all! Amen.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> <span class=\"omit\">[In the WEB these verses stand at Romans 14:24–26.]</span> Now to him who is able to establish you according to my Good News and the preaching of Jesus Christ, according to the revelation of the mystery which has been kept secret through long ages,</p>\n<p class=\"p\"><sup class=\"v\">26</sup> but now is revealed, and by the Scriptures of the prophets, according to the commandment of the eternal God, is made known for obedience of faith to all the nations;</p>\n<p class=\"p\"><sup class=\"v\">27</sup> to the only wise God, through Jesus Christ, to whom be the glory forever! Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 19:11–24",
+   "appointed_label": null,
+   "excerpt": "Luke 19:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> He said therefore, “A certain nobleman went into a far country to receive for himself a kingdom and to return.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> He called ten servants of his and gave them ten mina coins, and told them, ‘Conduct business until I come.’</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But his citizens hated him, and sent an envoy after him, saying, ‘We don’t want this man to reign over us.’</p>\n<p class=\"p\"><sup class=\"v\">15</sup> “When he had come back again, having received the kingdom, he commanded these servants, to whom he had given the money, to be called to him, that he might know what they had gained by conducting business.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The first came before him, saying, ‘Lord, your mina has made ten more minas.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 78:1–16",
+   "appointed_label": null,
+   "excerpt": "Psalm 78:10–14",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> They didn’t keep God’s covenant,</p>\n<p class=\"q2\">and refused to walk in his law.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> They forgot his doings,</p>\n<p class=\"q2\">his wondrous deeds that he had shown them.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> He did marvelous things in the sight of their fathers,</p>\n<p class=\"q2\">in the land of Egypt, in the field of Zoan.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> He split the sea, and caused them to pass through.</p>\n<p class=\"q2\">He made the waters stand as a heap.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> In the daytime he also led them with a cloud,</p>\n<p class=\"q2\">and all night with a light of fire.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:23–24",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:24",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> There is one who scatters, and increases yet more.</p>\n<p class=\"q2\">There is one who withholds more than is appropriate, but gains poverty.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

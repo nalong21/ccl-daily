@@ -1,0 +1,118 @@
+{
+ "date": "2027-04-18",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 30,
+ "title": "Easter 4 — Good Shepherd Sunday",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Ezekiel 34:11–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 2:42–47",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Exodus 15:1–18",
+   "label": "Song of Moses (Cantemus Domino)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 10:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 5:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Ezekiel 34:11–16",
+   "appointed_label": null,
+   "excerpt": "Ezekiel 34:11–15",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> “‘For the Lord GOD says: “Behold, I myself, even I, will search for my sheep, and will seek them out.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> As a shepherd seeks out his flock in the day that he is among his sheep that are scattered abroad, so I will seek out my sheep. I will deliver them out of all places where they have been scattered in the cloudy and dark day.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> I will bring them out from the peoples, and gather them from the countries, and will bring them into their own land. I will feed them on the mountains of Israel, by the watercourses, and in all the inhabited places of the country.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> I will feed them with good pasture, and their fold will be on the mountains of the height of Israel. There they will lie down in a good fold. They will feed on rich pasture on the mountains of Israel.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> I myself will be the shepherd of my sheep, and I will cause them to lie down,” says the Lord GOD.</p>",
+   "notes": [],
+   "gloss": "I will gather them from the countries"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 2:42–47",
+   "appointed_label": null,
+   "excerpt": "Acts 2:44–47",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">44</sup> All who believed were together, and had all things in common.</p>\n<p class=\"p\"><sup class=\"v\">45</sup> They sold their possessions and goods, and distributed them to all, according as anyone had need.</p>\n<p class=\"p\"><sup class=\"v\">46</sup> Day by day, continuing steadfastly with one accord in the temple, and breaking bread at home, they took their food with gladness and singleness of heart,</p>\n<p class=\"p\"><sup class=\"v\">47</sup> praising God and having favor with all the people. The Lord added to the assembly day by day those who were being saved.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 10:1–10",
+   "appointed_label": null,
+   "excerpt": "John 10:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> “Most certainly, I tell you, one who doesn’t enter by the door into the sheep fold, but climbs up some other way, is a thief and a robber.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> But one who enters in by the door is the shepherd of the sheep.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> The gatekeeper opens the gate for him, and the sheep listen to his voice. He calls his own sheep by name and leads them out.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Whenever he brings out his own sheep, he goes before them; and the sheep follow him, for they know his voice.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 23",
+   "appointed_label": null,
+   "excerpt": "Psalm 23:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> The LORD is my shepherd;</p>\n<p class=\"q2\">I shall lack nothing.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> He makes me lie down in green pastures.</p>\n<p class=\"q2\">He leads me beside still waters.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> He restores my soul.</p>\n<p class=\"q2\">He guides me in the paths of righteousness for his name’s sake.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Even though I walk through the valley of the shadow of death,</p>\n<p class=\"q2\">I will fear no evil, for you are with me.</p>\n<p class=\"q1\">Your rod and your staff,</p>\n<p class=\"q2\">they comfort me.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

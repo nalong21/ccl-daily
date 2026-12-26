@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-20",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 21,
+ "title": "Saturday in the week of Lent 1",
+ "feast": null,
+ "orientation": "Preparing for Lent 2 — The Sin Offering: Sin's Reach",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 4:27–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 111",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:1–4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 92",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:15–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Leviticus 4:27–31",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 51:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "1 Peter 2:21–25",
+   "label": "Song of the Servant (1 Peter)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 3:1–17",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 4:27–31",
+   "appointed_label": null,
+   "excerpt": "Leviticus 4:27–31",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> “‘If anyone of the common people sins unwittingly, in doing any of the things which the LORD has commanded not to be done, and is guilty,</p>\n<p class=\"p\"><sup class=\"v\">28</sup> if his sin which he has sinned is made known to him, then he shall bring for his offering a goat, a female without defect, for his sin which he has sinned.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> He shall lay his hand on the head of the sin offering, and kill the sin offering in the place of burnt offering.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> The priest shall take some of its blood with his finger, and put it on the horns of the altar of burnt offering; and the rest of its blood he shall pour out at the base of the altar.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> All its fat he shall take away, like the fat is taken away from the sacrifice of peace offerings; and the priest shall burn it on the altar for a pleasant aroma to the LORD; and the priest shall make atonement for him, and he will be forgiven.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 10:1–4",
+   "appointed_label": null,
+   "excerpt": "Hebrews 10:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> For the law, having a shadow of the good to come, not the very image of the things, can never with the same sacrifices year by year, which they offer continually, make perfect those who draw near.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Or else wouldn’t they have ceased to be offered, because the worshipers, having been once cleansed, would have had no more consciousness of sins?</p>\n<p class=\"p\"><sup class=\"v\">3</sup> But in those sacrifices there is a yearly reminder of sins.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For it is impossible that the blood of bulls and goats should take away sins.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 3:1–17",
+   "appointed_label": null,
+   "excerpt": "John 3:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> He came to Jesus by night and said to him, “Rabbi, we know that you are a teacher who has come from God, for no one can do these signs that you do, unless God is with him.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Jesus answered him, “Most certainly I tell you, unless one is born anew, he can’t see God’s Kingdom.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Nicodemus said to him, “How can a man be born when he is old? Can he enter a second time into his mother’s womb and be born?”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Jesus answered, “Most certainly I tell you, unless one is born of water and Spirit, he can’t enter into God’s Kingdom.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 111",
+   "appointed_label": null,
+   "excerpt": "Psalm 111:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD!</p>\n<p class=\"q2\">I will give thanks to the LORD with my whole heart,</p>\n<p class=\"q2\">in the council of the upright, and in the congregation.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The LORD’s works are great,</p>\n<p class=\"q2\">pondered by all those who delight in them.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> His work is honor and majesty.</p>\n<p class=\"q2\">His righteousness endures forever.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> He has caused his wonderful works to be remembered.</p>\n<p class=\"q2\">The LORD is gracious and merciful.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:15–17",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:16",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> Better is little, with the fear of the LORD,</p>\n<p class=\"q2\">than great treasure with trouble.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

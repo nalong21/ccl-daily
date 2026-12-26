@@ -1,0 +1,138 @@
+{
+ "date": "2027-07-31",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 44,
+ "title": "Saturday in the week of After Pentecost 9",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 10 — You Are the Christ",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:1–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 99; 100",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "1 Peter 2:4–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 98",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:20–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 138",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "1 Peter 2:4–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Ephesians 1:3–10",
+   "label": "Song of Blessing (Ephesians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 16:13–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 51:1–6",
+   "appointed_label": null,
+   "excerpt": "Isaiah 51:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> “Listen to me, you who follow after righteousness,</p>\n<p class=\"q2\">you who seek the LORD.</p>\n<p class=\"q1\">Look to the rock you were cut from,</p>\n<p class=\"q2\">and to the quarry you were dug from.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Look to Abraham your father,</p>\n<p class=\"q2\">and to Sarah who bore you;</p>\n<p class=\"q1\">for when he was but one I called him,</p>\n<p class=\"q2\">I blessed him,</p>\n<p class=\"q2\">and made him many.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For the LORD has comforted Zion.</p>\n<p class=\"q2\">He has comforted all her waste places,</p>\n<p class=\"q2\">and has made her wilderness like Eden,</p>\n<p class=\"q2\">and her desert like the garden of the LORD.</p>\n<p class=\"q1\">Joy and gladness will be found in them,</p>\n<p class=\"q2\">thanksgiving, and the voice of melody.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> “Listen to me, my people;</p>\n<p class=\"q2\">and hear me, my nation,</p>\n<p class=\"q1\">for a law will go out from me,</p>\n<p class=\"q2\">and I will establish my justice for a light to the peoples.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "1 Peter 2:4–8",
+   "appointed_label": null,
+   "excerpt": "1 Peter 2:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> Come to him, a living stone, rejected indeed by men, but chosen by God, precious.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> You also as living stones are built up as a spiritual house, to be a holy priesthood, to offer up spiritual sacrifices, acceptable to God through Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Because it is contained in Scripture,</p>\n<p class=\"q1\">“Behold, I lay in Zion a chief cornerstone, chosen and precious.</p>\n<p class=\"q2\">He who believes in him will not be disappointed.”</p>\n<p class=\"p\"><sup class=\"v\">7</sup> For you who believe therefore is the honor, but for those who are disobedient,</p>\n<p class=\"q1\">“The stone which the builders rejected</p>\n<p class=\"q2\">has become the chief cornerstone,”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> and,</p>\n<p class=\"q1\">“a stumbling stone and a rock of offense.”</p>\n<p class=\"p\">For they stumble at the word, being disobedient, to which also they were appointed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 16:13–20",
+   "appointed_label": null,
+   "excerpt": "Matthew 16:16–20",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> Simon Peter answered, “You are the Christ, the Son of the living God.”</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> I will give to you the keys of the Kingdom of Heaven, and whatever you bind on earth will have been bound in heaven; and whatever you release on earth will have been released in heaven.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Then he commanded the disciples that they should tell no one that he was Jesus the Christ.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 99; 100",
+   "appointed_label": null,
+   "excerpt": "Psalm 99:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Exalt the LORD our God.</p>\n<p class=\"q2\">Worship at his footstool.</p>\n<p class=\"q2\">He is Holy!</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Moses and Aaron were among his priests,</p>\n<p class=\"q2\">Samuel was among those who call on his name.</p>\n<p class=\"q2\">They called on the LORD, and he answered them.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> He spoke to them in the pillar of cloud.</p>\n<p class=\"q2\">They kept his testimonies,</p>\n<p class=\"q2\">the statute that he gave them.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> You answered them, LORD our God.</p>\n<p class=\"q2\">You are a God who forgave them,</p>\n<p class=\"q2\">although you took vengeance for their doings.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Exalt the LORD, our God.</p>\n<p class=\"q2\">Worship at his holy hill,</p>\n<p class=\"q2\">for the LORD, our God, is holy!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 99; 100); kept Psalm 99 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 27:20–22",
+   "appointed_label": null,
+   "excerpt": "Proverbs 27:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> Though you grind a fool in a mortar with a pestle along with grain,</p>\n<p class=\"q2\">yet his foolishness will not be removed from him.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

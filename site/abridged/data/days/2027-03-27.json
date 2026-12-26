@@ -1,0 +1,149 @@
+{
+ "date": "2027-03-27",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 26,
+ "title": "Saturday in the week of Palm / Passion Sunday",
+ "feast": null,
+ "orientation": "Preparing for Easter Day — Christ the Firstfruits",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 25:6–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 148",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 10:34–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "1 Corinthians 15:20–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 25:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 18:4–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 25:6–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 118:1–2, 14–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Acts 10:34–43",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "1 Corinthians 15:20–23",
+   "label": "Alternative epistle"
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Exodus 15:1–18",
+   "label": "Song of Moses (Cantemus Domino)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 28:1–10",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 25:6–9",
+   "appointed_label": null,
+   "excerpt": "Isaiah 25:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> In this mountain, the LORD of Armies will make all peoples a feast of choice meat, a feast of choice wines, of choice meat full of marrow, of well refined choice wines.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> He will destroy in this mountain the surface of the covering that covers all peoples, and the veil that is spread over all nations.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He has swallowed up death forever! The Lord GOD will wipe away tears from off all faces. He will take the reproach of his people away from off all the earth, for the LORD has spoken it.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> It shall be said in that day, “Behold, this is our God! We have waited for him, and he will save us! This is the LORD! We have waited for him. We will be glad and rejoice in his salvation!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 10:34–43",
+   "appointed_label": null,
+   "excerpt": "Acts 10:36–40",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> The word which he sent to the children of Israel, preaching good news of peace by Jesus Christ—he is Lord of all—</p>\n<p class=\"p\"><sup class=\"v\">37</sup> you yourselves know what happened, which was proclaimed throughout all Judea, beginning from Galilee, after the baptism which John preached;</p>\n<p class=\"p\"><sup class=\"v\">38</sup> how God anointed Jesus of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> We are witnesses of everything he did both in the country of the Jews and in Jerusalem; whom they also killed, hanging him on a tree.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> God raised him up the third day and gave him to be revealed,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 28:1–10",
+   "appointed_label": null,
+   "excerpt": "Matthew 28:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Behold, there was a great earthquake, for an angel of the Lord descended from the sky and came and rolled away the stone from the door and sat on it.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> His appearance was like lightning, and his clothing white as snow.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For fear of him, the guards shook, and became like dead men.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 148",
+   "appointed_label": null,
+   "excerpt": "Psalm 148:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> Praise him, you heavens of heavens,</p>\n<p class=\"q2\">you waters that are above the heavens.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Let them praise the LORD’s name,</p>\n<p class=\"q2\">for he commanded, and they were created.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> He has also established them forever and ever.</p>\n<p class=\"q2\">He has made a decree which will not pass away.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Praise the LORD from the earth,</p>\n<p class=\"q2\">you great sea creatures, and all depths,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 18:4–6",
+   "appointed_label": null,
+   "excerpt": "Proverbs 18:6",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> A fool’s lips come into strife,</p>\n<p class=\"q2\">and his mouth invites beatings.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

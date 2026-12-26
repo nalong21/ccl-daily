@@ -1,0 +1,138 @@
+{
+ "date": "2027-01-09",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 15,
+ "title": "Saturday in the week of The Epiphany",
+ "feast": null,
+ "orientation": "Preparing for Baptism of the Lord — Beloved Son",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 42:1–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 82; 83:1–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 10:34–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 92",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 42:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Acts 10:34–43",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 3:13–17",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 42:1–9",
+   "appointed_label": null,
+   "excerpt": "Isaiah 42:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> God the LORD,</p>\n<p class=\"q2\">he who created the heavens and stretched them out,</p>\n<p class=\"q2\">he who spread out the earth and that which comes out of it,</p>\n<p class=\"q2\">he who gives breath to its people and spirit to those who walk in it, says:</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> “I, the LORD, have called you in righteousness.</p>\n<p class=\"q2\">I will hold your hand.</p>\n<p class=\"q2\">I will keep you,</p>\n<p class=\"q2\">and make you a covenant for the people,</p>\n<p class=\"q2\">as a light for the nations,</p>\n<p class=\"q2\"><sup class=\"v\">7</sup> to open the blind eyes,</p>\n<p class=\"q2\">to bring the prisoners out of the dungeon,</p>\n<p class=\"q2\">and those who sit in darkness out of the prison.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> “I am the LORD.</p>\n<p class=\"q2\">That is my name.</p>\n<p class=\"q2\">I will not give my glory to another,</p>\n<p class=\"q2\">nor my praise to engraved images.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 10:34–43",
+   "appointed_label": null,
+   "excerpt": "Acts 10:34–38",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">34</sup> Peter opened his mouth and said, “Truly I perceive that God doesn’t show favoritism;</p>\n<p class=\"p\"><sup class=\"v\">35</sup> but in every nation he who fears him and works righteousness is acceptable to him.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> The word which he sent to the children of Israel, preaching good news of peace by Jesus Christ—he is Lord of all—</p>\n<p class=\"p\"><sup class=\"v\">37</sup> you yourselves know what happened, which was proclaimed throughout all Judea, beginning from Galilee, after the baptism which John preached;</p>\n<p class=\"p\"><sup class=\"v\">38</sup> how God anointed Jesus of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 3:13–17",
+   "appointed_label": null,
+   "excerpt": "Matthew 3:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Then Jesus came from Galilee to the Jordan to John, to be baptized by him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But John would have hindered him, saying, “I need to be baptized by you, and you come to me?”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> But Jesus, answering, said to him, “Allow it now, for this is the fitting way for us to fulfill all righteousness.” Then he allowed him.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Jesus, when he was baptized, went up directly from the water: and behold, the heavens were opened to him. He saw the Spirit of God descending as a dove, and coming on him.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Behold, a voice out of the heavens said, “This is my beloved Son, with whom I am well pleased.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 82; 83:1–8",
+   "appointed_label": null,
+   "excerpt": "Psalm 82:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> God presides in the great assembly.</p>\n<p class=\"q2\">He judges among the gods.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> “How long will you judge unjustly,</p>\n<p class=\"q2\">and show partiality to the wicked?” <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">3</sup> “Defend the weak, the poor, and the fatherless.</p>\n<p class=\"q2\">Maintain the rights of the poor and oppressed.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Rescue the weak and needy.</p>\n<p class=\"q2\">Deliver them out of the hand of the wicked.”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 82; 83:1–8); kept Psalm 82 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 12:8–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 12:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Better is he who is little known, and has a servant,</p>\n<p class=\"q2\">than he who honors himself and lacks bread.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

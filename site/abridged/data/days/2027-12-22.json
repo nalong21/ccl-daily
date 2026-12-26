@@ -1,0 +1,143 @@
+{
+ "date": "2027-12-22",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 13,
+ "title": "Wednesday in the week of Advent IV",
+ "feast": null,
+ "orientation": "Preparing for The Nativity of the Lord — The Word Tabernacled Among Us",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 42:18–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 72",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 16:27–17:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:2–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 17:10–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 65",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 13:8–14:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Galatians 4:4–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:2–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 42:18–34",
+   "appointed_label": null,
+   "excerpt": "Genesis 42:30–33",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">30</sup> “The man, the lord of the land, spoke roughly with us, and took us for spies of the country.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> We said to him, ‘We are honest men. We are no spies.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> We are twelve brothers, sons of our father; one is no more, and the youngest is today with our father in the land of Canaan.’</p>\n<p class=\"p\"><sup class=\"v\">33</sup> The man, the lord of the land, said to us, ‘By this I will know that you are honest men: leave one of your brothers with me, and take grain for the famine of your houses, and go your way.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 13:8–14:4",
+   "appointed_label": null,
+   "excerpt": "Romans 13:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> Do this, knowing the time, that it is already time for you to awaken out of sleep, for salvation is now nearer to us than when we first believed.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> The night is far gone, and the day is near. Let’s therefore throw off the deeds of darkness, and let’s put on the armor of light.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Let’s walk properly, as in the day; not in reveling and drunkenness, not in sexual promiscuity and lustful acts, and not in strife and jealousy.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But put on the Lord Jesus Christ, and make no provision for the flesh, for its lusts.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 16:27–17:10",
+   "appointed_label": null,
+   "excerpt": "Luke 17:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> If he sins against you seven times in the day, and seven times returns, saying, ‘I repent,’ you shall forgive him.”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> The apostles said to the Lord, “Increase our faith.”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> The Lord said, “If you had faith like a grain of mustard seed, you would tell this sycamore tree, ‘Be uprooted and be planted in the sea,’ and it would obey you.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> But who is there among you, having a servant plowing or keeping sheep, that will say when he comes in from the field, ‘Come immediately and sit down at the table’?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 72",
+   "appointed_label": null,
+   "excerpt": "Psalm 72:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">15</sup> He will live; and Sheba’s gold will be given to him.</p>\n<p class=\"q2\">Men will pray for him continually.</p>\n<p class=\"q2\">They will bless him all day long.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> Abundance of grain shall be throughout the land.</p>\n<p class=\"q2\">Its fruit sways like Lebanon.</p>\n<p class=\"q2\">Let it flourish, thriving like the grass of the field.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> His name endures forever.</p>\n<p class=\"q2\">His name continues as long as the sun.</p>\n<p class=\"q1\">Men shall be blessed by him.</p>\n<p class=\"q2\">All nations will call him blessed.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> Praise be to the LORD God, the God of Israel,</p>\n<p class=\"q2\">who alone does marvelous deeds.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:2–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:4",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> Riches don’t profit in the day of wrath,</p>\n<p class=\"q2\">but righteousness delivers from death.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,150 @@
+{
+ "date": "2027-10-06",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 2,
+ "title": "Wednesday in the week of The Day of Atonement",
+ "feast": null,
+ "orientation": "Preparing for The Feast of Tabernacles",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 17:17–18:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 13; 14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 2:15–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Revelation 4:2–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 107:11–21",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:31–33",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Habakkuk 2:6–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 33:12–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 4:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 4:10–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 1",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:31–33",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 17:17–18:5",
+   "appointed_label": null,
+   "excerpt": "Genesis 17:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> Abraham took Ishmael his son, all who were born in his house, and all who were bought with his money: every male among the men of Abraham’s house, and circumcised the flesh of their foreskin in the same day, as God had said to him.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Abraham was ninety-nine years old when he was circumcised in the flesh of his foreskin.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Ishmael, his son, was thirteen years old when he was circumcised in the flesh of his foreskin.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> In the same day both Abraham and Ishmael, his son, were circumcised.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 4:1–11",
+   "appointed_label": null,
+   "excerpt": "1 Peter 4:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> And above all things be earnest in your love among yourselves, for love covers a multitude of sins.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Be hospitable to one another without grumbling.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> If anyone speaks, let it be as it were the very words of God. If anyone serves, let it be as of the strength which God supplies, that in all things God may be glorified through Jesus Christ, to whom belong the glory and the dominion forever and ever. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 2:15–24",
+   "appointed_label": null,
+   "excerpt": "Luke 2:20–24",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> The shepherds returned, glorifying and praising God for all the things that they had heard and seen, just as it was told them.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> When eight days were fulfilled for the circumcision of the child, his name was called Jesus, which was given by the angel before he was conceived in the womb.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> When the days of their purification according to the law of Moses were fulfilled, they brought him up to Jerusalem to present him to the Lord</p>\n<p class=\"p\"><sup class=\"v\">23</sup> (as it is written in the law of the Lord, “Every male who opens the womb shall be called holy to the Lord”),</p>\n<p class=\"p\"><sup class=\"v\">24</sup> and to offer a sacrifice according to that which is said in the law of the Lord, “A pair of turtledoves, or two young pigeons.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 13; 14",
+   "appointed_label": null,
+   "excerpt": "Psalm 13:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> How long, LORD?</p>\n<p class=\"q2\">Will you forget me forever?</p>\n<p class=\"q2\">How long will you hide your face from me?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> How long shall I take counsel in my soul,</p>\n<p class=\"q2\">having sorrow in my heart every day?</p>\n<p class=\"q2\">How long shall my enemy triumph over me?</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Behold, and answer me, LORD, my God.</p>\n<p class=\"q2\">Give light to my eyes, lest I sleep in death;</p>\n<p class=\"q2\"><sup class=\"v\">4</sup> lest my enemy say, “I have prevailed against him;”</p>\n<p class=\"q2\">lest my adversaries rejoice when I fall.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 13; 14); kept Psalm 13 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 1:31–33",
+   "appointed_label": null,
+   "excerpt": "Proverbs 1:33",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">33</sup> But whoever listens to me will dwell securely,</p>\n<p class=\"q2\">and will be at ease, without fear of harm.”</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

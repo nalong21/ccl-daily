@@ -1,0 +1,149 @@
+{
+ "date": "2027-07-03",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 40,
+ "title": "Saturday in the week of After Pentecost 5",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 6 — The Mustard Seed; the Treasure",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "1 Kings 3:5–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Ezekiel 17:22–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:17–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 6:13–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 110",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:15–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ezekiel 17:22–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "1 Kings 3:5–12",
+   "label": "Alternative"
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 119:129–136",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 6:13–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 26:1–9",
+   "label": "Second Song of Isaiah (Quaerite Dominum)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 13:31–33, 44–52",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "1 Kings 3:5–12",
+   "appointed_label": null,
+   "excerpt": "1 Kings 3:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> Give your servant therefore an understanding heart to judge your people, that I may discern between good and evil; for who is able to judge this great people of yours?”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> This request pleased the Lord, that Solomon had asked this thing.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> God said to him, “Because you have asked this thing, and have not asked for yourself long life, nor have you asked for riches for yourself, nor have you asked for the life of your enemies, but have asked for yourself understanding to discern justice,</p>\n<p class=\"p\"><sup class=\"v\">12</sup> behold, I have done according to your word. Behold, I have given you a wise and understanding heart, so that there has been no one like you before you, and after you none will arise like you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 6:13–20",
+   "appointed_label": null,
+   "excerpt": "Hebrews 6:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> In this way God, being determined to show more abundantly to the heirs of the promise the immutability of his counsel, interposed with an oath,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> that by two immutable things, in which it is impossible for God to lie, we may have a strong encouragement, who have fled for refuge to take hold of the hope set before us.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 13:31–33, 44–52",
+   "appointed_label": null,
+   "excerpt": "Matthew 13:31–33",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">31</sup> He set another parable before them, saying, “The Kingdom of Heaven is like a grain of mustard seed which a man took, and sowed in his field,</p>\n<p class=\"p\"><sup class=\"v\">32</sup> which indeed is smaller than all seeds. But when it is grown, it is greater than the herbs and becomes a tree, so that the birds of the air come and lodge in its branches.”</p>\n<p class=\"p\"><sup class=\"v\">33</sup> He spoke another parable to them. “The Kingdom of Heaven is like yeast which a woman took and hid in three measures of meal, until it was all leavened.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 78:17–35",
+   "appointed_label": null,
+   "excerpt": "Psalm 78:31–35",
+   "verse_count": 5,
+   "html": "<p class=\"q2\"><sup class=\"v\">31</sup> when the anger of God went up against them,</p>\n<p class=\"q2\">killed some of their strongest,</p>\n<p class=\"q2\">and struck down the young men of Israel.</p>\n<p class=\"q1\"><sup class=\"v\">32</sup> For all this they still sinned,</p>\n<p class=\"q2\">and didn’t believe in his wondrous works.</p>\n<p class=\"q1\"><sup class=\"v\">33</sup> Therefore he consumed their days in vanity,</p>\n<p class=\"q2\">and their years in terror.</p>\n<p class=\"q1\"><sup class=\"v\">34</sup> When he killed them, then they inquired after him.</p>\n<p class=\"q2\">They returned and sought God earnestly.</p>\n<p class=\"q1\"><sup class=\"v\">35</sup> They remembered that God was their rock,</p>\n<p class=\"q2\">the Most High God, their redeemer.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:15–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:16",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> Have you found honey?</p>\n<p class=\"q2\">Eat as much as is sufficient for you,</p>\n<p class=\"q2\">lest you eat too much, and vomit it.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

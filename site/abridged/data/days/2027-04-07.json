@@ -1,0 +1,143 @@
+{
+ "date": "2027-04-07",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 28,
+ "title": "Wednesday in the week of Easter 2",
+ "feast": null,
+ "orientation": "Preparing for Easter 3 — The Ransomed Return with Singing",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 20:22–21:6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 3:22–4:6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Acts 2:22–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:5–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Song of Songs 4:9–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 98",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 3:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:27–35",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:5–6",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 20:22–21:6",
+   "appointed_label": null,
+   "excerpt": "Leviticus 20:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> You shall not walk in the customs of the nation which I am casting out before you; for they did all these things, and therefore I abhorred them.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But I have said to you, “You shall inherit their land, and I will give it to you to possess it, a land flowing with milk and honey.” I am the LORD your God, who has separated you from the peoples.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> “‘You shall therefore make a distinction between the clean animal and the unclean, and between the unclean fowl and the clean. You shall not make yourselves abominable by animal, or by bird, or by anything with which the ground teems, which I have separated from you as unclean for you.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> You shall be holy to me, for I, the LORD, am holy, and have set you apart from the peoples, that you should be mine.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 3:1–11",
+   "appointed_label": null,
+   "excerpt": "Acts 3:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> But Peter said, “I have no silver or gold, but what I have, that I give you. In the name of Jesus Christ of Nazareth, get up and walk!”</p>\n<p class=\"p\"><sup class=\"v\">7</sup> He took him by the right hand and raised him up. Immediately his feet and his ankle bones received strength.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Leaping up, he stood and began to walk. He entered with them into the temple, walking, leaping, and praising God.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> All the people saw him walking and praising God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 3:22–4:6",
+   "appointed_label": null,
+   "excerpt": "John 3:33–36",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">33</sup> He who has received his witness has set his seal to this, that God is true.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> For he whom God has sent speaks the words of God; for God gives the Spirit without measure.</p>\n<p class=\"p\"><sup class=\"v\">35</sup> The Father loves the Son, and has given all things into his hand.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> One who believes in the Son has eternal life, but one who disobeys the Son won’t see life, but the wrath of God remains on him.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 10",
+   "appointed_label": null,
+   "excerpt": "Psalm 10:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> The helpless are crushed.</p>\n<p class=\"q2\">They collapse.</p>\n<p class=\"q2\">They fall under his strength.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> He says in his heart, “God has forgotten.</p>\n<p class=\"q2\">He hides his face.</p>\n<p class=\"q2\">He will never see it.”</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> Arise, LORD!</p>\n<p class=\"q2\">God, lift up your hand!</p>\n<p class=\"q2\">Don’t forget the helpless.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> Why does the wicked person condemn God,</p>\n<p class=\"q2\">and say in his heart, “God won’t call me into account”?</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 19:5–6",
+   "appointed_label": null,
+   "excerpt": "Proverbs 19:6",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> Many will entreat the favor of a ruler,</p>\n<p class=\"q2\">and everyone is a friend to a man who gives gifts.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

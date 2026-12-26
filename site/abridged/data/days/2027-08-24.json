@@ -1,0 +1,149 @@
+{
+ "date": "2027-08-24",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 48,
+ "title": "Tuesday in the week of After Pentecost 13",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 13 — Seventy Times Seven",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 9:9–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 116",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 16:16–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 6:35–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 73:10–18",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 29:17–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 3:9–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 4:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 5:22–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 50:12–23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 29:17–19",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 9:9–23",
+   "appointed_label": null,
+   "excerpt": "Joshua 9:15–19",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> Joshua made peace with them, and made a covenant with them, to let them live. The princes of the congregation swore to them.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> At the end of three days after they had made a covenant with them, they heard that they were their neighbors, and that they lived among them.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> The children of Israel traveled and came to their cities on the third day. Now their cities were Gibeon, Chephirah, Beeroth, and Kiriath Jearim.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> The children of Israel didn’t strike them, because the princes of the congregation had sworn to them by the LORD, the God of Israel. All the congregation murmured against the princes.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> But all the princes said to all the congregation, “We have sworn to them by the LORD, the God of Israel. Now therefore we may not touch them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 4:1–11",
+   "appointed_label": null,
+   "excerpt": "1 Peter 4:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> And above all things be earnest in your love among yourselves, for love covers a multitude of sins.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Be hospitable to one another without grumbling.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> As each has received a gift, employ it in serving one another, as good managers of the grace of God in its various forms.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> If anyone speaks, let it be as it were the very words of God. If anyone serves, let it be as of the strength which God supplies, that in all things God may be glorified through Jesus Christ, to whom belong the glory and the dominion forever and ever. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 16:16–31",
+   "appointed_label": null,
+   "excerpt": "Luke 16:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> “The law and the prophets were until John. From that time the Good News of God’s Kingdom is preached, and everyone is forcing his way into it.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> But it is easier for heaven and earth to pass away than for one tiny stroke of a pen in the law to fall.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> “Everyone who divorces his wife and marries another commits adultery. He who marries one who is divorced from a husband commits adultery.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> “Now there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 116",
+   "appointed_label": null,
+   "excerpt": "Psalm 116:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> Then I called on the LORD’s name:</p>\n<p class=\"q2\">“LORD, I beg you, deliver my soul.”</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> The LORD is gracious and righteous.</p>\n<p class=\"q2\">Yes, our God is merciful.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> The LORD preserves the simple.</p>\n<p class=\"q2\">I was brought low, and he saved me.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Return to your rest, my soul,</p>\n<p class=\"q2\">for the LORD has dealt bountifully with you.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 29:17–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 29:19",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> A servant can’t be corrected by words.</p>\n<p class=\"q2\">Though he understands, yet he will not respond.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

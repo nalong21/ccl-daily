@@ -1,0 +1,137 @@
+{
+ "date": "2027-09-22",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 52,
+ "title": "Wednesday in the week of Elul 4",
+ "feast": null,
+ "orientation": "Preparing for The Feast of Trumpets",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 23:9–24:4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 146",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 24:1–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 44:1–8",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 31:21–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Jude 1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 112",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 31:21–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 23:9–24:4",
+   "appointed_label": null,
+   "excerpt": "Joshua 23:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> know for a certainty that the LORD your God will no longer drive these nations from out of your sight; but they shall be a snare and a trap to you, a scourge in your sides, and thorns in your eyes, until you perish from off this good land which the LORD your God has given you.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> “Behold, today I am going the way of all the earth. You know in all your hearts and in all your souls that not one thing has failed of all the good things which the LORD your God spoke concerning you. All have happened to you. Not one thing has failed of it.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> It shall happen that as all the good things have come on you of which the LORD your God spoke to you, so the LORD will bring on you all the evil things, until he has destroyed you from off this good land which the LORD your God has given you,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> when you disobey the covenant of the LORD your God, which he commanded you, and go and serve other gods, and bow down yourselves to them. Then the LORD’s anger will be kindled against you, and you will perish quickly from off the good land which he has given to you.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Jude 1–4",
+   "appointed_label": null,
+   "excerpt": "Jude 1:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Jude, a servant of Jesus Christ, and brother of James, to those who are called, sanctified by God the Father, and kept for Jesus Christ:</p>\n<p class=\"p\"><sup class=\"v\">2</sup> May mercy, peace, and love be multiplied to you.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Beloved, while I was very eager to write to you about our common salvation, I was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For there are certain men who crept in secretly, even those who were long ago written about for this condemnation: ungodly men, turning the grace of our God into indecency, and denying our only Master, God, and Lord, Jesus Christ.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 24:1–18",
+   "appointed_label": null,
+   "excerpt": "Luke 24:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> But on the first day of the week, at early dawn, they and some others came to the tomb, bringing the spices which they had prepared.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> They found the stone rolled away from the tomb.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> They entered in, and didn’t find the Lord Jesus’ body.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> While they were greatly perplexed about this, behold, two men stood by them in dazzling clothing.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 146",
+   "appointed_label": null,
+   "excerpt": "Psalm 146:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD!</p>\n<p class=\"q2\">Praise the LORD, my soul.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> While I live, I will praise the LORD.</p>\n<p class=\"q2\">I will sing praises to my God as long as I exist.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Don’t put your trust in princes,</p>\n<p class=\"q2\">in a son of man in whom there is no help.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> His spirit departs, and he returns to the earth.</p>\n<p class=\"q2\">In that very day, his thoughts perish.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Blessed is he who has the God of Jacob for his help,</p>\n<p class=\"q2\">whose hope is in the LORD, his God,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 31:21–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 31:23",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> Her husband is respected in the gates,</p>\n<p class=\"q2\">when he sits among the elders of the land.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2027-10-08",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 2,
+ "title": "Friday in the week of The Day of Atonement",
+ "feast": null,
+ "orientation": "Preparing for The Feast of Tabernacles",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 18:22–19:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 11; 12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 2:39–52",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Revelation 5:5–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 26",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 2:5–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Habakkuk 3:4–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 34:12–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 5:5–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 114",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 2:5–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 18:22–19:2",
+   "appointed_label": null,
+   "excerpt": "Genesis 18:30–33",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">30</sup> He said, “Oh don’t let the Lord be angry, and I will speak. What if there are thirty found there?”</p>\n<p class=\"p\">He said, “I will not do it if I find thirty there.”</p>\n<p class=\"p\"><sup class=\"v\">31</sup> He said, “See now, I have taken it on myself to speak to the Lord. What if there are twenty found there?”</p>\n<p class=\"p\">He said, “I will not destroy it for the twenty’s sake.”</p>\n<p class=\"p\"><sup class=\"v\">32</sup> He said, “Oh don’t let the Lord be angry, and I will speak just once more. What if ten are found there?”</p>\n<p class=\"p\">He said, “I will not destroy it for the ten’s sake.”</p>\n<p class=\"p\"><sup class=\"v\">33</sup> The LORD went his way as soon as he had finished communing with Abraham, and Abraham returned to his place.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 5:5–14",
+   "appointed_label": null,
+   "excerpt": "1 Peter 5:10–14",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> But may the God of all grace, who called you to his eternal glory by Christ Jesus, after you have suffered a little while, perfect, establish, strengthen, and settle you.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> To him be the glory and the power forever and ever. Amen.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Through Silvanus, our faithful brother, as I consider him, I have written to you briefly, exhorting and testifying that this is the true grace of God in which you stand.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> She who is in Babylon, chosen together with you, greets you. So does Mark, my son.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Greet one another with a kiss of love.</p>\n<p class=\"p\">Peace be to all of you who are in Christ Jesus. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 2:39–52",
+   "appointed_label": null,
+   "excerpt": "Luke 2:40–44",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">40</sup> The child was growing, and was becoming strong in spirit, being filled with wisdom, and the grace of God was upon him.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> His parents went every year to Jerusalem at the feast of the Passover.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> When he was twelve years old, they went up to Jerusalem according to the custom of the feast;</p>\n<p class=\"p\"><sup class=\"v\">43</sup> and when they had fulfilled the days, as they were returning, the boy Jesus stayed behind in Jerusalem. Joseph and his mother didn’t know it,</p>\n<p class=\"p\"><sup class=\"v\">44</sup> but supposing him to be in the company, they went a day’s journey; and they looked for him among their relatives and acquaintances.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 11; 12",
+   "appointed_label": null,
+   "excerpt": "Psalm 11:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> The LORD is in his holy temple.</p>\n<p class=\"q2\">The LORD is on his throne in heaven.</p>\n<p class=\"q1\">His eyes observe.</p>\n<p class=\"q2\">His eyes examine the children of men.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> The LORD examines the righteous,</p>\n<p class=\"q2\">but his soul hates the wicked and him who loves violence.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> On the wicked he will rain blazing coals;</p>\n<p class=\"q2\">fire, sulfur, and scorching wind shall be the portion of their cup.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For the LORD is righteous.</p>\n<p class=\"q2\">He loves righteousness.</p>\n<p class=\"q2\">The upright shall see his face.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 11; 12); kept Psalm 11 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 2:5–8",
+   "appointed_label": null,
+   "excerpt": "Proverbs 2:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> then you will understand the fear of the LORD,</p>\n<p class=\"q2\">and find the knowledge of God.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

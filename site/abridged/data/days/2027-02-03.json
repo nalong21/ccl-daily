@@ -1,0 +1,149 @@
+{
+ "date": "2027-02-03",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 19,
+ "title": "Wednesday in the week of Second Sunday before Lent",
+ "feast": null,
+ "orientation": "Preparing for First Sunday before Lent — God Will Provide the Lamb",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 2:11–3:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 102:15–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 18:12–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "James 2:21–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 37:11–20",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:11–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 46:5–47:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 77:10–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 3:1–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Acts 13:38–39",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 14",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:11–13",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 2:11–3:5",
+   "appointed_label": null,
+   "excerpt": "Leviticus 2:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> “‘No meal offering which you shall offer to the LORD shall be made with yeast; for you shall burn no yeast, nor any honey, as an offering made by fire to the LORD.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> As an offering of first fruits you shall offer them to the LORD, but they shall not rise up as a pleasant aroma on the altar.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Every offering of your meal offering you shall season with salt. You shall not allow the salt of the covenant of your God to be lacking from your meal offering. With all your offerings you shall offer salt.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> “‘If you offer a meal offering of first fruits to the LORD, you shall offer for the meal offering of your first fruits fresh heads of grain parched with fire and crushed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 3:1–18",
+   "appointed_label": null,
+   "excerpt": "Romans 3:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> Much in every way! Because first of all, they were entrusted with the revelations of God.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For what if some were without faith? Will their lack of faith nullify the faithfulness of God?</p>\n<p class=\"p\"><sup class=\"v\">4</sup> May it never be! Yes, let God be found true, but every man a liar. As it is written,</p>\n<p class=\"q1\">“that you might be justified in your words,</p>\n<p class=\"q2\">and might prevail when you come into judgment.”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But if our unrighteousness commends the righteousness of God, what will we say? Is God unrighteous who inflicts wrath? I speak like men do.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> May it never be! For then how will God judge the world?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 18:12–20",
+   "appointed_label": null,
+   "excerpt": "Matthew 18:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> “What do you think? If a man has one hundred sheep, and one of them goes astray, doesn’t he leave the ninety-nine, go to the mountains, and seek that which has gone astray?</p>\n<p class=\"p\"><sup class=\"v\">13</sup> If he finds it, most certainly I tell you, he rejoices over it more than over the ninety-nine which have not gone astray.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Even so it is not the will of your Father who is in heaven that one of these little ones should perish.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> “If your brother sins against you, go, show him his fault between you and him alone. If he listens to you, you have gained back your brother.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 102:15–28",
+   "appointed_label": null,
+   "excerpt": "Psalm 102:24–28",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> I said, “My God, don’t take me away in the middle of my days.</p>\n<p class=\"q2\">Your years are throughout all generations.</p>\n<p class=\"q1\"><sup class=\"v\">25</sup> Of old, you laid the foundation of the earth.</p>\n<p class=\"q2\">The heavens are the work of your hands.</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> They will perish, but you will endure.</p>\n<p class=\"q2\">Yes, all of them will wear out like a garment.</p>\n<p class=\"q2\">You will change them like a cloak, and they will be changed.</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> But you are the same.</p>\n<p class=\"q2\">Your years will have no end.</p>\n<p class=\"q1\"><sup class=\"v\">28</sup> The children of your servants will continue.</p>\n<p class=\"q2\">Their offspring will be established before you.”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 14:11–13",
+   "appointed_label": null,
+   "excerpt": "Proverbs 14:13",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> Even in laughter the heart may be sorrowful,</p>\n<p class=\"q2\">and mirth may end in heaviness.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

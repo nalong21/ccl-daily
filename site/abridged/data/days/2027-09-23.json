@@ -1,0 +1,149 @@
+{
+ "date": "2027-09-23",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 52,
+ "title": "Thursday in the week of Elul 4",
+ "feast": null,
+ "orientation": "Preparing for The Feast of Trumpets",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 24:5–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 147",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 24:19–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 21:32–36",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 69:1–9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 31:24–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 12:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Jude 5–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 24:29–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 50:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 31:24–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 24:5–18",
+   "appointed_label": null,
+   "excerpt": "Joshua 24:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> If it seems evil to you to serve the LORD, choose today whom you will serve; whether the gods which your fathers served that were beyond the River, or the gods of the Amorites, in whose land you dwell; but as for me and my house, we will serve the LORD.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The people answered, “Far be it from us that we should forsake the LORD, to serve other gods;</p>\n<p class=\"p\"><sup class=\"v\">17</sup> for it is the LORD our God who brought us and our fathers up out of the land of Egypt, from the house of bondage, and who did those great signs in our sight, and preserved us in all the way in which we went, and among all the peoples through the middle of whom we passed.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> The LORD drove out from before us all the peoples, even the Amorites who lived in the land. Therefore we also will serve the LORD; for he is our God.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Jude 5–16",
+   "appointed_label": null,
+   "excerpt": "Jude 5:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, “May the Lord rebuke you!”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> But these speak evil of whatever things they don’t know. They are destroyed in these things that they understand naturally, like the creatures without reason.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Woe to them! For they went in the way of Cain, and ran riotously in the error of Balaam for hire, and perished in Korah’s rebellion.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> These are hidden rocky reefs in your love feasts when they feast with you, shepherds who without fear feed themselves; clouds without water, carried along by winds; autumn trees without fruit, twice dead, plucked up by the roots;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 24:19–35",
+   "appointed_label": null,
+   "excerpt": "Luke 24:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> He said to them, “What things?”</p>\n<p class=\"p\">They said to him, “The things concerning Jesus the Nazarene, who was a prophet mighty in deed and word before God and all the people;</p>\n<p class=\"p\"><sup class=\"v\">20</sup> and how the chief priests and our rulers delivered him up to be condemned to death, and crucified him.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> But we were hoping that it was he who would redeem Israel. Yes, and besides all this, it is now the third day since these things happened.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Also, certain women of our company amazed us, having arrived early at the tomb;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 147",
+   "appointed_label": null,
+   "excerpt": "Psalm 147:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> He counts the number of the stars.</p>\n<p class=\"q2\">He calls them all by their names.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Great is our Lord, and mighty in power.</p>\n<p class=\"q2\">His understanding is infinite.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> The LORD upholds the humble.</p>\n<p class=\"q2\">He brings the wicked down to the ground.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Sing to the LORD with thanksgiving.</p>\n<p class=\"q2\">Sing praises on the harp to our God,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 31:24–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 31:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> She opens her mouth with wisdom.</p>\n<p class=\"q2\">Kind instruction is on her tongue.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

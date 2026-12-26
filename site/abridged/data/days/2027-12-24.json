@@ -1,0 +1,143 @@
+{
+ "date": "2027-12-24",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 13,
+ "title": "Friday in the week of Advent IV",
+ "feast": null,
+ "orientation": "Preparing for The Nativity of the Lord — The Word Tabernacled Among Us",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 43:11–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 73:16–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 17:22–36",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:8–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 18:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 66:8–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 14:13–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 24:47–48",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:8–10",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 43:11–22",
+   "appointed_label": null,
+   "excerpt": "Genesis 43:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> The man did as Joseph commanded, and the man brought the men to Joseph’s house.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> The men were afraid, because they were brought to Joseph’s house; and they said, “Because of the money that was returned in our sacks the first time, we’re brought in; that he may seek occasion against us, attack us, and seize us as slaves, along with our donkeys.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> They came near to the steward of Joseph’s house, and they spoke to him at the door of the house,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> and said, “Oh, my lord, we indeed came down the first time to buy food.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 14:13–23",
+   "appointed_label": null,
+   "excerpt": "Romans 14:14–18",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> I know and am persuaded in the Lord Jesus that nothing is unclean of itself; except that to him who considers anything to be unclean, to him it is unclean.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Yet if because of food your brother is grieved, you walk no longer in love. Don’t destroy with your food him for whom Christ died.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Then don’t let your good be slandered,</p>\n<p class=\"p\"><sup class=\"v\">17</sup> for God’s Kingdom is not eating and drinking, but righteousness, peace, and joy in the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For he who serves Christ in these things is acceptable to God and approved by men.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 17:22–36",
+   "appointed_label": null,
+   "excerpt": "Luke 17:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> He said to the disciples, “The days will come when you will desire to see one of the days of the Son of Man, and you will not see it.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> They will tell you, ‘Look, here!’ or ‘Look, there!’ Don’t go away or follow after them,</p>\n<p class=\"p\"><sup class=\"v\">24</sup> for as the lightning, when it flashes out of one part under the sky, shines to another part under the sky, so will the Son of Man be in his day.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> But first, he must suffer many things and be rejected by this generation.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 73:16–28",
+   "appointed_label": null,
+   "excerpt": "Psalm 73:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> Whom do I have in heaven?</p>\n<p class=\"q2\">There is no one on earth whom I desire besides you.</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> My flesh and my heart fails,</p>\n<p class=\"q2\">but God is the strength of my heart and my portion forever.</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> For, behold, those who are far from you shall perish.</p>\n<p class=\"q2\">You have destroyed all those who are unfaithful to you.</p>\n<p class=\"q1\"><sup class=\"v\">28</sup> But it is good for me to come close to God.</p>\n<p class=\"q2\">I have made the Lord GOD my refuge,</p>\n<p class=\"q2\">that I may tell of all your works.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:8–10",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:10",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> When it goes well with the righteous, the city rejoices.</p>\n<p class=\"q2\">When the wicked perish, there is shouting.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

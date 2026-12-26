@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-28",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 5,
+ "title": "Thursday in the week of The Widow's Offering",
+ "feast": null,
+ "orientation": "Preparing for All Saints — Before Abraham Was, I Am",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 25:1–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 6:38–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 41",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:21–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 3:11–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 40:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 2:8–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Revelation 7:3–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 18:21–30",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:21–24",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 25:1–18",
+   "appointed_label": null,
+   "excerpt": "Genesis 25:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> These are the days of the years of Abraham’s life which he lived: one hundred seventy-five years.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Abraham gave up his spirit, and died at a good old age, an old man, and full of years, and was gathered to his people.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Isaac and Ishmael, his sons, buried him in the cave of Machpelah, in the field of Ephron, the son of Zohar the Hittite, which is near Mamre,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> the field which Abraham purchased from the children of Heth. Abraham was buried there with Sarah, his wife.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> After the death of Abraham, God blessed Isaac, his son. Isaac lived by Beer Lahai Roi.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 2:8–18",
+   "appointed_label": null,
+   "excerpt": "James 2:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> However, if you fulfill the royal law according to the Scripture, “You shall love your neighbor as yourself,” you do well.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> But if you show partiality, you commit sin, being convicted by the law as transgressors.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> For whoever keeps the whole law, and yet stumbles in one point, he has become guilty of all.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> For he who said, “Do not commit adultery,” also said, “Do not commit murder.” Now if you do not commit adultery but do murder, you have become a transgressor of the law.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 6:38–45",
+   "appointed_label": null,
+   "excerpt": "Luke 6:38–41",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">38</sup> “Give, and it will be given to you: good measure, pressed down, shaken together, and running over, will be given to you. For with the same measure you measure it will be measured back to you.”</p>\n<p class=\"p\"><sup class=\"v\">39</sup> He spoke a parable to them. “Can the blind guide the blind? Won’t they both fall into a pit?</p>\n<p class=\"p\"><sup class=\"v\">40</sup> A disciple is not above his teacher, but everyone when he is fully trained will be like his teacher.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Why do you see the speck of chaff that is in your brother’s eye, but don’t consider the beam that is in your own eye?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 29",
+   "appointed_label": null,
+   "excerpt": "Psalm 29:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Ascribe to the LORD, you sons of the mighty,</p>\n<p class=\"q2\">ascribe to the LORD glory and strength.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Ascribe to the LORD the glory due to his name.</p>\n<p class=\"q2\">Worship the LORD in holy array.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> The LORD’s voice is on the waters.</p>\n<p class=\"q2\">The God of glory thunders, even the LORD on many waters.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> The LORD’s voice is powerful.</p>\n<p class=\"q2\">The LORD’s voice is full of majesty.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> The LORD’s voice breaks the cedars.</p>\n<p class=\"q2\">Yes, the LORD breaks in pieces the cedars of Lebanon.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 4:21–24",
+   "appointed_label": null,
+   "excerpt": "Proverbs 4:24",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> Put away from yourself a perverse mouth.</p>\n<p class=\"q2\">Put corrupt lips far from you.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

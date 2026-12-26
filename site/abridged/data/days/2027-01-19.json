@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-19",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 17,
+ "title": "Tuesday in the week of Epiphany 2",
+ "feast": null,
+ "orientation": "Reflecting on Epiphany 2 — Come and See",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 36:14–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 89:20–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 14:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Revelation 7:9–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 95",
+   "label": "Venite (invitatory)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:28–13:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 41:25–42:7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 72:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Galatians 4:21–31",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:1–8",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:28–13:2",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 36:14–34",
+   "appointed_label": null,
+   "excerpt": "Exodus 36:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> He made curtains of goats’ hair for a covering over the tabernacle. He made them eleven curtains.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> The length of each curtain was thirty cubits, and four cubits the width of each curtain. The eleven curtains had one measure.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> He coupled five curtains by themselves, and six curtains by themselves.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> He made fifty loops on the edge of the curtain that was outermost in the coupling, and he made fifty loops on the edge of the curtain which was outermost in the second coupling.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Galatians 4:21–31",
+   "appointed_label": null,
+   "excerpt": "Galatians 4:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> But the Jerusalem that is above is free, which is the mother of us all.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> For it is written,</p>\n<p class=\"q1\">“Rejoice, you barren who don’t bear.</p>\n<p class=\"q2\">Break out and shout, you who don’t travail.</p>\n<p class=\"q2\">For the desolate women have more children than her who has a husband.”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Now we, brothers, as Isaac was, are children of promise.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> But as then, he who was born according to the flesh persecuted him who was born according to the Spirit, so also it is now.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 14:1–15",
+   "appointed_label": null,
+   "excerpt": "Matthew 14:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> His disciples came, took the body, and buried it. Then they went and told Jesus.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Now when Jesus heard this, he withdrew from there in a boat to a deserted place apart. When the multitudes heard it, they followed him on foot from the cities.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Jesus went out, and he saw a great multitude. He had compassion on them and healed their sick.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> When evening had come, his disciples came to him, saying, “This place is deserted, and the hour is already late. Send the multitudes away, that they may go into the villages, and buy themselves food.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 89:20–37",
+   "appointed_label": null,
+   "excerpt": "Psalm 89:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> I will set his hand also on the sea,</p>\n<p class=\"q2\">and his right hand on the rivers.</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> He will call to me, ‘You are my Father,</p>\n<p class=\"q2\">my God, and the rock of my salvation!’</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> I will also appoint him my firstborn,</p>\n<p class=\"q2\">the highest of the kings of the earth.</p>\n<p class=\"q1\"><sup class=\"v\">28</sup> I will keep my loving kindness for him forever more.</p>\n<p class=\"q2\">My covenant will stand firm with him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 12:28–13:2",
+   "appointed_label": null,
+   "excerpt": "Proverbs 12:28",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> In the way of righteousness is life;</p>\n<p class=\"q2\">in its path there is no death.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,137 @@
+{
+ "date": "2027-08-23",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 48,
+ "title": "Monday in the week of After Pentecost 13",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 13 — Seventy Times Seven",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 8:30–9:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 112",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 16:3–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 7",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 29:14–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 3:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 3:13–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 30",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 29:14–16",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 8:30–9:8",
+   "appointed_label": null,
+   "excerpt": "Joshua 8:30–33",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">30</sup> Then Joshua built an altar to the LORD, the God of Israel, on Mount Ebal,</p>\n<p class=\"p\"><sup class=\"v\">31</sup> as Moses the servant of the LORD commanded the children of Israel, as it is written in the book of the law of Moses: an altar of uncut stones, on which no one had lifted up any iron. They offered burnt offerings on it to the LORD and sacrificed peace offerings.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> He wrote there on the stones a copy of Moses’ law, which he wrote in the presence of the children of Israel.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> All Israel, with their elders, officers, and judges, stood on both sides of the ark before the Levitical priests, who carried the ark of the LORD’s covenant, the foreigner as well as the native; half of them in front of Mount Gerizim, and half of them in front of Mount Ebal, as Moses the servant of the LORD had commanded at the first, that they should bless the people of Israel.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 3:13–22",
+   "appointed_label": null,
+   "excerpt": "1 Peter 3:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> For it is better, if it is God’s will, that you suffer for doing what is right than for doing evil.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Because Christ also suffered for sins once, the righteous for the unrighteous, that he might bring you to God, being put to death in the flesh, but made alive in the Spirit,</p>\n<p class=\"p\"><sup class=\"v\">19</sup> in whom he also went and preached to the spirits in prison,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> who before were disobedient when God waited patiently in the days of Noah while the ship was being built. In it, few, that is, eight souls, were saved through water.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> This is a symbol of baptism, which now saves you—not the putting away of the filth of the flesh, but the answer of a good conscience toward God—through the resurrection of Jesus Christ,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 16:3–15",
+   "appointed_label": null,
+   "excerpt": "Luke 16:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> “The manager said within himself, ‘What will I do, seeing that my lord is taking away the management position from me? I don’t have strength to dig. I am ashamed to beg.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> I know what I will do, so that when I am removed from management, they may receive me into their houses.’</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Calling each one of his lord’s debtors to him, he said to the first, ‘How much do you owe to my lord?’</p>\n<p class=\"p\"><sup class=\"v\">6</sup> He said, ‘A hundred batos of oil.’ He said to him, ‘Take your bill, and sit down quickly and write fifty.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 112",
+   "appointed_label": null,
+   "excerpt": "Psalm 112:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD!</p>\n<p class=\"q2\">Blessed is the man who fears the LORD,</p>\n<p class=\"q2\">who delights greatly in his commandments.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> His offspring will be mighty in the land.</p>\n<p class=\"q2\">The generation of the upright will be blessed.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Wealth and riches are in his house.</p>\n<p class=\"q2\">His righteousness endures forever.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Light dawns in the darkness for the upright,</p>\n<p class=\"q2\">gracious, merciful, and righteous.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 29:14–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 29:16",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> When the wicked increase, sin increases;</p>\n<p class=\"q2\">but the righteous will see their downfall.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

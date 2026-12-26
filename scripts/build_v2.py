@@ -232,6 +232,18 @@ def short(title):
     return (title or '').replace('☩ ', '').split(' — ')[0].strip()
 def clean(title):
     return (title or '').replace('☩ ', '').strip()
+def christmas_heading(date, weekday, title):
+    """Christmas Day is Christmas Day. After it, until the Epiphany, Advent IV yields to Christmas."""
+    d = dt.date.fromisoformat(date)
+    if d.month == 12 and d.day == 25 and 'Advent IV' in title:
+        return 'Christmas Day'
+    if 'in the week of Advent IV' not in title:
+        return title
+    christmas = dt.date(d.year if d.month == 12 else d.year - 1, 12, 25)
+    epiphany = dt.date(christmas.year + 1, 1, 6)
+    if christmas < d < epiphany:
+        return f'{weekday} after Christmas'
+    return title
 
 FEAST_PAGES = [  # (substring in the CSV 'optional' text, page slug)
     ('eve of dedication', 'dedication'), ('dedication', 'dedication'), ('thanksgiving', 'thanksgiving'),
@@ -443,6 +455,9 @@ def main():
             day['title'] = f'{WD[wd]} in the week of {short(title_of(y, week_code))}'
             if feast_row:
                 day['feast'] = title_of(y, target)
+                # Weekday Christmas Day is the feast itself; the heading is the feast name, not the Advent weekday.
+                if target == 'NATDAY':
+                    day['title'] = 'Christmas Day'
             else:
                 day['orientation'] = ('Reflecting on ' if wd in ('Mon', 'Tue') else 'Preparing for ') + title_of(y, target)
             day['offices'] = {}
@@ -478,6 +493,7 @@ def main():
                     ps = principal_parts(s, f'{W} optional')
                     o['title'] = clean(s['title']); o['parts'] = ps
             day['optional'] = o
+        day['title'] = christmas_heading(date, day['weekday'], day['title'])
         json.dump(day, open(os.path.join(OUT, 'data', 'days', date + '.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
     idx = {'first': dates[0], 'last': dates[-1], 'translation': 'World English Bible (Updated)',            'years': [{'year': y, 'first': year_first[y], 'last': max(r['date'] for r in rows if r['_year'] == y)} for y, _ in YEARS]}

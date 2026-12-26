@@ -1,0 +1,149 @@
+{
+ "date": "2027-06-10",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 37,
+ "title": "Thursday in the week of After Pentecost 2",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 3 — My Yoke Is Easy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 15:27–41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 62",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 21:1–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Philippians 2:9–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 74:12–23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:29–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 1:6–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 124",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 15:36–16:5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Revelation 11:15–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 75",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:29–35",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 15:27–41",
+   "appointed_label": null,
+   "excerpt": "Numbers 15:37–41",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">37</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">38</sup> “Speak to the children of Israel, and tell them that they should make themselves fringes on the borders of their garments throughout their generations, and that they put on the fringe of each border a cord of blue.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> It shall be to you for a fringe, that you may see it, and remember all the LORD’s commandments, and do them; and that you don’t follow your own heart and your own eyes, after which you used to play the prostitute;</p>\n<p class=\"p\"><sup class=\"v\">40</sup> so that you may remember and do all my commandments, and be holy to your God.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> I am the LORD your God, who brought you out of the land of Egypt, to be your God: I am the LORD your God.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 15:36–16:5",
+   "appointed_label": null,
+   "excerpt": "Acts 15:36–40",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> After some days Paul said to Barnabas, “Let’s return now and visit our brothers in every city in which we proclaimed the word of the Lord, to see how they are doing.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> Barnabas planned to take John, who was called Mark, with them also.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> But Paul didn’t think that it was a good idea to take with them someone who had withdrawn from them in Pamphylia, and didn’t go with them to do the work.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> Then the contention grew so sharp that they separated from each other. Barnabas took Mark with him and sailed away to Cyprus,</p>\n<p class=\"p\"><sup class=\"v\">40</sup> but Paul chose Silas and went out, being commended by the brothers to the grace of God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 21:1–12",
+   "appointed_label": null,
+   "excerpt": "John 21:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After these things, Jesus revealed himself again to the disciples at the sea of Tiberias. He revealed himself this way.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Simon Peter, Thomas called Didymus, Nathanael of Cana in Galilee, and the sons of Zebedee, and two others of his disciples were together.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Simon Peter said to them, “I’m going fishing.”</p>\n<p class=\"p\">They told him, “We are also coming with you.” They immediately went out and entered into the boat. That night, they caught nothing.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But when day had already come, Jesus stood on the beach; yet the disciples didn’t know that it was Jesus.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Jesus therefore said to them, “Children, have you anything to eat?”</p>\n<p class=\"p\">They answered him, “No.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 62",
+   "appointed_label": null,
+   "excerpt": "Psalm 62:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> My soul, wait in silence for God alone,</p>\n<p class=\"q2\">for my expectation is from him.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> He alone is my rock and my salvation, my fortress.</p>\n<p class=\"q2\">I will not be shaken.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> My salvation and my honor is with God.</p>\n<p class=\"q2\">The rock of my strength, and my refuge, is in God.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Trust in him at all times, you people.</p>\n<p class=\"q2\">Pour out your heart before him.</p>\n<p class=\"q2\">God is a refuge for us. <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:29–35",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:35",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">35</sup> “They hit me, and I was not hurt!</p>\n<p class=\"q2\">They beat me, and I don’t feel it!</p>\n<p class=\"q2\">When will I wake up? I can do it again.</p>\n<p class=\"q2\">I will look for more.”</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

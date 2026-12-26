@@ -1,0 +1,149 @@
+{
+ "date": "2027-12-21",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 13,
+ "title": "Tuesday in the week of Advent IV",
+ "feast": null,
+ "orientation": "Reflecting on Advent IV — The House and the Throne",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 42:1–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 71:11–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 16:16–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 John 4:17–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:31–11:1",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 17:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 64",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 12:21–13:7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Hebrews 1:5–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:31–11:1",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 42:1–17",
+   "appointed_label": null,
+   "excerpt": "Genesis 42:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Joseph saw his brothers, and he recognized them, but acted like a stranger to them, and spoke roughly with them. He said to them, “Where did you come from?”</p>\n<p class=\"p\">They said, “From the land of Canaan, to buy food.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Joseph recognized his brothers, but they didn’t recognize him.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Joseph remembered the dreams which he dreamed about them, and said to them, “You are spies! You have come to see the nakedness of the land.”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> They said to him, “No, my lord, but your servants have come to buy food.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 12:21–13:7",
+   "appointed_label": null,
+   "excerpt": "Romans 13:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Let every soul be in subjection to the higher authorities, for there is no authority except from God, and those who exist are ordained by God.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Therefore he who resists the authority withstands the ordinance of God; and those who withstand will receive to themselves judgment.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For rulers are not a terror to the good work, but to the evil. Do you desire to have no fear of the authority? Do that which is good, and you will have praise from the authority,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> for he is a servant of God to you for good. But if you do that which is evil, be afraid, for he doesn’t bear the sword in vain; for he is a servant of God, an avenger for wrath to him who does evil.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 16:16–26",
+   "appointed_label": null,
+   "excerpt": "Luke 16:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> “The law and the prophets were until John. From that time the Good News of God’s Kingdom is preached, and everyone is forcing his way into it.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> But it is easier for heaven and earth to pass away than for one tiny stroke of a pen in the law to fall.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> “Everyone who divorces his wife and marries another commits adultery. He who marries one who is divorced from a husband commits adultery.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> “Now there was a certain rich man, and he was clothed in purple and fine linen, living in luxury every day.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 71:11–24",
+   "appointed_label": null,
+   "excerpt": "Psalm 71:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> I will come with the mighty acts of the Lord GOD.</p>\n<p class=\"q2\">I will make mention of your righteousness, even of yours alone.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> God, you have taught me from my youth.</p>\n<p class=\"q2\">Until now, I have declared your wondrous works.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> Yes, even when I am old and gray-haired, God, don’t forsake me,</p>\n<p class=\"q2\">until I have declared your strength to the next generation,</p>\n<p class=\"q2\">your might to everyone who is to come.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> God, your righteousness also reaches to the heavens.</p>\n<p class=\"q2\">You have done great things.</p>\n<p class=\"q2\">God, who is like you?</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 10:31–11:1",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:1",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> A false balance is an abomination to the LORD,</p>\n<p class=\"q2\">but accurate weights are his delight.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

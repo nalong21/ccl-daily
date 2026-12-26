@@ -1,0 +1,118 @@
+{
+ "date": "2027-01-31",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 19,
+ "title": "Second Sunday before Lent — Descended, Then Exalted; the Forgiving Savior",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 45:3–8; 50:19–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 105:20–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 2:9–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Deuteronomy 32:1–12",
+   "label": "Song of Moses (Deuteronomy 32)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Luke 24:25–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Hebrews 13:20–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 45:3–8; 50:19–21",
+   "appointed_label": null,
+   "excerpt": "Genesis 45:19–21",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> Joseph said to them, “Don’t be afraid, for am I in the place of God?</p>\n<p class=\"p\"><sup class=\"v\">20</sup> As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Now therefore don’t be afraid. I will provide for you and your little ones.” He comforted them, and spoke kindly to them.</p>",
+   "notes": [],
+   "gloss": "I am Joseph; you meant evil, God meant it for good, to save many"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 2:9–10",
+   "appointed_label": null,
+   "excerpt": "Hebrews 2:9–10",
+   "verse_count": 2,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> But we see him who has been made a little lower than the angels, Jesus, because of the suffering of death crowned with glory and honor, that by the grace of God he should taste of death for everyone.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> For it became him, for whom are all things and through whom are all things, in bringing many children to glory, to make the author of their salvation perfect through sufferings.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Luke 24:25–27",
+   "appointed_label": null,
+   "excerpt": "Luke 24:25–27",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> He said to them, “Foolish people, and slow of heart to believe in all that the prophets have spoken!</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Didn’t the Christ have to suffer these things and to enter into his glory?”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Beginning from Moses and from all the prophets, he explained to them in all the Scriptures the things concerning himself.</p>",
+   "notes": [],
+   "gloss": "the Christ must suffer and enter his glory"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 105:20–24",
+   "appointed_label": null,
+   "excerpt": "Psalm 105:20–24",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> The king sent and freed him,</p>\n<p class=\"q2\">even the ruler of peoples, and let him go free.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> He made him lord of his house,</p>\n<p class=\"q2\">and ruler of all of his possessions,</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> to discipline his princes at his pleasure,</p>\n<p class=\"q2\">and to teach his elders wisdom.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> Israel also came into Egypt.</p>\n<p class=\"q2\">Jacob lived in the land of Ham.</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> He increased his people greatly,</p>\n<p class=\"q2\">and made them stronger than their adversaries.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

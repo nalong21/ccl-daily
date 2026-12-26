@@ -1,0 +1,137 @@
+{
+ "date": "2027-04-01",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 27,
+ "title": "Thursday in the week of Easter Day",
+ "feast": null,
+ "orientation": "Preparing for Easter 2 — A New Thing",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 18:24–19:12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 1:40–2:4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Exodus 15:1–18",
+   "label": "Song of Moses (Easter week)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 18:16–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Song of Songs 2:10–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 94:13–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 2:14–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 118",
+   "label": "Psalm 118 (Easter week)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 18:16–18",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 18:24–19:12",
+   "appointed_label": null,
+   "excerpt": "Leviticus 19:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> “‘Don’t turn to idols, nor make molten gods for yourselves. I am the LORD your God.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> “‘When you offer a sacrifice of peace offerings to the LORD, you shall offer it so that you may be accepted.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> It shall be eaten the same day you offer it, and on the next day. If anything remains until the third day, it shall be burned with fire.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> If it is eaten at all on the third day, it is an abomination. It will not be accepted;</p>\n<p class=\"p\"><sup class=\"v\">8</sup> but everyone who eats it shall bear his iniquity, because he has profaned the holy thing of the LORD, and that soul shall be cut off from his people.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 2:14–21",
+   "appointed_label": null,
+   "excerpt": "Acts 2:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> ‘It will be in the last days, says God,</p>\n<p class=\"q2\">that I will pour out my Spirit on all flesh.</p>\n<p class=\"q1\">Your sons and your daughters will prophesy.</p>\n<p class=\"q2\">Your young men will see visions.</p>\n<p class=\"q2\">Your old men will dream dreams.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> Yes, and on my servants and on my handmaidens in those days,</p>\n<p class=\"q2\">I will pour out my Spirit, and they will prophesy.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> I will show wonders in the sky above,</p>\n<p class=\"q2\">and signs on the earth beneath:</p>\n<p class=\"q2\">blood, and fire, and billows of smoke.</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> The sun will be turned into darkness,</p>\n<p class=\"q2\">and the moon into blood,</p>\n<p class=\"q2\">before the great and glorious day of the Lord comes.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> It will be that whoever will call on the name of the Lord will be saved.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 1:40–2:4",
+   "appointed_label": null,
+   "excerpt": "John 1:42–46",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">42</sup> He brought him to Jesus. Jesus looked at him and said, “You are Simon the son of Jonah. You shall be called Cephas” (which is by interpretation, Peter).</p>\n<p class=\"p\"><sup class=\"v\">43</sup> On the next day, he was determined to go out into Galilee, and he found Philip. Jesus said to him, “Follow me.”</p>\n<p class=\"p\"><sup class=\"v\">44</sup> Now Philip was from Bethsaida, the city of Andrew and Peter.</p>\n<p class=\"p\"><sup class=\"v\">45</sup> Philip found Nathanael, and said to him, “We have found him of whom Moses in the law and also the prophets, wrote: Jesus of Nazareth, the son of Joseph.”</p>\n<p class=\"p\"><sup class=\"v\">46</sup> Nathanael said to him, “Can any good thing come out of Nazareth?”</p>\n<p class=\"p\">Philip said to him, “Come and see.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 5",
+   "appointed_label": null,
+   "excerpt": "Psalm 5:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Give ear to my words, LORD.</p>\n<p class=\"q2\">Consider my meditation.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Listen to the voice of my cry, my King and my God,</p>\n<p class=\"q2\">for I pray to you.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> LORD, in the morning you will hear my voice.</p>\n<p class=\"q2\">In the morning I will lay my requests before you, and will watch expectantly.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For you are not a God who has pleasure in wickedness.</p>\n<p class=\"q2\">Evil can’t live with you.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 18:16–18",
+   "appointed_label": null,
+   "excerpt": "Proverbs 18:18",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> The lot settles disputes,</p>\n<p class=\"q2\">and keeps strong ones apart.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}
