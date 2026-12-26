@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-26",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 18,
+ "title": "Tuesday in the week of The Transfiguration",
+ "feast": null,
+ "orientation": "Reflecting on The Transfiguration",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 39:8–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 95",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 16:1–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 9:28–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 133",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:17–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 43:25–44:8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 74:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 1:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 79",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:17–19",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 39:8–26",
+   "appointed_label": null,
+   "excerpt": "Exodus 39:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> The other two ends of the two braided chains they put on the two settings, and put them on the shoulder straps of the ephod, in its front.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> They made two rings of gold, and put them on the two ends of the breastplate, on its edge, which was toward the side of the ephod inward.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> They made two more rings of gold, and put them on the two shoulder straps of the ephod underneath, in its front, close by its coupling, above the skillfully woven band of the ephod.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> They bound the breastplate by its rings to the rings of the ephod with a lace of blue, that it might be on the skillfully woven band of the ephod, and that the breastplate might not come loose from the ephod, as the LORD commanded Moses.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 1:1–12",
+   "appointed_label": null,
+   "excerpt": "Romans 1:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> who was declared to be the Son of God with power according to the Spirit of holiness, by the resurrection from the dead, Jesus Christ our Lord,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> through whom we received grace and apostleship for obedience of faith among all the nations for his name’s sake;</p>\n<p class=\"p\"><sup class=\"v\">6</sup> among whom you are also called to belong to Jesus Christ;</p>\n<p class=\"p\"><sup class=\"v\">7</sup> to all who are in Rome, beloved of God, called to be saints: Grace to you and peace from God our Father and the Lord Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> First, I thank my God through Jesus Christ for all of you, that your faith is proclaimed throughout the whole world.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 16:1–11",
+   "appointed_label": null,
+   "excerpt": "Matthew 16:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> The disciples came to the other side and had forgotten to take bread.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Jesus said to them, “Take heed and beware of the yeast of the Pharisees and Sadducees.”</p>\n<p class=\"p\"><sup class=\"v\">7</sup> They reasoned among themselves, saying, “We brought no bread.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Jesus, perceiving it, said, “Why do you reason among yourselves, you of little faith, because you have brought no bread?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 95",
+   "appointed_label": null,
+   "excerpt": "Psalm 95:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Oh come, let’s sing to the LORD.</p>\n<p class=\"q2\">Let’s shout aloud to the rock of our salvation!</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Let’s come before his presence with thanksgiving.</p>\n<p class=\"q2\">Let’s extol him with songs!</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For the LORD is a great God,</p>\n<p class=\"q2\">a great King above all gods.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> In his hand are the deep places of the earth.</p>\n<p class=\"q2\">The heights of the mountains are also his.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 13:17–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 13:19",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> Longing fulfilled is sweet to the soul,</p>\n<p class=\"q2\">but fools detest turning from evil.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

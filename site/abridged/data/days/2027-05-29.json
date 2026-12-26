@@ -1,0 +1,138 @@
+{
+ "date": "2027-05-29",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 35,
+ "title": "Saturday in the week of Trinity Sunday",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 1 — The Harvest Is Plentiful",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 66:18–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 52; 53",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 2:1–4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 86",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:1–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 66:18–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 100",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 2:1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 9:9–13, 35–10:8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 66:18–21",
+   "appointed_label": null,
+   "excerpt": "Isaiah 66:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> “For I know their works and their thoughts. The time comes that I will gather all nations and languages, and they will come, and will see my glory.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> “I will set a sign among them, and I will send those who escape of them to the nations, to Tarshish, Pul, and Lud, who draw the bow, to Tubal and Javan, to far-away islands, who have not heard my fame, nor have seen my glory; and they shall declare my glory among the nations.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> They shall bring all your brothers out of all the nations for an offering to the LORD, on horses, in chariots, in litters, on mules, and on camels, to my holy mountain Jerusalem, says the LORD, as the children of Israel bring their offering in a clean vessel into the LORD’s house.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Of them I will also select priests and Levites,” says the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 2:1–4",
+   "appointed_label": null,
+   "excerpt": "Hebrews 2:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Therefore we ought to pay greater attention to the things that were heard, lest perhaps we drift away.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> For if the word spoken through angels proved steadfast, and every transgression and disobedience received a just penalty,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> how will we escape if we neglect so great a salvation—which at the first having been spoken through the Lord, was confirmed to us by those who heard,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> God also testifying with them, both by signs and wonders, by various works of power, and by gifts of the Holy Spirit, according to his own will?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 9:9–13, 35–10:8",
+   "appointed_label": null,
+   "excerpt": "Matthew 9:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> Jesus went about all the cities and the villages, teaching in their synagogues and preaching the Good News of the Kingdom, and healing every disease and every sickness among the people.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> But when he saw the multitudes, he was moved with compassion for them because they were harassed and scattered, like sheep without a shepherd.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> Then he said to his disciples, “The harvest indeed is plentiful, but the laborers are few.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Pray therefore that the Lord of the harvest will send out laborers into his harvest.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 52; 53",
+   "appointed_label": null,
+   "excerpt": "Psalm 52:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> God will likewise destroy you forever.</p>\n<p class=\"q2\">He will take you up, and pluck you out of your tent,</p>\n<p class=\"q2\">and root you out of the land of the living. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">6</sup> The righteous also will see it, and fear,</p>\n<p class=\"q2\">and laugh at him, saying,</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> “Behold, this is the man who didn’t make God his strength,</p>\n<p class=\"q2\">but trusted in the abundance of his riches,</p>\n<p class=\"q2\">and strengthened himself in his wickedness.”</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> But as for me, I am like a green olive tree in God’s house.</p>\n<p class=\"q2\">I trust in God’s loving kindness forever and ever.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 52; 53); kept Psalm 52 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:1–3",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:3",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> Don’t be desirous of his dainties,</p>\n<p class=\"q2\">since they are deceitful food.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

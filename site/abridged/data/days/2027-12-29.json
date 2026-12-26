@@ -1,0 +1,144 @@
+{
+ "date": "2027-12-29",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 14,
+ "title": "Wednesday in the week of First Sunday after Christmas",
+ "feast": null,
+ "orientation": "Preparing for The Epiphany — Light to the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 44:18–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 76; 77:1–3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 18:28–41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "2 Timothy 1:9–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 22:1–10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:19–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 19:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 15:22–33",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:19–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 44:18–34",
+   "appointed_label": null,
+   "excerpt": "Genesis 44:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> Then Judah came near to him, and said, “Oh, my lord, please let your servant speak a word in my lord’s ears, and don’t let your anger burn against your servant; for you are even as Pharaoh.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> My lord asked his servants, saying, ‘Have you a father, or a brother?’</p>\n<p class=\"p\"><sup class=\"v\">20</sup> We said to my lord, ‘We have a father, an old man, and a child of his old age, a little one; and his brother is dead, and he alone is left of his mother; and his father loves him.’</p>\n<p class=\"p\"><sup class=\"v\">21</sup> You said to your servants, ‘Bring him down to me, that I may set my eyes on him.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 15:22–33",
+   "appointed_label": null,
+   "excerpt": "Romans 15:29–33",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> I know that when I come to you, I will come in the fullness of the blessing of the Good News of Christ.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Now I beg you, brothers, by our Lord Jesus Christ and by the love of the Spirit, that you strive together with me in your prayers to God for me,</p>\n<p class=\"p\"><sup class=\"v\">31</sup> that I may be delivered from those who are disobedient in Judea, and that my service which I have for Jerusalem may be acceptable to the saints,</p>\n<p class=\"p\"><sup class=\"v\">32</sup> that I may come to you in joy through the will of God, and together with you, find rest.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> Now the God of peace be with you all. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 18:28–41",
+   "appointed_label": null,
+   "excerpt": "Luke 18:37–40",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">37</sup> They told him that Jesus of Nazareth was passing by.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> He cried out, “Jesus, you son of David, have mercy on me!”</p>\n<p class=\"p\"><sup class=\"v\">39</sup> Those who led the way rebuked him, that he should be quiet; but he cried out all the more, “You son of David, have mercy on me!”</p>\n<p class=\"p\"><sup class=\"v\">40</sup> Standing still, Jesus commanded him to be brought to him. When he had come near, he asked him,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 76; 77:1–3",
+   "appointed_label": null,
+   "excerpt": "Psalm 76:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"q2\"><sup class=\"v\">9</sup> when God arose to judgment,</p>\n<p class=\"q2\">to save all the afflicted ones of the earth. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Surely the wrath of man praises you.</p>\n<p class=\"q2\">The survivors of your wrath are restrained.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Make vows to the LORD your God, and fulfill them!</p>\n<p class=\"q2\">Let all of his neighbors bring presents to him who is to be feared.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> He will cut off the spirit of princes.</p>\n<p class=\"q2\">He is feared by the kings of the earth.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 76; 77:1–3); kept Psalm 76 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:19–20",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:20",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> Those who are perverse in heart are an abomination to the LORD,</p>\n<p class=\"q2\">but those whose ways are blameless are his delight.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

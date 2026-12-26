@@ -1,0 +1,149 @@
+{
+ "date": "2027-11-18",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 8,
+ "title": "Thursday in the week of Thanksgiving",
+ "feast": null,
+ "orientation": "Preparing for Christ the King — The King of Truth; the Consummate Ingathering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 31:17–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 9:60–10:12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 28:18–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 103",
+   "label": "Psalm 103 (Thanksgiving week)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:12–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 8:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 49:14–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 3:27–4:8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Acts 1:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 32",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:12–15",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 31:17–30",
+   "appointed_label": null,
+   "excerpt": "Genesis 31:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> So he fled with all that he had. He rose up, passed over the River, and set his face toward the mountain of Gilead.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Laban was told on the third day that Jacob had fled.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> He took his relatives with him, and pursued him seven days’ journey. He overtook him in the mountain of Gilead.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> God came to Laban the Syrian in a dream of the night, and said to him, “Be careful that you don’t speak to Jacob either good or bad.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 3:27–4:8",
+   "appointed_label": null,
+   "excerpt": "Romans 4:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> For if Abraham was justified by works, he has something to boast about, but not toward God.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For what does the Scripture say? “Abraham believed God, and it was accounted to him for righteousness.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Now to him who works, the reward is not counted as grace, but as something owed.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But to him who doesn’t work, but believes in him who justifies the ungodly, his faith is accounted for righteousness.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Even as David also pronounces blessing on the man to whom God counts righteousness apart from works:</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 9:60–10:12",
+   "appointed_label": null,
+   "excerpt": "Luke 9:60–62",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">60</sup> But Jesus said to him, “Leave the dead to bury their own dead, but you go and announce God’s Kingdom.”</p>\n<p class=\"p\"><sup class=\"v\">61</sup> Another also said, “I want to follow you, Lord, but first allow me to say good-bye to those who are at my house.”</p>\n<p class=\"p\"><sup class=\"v\">62</sup> But Jesus said to him, “No one, having put his hand to the plow and looking back, is fit for God’s Kingdom.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 45",
+   "appointed_label": null,
+   "excerpt": "Psalm 45:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> My heart overflows with a noble theme.</p>\n<p class=\"q2\">I recite my verses for the king.</p>\n<p class=\"q2\">My tongue is like the pen of a skillful writer.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> You are the most excellent of the sons of men.</p>\n<p class=\"q2\">Grace has anointed your lips,</p>\n<p class=\"q2\">therefore God has blessed you forever.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Strap your sword on your thigh, O mighty one,</p>\n<p class=\"q2\">in your splendor and your majesty.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> In your majesty ride on victoriously on behalf of truth, humility, and righteousness.</p>\n<p class=\"q2\">Let your right hand display awesome deeds.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Your arrows are sharp.</p>\n<p class=\"q2\">The nations fall under you, with arrows in the heart of the king’s enemies.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 7:12–15",
+   "appointed_label": null,
+   "excerpt": "Proverbs 7:15",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">15</sup> Therefore I came out to meet you,</p>\n<p class=\"q2\">to diligently seek your face,</p>\n<p class=\"q2\">and I have found you.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,152 @@
+{
+ "date": "2027-08-30",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 49,
+ "title": "Monday in the week of Elul 1",
+ "feast": null,
+ "orientation": "Reflecting on Elul 1 — The Labourers in the Vineyard",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 10:36–11:6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 120; 121",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 18:15–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 17:17–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 46",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 5:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 18:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "2 Peter 1:16–2:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 23:43–44",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 116",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 10:36–11:6",
+   "appointed_label": null,
+   "excerpt": "Joshua 10:39–42",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> He took it, with its king and all its cities. They struck them with the edge of the sword, and utterly destroyed all the souls who were in it. He left no one remaining. As he had done to Hebron, so he did to Debir, and to its king; as he had done also to Libnah, and to its king.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> So Joshua struck all the land, the hill country, the South, the lowland, the slopes, and all their kings. He left no one remaining, but he utterly destroyed all that breathed, as the LORD, the God of Israel, commanded.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Joshua struck them from Kadesh Barnea even to Gaza, and all the country of Goshen, even to Gibeon.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> Joshua took all these kings and their land at one time because the LORD, the God of Israel, fought for Israel.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "2 Peter 1:16–2:3",
+   "appointed_label": null,
+   "excerpt": "2 Peter 1:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> For we didn’t follow cunningly devised fables when we made known to you the power and coming of our Lord Jesus Christ, but we were eyewitnesses of his majesty.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For he received from God the Father honor and glory when the voice came to him from the Majestic Glory, “This is my beloved Son, in whom I am well pleased.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> We heard this voice come out of heaven when we were with him on the holy mountain.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> We have the more sure word of prophecy; and you do well that you heed it as to a lamp shining in a dark place, until the day dawns and the morning star arises in your hearts,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 18:15–30",
+   "appointed_label": null,
+   "excerpt": "Luke 18:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> Jesus summoned them, saying, “Allow the little children to come to me, and don’t hinder them, for God’s Kingdom belongs to such as these.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Most certainly, I tell you, whoever doesn’t receive God’s Kingdom like a little child, he will in no way enter into it.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> A certain ruler asked him, saying, “Good Teacher, what shall I do to inherit eternal life?”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Jesus asked him, “Why do you call me good? No one is good, except one: God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 120; 121",
+   "appointed_label": null,
+   "excerpt": "Psalm 120:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> In my distress, I cried to the LORD.</p>\n<p class=\"q2\">He answered me.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Deliver my soul, LORD, from lying lips,</p>\n<p class=\"q2\">from a deceitful tongue.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> What will be given to you, and what will be done more to you,</p>\n<p class=\"q2\">you deceitful tongue?</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Sharp arrows of the mighty,</p>\n<p class=\"q2\">with coals of juniper.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 120; 121); kept Psalm 120 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 30:4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 30:4",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> Who has ascended up into heaven, and descended?</p>\n<p class=\"q2\">Who has gathered the wind in his fists?</p>\n<p class=\"q2\">Who has bound the waters in his garment?</p>\n<p class=\"q2\">Who has established all the ends of the earth?</p>\n<p class=\"q2\">What is his name, and what is his son’s name, if you know?</p>",
+   "notes": [
+    "appointed Proverbs reading is a single verse; kept that verse"
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

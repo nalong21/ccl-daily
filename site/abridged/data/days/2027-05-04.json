@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-04",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 32,
+ "title": "Tuesday in the week of Easter 6",
+ "feast": null,
+ "orientation": "Reflecting on Easter 6 — I Will Not Leave You Comfortless",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 3:3–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 9:35–10:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 80",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:5–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 6:4–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 106:20–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 8:24–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 4:22–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 39",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:5–6",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 3:3–21",
+   "appointed_label": null,
+   "excerpt": "Numbers 3:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">12</sup> “Behold, I have taken the Levites from among the children of Israel instead of all the firstborn who open the womb among the children of Israel; and the Levites shall be mine,</p>\n<p class=\"p\"><sup class=\"v\">13</sup> for all the firstborn are mine. On the day that I struck down all the firstborn in the land of Egypt I made holy to me all the firstborn in Israel, both man and animal. They shall be mine. I am the LORD.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> The LORD spoke to Moses in the wilderness of Sinai, saying,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 9:35–10:10",
+   "appointed_label": null,
+   "excerpt": "John 9:35–39",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> Jesus heard that they had thrown him out, and finding him, he said, “Do you believe in the Son of God?”</p>\n<p class=\"p\"><sup class=\"v\">36</sup> He answered, “Who is he, Lord, that I may believe in him?”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> Jesus said to him, “You have both seen him, and it is he who speaks with you.”</p>\n<p class=\"p\"><sup class=\"v\">38</sup> He said, “Lord, I believe!” and he worshiped him.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> Jesus said, “I came into this world for judgment, that those who don’t see may see; and that those who see may become blind.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 32",
+   "appointed_label": null,
+   "excerpt": "Psalm 32:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> Blessed is the man to whom the LORD doesn’t impute iniquity,</p>\n<p class=\"q2\">in whose spirit there is no deceit.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> When I kept silence, my bones wasted away through my groaning all day long.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For day and night your hand was heavy on me.</p>\n<p class=\"q2\">My strength was sapped in the heat of summer. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">5</sup> I acknowledged my sin to you.</p>\n<p class=\"q2\">I didn’t hide my iniquity.</p>\n<p class=\"q1\">I said, I will confess my transgressions to the LORD,</p>\n<p class=\"q2\">and you forgave the iniquity of my sin. <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:5–6",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:6",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> Getting treasures by a lying tongue</p>\n<p class=\"q2\">is a fleeting vapor for those who seek death.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 8:24–34, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

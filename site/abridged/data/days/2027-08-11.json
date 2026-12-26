@@ -1,0 +1,136 @@
+{
+ "date": "2027-08-11",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 46,
+ "title": "Wednesday in the week of After Pentecost 11",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 12 — Where Two or Three Gather",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 4:17–5:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 106:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 12:49–13:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Corinthians 5:3–4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 41",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:17–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 7:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 9:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 28:17–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 15",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:17–18",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 4:17–5:8",
+   "appointed_label": null,
+   "excerpt": "Joshua 5:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> When all the kings of the Amorites, who were beyond the Jordan westward, and all the kings of the Canaanites, who were by the sea, heard how the LORD had dried up the waters of the Jordan from before the children of Israel until we had crossed over, their heart melted, and there was no more spirit in them, because of the children of Israel.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> At that time, the LORD said to Joshua, “Make flint knives, and circumcise again the sons of Israel the second time.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Joshua made himself flint knives, and circumcised the sons of Israel at the hill of the foreskins.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> This is the reason Joshua circumcised them: all the people who came out of Egypt, who were males, even all the men of war, died in the wilderness along the way, after they came out of Egypt.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 12:49–13:5",
+   "appointed_label": null,
+   "excerpt": "Luke 12:49–52",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">49</sup> “I came to throw fire on the earth. I wish it were already kindled.</p>\n<p class=\"p\"><sup class=\"v\">50</sup> But I have a baptism to be baptized with, and how distressed I am until it is accomplished!</p>\n<p class=\"p\"><sup class=\"v\">51</sup> Do you think that I have come to give peace on the earth? I tell you, no, but rather division.</p>\n<p class=\"p\"><sup class=\"v\">52</sup> For from now on, there will be five in one house divided, three against two, and two against three.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 106:1–15",
+   "appointed_label": null,
+   "excerpt": "Psalm 106:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD!</p>\n<p class=\"q2\">Give thanks to the LORD, for he is good,</p>\n<p class=\"q2\">for his loving kindness endures forever.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Who can utter the mighty acts of the LORD,</p>\n<p class=\"q2\">or fully declare all his praise?</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Blessed are those who keep justice.</p>\n<p class=\"q2\">Blessed is one who does what is right at all times.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Remember me, LORD, with the favor that you show to your people.</p>\n<p class=\"q2\">Visit me with your salvation,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 28:17–18",
+   "appointed_label": null,
+   "excerpt": "Proverbs 28:18",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> Whoever walks blamelessly is kept safe;</p>\n<p class=\"q2\">but one with perverse ways will fall suddenly.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 28:17–22, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

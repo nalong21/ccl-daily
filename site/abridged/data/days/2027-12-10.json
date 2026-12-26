@@ -1,0 +1,143 @@
+{
+ "date": "2027-12-10",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 11,
+ "title": "Friday in the week of Advent II",
+ "feast": null,
+ "orientation": "Preparing for Advent III — A Witness to the Light",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 38:25–39:7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 64",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 13:34–14:11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 3:15–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:6–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 14:10–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 59:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 10:5–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:6–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 38:25–39:7",
+   "appointed_label": null,
+   "excerpt": "Genesis 39:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> The LORD was with Joseph, and he was a prosperous man. He was in the house of his master the Egyptian.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> His master saw that the LORD was with him, and that the LORD made all that he did prosper in his hand.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Joseph found favor in his sight. He ministered to him, and Potiphar made him overseer over his house, and all that he had he put into his hand.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> From the time that he made him overseer in his house, and over all that he had, the LORD blessed the Egyptian’s house for Joseph’s sake. The LORD’s blessing was on all that he had, in the house and in the field.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 10:5–15",
+   "appointed_label": null,
+   "excerpt": "Romans 10:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> But the righteousness which is of faith says this, “Don’t say in your heart, ‘Who will ascend into heaven?’ (that is, to bring Christ down);</p>\n<p class=\"p\"><sup class=\"v\">7</sup> or, ‘Who will descend into the abyss?’ (that is, to bring Christ up from the dead.)”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> But what does it say? “The word is near you, in your mouth and in your heart;” that is, the word of faith which we preach:</p>\n<p class=\"p\"><sup class=\"v\">9</sup> that if you will confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 13:34–14:11",
+   "appointed_label": null,
+   "excerpt": "Luke 14:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> When he went into the house of one of the rulers of the Pharisees on a Sabbath to eat bread, they were watching him.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Behold, a certain man who had dropsy was in front of him.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Jesus, answering, spoke to the lawyers and Pharisees, saying, “Is it lawful to heal on the Sabbath?”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But they were silent.</p>\n<p class=\"p\">He took him, and healed him, and let him go.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 64",
+   "appointed_label": null,
+   "excerpt": "Psalm 64:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> But God will shoot at them.</p>\n<p class=\"q2\">They will be suddenly struck down with an arrow.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Their own tongues shall ruin them.</p>\n<p class=\"q2\">All who see them will shake their heads.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> All mankind shall be afraid.</p>\n<p class=\"q2\">They shall declare the work of God,</p>\n<p class=\"q2\">and shall wisely ponder what he has done.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> The righteous shall be glad in the LORD,</p>\n<p class=\"q2\">and shall take refuge in him.</p>\n<p class=\"q2\">All the upright in heart shall praise him!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 10:6–8",
+   "appointed_label": null,
+   "excerpt": "Proverbs 10:8",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> The wise in heart accept commandments,</p>\n<p class=\"q2\">but a chattering fool will fall.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

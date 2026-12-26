@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-17",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 21,
+ "title": "Wednesday in the week of Lent 1",
+ "feast": null,
+ "orientation": "Preparing for Lent 2 — The Sin Offering: Sin's Reach",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 7:1–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 109:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 21:18–27",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 94",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:12–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 79",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 7:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 88",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:8–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 7:1–18",
+   "appointed_label": null,
+   "excerpt": "Leviticus 7:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> and the priest shall burn them on the altar for an offering made by fire to the LORD: it is a trespass offering.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Every male among the priests may eat of it. It shall be eaten in a holy place. It is most holy.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> “‘As is the sin offering, so is the trespass offering; there is one law for them. The priest who makes atonement with them shall have it.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> The priest who offers any man’s burnt offering shall have for himself the skin of the burnt offering which he has offered.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Every meal offering that is baked in the oven, and all that is prepared in the pan and on the griddle, shall be the priest’s who offers it.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 7:1–12",
+   "appointed_label": null,
+   "excerpt": "Romans 7:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> What shall we say then? Is the law sin? May it never be! However, I wouldn’t have known sin except through the law. For I wouldn’t have known coveting unless the law had said, “You shall not covet.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> But sin, finding occasion through the commandment, produced in me all kinds of coveting. For apart from the law, sin is dead.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> I was alive apart from the law once, but when the commandment came, sin revived and I died.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The commandment which was for life, this I found to be for death;</p>\n<p class=\"p\"><sup class=\"v\">11</sup> for sin, finding occasion through the commandment, deceived me, and through it killed me.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 21:18–27",
+   "appointed_label": null,
+   "excerpt": "Matthew 21:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Jesus answered them, “Most certainly I tell you, if you have faith and don’t doubt, you will not only do what was done to the fig tree, but even if you told this mountain, ‘Be taken up and cast into the sea,’ it would be done.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> All things, whatever you ask in prayer, believing, you will receive.”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> When he had come into the temple, the chief priests and the elders of the people came to him as he was teaching, and said, “By what authority do you do these things? Who gave you this authority?”</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Jesus answered them, “I also will ask you one question, which if you tell me, I likewise will tell you by what authority I do these things.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 109:1–16",
+   "appointed_label": null,
+   "excerpt": "Psalm 109:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> Let there be no one to extend kindness to him,</p>\n<p class=\"q2\">neither let there be anyone to have pity on his fatherless children.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> Let his posterity be cut off.</p>\n<p class=\"q2\">In the generation following let their name be blotted out.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> Let the iniquity of his fathers be remembered by the LORD.</p>\n<p class=\"q2\">Don’t let the sin of his mother be blotted out.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> Let them be before the LORD continually,</p>\n<p class=\"q2\">that he may cut off their memory from the earth;</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:8–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> The way of the wicked is an abomination to the LORD,</p>\n<p class=\"q2\">but he loves him who follows after righteousness.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

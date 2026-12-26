@@ -1,0 +1,136 @@
+{
+ "date": "2027-04-15",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 29,
+ "title": "Thursday in the week of Easter 3",
+ "feast": null,
+ "orientation": "Preparing for Easter 4 — Good Shepherd Sunday",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 23:39–24:9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 18:35–50",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 5:39–6:9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 10:11–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 19",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:22–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Song of Songs 8:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 102:20–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 4:32–5:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 139:1–12",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:22–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 23:39–24:9",
+   "appointed_label": null,
+   "excerpt": "Leviticus 23:39–43",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> “‘So on the fifteenth day of the seventh month, when you have gathered in the fruits of the land, you shall keep the feast of the LORD seven days. On the first day shall be a solemn rest, and on the eighth day shall be a solemn rest.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> You shall take on the first day the fruit of majestic trees, branches of palm trees, and boughs of thick trees, and willows of the brook; and you shall rejoice before the LORD your God seven days.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> You shall keep it as a feast to the LORD seven days in the year. It is a statute forever throughout your generations. You shall keep it in the seventh month.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> You shall dwell in temporary shelters for seven days. All who are native-born in Israel shall dwell in temporary shelters,</p>\n<p class=\"p\"><sup class=\"v\">43</sup> that your generations may know that I made the children of Israel to dwell in temporary shelters when I brought them out of the land of Egypt. I am the LORD your God.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 5:39–6:9",
+   "appointed_label": null,
+   "excerpt": "John 6:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After these things, Jesus went away to the other side of the sea of Galilee, which is also called the Sea of Tiberias.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> A great multitude followed him, because they saw his signs which he did on those who were sick.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Jesus went up into the mountain, and he sat there with his disciples.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Now the Passover, the feast of the Jews, was at hand.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Jesus therefore, lifting up his eyes and seeing that a great multitude was coming to him, said to Philip, “Where are we to buy bread, that these may eat?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 18:35–50",
+   "appointed_label": null,
+   "excerpt": "Psalm 18:46–49",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">46</sup> The LORD lives! Blessed be my rock.</p>\n<p class=\"q2\">Exalted be the God of my salvation,</p>\n<p class=\"q1\"><sup class=\"v\">47</sup> even the God who executes vengeance for me,</p>\n<p class=\"q2\">and subdues peoples under me.</p>\n<p class=\"q1\"><sup class=\"v\">48</sup> He rescues me from my enemies.</p>\n<p class=\"q2\">Yes, you lift me up above those who rise up against me.</p>\n<p class=\"q2\">You deliver me from the violent man.</p>\n<p class=\"q1\"><sup class=\"v\">49</sup> Therefore I will give thanks to you, LORD, among the nations,</p>\n<p class=\"q2\">and will sing praises to your name.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 19:22–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 19:23",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> The fear of the LORD leads to life, then contentment;</p>\n<p class=\"q2\">he rests and will not be touched by trouble.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 4:32–5:4, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

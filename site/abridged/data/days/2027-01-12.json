@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-12",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 16,
+ "title": "Tuesday in the week of Baptism of the Lord",
+ "feast": null,
+ "orientation": "Reflecting on Baptism of the Lord — Beloved Son",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 34:4–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 86",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 12:46–13:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:33–48",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:13–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 40:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 69:27–36",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Galatians 3:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:49–64",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:13–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 34:4–18",
+   "appointed_label": null,
+   "excerpt": "Exodus 34:6–10",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> The LORD passed by before him, and proclaimed, “The LORD! The LORD, a merciful and gracious God, slow to anger, and abundant in loving kindness and truth,</p>\n<p class=\"p\"><sup class=\"v\">7</sup> keeping loving kindness for thousands, forgiving iniquity and disobedience and sin; and who will by no means clear the guilty, visiting the iniquity of the fathers on the children, and on the children’s children, on the third and on the fourth generation.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Moses hurried and bowed his head toward the earth, and worshiped.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> He said, “If now I have found favor in your sight, Lord, please let the Lord go among us, even though this is a stiff-necked people; pardon our iniquity and our sin, and take us for your inheritance.”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> He said, “Behold, I make a covenant: before all your people I will do marvels, such as have not been worked in all the earth, nor in any nation; and all the people among whom you are shall see the work of the LORD; for it is an awesome thing that I do with you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Galatians 3:1–12",
+   "appointed_label": null,
+   "excerpt": "Galatians 3:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Foolish Galatians, who has bewitched you not to obey the truth, before whose eyes Jesus Christ was openly portrayed among you as crucified?</p>\n<p class=\"p\"><sup class=\"v\">2</sup> I just want to learn this from you: Did you receive the Spirit by the works of the law, or by hearing of faith?</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Are you so foolish? Having begun in the Spirit, are you now completed in the flesh?</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Did you suffer so many things in vain, if it is indeed in vain?</p>\n<p class=\"p\"><sup class=\"v\">5</sup> He therefore who supplies the Spirit to you and does miracles among you, does he do it by the works of the law, or by hearing of faith?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 12:46–13:10",
+   "appointed_label": null,
+   "excerpt": "Matthew 13:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> On that day Jesus went out of the house and sat by the seaside.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Great multitudes gathered to him, so that he entered into a boat and sat; and all the multitude stood on the beach.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> He spoke to them many things in parables, saying, “Behold, a farmer went out to sow.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> As he sowed, some seeds fell by the roadside, and the birds came and devoured them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 86",
+   "appointed_label": null,
+   "excerpt": "Psalm 86:8–12",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> There is no one like you among the gods, Lord,</p>\n<p class=\"q2\">nor any deeds like your deeds.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> All nations you have made will come and worship before you, Lord.</p>\n<p class=\"q2\">They shall glorify your name.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> For you are great, and do wondrous things.</p>\n<p class=\"q2\">You are God alone.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Teach me your way, LORD.</p>\n<p class=\"q2\">I will walk in your truth.</p>\n<p class=\"q2\">Make my heart undivided to fear your name.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> I will praise you, Lord my God, with my whole heart.</p>\n<p class=\"q2\">I will glorify your name forever more.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 12:13–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 12:14",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> A man shall be satisfied with good by the fruit of his mouth.</p>\n<p class=\"q2\">The work of a man’s hands shall be rewarded to him.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

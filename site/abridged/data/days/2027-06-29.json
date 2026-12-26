@@ -1,0 +1,142 @@
+{
+ "date": "2027-06-29",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 40,
+ "title": "Tuesday in the week of After Pentecost 5",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 5 — Wheat and Tares",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 21:35–22:14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 75",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 4:16–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Corinthians 3:3–5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 45",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:6–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 7:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 136:1–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 19:35–20:6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Galatians 5:19–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 90",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:6–7",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 21:35–22:14",
+   "appointed_label": null,
+   "excerpt": "Numbers 22:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> The elders of Moab and the elders of Midian departed with the rewards of divination in their hand. They came to Balaam, and spoke to him the words of Balak.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He said to them, “Lodge here this night, and I will bring you word again, as the LORD shall speak to me.” The princes of Moab stayed with Balaam.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> God came to Balaam, and said, “Who are these men with you?”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Balaam said to God, “Balak the son of Zippor, king of Moab, has said to me,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 4:16–30",
+   "appointed_label": null,
+   "excerpt": "Luke 4:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> He came to Nazareth, where he had been brought up. He entered, as was his custom, into the synagogue on the Sabbath day, and stood up to read.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> The book of the prophet Isaiah was handed to him. He opened the book, and found the place where it was written,</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> “The Spirit of the Lord is on me,</p>\n<p class=\"q2\">because he has anointed me to preach good news to the poor.</p>\n<p class=\"q1\">He has sent me to heal the broken hearted,</p>\n<p class=\"q2\">to proclaim release to the captives,</p>\n<p class=\"q2\">recovering of sight to the blind,</p>\n<p class=\"q2\">to deliver those who are crushed,</p>\n<p class=\"q2\"><sup class=\"v\">19</sup> and to proclaim the acceptable year of the Lord.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 75",
+   "appointed_label": null,
+   "excerpt": "Psalm 75:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> For neither from the east, nor from the west,</p>\n<p class=\"q2\">nor yet from the south, comes exaltation.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> But God is the judge.</p>\n<p class=\"q2\">He puts down one, and lifts up another.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> For in the LORD’s hand there is a cup,</p>\n<p class=\"q2\">full of foaming wine mixed with spices.</p>\n<p class=\"q1\">He pours it out.</p>\n<p class=\"q2\">Indeed the wicked of the earth drink and drink it to its very dregs.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> But I will declare this forever:</p>\n<p class=\"q2\">I will sing praises to the God of Jacob.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:6–7",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:7",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> for it is better that it be said to you, “Come up here,”</p>\n<p class=\"q2\">than that you should be put lower in the presence of the prince,</p>\n<p class=\"q2\">whom your eyes have seen.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 19:35–20:6, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,130 @@
+{
+ "date": "2027-06-01",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 36,
+ "title": "Tuesday in the week of After Pentecost 1",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 1 — The Harvest Is Plentiful",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 11:35–12:14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 55:8–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 18:10–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 6",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:6–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Joel 2:16–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 118:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 13:34–45",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 65",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:6–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 11:35–12:14",
+   "appointed_label": null,
+   "excerpt": "Numbers 12:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> Aaron said to Moses, “Oh, my lord, please don’t count this sin against us, in which we have done foolishly, and in which we have sinned.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Let her not, I pray, be as one dead, of whom the flesh is half consumed when he comes out of his mother’s womb.”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Moses cried to the LORD, saying, “Heal her, God, I beg you!”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> The LORD said to Moses, “If her father had but spit in her face, shouldn’t she be ashamed seven days? Let her be shut up outside of the camp seven days, and after that she shall be brought in again.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 18:10–25",
+   "appointed_label": null,
+   "excerpt": "John 18:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> The high priest therefore asked Jesus about his disciples and about his teaching.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Jesus answered him, “I spoke openly to the world. I always taught in synagogues and in the temple, where the Jews always meet. I said nothing in secret.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Why do you ask me? Ask those who have heard me what I said to them. Behold, they know the things which I said.”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> When he had said this, one of the officers standing by slapped Jesus with his hand, saying, “Do you answer the high priest like that?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 55:8–23",
+   "appointed_label": null,
+   "excerpt": "Psalm 55:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> But it was you, a man like me,</p>\n<p class=\"q2\">my companion, and my familiar friend.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> We took sweet fellowship together.</p>\n<p class=\"q2\">We walked in God’s house with company.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> Let death come suddenly on them.</p>\n<p class=\"q2\">Let them go down alive into Sheol.</p>\n<p class=\"q2\">For wickedness is among them, in their dwelling.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> As for me, I will call on God.</p>\n<p class=\"q2\">The LORD will save me.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:6–8",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:8",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> You will vomit up the morsel which you have eaten</p>\n<p class=\"q2\">and waste your pleasant words.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 13:34–45, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

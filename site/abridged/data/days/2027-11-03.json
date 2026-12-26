@@ -1,0 +1,149 @@
+{
+ "date": "2027-11-03",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 6,
+ "title": "Wednesday in the week of All Saints",
+ "feast": null,
+ "orientation": "Preparing for The Temple Thrown Down",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 26:28–27:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 7:36–48",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 9:8–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 6",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:16–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 4:22–31",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 41",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 4:11–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Corinthians 15:24–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 52",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:16–19",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 26:28–27:10",
+   "appointed_label": null,
+   "excerpt": "Genesis 26:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> They said, “We saw plainly that the LORD was with you. We said, ‘Let there now be an oath between us, even between us and you, and let’s make a covenant with you,</p>\n<p class=\"p\"><sup class=\"v\">29</sup> that you will do us no harm, as we have not touched you, and as we have done to you nothing but good, and have sent you away in peace.’ You are now the blessed of the LORD.”</p>\n<p class=\"p\"><sup class=\"v\">30</sup> He made them a feast, and they ate and drank.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> They rose up some time in the morning, and swore an oath to one another. Isaac sent them away, and they departed from him in peace.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 4:11–17",
+   "appointed_label": null,
+   "excerpt": "James 4:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> Only one is the lawgiver, who is able to save and to destroy. But who are you to judge another?</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Come now, you who say, “Today or tomorrow let’s go into this city and spend a year there, trade, and make a profit.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Yet you don’t know what your life will be like tomorrow. For what is your life? For you are a vapor that appears for a little time and then vanishes away.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For you ought to say, “If the Lord wills, we will both live, and do this or that.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 7:36–48",
+   "appointed_label": null,
+   "excerpt": "Luke 7:37–40",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">37</sup> Behold, a woman in the city who was a sinner, when she knew that he was reclining in the Pharisee’s house, brought an alabaster jar of ointment.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Standing behind at his feet weeping, she began to wet his feet with her tears, and she wiped them with the hair of her head, kissed his feet, and anointed them with the ointment.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> Now when the Pharisee who had invited him saw it, he said to himself, “This man, if he were a prophet, would have perceived who and what kind of woman this is who touches him, that she is a sinner.”</p>\n<p class=\"p\"><sup class=\"v\">40</sup> Jesus answered him, “Simon, I have something to tell you.”</p>\n<p class=\"p\">He said, “Teacher, say on.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 34",
+   "appointed_label": null,
+   "excerpt": "Psalm 34:6–10",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> This poor man cried, and the LORD heard him,</p>\n<p class=\"q2\">and saved him out of all his troubles.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> The LORD’s angel encamps around those who fear him,</p>\n<p class=\"q2\">and delivers them.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Oh taste and see that the LORD is good.</p>\n<p class=\"q2\">Blessed is the man who takes refuge in him.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Oh fear the LORD, you his saints,</p>\n<p class=\"q2\">for there is no lack with those who fear him.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> The young lions do lack, and suffer hunger,</p>\n<p class=\"q2\">but those who seek the LORD shall not lack any good thing.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 5:16–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 5:19",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> A loving doe and a graceful deer—</p>\n<p class=\"q2\">let her breasts satisfy you at all times.</p>\n<p class=\"q2\">Be captivated always with her love.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

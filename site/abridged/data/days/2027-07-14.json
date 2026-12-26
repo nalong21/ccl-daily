@@ -1,0 +1,136 @@
+{
+ "date": "2027-07-14",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 42,
+ "title": "Wednesday in the week of After Pentecost 7",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 8 — I AM: The Burning Bush and the Sea",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 28:26–29:11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 85",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 7:44–8:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Acts 7:30–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 25:12–22",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jonah 1:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 144:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 22:23–23:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 77",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:8–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 28:26–29:11",
+   "appointed_label": null,
+   "excerpt": "Numbers 28:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> “‘Also in the day of the first fruits, when you offer a new meal offering to the LORD in your feast of weeks, you shall have a holy convocation. You shall do no regular work;</p>\n<p class=\"p\"><sup class=\"v\">27</sup> but you shall offer a burnt offering for a pleasant aroma to the LORD: two young bulls, one ram, seven male lambs a year old;</p>\n<p class=\"p\"><sup class=\"v\">28</sup> and their meal offering, fine flour mixed with oil, three tenths for each bull, two tenths for the one ram,</p>\n<p class=\"p\"><sup class=\"v\">29</sup> one tenth for every lamb of the seven lambs;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 7:44–8:10",
+   "appointed_label": null,
+   "excerpt": "Luke 8:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Soon afterwards, he went about through cities and villages, preaching and bringing the good news of God’s Kingdom. With him were the twelve,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> and certain women who had been healed of evil spirits and infirmities: Mary who was called Magdalene, from whom seven demons had gone out;</p>\n<p class=\"p\"><sup class=\"v\">3</sup> and Joanna, the wife of Chuzas, Herod’s steward; Susanna; and many others who served them from their possessions.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> When a great multitude came together and people from every city were coming to him, he spoke by a parable:</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 85",
+   "appointed_label": null,
+   "excerpt": "Psalm 85:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Will you be angry with us forever?</p>\n<p class=\"q2\">Will you draw out your anger to all generations?</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Won’t you revive us again,</p>\n<p class=\"q2\">that your people may rejoice in you?</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Show us your loving kindness, LORD.</p>\n<p class=\"q2\">Grant us your salvation.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> I will hear what God, the LORD, will speak,</p>\n<p class=\"q2\">for he will speak peace to his people, his saints;</p>\n<p class=\"q2\">but let them not turn again to folly.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 26:8–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 26:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Like a thorn bush that goes into the hand of a drunkard,</p>\n<p class=\"q2\">so is a parable in the mouth of fools.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 22:23–23:2, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

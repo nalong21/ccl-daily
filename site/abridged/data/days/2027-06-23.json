@@ -1,0 +1,142 @@
+{
+ "date": "2027-06-23",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 39,
+ "title": "Wednesday in the week of After Pentecost 4",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 5 — Wheat and Tares",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 20:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 72",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 2:49–3:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 4:12–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 94",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:24–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 5:9–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 132:11–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 18:17–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 13:47–50",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 8",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:24–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 20:1–14",
+   "appointed_label": null,
+   "excerpt": "Numbers 20:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> The people quarreled with Moses, and spoke, saying, “We wish that we had died when our brothers died before the LORD!</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Why have you brought the LORD’s assembly into this wilderness, that we should die there, we and our animals?</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Why have you made us to come up out of Egypt, to bring us in to this evil place? It is no place of seed, or of figs, or of vines, or of pomegranates; neither is there any water to drink.”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Moses and Aaron went from the presence of the assembly to the door of the Tent of Meeting, and fell on their faces. The LORD’s glory appeared to them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 2:49–3:10",
+   "appointed_label": null,
+   "excerpt": "Luke 3:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> during the high priesthood of Annas and Caiaphas, the word of God came to John, the son of Zacharias, in the wilderness.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> He came into all the region around the Jordan, preaching the baptism of repentance for remission of sins.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> As it is written in the book of the words of Isaiah the prophet,</p>\n<p class=\"q1\">“The voice of one crying in the wilderness,</p>\n<p class=\"q2\">‘Make ready the way of the Lord.</p>\n<p class=\"q1\">Make his paths straight.</p>\n<p class=\"q2\"><sup class=\"v\">5</sup> Every valley will be filled.</p>\n<p class=\"q1\">Every mountain and hill will be brought low.</p>\n<p class=\"q2\">The crooked will become straight,</p>\n<p class=\"q2\">and the rough ways smooth.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> All flesh will see God’s salvation.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 72",
+   "appointed_label": null,
+   "excerpt": "Psalm 72:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">15</sup> He will live; and Sheba’s gold will be given to him.</p>\n<p class=\"q2\">Men will pray for him continually.</p>\n<p class=\"q2\">They will bless him all day long.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> Abundance of grain shall be throughout the land.</p>\n<p class=\"q2\">Its fruit sways like Lebanon.</p>\n<p class=\"q2\">Let it flourish, thriving like the grass of the field.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> His name endures forever.</p>\n<p class=\"q2\">His name continues as long as the sun.</p>\n<p class=\"q1\">Men shall be blessed by him.</p>\n<p class=\"q2\">All nations will call him blessed.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> Praise be to the LORD God, the God of Israel,</p>\n<p class=\"q2\">who alone does marvelous deeds.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 24:24–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 24:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> An honest answer</p>\n<p class=\"q2\">is like a kiss on the lips.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 18:17–26, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,136 @@
+{
+ "date": "2027-04-27",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 31,
+ "title": "Tuesday in the week of Easter 5",
+ "feast": null,
+ "orientation": "Reflecting on Easter 5 — The Way, the Truth, the Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 27:9–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 8:13–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 17",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:18–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 4:4–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 105:12–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 7:26–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 14:27–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 24",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:18–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 27:9–21",
+   "appointed_label": null,
+   "excerpt": "Leviticus 27:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> “‘If it is an animal of which men offer an offering to the LORD, all that any man gives of such to the LORD becomes holy.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> He shall not alter it, nor exchange it, a good for a bad, or a bad for a good. If he shall at all exchange animal for animal, then both it and that for which it is exchanged shall be holy.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> If it is any unclean animal, of which they do not offer as an offering to the LORD, then he shall set the animal before the priest;</p>\n<p class=\"p\"><sup class=\"v\">12</sup> and the priest shall evaluate it, whether it is good or bad. As the priest evaluates it, so it shall be.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 8:13–26",
+   "appointed_label": null,
+   "excerpt": "John 8:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> I am one who testifies about myself, and the Father who sent me testifies about me.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> They said therefore to him, “Where is your Father?”</p>\n<p class=\"p\">Jesus answered, “You know neither me nor my Father. If you knew me, you would know my Father also.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Jesus spoke these words in the treasury, as he taught in the temple. Yet no one arrested him, because his hour had not yet come.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Jesus said therefore again to them, “I am going away, and you will seek me, and you will die in your sins. Where I go, you can’t come.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 28",
+   "appointed_label": null,
+   "excerpt": "Psalm 28:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Because they don’t respect the works of the LORD,</p>\n<p class=\"q2\">nor the operation of his hands,</p>\n<p class=\"q2\">he will break them down and not build them up.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Blessed be the LORD,</p>\n<p class=\"q2\">because he has heard the voice of my petitions.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> The LORD is my strength and my shield.</p>\n<p class=\"q2\">My heart has trusted in him, and I am helped.</p>\n<p class=\"q1\">Therefore my heart greatly rejoices.</p>\n<p class=\"q2\">With my song I will thank him.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> The LORD is their strength.</p>\n<p class=\"q2\">He is a stronghold of salvation to his anointed.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:18–20",
+   "appointed_label": null,
+   "excerpt": "Proverbs 20:20",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> Whoever curses his father or his mother,</p>\n<p class=\"q2\">his lamp shall be put out in blackness of darkness.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 7:26–34, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,130 @@
+{
+ "date": "2027-04-20",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 30,
+ "title": "Tuesday in the week of Easter 4",
+ "feast": null,
+ "orientation": "Reflecting on Easter 4 — Good Shepherd Sunday",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 25:25–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 22:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 6:41–59",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:2–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 1:7–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 104:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 5:29–39",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 18:41–50",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:2–3",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 25:25–43",
+   "appointed_label": null,
+   "excerpt": "Leviticus 25:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> “‘If your brother has become poor, and his hand can’t support himself among you, then you shall uphold him. He shall live with you like an alien and a temporary resident.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> Take no interest from him or profit; but fear your God, that your brother may live among you.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> You shall not lend him your money at interest, nor give him your food for profit.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> I am the LORD your God, who brought you out of the land of Egypt, to give you the land of Canaan, and to be your God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 6:41–59",
+   "appointed_label": null,
+   "excerpt": "John 6:42–45",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">42</sup> They said, “Isn’t this Jesus, the son of Joseph, whose father and mother we know? How then does he say, ‘I have come down out of heaven’?”</p>\n<p class=\"p\"><sup class=\"v\">43</sup> Therefore Jesus answered them, “Don’t murmur among yourselves.</p>\n<p class=\"p\"><sup class=\"v\">44</sup> No one can come to me unless the Father who sent me draws him; and I will raise him up in the last day.</p>\n<p class=\"p\"><sup class=\"v\">45</sup> It is written in the prophets, ‘They will all be taught by God.’ Therefore everyone who hears from the Father and has learned, comes to me.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 22:1–16",
+   "appointed_label": null,
+   "excerpt": "Psalm 22:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> My God, my God, why have you forsaken me?</p>\n<p class=\"q2\">Why are you so far from helping me, and from the words of my groaning?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> My God, I cry in the daytime, but you don’t answer;</p>\n<p class=\"q2\">in the night season, and am not silent.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> But you are holy,</p>\n<p class=\"q2\">you who inhabit the praises of Israel.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Our fathers trusted in you.</p>\n<p class=\"q2\">They trusted, and you delivered them.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:2–3",
+   "appointed_label": null,
+   "excerpt": "Proverbs 20:3",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> It is an honor for a man to keep aloof from strife,</p>\n<p class=\"q2\">but every fool will be quarreling.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 5:29–39, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

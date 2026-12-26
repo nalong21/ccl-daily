@@ -1,0 +1,143 @@
+{
+ "date": "2027-06-30",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 40,
+ "title": "Wednesday in the week of After Pentecost 5",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 6 — The Mustard Seed; the Treasure",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 22:15–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 76; 77:1–3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 4:31–5:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 13:24–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 16",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:8–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 7:7–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 136:14–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 20:7–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 25:1–2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 118:20–29",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:8–10",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 22:15–30",
+   "appointed_label": null,
+   "excerpt": "Numbers 22:18–22",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> Balaam answered the servants of Balak, “If Balak would give me his house full of silver and gold, I can’t go beyond the word of the LORD my God, to do less or more.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Now therefore please stay here tonight as well, that I may know what else the LORD will speak to me.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> God came to Balaam at night, and said to him, “If the men have come to call you, rise up, go with them; but only the word which I speak to you, that you shall do.”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Balaam rose up in the morning, and saddled his donkey, and went with the princes of Moab.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> God’s anger burned because he went; and the LORD’s angel placed himself in the way as an adversary against him. Now he was riding on his donkey, and his two servants were with him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 4:31–5:3",
+   "appointed_label": null,
+   "excerpt": "Luke 4:32–35",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> and they were astonished at his teaching, for his word was with authority.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> In the synagogue there was a man who had a spirit of an unclean demon; and he cried out with a loud voice,</p>\n<p class=\"p\"><sup class=\"v\">34</sup> saying, “Ah! what have we to do with you, Jesus of Nazareth? Have you come to destroy us? I know who you are: the Holy One of God!”</p>\n<p class=\"p\"><sup class=\"v\">35</sup> Jesus rebuked him, saying, “Be silent and come out of him!” When the demon had thrown him down in the middle of them, he came out of him, having done him no harm.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 76; 77:1–3",
+   "appointed_label": null,
+   "excerpt": "Psalm 76:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"q2\"><sup class=\"v\">9</sup> when God arose to judgment,</p>\n<p class=\"q2\">to save all the afflicted ones of the earth. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Surely the wrath of man praises you.</p>\n<p class=\"q2\">The survivors of your wrath are restrained.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Make vows to the LORD your God, and fulfill them!</p>\n<p class=\"q2\">Let all of his neighbors bring presents to him who is to be feared.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> He will cut off the spirit of princes.</p>\n<p class=\"q2\">He is feared by the kings of the earth.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 76; 77:1–3); kept Psalm 76 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:8–10",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:10",
+   "verse_count": 1,
+   "html": "<p class=\"q2\"><sup class=\"v\">10</sup> lest one who hears it put you to shame,</p>\n<p class=\"q2\">and your bad reputation never depart.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 20:7–16, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

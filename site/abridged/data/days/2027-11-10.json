@@ -1,0 +1,149 @@
+{
+ "date": "2027-11-10",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 7,
+ "title": "Wednesday in the week of The Temple Thrown Down",
+ "feast": null,
+ "orientation": "Preparing for Thanksgiving — Your Sorrow Shall Be Turned into Joy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 28:18–29:12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 8:45–56",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 14:18–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 116",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:20–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 6:10–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 45:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 1:22–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 16:5–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 81",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:20–24",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 28:18–29:12",
+   "appointed_label": null,
+   "excerpt": "Genesis 28:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> He called the name of that place Bethel, but the name of the city was Luz at the first.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Jacob vowed a vow, saying, “If God will be with me, and will keep me in this way that I go, and will give me bread to eat, and clothing to put on,</p>\n<p class=\"p\"><sup class=\"v\">21</sup> so that I come again to my father’s house in peace, and the LORD will be my God,</p>\n<p class=\"p\"><sup class=\"v\">22</sup> then this stone, which I have set up for a pillar, will be God’s house. Of all that you will give me I will surely give a tenth to you.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 1:22–32",
+   "appointed_label": null,
+   "excerpt": "Romans 1:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> and traded the glory of the incorruptible God for the likeness of an image of corruptible man, and of birds, four-footed animals, and creeping things.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Therefore God also gave them up in the lusts of their hearts to uncleanness, that their bodies should be dishonored among themselves;</p>\n<p class=\"p\"><sup class=\"v\">25</sup> who exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator, who is blessed forever. Amen.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> For this reason, God gave them up to vile passions. For their women changed the natural function into that which is against nature.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 8:45–56",
+   "appointed_label": null,
+   "excerpt": "Luke 8:45–48",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">45</sup> Jesus said, “Who touched me?”</p>\n<p class=\"p\">When all denied it, Peter and those with him said, “Master, the multitudes press and jostle you, and you say, ‘Who touched me?’”</p>\n<p class=\"p\"><sup class=\"v\">46</sup> But Jesus said, “Someone did touch me, for I perceived that power has gone out of me.”</p>\n<p class=\"p\"><sup class=\"v\">47</sup> When the woman saw that she was not hidden, she came trembling; and falling down before him declared to him in the presence of all the people the reason why she had touched him, and how she was healed immediately.</p>\n<p class=\"p\"><sup class=\"v\">48</sup> He said to her, “Daughter, cheer up. Your faith has made you well. Go in peace.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 38",
+   "appointed_label": null,
+   "excerpt": "Psalm 38:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> I am in pain and bowed down greatly.</p>\n<p class=\"q2\">I go mourning all day long.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For my waist is filled with burning.</p>\n<p class=\"q2\">There is no soundness in my flesh.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> I am faint and severely bruised.</p>\n<p class=\"q2\">I have groaned by reason of the anguish of my heart.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Lord, all my desire is before you.</p>\n<p class=\"q2\">My groaning is not hidden from you.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 6:20–24",
+   "appointed_label": null,
+   "excerpt": "Proverbs 6:24",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> to keep you from the immoral woman,</p>\n<p class=\"q2\">from the flattery of the wayward wife’s tongue.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

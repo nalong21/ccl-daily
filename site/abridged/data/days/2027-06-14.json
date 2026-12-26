@@ -1,0 +1,136 @@
+{
+ "date": "2027-06-14",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 38,
+ "title": "Monday in the week of After Pentecost 3",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 3 — My Yoke Is Easy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 16:15–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 66",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 1:1–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:5–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 2:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 126",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 16:16–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Hebrews 3:14–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 77",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:5–7",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 16:15–30",
+   "appointed_label": null,
+   "excerpt": "Numbers 16:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> Moses was very angry, and said to the LORD, “Don’t respect their offering. I have not taken one donkey from them, neither have I hurt one of them.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Moses said to Korah, “You and all your company go before the LORD, you, and they, and Aaron, tomorrow.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Each man take his censer and put incense on it, and each man bring before the LORD his censer, two hundred fifty censers; you also, and Aaron, each with his censer.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> They each took his censer, and put fire in it, and laid incense on it, and stood at the door of the Tent of Meeting with Moses and Aaron.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 1:1–17",
+   "appointed_label": null,
+   "excerpt": "Luke 1:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> You will have joy and gladness, and many will rejoice at his birth.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For he will be great in the sight of the Lord, and he will drink no wine nor strong drink. He will be filled with the Holy Spirit, even from his mother’s womb.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> He will turn many of the children of Israel to the Lord their God.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> He will go before him in the spirit and power of Elijah, ‘to turn the hearts of the fathers to the children,’ and the disobedient to the wisdom of the just; to prepare a people prepared for the Lord.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 66",
+   "appointed_label": null,
+   "excerpt": "Psalm 66:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> Come and hear, all you who fear God.</p>\n<p class=\"q2\">I will declare what he has done for my soul.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> I cried to him with my mouth.</p>\n<p class=\"q2\">He was extolled with my tongue.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> If I cherished sin in my heart,</p>\n<p class=\"q2\">the Lord wouldn’t have listened.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> But most certainly, God has listened.</p>\n<p class=\"q2\">He has heard the voice of my prayer.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 24:5–7",
+   "appointed_label": null,
+   "excerpt": "Proverbs 24:7",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> Wisdom is too high for a fool.</p>\n<p class=\"q2\">He doesn’t open his mouth in the gate.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 16:16–28, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

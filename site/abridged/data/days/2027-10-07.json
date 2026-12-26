@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-07",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 2,
+ "title": "Thursday in the week of The Day of Atonement",
+ "feast": null,
+ "orientation": "Preparing for The Feast of Tabernacles",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 18:6–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 2:25–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Revelation 22:1–3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 27",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 2:1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Habakkuk 2:15–3:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 34:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 4:12–5:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 2:1–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 18:6–21",
+   "appointed_label": null,
+   "excerpt": "Genesis 18:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> Now Abraham and Sarah were old, well advanced in age. Sarah had passed the age of childbearing.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Sarah laughed within herself, saying, “After I have grown old will I have pleasure, my lord being old also?”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> The LORD said to Abraham, “Why did Sarah laugh, saying, ‘Will I really bear a child when I am old?’</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Is anything too hard for the LORD? At the set time I will return to you, when the season comes around, and Sarah will have a son.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 4:12–5:4",
+   "appointed_label": null,
+   "excerpt": "1 Peter 4:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> But because you are partakers of Christ’s sufferings, rejoice, that at the revelation of his glory you also may rejoice with exceeding joy.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> If you are insulted for the name of Christ, you are blessed, because the Spirit of glory and of God rests on you. On their part he is blasphemed, but on your part he is glorified.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> But let none of you suffer as a murderer, or a thief, or an evil doer, or a meddler in other men’s matters.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> But if one of you suffers for being a Christian, let him not be ashamed; but let him glorify God in this matter.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For the time has come for judgment to begin with the household of God. If it begins first with us, what will happen to those who don’t obey the Good News of God?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 2:25–38",
+   "appointed_label": null,
+   "excerpt": "Luke 2:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> Yes, a sword will pierce through your own soul, that the thoughts of many hearts may be revealed.”</p>\n<p class=\"p\"><sup class=\"v\">36</sup> There was one Anna, a prophetess, the daughter of Phanuel, of the tribe of Asher (she was of a great age, having lived with a husband seven years from her virginity,</p>\n<p class=\"p\"><sup class=\"v\">37</sup> and she had been a widow for about eighty-four years), who didn’t depart from the temple, worshiping with fastings and petitions night and day.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Coming up at that very hour, she gave thanks to the Lord, and spoke of him to all those who were looking for redemption in Jerusalem.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 10",
+   "appointed_label": null,
+   "excerpt": "Psalm 10:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> The helpless are crushed.</p>\n<p class=\"q2\">They collapse.</p>\n<p class=\"q2\">They fall under his strength.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> He says in his heart, “God has forgotten.</p>\n<p class=\"q2\">He hides his face.</p>\n<p class=\"q2\">He will never see it.”</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> Arise, LORD!</p>\n<p class=\"q2\">God, lift up your hand!</p>\n<p class=\"q2\">Don’t forget the helpless.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> Why does the wicked person condemn God,</p>\n<p class=\"q2\">and say in his heart, “God won’t call me into account”?</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 2:1–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 2:4",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> if you seek her as silver,</p>\n<p class=\"q2\">and search for her as for hidden treasures;</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

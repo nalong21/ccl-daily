@@ -1,0 +1,136 @@
+{
+ "date": "2027-06-08",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 37,
+ "title": "Tuesday in the week of After Pentecost 2",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 2 — Do Not Fear",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 14:39–15:12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 63",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 20:3–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 10:18–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 43",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:23–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Joel 3:16–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 122",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 15:12–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 18:1–10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:23–25",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 14:39–15:12",
+   "appointed_label": null,
+   "excerpt": "Numbers 14:40–44",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">40</sup> They rose up early in the morning and went up to the top of the mountain, saying, “Behold, we are here, and will go up to the place which the LORD has promised; for we have sinned.”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Moses said, “Why now do you disobey the commandment of the LORD, since it shall not prosper?</p>\n<p class=\"p\"><sup class=\"v\">42</sup> Don’t go up, for the LORD isn’t among you; that way you won’t be struck down before your enemies.</p>\n<p class=\"p\"><sup class=\"v\">43</sup> For there the Amalekite and the Canaanite are before you, and you will fall by the sword because you turned back from following the LORD; therefore the LORD will not be with you.”</p>\n<p class=\"p\"><sup class=\"v\">44</sup> But they presumed to go up to the top of the mountain. Nevertheless, the ark of the LORD’s covenant and Moses didn’t depart out of the camp.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 20:3–17",
+   "appointed_label": null,
+   "excerpt": "John 20:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> They asked her, “Woman, why are you weeping?”</p>\n<p class=\"p\">She said to them, “Because they have taken away my Lord, and I don’t know where they have laid him.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> When she had said this, she turned around and saw Jesus standing, and didn’t know that it was Jesus.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Jesus said to her, “Woman, why are you weeping? Who are you looking for?”</p>\n<p class=\"p\">She, supposing him to be the gardener, said to him, “Sir, if you have carried him away, tell me where you have laid him, and I will take him away.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Jesus said to her, “Mary.”</p>\n<p class=\"p\">She turned and said to him, “Rabboni!” which is to say, “Teacher!”</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Jesus said to her, “Don’t hold me, for I haven’t yet ascended to my Father; but go to my brothers and tell them, ‘I am ascending to my Father and your Father, to my God and your God.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 63",
+   "appointed_label": null,
+   "excerpt": "Psalm 63:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> God, you are my God.</p>\n<p class=\"q2\">I will earnestly seek you.</p>\n<p class=\"q1\">My soul thirsts for you.</p>\n<p class=\"q2\">My flesh longs for you,</p>\n<p class=\"q2\">in a dry and weary land, where there is no water.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> So I have seen you in the sanctuary,</p>\n<p class=\"q2\">watching your power and your glory.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Because your loving kindness is better than life,</p>\n<p class=\"q2\">my lips shall praise you.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> So I will bless you while I live.</p>\n<p class=\"q2\">I will lift up my hands in your name.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:23–25",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:25",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> Let your father and your mother be glad!</p>\n<p class=\"q2\">Let her who bore you rejoice!</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 15:12–23, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

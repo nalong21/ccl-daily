@@ -1,0 +1,130 @@
+{
+ "date": "2027-05-19",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 34,
+ "title": "Wednesday in the week of The Day of Pentecost",
+ "feast": null,
+ "orientation": "Preparing for Trinity Sunday — Baptize in the Triune Name",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 6:21–7:17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 44:9–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 13:28–14:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 42",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 12:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 110",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 10:44–11:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 52",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:7–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 6:21–7:17",
+   "appointed_label": null,
+   "excerpt": "Numbers 7:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> But to the sons of Kohath he gave none, because the service of the sanctuary belonged to them; they carried it on their shoulders.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The princes gave offerings for the dedication of the altar in the day that it was anointed. The princes gave their offerings before the altar.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The LORD said to Moses, “They shall offer their offering, each prince on his day, for the dedication of the altar.”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> He who offered his offering the first day was Nahshon the son of Amminadab, of the tribe of Judah,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 13:28–14:8",
+   "appointed_label": null,
+   "excerpt": "John 13:29–32",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> For some thought, because Judas had the money box, that Jesus said to him, “Buy what things we need for the feast,” or that he should give something to the poor.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Therefore having received that morsel, he went out immediately. It was night.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> When he had gone out, Jesus said, “Now the Son of Man has been glorified, and God has been glorified in him.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> If God has been glorified in him, God will also glorify him in himself, and he will glorify him immediately.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 44:9–26",
+   "appointed_label": null,
+   "excerpt": "Psalm 44:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> If we have forgotten the name of our God,</p>\n<p class=\"q2\">or spread out our hands to a strange god,</p>\n<p class=\"q2\"><sup class=\"v\">21</sup> won’t God search this out?</p>\n<p class=\"q2\">For he knows the secrets of the heart.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> Yes, for your sake we are killed all day long.</p>\n<p class=\"q2\">We are regarded as sheep for the slaughter.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> Wake up!</p>\n<p class=\"q2\">Why do you sleep, Lord?</p>\n<p class=\"q1\">Arise!</p>\n<p class=\"q2\">Don’t reject us forever.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 22:7–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 22:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> He who has a generous eye will be blessed,</p>\n<p class=\"q2\">for he shares his food with the poor.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 10:44–11:3, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,136 @@
+{
+ "date": "2027-06-09",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 37,
+ "title": "Wednesday in the week of After Pentecost 2",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 3 — My Yoke Is Easy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 15:13–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 61",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 20:18–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 3:11–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:26–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 1:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 123",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 15:24–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 46",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:26–28",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 15:13–26",
+   "appointed_label": null,
+   "excerpt": "Numbers 15:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Of the first of your dough, you shall give to the LORD a wave offering throughout your generations.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> “‘When you err, and don’t observe all these commandments which the LORD has spoken to Moses—</p>\n<p class=\"p\"><sup class=\"v\">23</sup> even all that the LORD has commanded you by Moses, from the day that the LORD gave commandment and onward throughout your generations—</p>\n<p class=\"p\"><sup class=\"v\">24</sup> then it shall be, if it was done unwittingly, without the knowledge of the congregation, that all the congregation shall offer one young bull for a burnt offering, for a pleasant aroma to the LORD, with its meal offering and its drink offering, according to the ordinance, and one male goat for a sin offering.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> The priest shall make atonement for all the congregation of the children of Israel, and they shall be forgiven; for it was an error, and they have brought their offering, an offering made by fire to the LORD, and their sin offering before the LORD, for their error.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 20:18–31",
+   "appointed_label": null,
+   "excerpt": "John 20:18–22",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> Mary Magdalene came and told the disciples that she had seen the Lord, and that he had said these things to her.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> When therefore it was evening on that day, the first day of the week, and when the doors were locked where the disciples were assembled, for fear of the Jews, Jesus came and stood in the middle and said to them, “Peace be to you.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> When he had said this, he showed them his hands and his side. The disciples therefore were glad when they saw the Lord.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Jesus therefore said to them again, “Peace be to you. As the Father has sent me, even so I send you.”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> When he had said this, he breathed on them, and said to them, “Receive the Holy Spirit!</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 61",
+   "appointed_label": null,
+   "excerpt": "Psalm 61:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> I will dwell in your tent forever.</p>\n<p class=\"q2\">I will take refuge in the shelter of your wings. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">5</sup> For you, God, have heard my vows.</p>\n<p class=\"q2\">You have given me the heritage of those who fear your name.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> You will prolong the king’s life.</p>\n<p class=\"q2\">His years will be for generations.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> He shall be enthroned in God’s presence forever.</p>\n<p class=\"q2\">Appoint your loving kindness and truth, that they may preserve him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:26–28",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:28",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> Yes, she lies in wait like a robber,</p>\n<p class=\"q2\">and increases the unfaithful among men.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 15:24–35, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,130 @@
+{
+ "date": "2027-05-21",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 34,
+ "title": "Friday in the week of The Day of Pentecost",
+ "feast": null,
+ "orientation": "Preparing for Trinity Sunday — Baptize in the Triune Name",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 8:12–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 47",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 14:25–15:11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 92",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:13–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 13:4–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 111",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 11:18–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 121",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:13–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 8:12–26",
+   "appointed_label": null,
+   "excerpt": "Numbers 8:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> For all the firstborn among the children of Israel are mine, both man and animal. On the day that I struck all the firstborn in the land of Egypt, I sanctified them for myself.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> I have taken the Levites instead of all the firstborn among the children of Israel.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> I have given the Levites as a gift to Aaron and to his sons from among the children of Israel, to do the service of the children of Israel in the Tent of Meeting, and to make atonement for the children of Israel, so that there will be no plague among the children of Israel when the children of Israel come near to the sanctuary.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Moses, and Aaron, and all the congregation of the children of Israel did so to the Levites. According to all that the LORD commanded Moses concerning the Levites, so the children of Israel did to them.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> The Levites purified themselves from sin, and they washed their clothes; and Aaron offered them for a wave offering before the LORD and Aaron made atonement for them to cleanse them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 14:25–15:11",
+   "appointed_label": null,
+   "excerpt": "John 14:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> “I have said these things to you while still living with you.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> You heard how I told you, ‘I am going away, and I will come back to you.’ If you loved me, you would have rejoiced because I said ‘I am going to my Father;’ for the Father is greater than I.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 47",
+   "appointed_label": null,
+   "excerpt": "Psalm 47:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> God has gone up with a shout,</p>\n<p class=\"q2\">the LORD with the sound of a trumpet.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Sing praises to God! Sing praises!</p>\n<p class=\"q2\">Sing praises to our King! Sing praises!</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For God is the King of all the earth.</p>\n<p class=\"q2\">Sing praises with understanding.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> God reigns over the nations.</p>\n<p class=\"q2\">God sits on his holy throne.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> The princes of the peoples are gathered together,</p>\n<p class=\"q1\">the people of the God of Abraham.</p>\n<p class=\"q2\">For the shields of the earth belong to God.</p>\n<p class=\"q2\">He is greatly exalted!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 22:13–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 22:14",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> The mouth of an adulteress is a deep pit.</p>\n<p class=\"q2\">He who is under the LORD’s wrath will fall into it.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 11:18–30, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

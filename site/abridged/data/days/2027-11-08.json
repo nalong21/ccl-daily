@@ -1,0 +1,149 @@
+{
+ "date": "2027-11-08",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 7,
+ "title": "Monday in the week of The Temple Thrown Down",
+ "feast": null,
+ "orientation": "Reflecting on The Temple Thrown Down",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 27:39–28:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 37:1–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 8:22–33",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 24:1–4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 107:22–32",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:10–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 5:20–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 44:9–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 1:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 10:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 93",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:10–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 27:39–28:5",
+   "appointed_label": null,
+   "excerpt": "Genesis 28:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Isaac called Jacob, blessed him, and commanded him, “You shall not take a wife of the daughters of Canaan.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Arise, go to Paddan Aram, to the house of Bethuel your mother’s father. Take a wife from there from the daughters of Laban, your mother’s brother.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> May God Almighty bless you, and make you fruitful, and multiply you, that you may be a company of peoples,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> and give you the blessing of Abraham, to you and to your offspring with you, that you may inherit the land where you travel, which God gave to Abraham.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 1:1–12",
+   "appointed_label": null,
+   "excerpt": "Romans 1:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> who was declared to be the Son of God with power according to the Spirit of holiness, by the resurrection from the dead, Jesus Christ our Lord,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> through whom we received grace and apostleship for obedience of faith among all the nations for his name’s sake;</p>\n<p class=\"p\"><sup class=\"v\">6</sup> among whom you are also called to belong to Jesus Christ;</p>\n<p class=\"p\"><sup class=\"v\">7</sup> to all who are in Rome, beloved of God, called to be saints: Grace to you and peace from God our Father and the Lord Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> First, I thank my God through Jesus Christ for all of you, that your faith is proclaimed throughout the whole world.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 8:22–33",
+   "appointed_label": null,
+   "excerpt": "Luke 8:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> When Jesus stepped ashore, a certain man out of the city who had demons for a long time met him. He wore no clothes, and didn’t live in a house, but in the tombs.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> When he saw Jesus, he cried out and fell down before him, and with a loud voice said, “What do I have to do with you, Jesus, you Son of the Most High God? I beg you, don’t torment me!”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> For Jesus was commanding the unclean spirit to come out of the man. For the unclean spirit had often seized the man. He was kept under guard and bound with chains and fetters. Breaking the bonds apart, he was driven by the demon into the desert.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Jesus asked him, “What is your name?”</p>\n<p class=\"p\">He said, “Legion,” for many demons had entered into him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 37:1–20",
+   "appointed_label": null,
+   "excerpt": "Psalm 37:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> For they shall soon be cut down like the grass,</p>\n<p class=\"q2\">and wither like the green herb.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Trust in the LORD, and do good.</p>\n<p class=\"q2\">Dwell in the land, and enjoy safe pasture.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Also delight yourself in the LORD,</p>\n<p class=\"q2\">and he will give you the desires of your heart.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Commit your way to the LORD.</p>\n<p class=\"q2\">Trust also in him, and he will do this:</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 6:10–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 6:14",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> in whose heart is perverseness,</p>\n<p class=\"q2\">who devises evil continually,</p>\n<p class=\"q2\">who always sows discord.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

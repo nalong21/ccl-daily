@@ -1,0 +1,149 @@
+{
+ "date": "2027-09-10",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 50,
+ "title": "Friday in the week of Elul 2",
+ "feast": null,
+ "orientation": "Preparing for Elul 3 — The Song of the Vineyard",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 17:13–18:7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 136",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 21:25–22:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 15:1–2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 1",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:24–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 8:2–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 22:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 John 3:4–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 20:9–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 15",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:24–28",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 17:13–18:7",
+   "appointed_label": null,
+   "excerpt": "Joshua 18:3–7",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> Joshua said to the children of Israel, “How long will you neglect to go in to possess the land, which the LORD, the God of your fathers, has given you?</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Appoint for yourselves three men from each tribe. I will send them, and they shall arise, walk through the land, and describe it according to their inheritance; then they shall come to me.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> They shall divide it into seven portions. Judah shall live in his borders on the south, and the house of Joseph shall live in their borders on the north.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> You shall survey the land into seven parts, and bring the description here to me; and I will cast lots for you here before the LORD our God.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> However, the Levites have no portion among you; for the priesthood of the LORD is their inheritance. Gad, Reuben, and the half-tribe of Manasseh have received their inheritance east of the Jordan, which Moses the servant of the LORD gave them.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 John 3:4–15",
+   "appointed_label": null,
+   "excerpt": "1 John 3:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Little children, let no one lead you astray. He who does righteousness is righteous, even as he is righteous.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He who sins is of the devil, for the devil has been sinning from the beginning. To this end the Son of God was revealed: that he might destroy the works of the devil.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Whoever is born of God doesn’t commit sin, because his seed remains in him, and he can’t sin, because he is born of God.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> In this the children of God are revealed, and the children of the devil. Whoever doesn’t do righteousness is not of God, neither is he who doesn’t love his brother.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 21:25–22:2",
+   "appointed_label": null,
+   "excerpt": "Luke 21:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> But when these things begin to happen, look up and lift up your heads, because your redemption is near.”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> He told them a parable. “See the fig tree and all the trees.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> When they are already budding, you see it and know by your own selves that the summer is already near.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> Even so you also, when you see these things happening, know that God’s Kingdom is near.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 136",
+   "appointed_label": null,
+   "excerpt": "Psalm 136:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Give thanks to the LORD, for he is good,</p>\n<p class=\"q2\">for his loving kindness endures forever.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Give thanks to the God of gods,</p>\n<p class=\"q2\">for his loving kindness endures forever.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Give thanks to the Lord of lords,</p>\n<p class=\"q2\">for his loving kindness endures forever;</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> to him who alone does great wonders,</p>\n<p class=\"q2\">for his loving kindness endures forever;</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 30:24–28",
+   "appointed_label": null,
+   "excerpt": "Proverbs 30:28",
+   "verse_count": 1,
+   "html": "<p class=\"q2\"><sup class=\"v\">28</sup> You can catch a lizard with your hands,</p>\n<p class=\"q2\">yet it is in kings’ palaces.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

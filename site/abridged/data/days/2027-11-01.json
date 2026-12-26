@@ -1,0 +1,143 @@
+{
+ "date": "2027-11-01",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 6,
+ "title": "Monday in the week of All Saints",
+ "feast": null,
+ "orientation": "Reflecting on All Saints — Before Abraham Was, I Am",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 25:34–26:11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 7:9–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 86",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:7–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 4:3–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 40:12–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 3:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 8:37–41",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 12",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:7–10",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 25:34–26:11",
+   "appointed_label": null,
+   "excerpt": "Genesis 26:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> There was a famine in the land, in addition to the first famine that was in the days of Abraham. Isaac went to Abimelech king of the Philistines, to Gerar.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> The LORD appeared to him, and said, “Don’t go down into Egypt. Live in the land I will tell you about.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Live in this land, and I will be with you, and will bless you. For I will give to you, and to your offspring, all these lands, and I will establish the oath which I swore to Abraham your father.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> I will multiply your offspring as the stars of the sky, and will give all these lands to your offspring. In your offspring all the nations of the earth will be blessed,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> because Abraham obeyed my voice, and kept my requirements, my commandments, my statutes, and my laws.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 3:1–12",
+   "appointed_label": null,
+   "excerpt": "James 3:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> And the tongue is a fire. The world of iniquity among our members is the tongue, which defiles the whole body, and sets on fire the course of nature, and is set on fire by Gehenna.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> For every kind of animal, bird, creeping thing, and sea creature is tamed, and has been tamed by mankind;</p>\n<p class=\"p\"><sup class=\"v\">8</sup> but nobody can tame the tongue. It is a restless evil, full of deadly poison.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> With it we bless our God and Father, and with it we curse men who are made in the image of God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 7:9–20",
+   "appointed_label": null,
+   "excerpt": "Luke 7:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> When the Lord saw her, he had compassion on her and said to her, “Don’t cry.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> He came near and touched the coffin, and the bearers stood still. He said, “Young man, I tell you, arise!”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> He who was dead sat up and began to speak. Then he gave him to his mother.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Fear took hold of all, and they glorified God, saying, “A great prophet has arisen among us!” and, “God has visited his people!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 32",
+   "appointed_label": null,
+   "excerpt": "Psalm 32:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> Blessed is the man to whom the LORD doesn’t impute iniquity,</p>\n<p class=\"q2\">in whose spirit there is no deceit.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> When I kept silence, my bones wasted away through my groaning all day long.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For day and night your hand was heavy on me.</p>\n<p class=\"q2\">My strength was sapped in the heat of summer. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">5</sup> I acknowledged my sin to you.</p>\n<p class=\"q2\">I didn’t hide my iniquity.</p>\n<p class=\"q1\">I said, I will confess my transgressions to the LORD,</p>\n<p class=\"q2\">and you forgave the iniquity of my sin. <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 5:7–10",
+   "appointed_label": null,
+   "excerpt": "Proverbs 5:10",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> lest strangers feast on your wealth,</p>\n<p class=\"q2\">and your labors enrich another man’s house.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

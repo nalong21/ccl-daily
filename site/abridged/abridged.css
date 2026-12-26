@@ -1,0 +1,11 @@
+.series{font-variant:small-caps;letter-spacing:.08em}
+.fromline{text-align:center;color:var(--muted);font-size:.92rem;font-style:italic;margin:-.5rem 0 .8rem}
+.gap{text-align:center;color:var(--muted);font-style:italic;margin:1.4rem 0}
+.excerpt-note{text-align:center;color:var(--muted);font-size:.9rem;font-style:italic;margin:.2rem 0 .8rem}
+main.review{max-width:var(--measure);margin:0 auto;padding:0 1.25rem 2rem}
+.review-day{border-top:1px solid var(--rule);padding:1.2rem 0}
+.review-day h2{font-weight:normal;font-size:1.15rem;margin:.2rem 0}
+.review-day h3{font-weight:normal;font-variant:small-caps;letter-spacing:.06em;color:var(--muted);font-size:.95rem;margin:1rem 0 .3rem}
+.review-day ul{margin:.2rem 0 .6rem;padding-left:1.2rem}
+.review-day .from{color:var(--muted);font-style:italic}
+.review-day .orient{margin:.2rem 0 .6rem;font-style:italic;color:var(--muted)}

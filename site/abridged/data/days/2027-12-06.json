@@ -1,0 +1,150 @@
+{
+ "date": "2027-12-06",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 11,
+ "title": "Monday in the week of Advent II",
+ "feast": null,
+ "orientation": "Reflecting on Advent II — Comfort in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 36:40–37:13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 59:14–17; 60",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 12:49–59",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 1:76–77",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 9:10–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 12:7–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 55:20–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 8:35–9:5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 1:14–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 9:10–13",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 36:40–37:13",
+   "appointed_label": null,
+   "excerpt": "Genesis 36:40–43",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">40</sup> These are the names of the chiefs who came from Esau, according to their families, after their places, and by their names: chief Timna, chief Alvah, chief Jetheth,</p>\n<p class=\"p\"><sup class=\"v\">41</sup> chief Oholibamah, chief Elah, chief Pinon,</p>\n<p class=\"p\"><sup class=\"v\">42</sup> chief Kenaz, chief Teman, chief Mibzar,</p>\n<p class=\"p\"><sup class=\"v\">43</sup> chief Magdiel, and chief Iram. These are the chiefs of Edom, according to their habitations in the land of their possession. This is Esau, the father of the Edomites.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 8:35–9:5",
+   "appointed_label": null,
+   "excerpt": "Romans 8:35–39",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> Who shall separate us from the love of Christ? Could oppression, or anguish, or persecution, or famine, or nakedness, or peril, or sword?</p>\n<p class=\"p\"><sup class=\"v\">36</sup> Even as it is written,</p>\n<p class=\"q1\">“For your sake we are killed all day long.</p>\n<p class=\"q2\">We were accounted as sheep for the slaughter.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> No, in all these things we are more than conquerors through him who loved us.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> For I am persuaded that neither death, nor life, nor angels, nor principalities, nor things present, nor things to come, nor powers,</p>\n<p class=\"p\"><sup class=\"v\">39</sup> nor height, nor depth, nor any other created thing will be able to separate us from God’s love which is in Christ Jesus our Lord.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 12:49–59",
+   "appointed_label": null,
+   "excerpt": "Luke 12:49–52",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">49</sup> “I came to throw fire on the earth. I wish it were already kindled.</p>\n<p class=\"p\"><sup class=\"v\">50</sup> But I have a baptism to be baptized with, and how distressed I am until it is accomplished!</p>\n<p class=\"p\"><sup class=\"v\">51</sup> Do you think that I have come to give peace on the earth? I tell you, no, but rather division.</p>\n<p class=\"p\"><sup class=\"v\">52</sup> For from now on, there will be five in one house divided, three against two, and two against three.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 59:14–17; 60",
+   "appointed_label": null,
+   "excerpt": "Psalm 59:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> At evening let them return.</p>\n<p class=\"q2\">Let them howl like a dog, and go around the city.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> They shall wander up and down for food,</p>\n<p class=\"q2\">and wait all night if they aren’t satisfied.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> But I will sing of your strength.</p>\n<p class=\"q2\">Yes, I will sing aloud of your loving kindness in the morning.</p>\n<p class=\"q1\">For you have been my high tower,</p>\n<p class=\"q2\">a refuge in the day of my distress.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> To you, my strength, I will sing praises.</p>\n<p class=\"q2\">For God is my high tower, the God of my mercy.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 59:14–17; 60); kept Psalm 59 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 9:10–13",
+   "appointed_label": null,
+   "excerpt": "Proverbs 9:10",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> The fear of the LORD is the beginning of wisdom.</p>\n<p class=\"q2\">The knowledge of the Holy One is understanding.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

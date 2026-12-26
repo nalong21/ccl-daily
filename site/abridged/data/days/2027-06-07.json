@@ -1,0 +1,143 @@
+{
+ "date": "2027-06-07",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 37,
+ "title": "Monday in the week of After Pentecost 2",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 2 — Do Not Fear",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 14:20–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 59:14–17; 60",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 19:31–20:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Peter 4:13–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 35:10–18",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:20–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Joel 3:9–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 121",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 15:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Mark 8:34–38",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 7",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:20–22",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 14:20–38",
+   "appointed_label": null,
+   "excerpt": "Numbers 14:34–37",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">34</sup> After the number of the days in which you spied out the land, even forty days, for every day a year, you will bear your iniquities, even forty years, and you will know my alienation.’</p>\n<p class=\"p\"><sup class=\"v\">35</sup> I, the LORD, have spoken. I will surely do this to all this evil congregation who are gathered together against me. In this wilderness they shall be consumed, and there they shall die.”</p>\n<p class=\"p\"><sup class=\"v\">36</sup> The men whom Moses sent to spy out the land, who returned and made all the congregation to murmur against him by bringing up an evil report against the land,</p>\n<p class=\"p\"><sup class=\"v\">37</sup> even those men who brought up an evil report of the land, died by the plague before the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 19:31–20:2",
+   "appointed_label": null,
+   "excerpt": "John 19:38–42",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">38</sup> After these things, Joseph of Arimathaea, being a disciple of Jesus, but secretly for fear of the Jews, asked of Pilate that he might take away Jesus’ body. Pilate gave him permission. He came therefore and took away his body.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> Nicodemus, who at first came to Jesus by night, also came bringing a mixture of myrrh and aloes, about a hundred Roman pounds.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> So they took Jesus’ body, and bound it in linen cloths with the spices, as the custom of the Jews is to bury.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Now in the place where he was crucified there was a garden. In the garden was a new tomb in which no man had ever yet been laid.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> Then, because of the Jews’ Preparation Day (for the tomb was near at hand), they laid Jesus there.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 59:14–17; 60",
+   "appointed_label": null,
+   "excerpt": "Psalm 59:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> At evening let them return.</p>\n<p class=\"q2\">Let them howl like a dog, and go around the city.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> They shall wander up and down for food,</p>\n<p class=\"q2\">and wait all night if they aren’t satisfied.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> But I will sing of your strength.</p>\n<p class=\"q2\">Yes, I will sing aloud of your loving kindness in the morning.</p>\n<p class=\"q1\">For you have been my high tower,</p>\n<p class=\"q2\">a refuge in the day of my distress.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> To you, my strength, I will sing praises.</p>\n<p class=\"q2\">For God is my high tower, the God of my mercy.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 59:14–17; 60); kept Psalm 59 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:20–22",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> Listen to your father who gave you life,</p>\n<p class=\"q2\">and don’t despise your mother when she is old.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 15:1–11, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

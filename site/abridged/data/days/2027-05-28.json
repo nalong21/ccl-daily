@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-28",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 35,
+ "title": "Friday in the week of Trinity Sunday",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 1 — The Harvest Is Plentiful",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 11:10–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 17:6–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 89:21–31",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:27–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Joel 2:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 116:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 13:16–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 15:1–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 95",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:27–29",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 11:10–22",
+   "appointed_label": null,
+   "excerpt": "Numbers 11:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> If you treat me this way, please kill me right now, if I have found favor in your sight; and don’t let me see my wretchedness.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The LORD said to Moses, “Gather to me seventy men of the elders of Israel, whom you know to be the elders of the people and officers over them; and bring them to the Tent of Meeting, that they may stand there with you.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> I will come down and talk with you there. I will take of the Spirit which is on you, and will put it on them; and they shall bear the burden of the people with you, that you don’t bear it yourself alone.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> “Say to the people, ‘Sanctify yourselves in preparation for tomorrow, and you will eat meat; for you have wept in the ears of the LORD, saying, “Who will give us meat to eat? For it was well with us in Egypt.” Therefore the LORD will give you meat, and you will eat.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 17:6–19",
+   "appointed_label": null,
+   "excerpt": "John 17:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> “I revealed your name to the people whom you have given me out of the world. They were yours, and you have given them to me. They have kept your word.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Now they have known that all things whatever you have given me are from you,</p>\n<p class=\"p\"><sup class=\"v\">8</sup> for the words which you have given me I have given to them; and they received them, and knew for sure that I came from you. They have believed that you sent me.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> I pray for them. I don’t pray for the world, but for those whom you have given me, for they are yours.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 51",
+   "appointed_label": null,
+   "excerpt": "Psalm 51:10–14",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> Create in me a clean heart, O God.</p>\n<p class=\"q2\">Renew a right spirit within me.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Don’t throw me from your presence,</p>\n<p class=\"q2\">and don’t take your Holy Spirit from me.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> Restore to me the joy of your salvation.</p>\n<p class=\"q2\">Uphold me with a willing spirit.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> Then I will teach transgressors your ways.</p>\n<p class=\"q2\">Sinners will be converted to you.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> Deliver me from the guilt of bloodshed, O God, the God of my salvation.</p>\n<p class=\"q2\">My tongue will sing aloud of your righteousness.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 22:27–29",
+   "appointed_label": null,
+   "excerpt": "Proverbs 22:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> Do you see a man skilled in his work?</p>\n<p class=\"q2\">He will serve kings.</p>\n<p class=\"q2\">He won’t serve obscure men.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 13:16–25, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

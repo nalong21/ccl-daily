@@ -1,0 +1,130 @@
+{
+ "date": "2027-06-04",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 36,
+ "title": "Friday in the week of After Pentecost 1",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 2 — Do Not Fear",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 14:5–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 58",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 19:16–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:14–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Joel 3:4–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 120",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 14:18–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 34:12–22",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:14–16",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 14:5–19",
+   "appointed_label": null,
+   "excerpt": "Numbers 14:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> If the LORD delights in us, then he will bring us into this land, and give it to us: a land which flows with milk and honey.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Only don’t rebel against the LORD, neither fear the people of the land; for they are bread for us. Their defense is removed from over them, and the LORD is with us. Don’t fear them.”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> But all the congregation threatened to stone them with stones.</p>\n<p class=\"p\">The LORD’s glory appeared in the Tent of Meeting to all the children of Israel.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The LORD said to Moses, “How long will this people despise me? How long will they not believe in me, for all the signs which I have worked among them?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 19:16–30",
+   "appointed_label": null,
+   "excerpt": "John 19:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> But standing by Jesus’ cross were his mother, his mother’s sister, Mary the wife of Clopas, and Mary Magdalene.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Therefore when Jesus saw his mother, and the disciple whom he loved standing there, he said to his mother, “Woman, behold, your son!”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Then he said to the disciple, “Behold, your mother!” From that hour, the disciple took her to his own home.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> After this, Jesus, seeing that all things were now finished, that the Scripture might be fulfilled, said, “I am thirsty!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 58",
+   "appointed_label": null,
+   "excerpt": "Psalm 58:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> The wicked go astray from the womb.</p>\n<p class=\"q2\">They are wayward as soon as they are born, speaking lies.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Their poison is like the poison of a snake,</p>\n<p class=\"q2\">like a deaf cobra that stops its ear,</p>\n<p class=\"q2\"><sup class=\"v\">5</sup> which doesn’t listen to the voice of charmers,</p>\n<p class=\"q2\">no matter how skillful the charmer may be.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Break their teeth, God, in their mouth.</p>\n<p class=\"q2\">Break out the great teeth of the young lions, LORD.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:14–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:16",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> Yes, my heart will rejoice</p>\n<p class=\"q2\">when your lips speak what is right.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 14:18–28, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

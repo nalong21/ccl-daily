@@ -1,0 +1,130 @@
+{
+ "date": "2027-07-01",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 40,
+ "title": "Thursday in the week of After Pentecost 5",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 6 — The Mustard Seed; the Treasure",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 22:31–23:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 77:4–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 5:4–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:11–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 7:12–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 137",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 20:17–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 131",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:11–12",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 22:31–23:5",
+   "appointed_label": null,
+   "excerpt": "Numbers 22:31–34",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">31</sup> Then the LORD opened the eyes of Balaam, and he saw the LORD’s angel standing in the way, with his sword drawn in his hand; and he bowed his head, and fell on his face.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> The LORD’s angel said to him, “Why have you struck your donkey these three times? Behold, I have come out as an adversary, because your way is perverse before me.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> The donkey saw me, and turned away before me these three times. Unless she had turned away from me, surely now I would have killed you, and saved her alive.”</p>\n<p class=\"p\"><sup class=\"v\">34</sup> Balaam said to the LORD’s angel, “I have sinned; for I didn’t know that you stood in the way against me. Now therefore, if it displeases you, I will go back again.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 5:4–16",
+   "appointed_label": null,
+   "excerpt": "Luke 5:8–12",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> But Simon Peter, when he saw it, fell down at Jesus’ knees, saying, “Depart from me, for I am a sinful man, Lord.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> For he was amazed, and all who were with him, at the catch of fish which they had caught;</p>\n<p class=\"p\"><sup class=\"v\">10</sup> and so also were James and John, sons of Zebedee, who were partners with Simon.</p>\n<p class=\"p\">Jesus said to Simon, “Don’t be afraid. From now on you will be catching people alive.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> When they had brought their boats to land, they left everything, and followed him.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> While he was in one of the cities, behold, there was a man full of leprosy. When he saw Jesus, he fell on his face and begged him, saying, “Lord, if you want to, you can make me clean.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 77:4–20",
+   "appointed_label": null,
+   "excerpt": "Psalm 77:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> I remember my song in the night.</p>\n<p class=\"q2\">I consider in my own heart;</p>\n<p class=\"q2\">my spirit diligently inquires:</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> “Will the Lord reject us forever?</p>\n<p class=\"q2\">Will he be favorable no more?</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Has his loving kindness vanished forever?</p>\n<p class=\"q2\">Does his promise fail for generations?</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Has God forgotten to be gracious?</p>\n<p class=\"q2\">Has he, in anger, withheld his compassion?” <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:11–12",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:12",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> As an earring of gold, and an ornament of fine gold,</p>\n<p class=\"q2\">so is a wise reprover to an obedient ear.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 20:17–24, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

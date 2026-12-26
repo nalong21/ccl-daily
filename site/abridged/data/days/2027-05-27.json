@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-27",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 35,
+ "title": "Thursday in the week of Trinity Sunday",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 1 — The Harvest Is Plentiful",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 10:29–11:9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 50:7–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 16:25–17:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 106:10–19",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:24–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Joel 1:12–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 115:10–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 13:3–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 6:12–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:24–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 10:29–11:9",
+   "appointed_label": null,
+   "excerpt": "Numbers 10:32–36",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> It shall be, if you go with us—yes, it shall be—that whatever good the LORD does to us, we will do the same to you.”</p>\n<p class=\"p\"><sup class=\"v\">33</sup> They set forward from the Mount of the LORD three days’ journey. The ark of the LORD’s covenant went before them three days’ journey, to seek out a resting place for them.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> The cloud of the LORD was over them by day, when they set forward from the camp.</p>\n<p class=\"p\"><sup class=\"v\">35</sup> When the ark went forward, Moses said, “Rise up, LORD, and let your enemies be scattered! Let those who hate you flee before you!”</p>\n<p class=\"p\"><sup class=\"v\">36</sup> When it rested, he said, “Return, LORD, to the ten thousands of the thousands of Israel.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 16:25–17:5",
+   "appointed_label": null,
+   "excerpt": "John 17:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Jesus said these things, then lifting up his eyes to heaven, he said, “Father, the time has come. Glorify your Son, that your Son may also glorify you;</p>\n<p class=\"p\"><sup class=\"v\">2</sup> even as you gave him authority over all flesh, so he will give eternal life to all whom you have given him.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> This is eternal life, that they should know you, the only true God, and him whom you sent, Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> I glorified you on the earth. I have accomplished the work which you have given me to do.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 50:7–23",
+   "appointed_label": null,
+   "excerpt": "Psalm 50:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> Will I eat the meat of bulls,</p>\n<p class=\"q2\">or drink the blood of goats?</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> Offer to God the sacrifice of thanksgiving.</p>\n<p class=\"q2\">Pay your vows to the Most High.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> Call on me in the day of trouble.</p>\n<p class=\"q2\">I will deliver you, and you will honor me.”</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> But to the wicked God says,</p>\n<p class=\"q2\">“What right do you have to declare my statutes,</p>\n<p class=\"q2\">that you have taken my covenant on your lips,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 22:24–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 22:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> Don’t you be one of those who strike hands,</p>\n<p class=\"q2\">of those who are collateral for debts.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 13:3–15, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

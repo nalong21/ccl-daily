@@ -1,0 +1,149 @@
+{
+ "date": "2027-11-25",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 9,
+ "title": "Thursday in the week of Christ the King",
+ "feast": null,
+ "orientation": "Preparing for Advent I — Keep Awake",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 33:6–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 50:7–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 11:23–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 25:34–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 81",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:10–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 9:20–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51:10–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 6:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "2 Peter 3:10–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 37:21–30",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:10–13",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 33:6–20",
+   "appointed_label": null,
+   "excerpt": "Genesis 33:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Esau said, “What do you mean by all this company which I met?”</p>\n<p class=\"p\">Jacob said, “To find favor in the sight of my lord.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Esau said, “I have enough, my brother; let that which you have be yours.”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Jacob said, “Please, no, if I have now found favor in your sight, then receive my present at my hand, because I have seen your face, as one sees the face of God, and you were pleased with me.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Please take the gift that I brought to you, because God has dealt graciously with me, and because I have enough.” He urged him, and he took it.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 6:1–11",
+   "appointed_label": null,
+   "excerpt": "Romans 6:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> But if we died with Christ, we believe that we will also live with him,</p>\n<p class=\"p\"><sup class=\"v\">9</sup> knowing that Christ, being raised from the dead, dies no more. Death no longer has dominion over him!</p>\n<p class=\"p\"><sup class=\"v\">10</sup> For the death that he died, he died to sin one time; but the life that he lives, he lives to God.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Thus consider yourselves also to be dead to sin, but alive to God in Christ Jesus our Lord.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 11:23–32",
+   "appointed_label": null,
+   "excerpt": "Luke 11:24–28",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> The unclean spirit, when he has gone out of the man, passes through dry places, seeking rest; and finding none, he says, ‘I will turn back to my house from which I came out.’</p>\n<p class=\"p\"><sup class=\"v\">25</sup> When he returns, he finds it swept and put in order.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Then he goes and takes seven other spirits more evil than himself, and they enter in and dwell there. The last state of that man becomes worse than the first.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> It came to pass, as he said these things, a certain woman out of the multitude lifted up her voice and said to him, “Blessed is the womb that bore you, and the breasts which nursed you!”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> But he said, “On the contrary, blessed are those who hear the word of God, and keep it.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 50:7–23",
+   "appointed_label": null,
+   "excerpt": "Psalm 50:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> Will I eat the meat of bulls,</p>\n<p class=\"q2\">or drink the blood of goats?</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> Offer to God the sacrifice of thanksgiving.</p>\n<p class=\"q2\">Pay your vows to the Most High.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> Call on me in the day of trouble.</p>\n<p class=\"q2\">I will deliver you, and you will honor me.”</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> But to the wicked God says,</p>\n<p class=\"q2\">“What right do you have to declare my statutes,</p>\n<p class=\"q2\">that you have taken my covenant on your lips,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 8:10–13",
+   "appointed_label": null,
+   "excerpt": "Proverbs 8:13",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> The fear of the LORD is to hate evil.</p>\n<p class=\"q2\">I hate pride, arrogance, the evil way, and the perverse mouth.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

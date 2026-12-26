@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-10",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 33,
+ "title": "Monday in the week of Easter 7",
+ "feast": null,
+ "orientation": "Reflecting on Easter 7 — That They May Be One",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 4:4–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 37:1–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 11:8–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:1–16",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:17–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 8:8–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 107:12–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 9:15–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 17:21–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:17–32",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:17–18",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 4:4–15",
+   "appointed_label": null,
+   "excerpt": "Numbers 4:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> “This is the service of the sons of Kohath in the Tent of Meeting, regarding the most holy things.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> When the camp moves forward, Aaron shall go in with his sons; and they shall take down the veil of the screen, cover the ark of the Testimony with it,</p>\n<p class=\"p\"><sup class=\"v\">6</sup> put a covering of sealskin on it, spread a blue cloth over it, and put in its poles.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> “On the table of show bread they shall spread a blue cloth, and put on it the dishes, the spoons, the bowls, and the cups with which to pour out; and the continual bread shall be on it.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 11:8–28",
+   "appointed_label": null,
+   "excerpt": "John 11:11–15",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> He said these things, and after that, he said to them, “Our friend Lazarus has fallen asleep, but I am going so that I may awake him out of sleep.”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> The disciples therefore said, “Lord, if he has fallen asleep, he will recover.”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Now Jesus had spoken of his death, but they thought that he spoke of taking rest in sleep.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> So Jesus said to them plainly then, “Lazarus is dead.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> I am glad for your sakes that I was not there, so that you may believe. Nevertheless, let’s go to him.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 37:1–20",
+   "appointed_label": null,
+   "excerpt": "Psalm 37:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> For they shall soon be cut down like the grass,</p>\n<p class=\"q2\">and wither like the green herb.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Trust in the LORD, and do good.</p>\n<p class=\"q2\">Dwell in the land, and enjoy safe pasture.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Also delight yourself in the LORD,</p>\n<p class=\"q2\">and he will give you the desires of your heart.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Commit your way to the LORD.</p>\n<p class=\"q2\">Trust also in him, and he will do this:</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:17–18",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:18",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> The wicked is a ransom for the righteous,</p>\n<p class=\"q2\">the treacherous for the upright.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 9:15–25, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

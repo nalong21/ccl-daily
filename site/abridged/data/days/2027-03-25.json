@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-25",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 26,
+ "title": "Thursday in the week of Palm / Passion Sunday",
+ "feast": "Maundy Thursday (the Passover Meal) — the New Commandment",
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 12:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 147",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "1 Corinthians 11:23–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 116:1–2, 12–19",
+   "label": "Feast psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:27–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 66:5–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91:9–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 13:1–17, 31–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 85",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:27–28",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 12:1–14",
+   "appointed_label": null,
+   "excerpt": "Exodus 12:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> This is how you shall eat it: with your belt on your waist, your sandals on your feet, and your staff in your hand; and you shall eat it in haste: it is the LORD’s Passover.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> For I will go through the land of Egypt in that night, and will strike all the firstborn in the land of Egypt, both man and animal. I will execute judgments against all the gods of Egypt. I am the LORD.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> The blood shall be to you for a token on the houses where you are. When I see the blood, I will pass over you, and no plague will be on you to destroy you when I strike the land of Egypt.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> This day shall be a memorial for you. You shall keep it as a feast to the LORD. You shall keep it as a feast throughout your generations by an ordinance forever.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "1 Corinthians 11:23–26",
+   "appointed_label": null,
+   "excerpt": "1 Corinthians 11:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> For I received from the Lord that which also I delivered to you, that the Lord Jesus on the night in which he was betrayed took bread.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> When he had given thanks, he broke it and said, “Take, eat. This is my body, which is broken for you. Do this in memory of me.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> In the same way he also took the cup after supper, saying, “This cup is the new covenant in my blood. Do this, as often as you drink, in memory of me.”</p>\n<p class=\"p\"><sup class=\"v\">26</sup> For as often as you eat this bread and drink this cup, you proclaim the Lord’s death until he comes.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 13:1–17, 31–35",
+   "appointed_label": null,
+   "excerpt": "John 13:31–34",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">31</sup> When he had gone out, Jesus said, “Now the Son of Man has been glorified, and God has been glorified in him.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> If God has been glorified in him, God will also glorify him in himself, and he will glorify him immediately.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> Little children, I will be with you a little while longer. You will seek me, and as I said to the Jews, ‘Where I am going, you can’t come,’ so now I tell you.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> A new commandment I give to you, that you love one another. Just as I have loved you, you also love one another.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 116:1–2, 12–19",
+   "appointed_label": "Feast psalm",
+   "excerpt": "Psalm 116:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> What will I give to the LORD for all his benefits toward me?</p>\n<p class=\"q2\"><sup class=\"v\">13</sup> I will take the cup of salvation, and call on the LORD’s name.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> I will pay my vows to the LORD,</p>\n<p class=\"q2\">yes, in the presence of all his people.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> Precious in the LORD’s sight is the death of his saints.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> LORD, truly I am your servant.</p>\n<p class=\"q2\">I am your servant, the son of your servant girl.</p>\n<p class=\"q2\">You have freed me from my chains.</p>",
+   "notes": [
+    "Chose the morning feast psalm rather than the first morning psalm, because it belongs with this day's feast readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:27–28",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:28",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> Even a fool, when he keeps silent, is counted wise.</p>\n<p class=\"q2\">When he shuts his lips, he is thought to be discerning.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

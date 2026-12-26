@@ -1,0 +1,137 @@
+{
+ "date": "2027-05-06",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 32,
+ "title": "Thursday in the week of Easter 6",
+ "feast": "The Ascension — The Enthroned King",
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Daniel 7:13–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 35:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 1:1–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 47",
+   "label": "Feast psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:10–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 7:11–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 106:40–48",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Luke 24:44–53",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:10–11",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Daniel 7:13–14",
+   "appointed_label": null,
+   "excerpt": "Daniel 7:13–14",
+   "verse_count": 2,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> “I saw in the night visions, and behold, there came with the clouds of the sky one like a son of man, and he came even to the Ancient of Days, and they brought him near before him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Dominion was given him, and glory, and a kingdom, that all the peoples, nations, and languages should serve him. His dominion is an everlasting dominion, which will not pass away, and his kingdom one that will not be destroyed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 1:1–11",
+   "appointed_label": null,
+   "excerpt": "Acts 1:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> until the day in which he was received up, after he had given commandment through the Holy Spirit to the apostles whom he had chosen.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> To these he also showed himself alive after he suffered, by many proofs, appearing to them over a period of forty days and speaking about God’s Kingdom.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Being assembled together with them, he commanded them, “Don’t depart from Jerusalem, but wait for the promise of the Father, which you heard from me.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> For John indeed baptized in water, but you will be baptized in the Holy Spirit not many days from now.”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Therefore, when they had come together, they asked him, “Lord, are you now restoring the kingdom to Israel?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Luke 24:44–53",
+   "appointed_label": null,
+   "excerpt": "Luke 24:44–47",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">44</sup> He said to them, “This is what I told you while I was still with you, that all things which are written in the law of Moses, the prophets, and the psalms concerning me must be fulfilled.”</p>\n<p class=\"p\"><sup class=\"v\">45</sup> Then he opened their minds, that they might understand the Scriptures.</p>\n<p class=\"p\"><sup class=\"v\">46</sup> He said to them, “Thus it is written, and thus it was necessary for the Christ to suffer and to rise from the dead the third day,</p>\n<p class=\"p\"><sup class=\"v\">47</sup> and that repentance and remission of sins should be preached in his name to all the nations, beginning at Jerusalem.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 47",
+   "appointed_label": "Feast psalm",
+   "excerpt": "Psalm 47:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> God has gone up with a shout,</p>\n<p class=\"q2\">the LORD with the sound of a trumpet.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Sing praises to God! Sing praises!</p>\n<p class=\"q2\">Sing praises to our King! Sing praises!</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For God is the King of all the earth.</p>\n<p class=\"q2\">Sing praises with understanding.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> God reigns over the nations.</p>\n<p class=\"q2\">God sits on his holy throne.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> The princes of the peoples are gathered together,</p>\n<p class=\"q1\">the people of the God of Abraham.</p>\n<p class=\"q2\">For the shields of the earth belong to God.</p>\n<p class=\"q2\">He is greatly exalted!</p>",
+   "notes": [
+    "Chose the morning feast psalm rather than the first morning psalm, because it belongs with this day's feast readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:10–11",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:11",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> When the mocker is punished, the simple gains wisdom.</p>\n<p class=\"q2\">When the wise is instructed, he receives knowledge.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

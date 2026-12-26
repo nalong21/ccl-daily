@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-20",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 34,
+ "title": "Thursday in the week of The Day of Pentecost",
+ "feast": null,
+ "orientation": "Preparing for Trinity Sunday — Baptize in the Triune Name",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 7:84–8:11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 14:9–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:10–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 12:9–13:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 112",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 11:4–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Hebrews 4:3–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 19",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:10–12",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 7:84–8:11",
+   "appointed_label": null,
+   "excerpt": "Numbers 7:84–87",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">84</sup> This was the dedication offering of the altar, on the day when it was anointed, by the princes of Israel: twelve silver platters, twelve silver bowls, twelve golden ladles;</p>\n<p class=\"p\"><sup class=\"v\">85</sup> each silver platter weighing one hundred thirty shekels, and each bowl seventy; all the silver of the vessels two thousand four hundred shekels, according to the shekel of the sanctuary;</p>\n<p class=\"p\"><sup class=\"v\">86</sup> the twelve golden ladles, full of incense, weighing ten shekels apiece, according to the shekel of the sanctuary; all the gold of the ladles weighed one hundred twenty shekels;</p>\n<p class=\"p\"><sup class=\"v\">87</sup> all the cattle for the burnt offering twelve bulls, the rams twelve, the male lambs a year old twelve, and their meal offering; and twelve male goats for a sin offering;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 14:9–24",
+   "appointed_label": null,
+   "excerpt": "John 14:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Whatever you will ask in my name, I will do it, that the Father may be glorified in the Son.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> If you will ask anything in my name, I will do it.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> If you love me, keep my commandments.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> I will pray to the Father, and he will give you another Counselor, that he may be with you forever:</p>\n<p class=\"p\"><sup class=\"v\">17</sup> the Spirit of truth, whom the world can’t receive, for it doesn’t see him and doesn’t know him. You know him, for he lives with you and will be in you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 45",
+   "appointed_label": null,
+   "excerpt": "Psalm 45:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> She shall be led to the king in embroidered work.</p>\n<p class=\"q2\">The virgins, her companions who follow her, shall be brought to you.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> With gladness and rejoicing they shall be led.</p>\n<p class=\"q2\">They shall enter into the king’s palace.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> Your sons will take the place of your fathers.</p>\n<p class=\"q2\">You shall make them princes in all the earth.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> I will make your name to be remembered in all generations.</p>\n<p class=\"q2\">Therefore the peoples shall give you thanks forever and ever.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 22:10–12",
+   "appointed_label": null,
+   "excerpt": "Proverbs 22:12",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> The LORD’s eyes watch over knowledge,</p>\n<p class=\"q2\">but he frustrates the words of the unfaithful.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 11:4–17, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

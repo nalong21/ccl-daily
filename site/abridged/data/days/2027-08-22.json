@@ -1,0 +1,118 @@
+{
+ "date": "2027-08-22",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 48,
+ "title": "After Pentecost 13 — Seventy Times Seven",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 50:15–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 103:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 12:14–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Ephesians 1:3–10",
+   "label": "Song of Blessing (Ephesians)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 18:21–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Hebrews 13:20–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 134",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 50:15–21",
+   "appointed_label": null,
+   "excerpt": "Genesis 50:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> ‘You shall tell Joseph, “Now please forgive the disobedience of your brothers, and their sin, because they did evil to you.”’ Now, please forgive the disobedience of the servants of the God of your father.” Joseph wept when they spoke to him.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> His brothers also went and fell down before his face; and they said, “Behold, we are your servants.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Joseph said to them, “Don’t be afraid, for am I in the place of God?</p>\n<p class=\"p\"><sup class=\"v\">20</sup> As for you, you meant evil against me, but God meant it for good, to save many people alive, as is happening today.</p>",
+   "notes": [],
+   "gloss": "ye thought evil against me; but God meant it unto good"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 12:14–17",
+   "appointed_label": null,
+   "excerpt": "Hebrews 12:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> Follow after peace with all men, and the sanctification without which no man will see the Lord,</p>\n<p class=\"p\"><sup class=\"v\">15</sup> looking carefully lest there be any man who falls short of the grace of God, lest any root of bitterness springing up trouble you and many be defiled by it,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> lest there be any sexually immoral person or profane person, like Esau, who sold his birthright for one meal.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For you know that even when he afterward desired to inherit the blessing, he was rejected, for he found no place for a change of mind though he sought it diligently with tears.</p>",
+   "notes": [],
+   "gloss": "lest any root of bitterness"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 18:21–35",
+   "appointed_label": null,
+   "excerpt": "Matthew 18:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Then Peter came and said to him, “Lord, how often shall my brother sin against me, and I forgive him? Until seven times?”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Jesus said to him, “I don’t tell you until seven times, but, until seventy times seven.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Therefore the Kingdom of Heaven is like a certain king who wanted to settle accounts with his servants.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> When he had begun to settle, one was brought to him who owed him ten thousand talents.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> But because he couldn’t pay, his lord commanded him to be sold, with his wife, his children, and all that he had, and payment to be made.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 103:1–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 103:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD, my soul!</p>\n<p class=\"q2\">All that is within me, praise his holy name!</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Praise the LORD, my soul,</p>\n<p class=\"q2\">and don’t forget all his benefits,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> who forgives all your sins,</p>\n<p class=\"q2\">who heals all your diseases,</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> who redeems your life from destruction,</p>\n<p class=\"q2\">who crowns you with loving kindness and tender mercies,</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

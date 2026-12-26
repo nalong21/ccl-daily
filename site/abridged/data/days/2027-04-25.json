@@ -1,0 +1,118 @@
+{
+ "date": "2027-04-25",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 31,
+ "title": "Easter 5 — The Way, the Truth, the Life",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Deuteronomy 30:1–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 31:1–5, 15–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 7:55–60",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 14:1–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 14:9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Deuteronomy 30:1–6",
+   "appointed_label": null,
+   "excerpt": "Deuteronomy 30:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> and return to the LORD your God and obey his voice according to all that I command you today, you and your children, with all your heart and with all your soul,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> that then the LORD your God will release you from captivity, have compassion on you, and will return and gather you from all the peoples where the LORD your God has scattered you.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> If your outcasts are in the uttermost parts of the heavens, from there the LORD your God will gather you, and from there he will bring you back.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> The LORD your God will bring you into the land which your fathers possessed, and you will possess it. He will do you good, and increase your numbers more than your fathers.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> The LORD your God will circumcise your heart, and the heart of your offspring, to love the LORD your God with all your heart and with all your soul, that you may live.</p>",
+   "notes": [],
+   "gloss": "the LORD will gather thee from all the nations whither he hath scattered thee; he will circumcise thine heart"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 7:55–60",
+   "appointed_label": null,
+   "excerpt": "Acts 7:55–59",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">55</sup> But he, being full of the Holy Spirit, looked up steadfastly into heaven and saw the glory of God, and Jesus standing on the right hand of God,</p>\n<p class=\"p\"><sup class=\"v\">56</sup> and said, “Behold, I see the heavens opened and the Son of Man standing at the right hand of God!”</p>\n<p class=\"p\"><sup class=\"v\">57</sup> But they cried out with a loud voice and stopped their ears, then rushed at him with one accord.</p>\n<p class=\"p\"><sup class=\"v\">58</sup> They threw him out of the city and stoned him. The witnesses placed their garments at the feet of a young man named Saul.</p>\n<p class=\"p\"><sup class=\"v\">59</sup> They stoned Stephen as he called out, saying, “Lord Jesus, receive my spirit!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 14:1–14",
+   "appointed_label": null,
+   "excerpt": "John 14:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> You know where I go, and you know the way.”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Thomas said to him, “Lord, we don’t know where you are going. How can we know the way?”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> If you had known me, you would have known my Father also. From now on, you know him and have seen him.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Philip said to him, “Lord, show us the Father, and that will be enough for us.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 31:1–5, 15–16",
+   "appointed_label": null,
+   "excerpt": "Psalm 31:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> In you, LORD, I take refuge.</p>\n<p class=\"q2\">Let me never be disappointed.</p>\n<p class=\"q2\">Deliver me in your righteousness.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Bow down your ear to me.</p>\n<p class=\"q2\">Deliver me speedily.</p>\n<p class=\"q1\">Be to me a strong rock,</p>\n<p class=\"q2\">a house of defense to save me.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For you are my rock and my fortress,</p>\n<p class=\"q2\">therefore for your name’s sake lead me and guide me.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Pluck me out of the net that they have laid secretly for me,</p>\n<p class=\"q2\">for you are my stronghold.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Into your hand I commend my spirit.</p>\n<p class=\"q2\">You redeem me, LORD, God of truth.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-24",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 35,
+ "title": "Monday in the week of Trinity Sunday",
+ "feast": null,
+ "orientation": "Reflecting on Trinity Sunday — Baptize in the Triune Name",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 9:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 48",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 15:12–27",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 69:1–9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:17–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 13:15–14:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 113",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 12:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Hebrews 2:6–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 137",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:17–19",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 9:1–14",
+   "appointed_label": null,
+   "excerpt": "Numbers 9:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Those men said to him, “We are unclean because of the dead body of a man. Why are we kept back, that we may not offer the offering of the LORD in its appointed season among the children of Israel?”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Moses answered them, “Wait, that I may hear what the LORD will command concerning you.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> “Say to the children of Israel, ‘If any man of you or of your generations is unclean by reason of a dead body, or is on a journey far away, he shall still keep the Passover to the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 15:12–27",
+   "appointed_label": null,
+   "excerpt": "John 15:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Greater love has no one than this, that someone lay down his life for his friends.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> You are my friends if you do whatever I command you.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> No longer do I call you servants, for the servant doesn’t know what his lord does. But I have called you friends, for everything that I heard from my Father, I have made known to you.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> You didn’t choose me, but I chose you and appointed you, that you should go and bear fruit, and that your fruit should remain; that whatever you will ask of the Father in my name, he may give it to you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 48",
+   "appointed_label": null,
+   "excerpt": "Psalm 48:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> With the east wind, you break the ships of Tarshish.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> As we have heard, so we have seen,</p>\n<p class=\"q2\">in the city of the LORD of Armies, in the city of our God.</p>\n<p class=\"q1\">God will establish it forever. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">9</sup> We have thought about your loving kindness, God,</p>\n<p class=\"q2\">in the middle of your temple.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> As is your name, God,</p>\n<p class=\"q2\">so is your praise to the ends of the earth.</p>\n<p class=\"q2\">Your right hand is full of righteousness.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 22:17–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 22:19",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> I teach you today, even you,</p>\n<p class=\"q2\">so that your trust may be in the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 12:1–10, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

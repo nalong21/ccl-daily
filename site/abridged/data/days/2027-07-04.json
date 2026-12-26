@@ -1,0 +1,124 @@
+{
+ "date": "2027-07-04",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 41,
+ "title": "After Pentecost 6 — The Mustard Seed; the Treasure",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Ezekiel 17:22–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "1 Kings 3:5–12",
+   "label": "Alternative"
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 119:129–136",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 6:13–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Isaiah 26:1–9",
+   "label": "Second Song of Isaiah (Quaerite Dominum)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 13:31–33, 44–52",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Hebrews 13:20–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Ezekiel 17:22–24",
+   "appointed_label": null,
+   "excerpt": "Ezekiel 17:22–24",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> “The Lord GOD says: ‘I will also take some of the lofty top of the cedar, and will plant it. I will crop off from the topmost of its young twigs a tender one, and I will plant it on a high and lofty mountain.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> I will plant it in the mountain of the height of Israel; and it will produce boughs, and bear fruit, and be a good cedar. Birds of every kind will dwell in the shade of its branches.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> All the trees of the field will know that I, the LORD, have brought down the high tree, have exalted the low tree, have dried up the green tree, and have made the dry tree flourish.</p>\n<p class=\"p\">“‘I, the LORD, have spoken and have done it.’”</p>",
+   "notes": [],
+   "gloss": "a tender twig planted on the mountain; under it shall dwell all fowl of every wing"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 6:13–20",
+   "appointed_label": null,
+   "excerpt": "Hebrews 6:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> In this way God, being determined to show more abundantly to the heirs of the promise the immutability of his counsel, interposed with an oath,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> that by two immutable things, in which it is impossible for God to lie, we may have a strong encouragement, who have fled for refuge to take hold of the hope set before us.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> This hope we have as an anchor of the soul, a hope both sure and steadfast and entering into that which is within the veil,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> where as a forerunner Jesus entered for us, having become a high priest forever after the order of Melchizedek.</p>",
+   "notes": [],
+   "gloss": "the anchor of the soul"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 13:31–33, 44–52",
+   "appointed_label": null,
+   "excerpt": "Matthew 13:31–33",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">31</sup> He set another parable before them, saying, “The Kingdom of Heaven is like a grain of mustard seed which a man took, and sowed in his field,</p>\n<p class=\"p\"><sup class=\"v\">32</sup> which indeed is smaller than all seeds. But when it is grown, it is greater than the herbs and becomes a tree, so that the birds of the air come and lodge in its branches.”</p>\n<p class=\"p\"><sup class=\"v\">33</sup> He spoke another parable to them. “The Kingdom of Heaven is like yeast which a woman took and hid in three measures of meal, until it was all leavened.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 119:129–136",
+   "appointed_label": null,
+   "excerpt": "Psalm 119:129–132",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">129</sup> Your testimonies are wonderful,</p>\n<p class=\"q2\">therefore my soul keeps them.</p>\n<p class=\"q1\"><sup class=\"v\">130</sup> The entrance of your words gives light.</p>\n<p class=\"q2\">It gives understanding to the simple.</p>\n<p class=\"q1\"><sup class=\"v\">131</sup> I opened my mouth wide and panted,</p>\n<p class=\"q2\">for I longed for your commandments.</p>\n<p class=\"q1\"><sup class=\"v\">132</sup> Turn to me, and have mercy on me,</p>\n<p class=\"q2\">as you always do to those who love your name.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

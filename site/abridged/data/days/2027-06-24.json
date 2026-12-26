@@ -1,0 +1,136 @@
+{
+ "date": "2027-06-24",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 39,
+ "title": "Thursday in the week of After Pentecost 4",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 5 — Wheat and Tares",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 20:15–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 73:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 3:11–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 81",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:27–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 5:16–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 133; 134",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 18:27–19:10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Mark 4:26–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": "Psalm 4 (evening)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:27–29",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 20:15–29",
+   "appointed_label": null,
+   "excerpt": "Numbers 20:23–27",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> The LORD spoke to Moses and Aaron in Mount Hor, by the border of the land of Edom, saying,</p>\n<p class=\"p\"><sup class=\"v\">24</sup> “Aaron shall be gathered to his people; for he shall not enter into the land which I have given to the children of Israel, because you rebelled against my word at the waters of Meribah.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Take Aaron and Eleazar his son, and bring them up to Mount Hor;</p>\n<p class=\"p\"><sup class=\"v\">26</sup> and strip Aaron of his garments, and put them on Eleazar his son. Aaron shall be gathered, and shall die there.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Moses did as the LORD commanded. They went up onto Mount Hor in the sight of all the congregation.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 3:11–22",
+   "appointed_label": null,
+   "excerpt": "Luke 3:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> Soldiers also asked him, saying, “What about us? What must we do?”</p>\n<p class=\"p\">He said to them, “Extort from no one by violence, neither accuse anyone wrongfully. Be content with your wages.”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> As the people were in expectation, and all men reasoned in their hearts concerning John, whether perhaps he was the Christ,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> John answered them all, “I indeed baptize you with water, but he comes who is mightier than I, the strap of whose sandals I am not worthy to loosen. He will baptize you in the Holy Spirit and fire.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> His winnowing fan is in his hand, and he will thoroughly cleanse his threshing floor, and will gather the wheat into his barn; but he will burn up the chaff with unquenchable fire.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 73:1–15",
+   "appointed_label": null,
+   "excerpt": "Psalm 73:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Surely God is good to Israel,</p>\n<p class=\"q2\">to those who are pure in heart.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> But as for me, my feet were almost gone.</p>\n<p class=\"q2\">My steps had nearly slipped.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For I was envious of the arrogant,</p>\n<p class=\"q2\">when I saw the prosperity of the wicked.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For there are no struggles in their death,</p>\n<p class=\"q2\">but their strength is firm.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 24:27–29",
+   "appointed_label": null,
+   "excerpt": "Proverbs 24:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> Don’t say, “I will do to him as he has done to me;</p>\n<p class=\"q2\">I will repay the man according to his work.”</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 18:27–19:10, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

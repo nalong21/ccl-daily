@@ -1,0 +1,136 @@
+{
+ "date": "2027-07-23",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 43,
+ "title": "Friday in the week of After Pentecost 8",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 9 — A House of Prayer for All Peoples",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 32:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 9:34–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 59",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:1–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jonah 4:5–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 148",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 24:22–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "James 3:5–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 145:1–10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:1–3",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 32:1–13",
+   "appointed_label": null,
+   "excerpt": "Numbers 32:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Why do you discourage the heart of the children of Israel from going over into the land which the LORD has given them?</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Your fathers did so when I sent them from Kadesh Barnea to see the land.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> For when they went up to the valley of Eshcol, and saw the land, they discouraged the heart of the children of Israel, that they should not go into the land which the LORD had given them.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The LORD’s anger burned in that day, and he swore, saying,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 9:34–45",
+   "appointed_label": null,
+   "excerpt": "Luke 9:39–43",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> Behold, a spirit takes him, he suddenly cries out, and it convulses him so that he foams; and it hardly departs from him, bruising him severely.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> I begged your disciples to cast it out, and they couldn’t.”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Jesus answered, “Faithless and perverse generation, how long shall I be with you and bear with you? Bring your son here.”</p>\n<p class=\"p\"><sup class=\"v\">42</sup> While he was still coming, the demon threw him down and convulsed him violently. But Jesus rebuked the unclean spirit, healed the boy, and gave him back to his father.</p>\n<p class=\"p\"><sup class=\"v\">43</sup> They were all astonished at the majesty of God.</p>\n<p class=\"p\">But while all were marveling at all the things which Jesus did, he said to his disciples,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 91",
+   "appointed_label": null,
+   "excerpt": "Psalm 91:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> He who dwells in the secret place of the Most High</p>\n<p class=\"q2\">will rest in the shadow of the Almighty.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> I will say of the LORD, “He is my refuge and my fortress;</p>\n<p class=\"q2\">my God, in whom I trust.”</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For he will deliver you from the snare of the fowler,</p>\n<p class=\"q2\">and from the deadly pestilence.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> He will cover you with his feathers.</p>\n<p class=\"q2\">Under his wings you will take refuge.</p>\n<p class=\"q2\">His faithfulness is your shield and rampart.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 27:1–3",
+   "appointed_label": null,
+   "excerpt": "Proverbs 27:3",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> A stone is heavy,</p>\n<p class=\"q2\">and sand is a burden;</p>\n<p class=\"q2\">but a fool’s provocation is heavier than both.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 24:22–27, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

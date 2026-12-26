@@ -1,0 +1,136 @@
+{
+ "date": "2027-06-28",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 40,
+ "title": "Monday in the week of After Pentecost 5",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 5 — Wheat and Tares",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 21:17–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 74:12–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 4:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 5:7–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:3–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 6:10–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 135:11–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 19:22–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 115",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:3–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 21:17–34",
+   "appointed_label": null,
+   "excerpt": "Numbers 21:31–34",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">31</sup> Thus Israel lived in the land of the Amorites.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> Moses sent to spy out Jazer. They took its villages, and drove out the Amorites who were there.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> They turned and went up by the way of Bashan. Og the king of Bashan went out against them, he and all his people, to battle at Edrei.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> The LORD said to Moses, “Don’t fear him, for I have delivered him into your hand, with all his people, and his land. You shall do to him as you did to Sihon king of the Amorites, who lived at Heshbon.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 4:1–15",
+   "appointed_label": null,
+   "excerpt": "Luke 4:8–12",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Jesus answered him, “Get behind me, Satan! For it is written, ‘You shall worship the Lord your God, and you shall serve him only.’”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> He led him to Jerusalem and set him on the pinnacle of the temple, and said to him, “If you are the Son of God, cast yourself down from here,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> for it is written,</p>\n<p class=\"q1\">‘He will put his angels in charge of you, to guard you;’</p>\n<p class=\"p\"><sup class=\"v\">11</sup> and,</p>\n<p class=\"q1\">‘On their hands they will bear you up,</p>\n<p class=\"q2\">lest perhaps you dash your foot against a stone.’”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Jesus answering, said to him, “It has been said, ‘You shall not tempt the Lord your God.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 74:12–23",
+   "appointed_label": null,
+   "excerpt": "Psalm 74:18–22",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> Remember this, that the enemy has mocked you, LORD.</p>\n<p class=\"q2\">Foolish people have blasphemed your name.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> Don’t deliver the soul of your dove to wild beasts.</p>\n<p class=\"q2\">Don’t forget the life of your poor forever.</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> Honor your covenant,</p>\n<p class=\"q2\">for haunts of violence fill the dark places of the earth.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> Don’t let the oppressed return ashamed.</p>\n<p class=\"q2\">Let the poor and needy praise your name.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> Arise, God! Plead your own cause.</p>\n<p class=\"q2\">Remember how the foolish man mocks you all day.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:3–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Take away the wicked from the king’s presence,</p>\n<p class=\"q2\">and his throne will be established in righteousness.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 19:22–34, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

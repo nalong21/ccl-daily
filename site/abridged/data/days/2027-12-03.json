@@ -1,0 +1,143 @@
+{
+ "date": "2027-12-03",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 10,
+ "title": "Friday in the week of Advent I",
+ "feast": null,
+ "orientation": "Preparing for Advent II — Comfort in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 36:20–39",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 58",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 12:41–48",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 9:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 12:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 55:14–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 8:26–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 3:1–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 9:1–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 36:20–39",
+   "appointed_label": null,
+   "excerpt": "Genesis 36:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Dishon, Ezer, and Dishan. These are the chiefs who came of the Horites, the children of Seir in the land of Edom.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> The children of Lotan were Hori and Heman. Lotan’s sister was Timna.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> These are the children of Shobal: Alvan, Manahath, Ebal, Shepho, and Onam.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> These are the children of Zibeon: Aiah and Anah. This is Anah who found the hot springs in the wilderness, as he fed the donkeys of Zibeon his father.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 8:26–34",
+   "appointed_label": null,
+   "excerpt": "Romans 8:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> In the same way, the Spirit also helps our weaknesses, for we don’t know how to pray as we ought. But the Spirit himself makes intercession for us with groanings which can’t be uttered.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> He who searches the hearts knows what is on the Spirit’s mind, because he makes intercession for the saints according to God.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> We know that all things work together for good for those who love God, for those who are called according to his purpose.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> For whom he foreknew, he also predestined to be conformed to the image of his Son, that he might be the firstborn among many brothers.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 12:41–48",
+   "appointed_label": null,
+   "excerpt": "Luke 12:41–44",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">41</sup> Peter said to him, “Lord, are you telling this parable to us, or to everybody?”</p>\n<p class=\"p\"><sup class=\"v\">42</sup> The Lord said, “Who then is the faithful and wise steward, whom his lord will set over his household, to give them their portion of food at the right times?</p>\n<p class=\"p\"><sup class=\"v\">43</sup> Blessed is that servant whom his lord will find doing so when he comes.</p>\n<p class=\"p\"><sup class=\"v\">44</sup> Truly I tell you that he will set him over all that he has.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 58",
+   "appointed_label": null,
+   "excerpt": "Psalm 58:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> The wicked go astray from the womb.</p>\n<p class=\"q2\">They are wayward as soon as they are born, speaking lies.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Their poison is like the poison of a snake,</p>\n<p class=\"q2\">like a deaf cobra that stops its ear,</p>\n<p class=\"q2\"><sup class=\"v\">5</sup> which doesn’t listen to the voice of charmers,</p>\n<p class=\"q2\">no matter how skillful the charmer may be.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Break their teeth, God, in their mouth.</p>\n<p class=\"q2\">Break out the great teeth of the young lions, LORD.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 9:1–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 9:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> “Come, eat some of my bread,</p>\n<p class=\"q2\">Drink some of the wine which I have mixed!</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

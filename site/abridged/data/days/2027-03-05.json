@@ -1,0 +1,138 @@
+{
+ "date": "2027-03-05",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 23,
+ "title": "Friday in the week of Lent 3",
+ "feast": null,
+ "orientation": "Preparing for Lent 4 — The Blood Is the Life: Once for All",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 12:6–13:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 128; 129",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 25:1–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 45",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:12–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 59:9–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 87",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 11:7–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Psalm 51 (Lent Fridays)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:12–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 12:6–13:8",
+   "appointed_label": null,
+   "excerpt": "Leviticus 12:6–8",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> “‘When the days of her purification are completed for a son or for a daughter, she shall bring to the priest at the door of the Tent of Meeting, a year old lamb for a burnt offering, and a young pigeon or a turtledove, for a sin offering.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> He shall offer it before the LORD, and make atonement for her; then she shall be cleansed from the fountain of her blood.</p>\n<p class=\"p\">“‘This is the law for her who bears, whether a male or a female.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> If she cannot afford a lamb, then she shall take two turtledoves or two young pigeons: the one for a burnt offering, and the other for a sin offering. The priest shall make atonement for her, and she shall be clean.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 11:7–15",
+   "appointed_label": null,
+   "excerpt": "Romans 11:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> Now if their fall is the riches of the world, and their loss the riches of the Gentiles, how much more their fullness!</p>\n<p class=\"p\"><sup class=\"v\">13</sup> For I speak to you who are Gentiles. Since then as I am an apostle to Gentiles, I glorify my ministry,</p>\n<p class=\"p\"><sup class=\"v\">14</sup> if by any means I may provoke to jealousy those who are my flesh, and may save some of them.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For if the rejection of them is the reconciling of the world, what would their acceptance be, but life from the dead?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 25:1–18",
+   "appointed_label": null,
+   "excerpt": "Matthew 25:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> “Then the Kingdom of Heaven will be like ten virgins who took their lamps and went out to meet the bridegroom.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Five of them were foolish, and five were wise.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Those who were foolish, when they took their lamps, took no oil with them,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> but the wise took oil in their vessels with their lamps.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 128; 129",
+   "appointed_label": null,
+   "excerpt": "Psalm 128:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Blessed is everyone who fears the LORD,</p>\n<p class=\"q2\">who walks in his ways.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> For you will eat the labor of your hands.</p>\n<p class=\"q2\">You will be blessed, and it will be well with you.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Your wife will be as a fruitful vine in the innermost parts of your house,</p>\n<p class=\"q2\">your children like olive shoots around your table.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Behold, this is how the man who fears the LORD is blessed.</p>\n<p class=\"q2\"><sup class=\"v\">5</sup> May the LORD bless you out of Zion,</p>\n<p class=\"q2\">and may you see the good of Jerusalem all the days of your life.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 128; 129); kept Psalm 128 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:12–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:14",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> The king’s wrath is a messenger of death,</p>\n<p class=\"q2\">but a wise man will pacify it.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

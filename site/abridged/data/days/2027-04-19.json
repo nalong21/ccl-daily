@@ -1,0 +1,130 @@
+{
+ "date": "2027-04-19",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 30,
+ "title": "Monday in the week of Easter 4",
+ "feast": null,
+ "orientation": "Reflecting on Easter 4 — Good Shepherd Sunday",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 25:8–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 6:26–40",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 40",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:28–20:1",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 1:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 103:13–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 5:17–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 37:11–20",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:28–20:1",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 25:8–24",
+   "appointed_label": null,
+   "excerpt": "Leviticus 25:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> “‘If you sell anything to your neighbor, or buy from your neighbor, you shall not wrong one another.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> According to the number of years after the Jubilee you shall buy from your neighbor. According to the number of years of the crops he shall sell to you.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> According to the length of the years you shall increase its price, and according to the shortness of the years you shall diminish its price; for he is selling the number of the crops to you.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> You shall not wrong one another, but you shall fear your God; for I am the LORD your God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 6:26–40",
+   "appointed_label": null,
+   "excerpt": "John 6:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> Jesus answered them, “Most certainly I tell you, you seek me, not because you saw signs, but because you ate of the loaves and were filled.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Don’t work for the food which perishes, but for the food which remains to eternal life, which the Son of Man will give to you. For God the Father has sealed him.”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> They said therefore to him, “What must we do, that we may work the works of God?”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Jesus answered them, “This is the work of God, that you believe in him whom he has sent.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 21",
+   "appointed_label": null,
+   "excerpt": "Psalm 21:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> For you make him most blessed forever.</p>\n<p class=\"q2\">You make him glad with joy in your presence.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For the king trusts in the LORD.</p>\n<p class=\"q2\">Through the loving kindness of the Most High, he shall not be moved.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Your hand will find out all of your enemies.</p>\n<p class=\"q2\">Your right hand will find out those who hate you.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> You will make them as a fiery furnace in the time of your anger.</p>\n<p class=\"q2\">The LORD will swallow them up in his wrath.</p>\n<p class=\"q2\">The fire shall devour them.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 19:28–20:1",
+   "appointed_label": null,
+   "excerpt": "Proverbs 19:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> Penalties are prepared for scoffers,</p>\n<p class=\"q2\">and beatings for the backs of fools.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 5:17–28, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

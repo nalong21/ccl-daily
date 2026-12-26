@@ -1,0 +1,137 @@
+{
+ "date": "2027-05-22",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 34,
+ "title": "Saturday in the week of The Day of Pentecost",
+ "feast": null,
+ "orientation": "Preparing for Trinity Sunday — Baptize in the Triune Name",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 1:1–2:4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 46",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "2 Corinthians 13:11–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 148",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:15–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Genesis 1:1–2:4a",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "2 Corinthians 13:11–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Colossians 1:15–20",
+   "label": "Song of Christ (Colossians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 28:16–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 1:1–2:4",
+   "appointed_label": null,
+   "excerpt": "Genesis 2:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The heavens, the earth, and all their vast array were finished.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> On the seventh day God finished his work which he had done; and he rested on the seventh day from all his work which he had done.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> God blessed the seventh day, and made it holy, because he rested in it from all his work of creation which he had done.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> This is the history of the generations of the heavens and of the earth when they were created, in the day that the LORD God made the earth and the heavens.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "2 Corinthians 13:11–14",
+   "appointed_label": null,
+   "excerpt": "2 Corinthians 13:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> Finally, brothers, rejoice! Be perfected. Be comforted. Be of the same mind. Live in peace, and the God of love and peace will be with you.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Greet one another with a holy kiss.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> All the saints greet you.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> The grace of the Lord Jesus Christ, God’s love, and the fellowship of the Holy Spirit be with you all. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 28:16–20",
+   "appointed_label": null,
+   "excerpt": "Matthew 28:16–20",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> But the eleven disciples went into Galilee, to the mountain where Jesus had sent them.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> When they saw him, they bowed down to him; but some doubted.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Jesus came to them and spoke to them, saying, “All authority has been given to me in heaven and on earth.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Go and make disciples of all nations, baptizing them in the name of the Father and of the Son and of the Holy Spirit,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> teaching them to observe all things that I commanded you. Behold, I am with you always, even to the end of the age.” Amen.</p>",
+   "notes": [],
+   "gloss": "teach all nations"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 46",
+   "appointed_label": null,
+   "excerpt": "Psalm 46:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> The LORD of Armies is with us.</p>\n<p class=\"q2\">The God of Jacob is our refuge. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Come, see the LORD’s works,</p>\n<p class=\"q2\">what desolations he has made on the earth.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> He makes wars cease to the end of the earth.</p>\n<p class=\"q2\">He breaks the bow, and shatters the spear.</p>\n<p class=\"q2\">He burns the chariots in the fire.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> “Be still, and know that I am God.</p>\n<p class=\"q2\">I will be exalted among the nations.</p>\n<p class=\"q2\">I will be exalted on the earth.”</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> The LORD of Armies is with us.</p>\n<p class=\"q2\">The God of Jacob is our refuge. <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 22:15–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 22:16",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> Whoever oppresses the poor for his own increase and whoever gives to the rich,</p>\n<p class=\"q2\">both come to poverty.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

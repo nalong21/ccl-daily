@@ -1,0 +1,136 @@
+{
+ "date": "2027-04-28",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 31,
+ "title": "Wednesday in the week of Easter 5",
+ "feast": null,
+ "orientation": "Preparing for Easter 6 — I Will Not Leave You Comfortless",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 27:22–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 8:27–41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 14:23–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 95",
+   "label": "Venite (invitatory)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:21–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 4:12–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 105:23–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 7:35–43",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 106:10–19",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:21–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 27:22–34",
+   "appointed_label": null,
+   "excerpt": "Leviticus 27:22–26",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> “‘If he dedicates a field to the LORD which he has bought, which is not of the field of his possession,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> then the priest shall reckon to him the worth of your valuation up to the Year of Jubilee; and he shall give your valuation on that day, as a holy thing to the LORD.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> In the Year of Jubilee the field shall return to him from whom it was bought, even to him to whom the possession of the land belongs.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> All your valuations shall be according to the shekel of the sanctuary: twenty gerahs to the shekel.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> “‘However the firstborn among animals, which belongs to the LORD as a firstborn, no man may dedicate, whether an ox or a sheep. It is the LORD’s.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 8:27–41",
+   "appointed_label": null,
+   "excerpt": "John 8:38–41",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">38</sup> I say the things which I have seen with my Father; and you also do the things which you have seen with your father.”</p>\n<p class=\"p\"><sup class=\"v\">39</sup> They answered him, “Our father is Abraham.”</p>\n<p class=\"p\">Jesus said to them, “If you were Abraham’s children, you would do the works of Abraham.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> But now you seek to kill me, a man who has told you the truth which I heard from God. Abraham didn’t do this.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> You do the works of your father.”</p>\n<p class=\"p\">They said to him, “We were not born of sexual immorality. We have one Father, God.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 29",
+   "appointed_label": null,
+   "excerpt": "Psalm 29:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Ascribe to the LORD, you sons of the mighty,</p>\n<p class=\"q2\">ascribe to the LORD glory and strength.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Ascribe to the LORD the glory due to his name.</p>\n<p class=\"q2\">Worship the LORD in holy array.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> The LORD’s voice is on the waters.</p>\n<p class=\"q2\">The God of glory thunders, even the LORD on many waters.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> The LORD’s voice is powerful.</p>\n<p class=\"q2\">The LORD’s voice is full of majesty.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> The LORD’s voice breaks the cedars.</p>\n<p class=\"q2\">Yes, the LORD breaks in pieces the cedars of Lebanon.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:21–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 20:23",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> The LORD detests differing weights,</p>\n<p class=\"q2\">and dishonest scales are not pleasing.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 7:35–43, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

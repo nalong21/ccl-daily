@@ -1,0 +1,136 @@
+{
+ "date": "2027-08-03",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 45,
+ "title": "Tuesday in the week of After Pentecost 10",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 10 — You Are the Christ",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 35:33–36:13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 102:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 11:23–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Philippians 3:7–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 82",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:1–2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 4:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 26:28–27:8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 110",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:1–2",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 35:33–36:13",
+   "appointed_label": null,
+   "excerpt": "Numbers 36:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> They said, “The LORD commanded my lord to give the land for inheritance by lot to the children of Israel. My lord was commanded by the LORD to give the inheritance of Zelophehad our brother to his daughters.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> If they are married to any of the sons of the other tribes of the children of Israel, then their inheritance will be taken away from the inheritance of our fathers, and will be added to the inheritance of the tribe to which they shall belong. So it will be taken away from the lot of our inheritance.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> When the jubilee of the children of Israel comes, then their inheritance will be added to the inheritance of the tribe to which they shall belong. So their inheritance will be taken away from the inheritance of the tribe of our fathers.”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Moses commanded the children of Israel according to the LORD’s word, saying, “The tribe of the sons of Joseph speak what is right.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> This is the thing which the LORD commands concerning the daughters of Zelophehad, saying, ‘Let them be married to whom they think best, only they shall marry into the family of the tribe of their father.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 11:23–32",
+   "appointed_label": null,
+   "excerpt": "Luke 11:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> Then he goes and takes seven other spirits more evil than himself, and they enter in and dwell there. The last state of that man becomes worse than the first.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> It came to pass, as he said these things, a certain woman out of the multitude lifted up her voice and said to him, “Blessed is the womb that bore you, and the breasts which nursed you!”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> But he said, “On the contrary, blessed are those who hear the word of God, and keep it.”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> When the multitudes were gathering together to him, he began to say, “This is an evil generation. It seeks after a sign. No sign will be given to it but the sign of Jonah the prophet.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 102:1–14",
+   "appointed_label": null,
+   "excerpt": "Psalm 102:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Hear my prayer, LORD!</p>\n<p class=\"q2\">Let my cry come to you.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Don’t hide your face from me in the day of my distress.</p>\n<p class=\"q2\">Turn your ear to me.</p>\n<p class=\"q2\">Answer me quickly in the day when I call.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For my days consume away like smoke.</p>\n<p class=\"q2\">My bones are burned as a torch.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> My heart is blighted like grass, and withered,</p>\n<p class=\"q2\">for I forget to eat my bread.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 28:1–2",
+   "appointed_label": null,
+   "excerpt": "Proverbs 28:2",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> In rebellion, a land has many rulers,</p>\n<p class=\"q2\">but order is maintained by a man of understanding and knowledge.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 26:28–27:8, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

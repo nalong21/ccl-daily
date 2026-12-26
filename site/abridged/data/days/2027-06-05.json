@@ -1,0 +1,137 @@
+{
+ "date": "2027-06-05",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 36,
+ "title": "Saturday in the week of After Pentecost 1",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 2 — Do Not Fear",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:12–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 59:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "1 Peter 3:13–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 38:12–22",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:17–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:12–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 69:7–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "1 Peter 3:13–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 10:24–42",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 51:12–16",
+   "appointed_label": null,
+   "excerpt": "Isaiah 51:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> “I, even I, am he who comforts you.</p>\n<p class=\"q2\">Who are you, that you are afraid of man who shall die,</p>\n<p class=\"q2\">and of the son of man who will be made as grass?</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> Have you forgotten the LORD your Maker,</p>\n<p class=\"q2\">who stretched out the heavens,</p>\n<p class=\"q2\">and laid the foundations of the earth?</p>\n<p class=\"q1\">Do you live in fear continually all day because of the fury of the oppressor,</p>\n<p class=\"q2\">when he prepares to destroy?</p>\n<p class=\"q2\">Where is the fury of the oppressor?</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> The captive exile will speedily be freed.</p>\n<p class=\"q2\">He will not die and go down into the pit.</p>\n<p class=\"q2\">His bread won’t fail.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> For I am the LORD your God, who stirs up the sea</p>\n<p class=\"q2\">so that its waves roar.</p>\n<p class=\"q2\">the LORD of Armies is his name.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> I have put my words in your mouth</p>\n<p class=\"q2\">and have covered you in the shadow of my hand,</p>\n<p class=\"q1\">that I may plant the heavens,</p>\n<p class=\"q2\">and lay the foundations of the earth,</p>\n<p class=\"q2\">and tell Zion, ‘You are my people.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "1 Peter 3:13–17",
+   "appointed_label": null,
+   "excerpt": "1 Peter 3:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Now who will harm you if you become imitators of that which is good?</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But even if you should suffer for righteousness’ sake, you are blessed. “Don’t fear what they fear, neither be troubled.”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> But sanctify the Lord God in your hearts. Always be ready to give an answer to everyone who asks you a reason concerning the hope that is in you, with humility and fear,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> having a good conscience. Thus, while you are spoken against as evildoers, they may be disappointed who curse your good way of life in Christ.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For it is better, if it is God’s will, that you suffer for doing what is right than for doing evil.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 10:24–42",
+   "appointed_label": null,
+   "excerpt": "Matthew 10:24–28",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> “A disciple is not above his teacher, nor a servant above his lord.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> It is enough for the disciple that he be like his teacher, and the servant like his lord. If they have called the master of the house Beelzebul, how much more those of his household!</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Therefore don’t be afraid of them, for there is nothing covered that will not be revealed, or hidden that will not be known.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> What I tell you in the darkness, speak in the light; and what you hear whispered in the ear, proclaim on the housetops.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Don’t be afraid of those who kill the body, but are not able to kill the soul. Rather, fear him who is able to destroy both soul and body in Gehenna.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 59:1–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 59:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> But you, LORD, laugh at them.</p>\n<p class=\"q2\">You scoff at all the nations.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Oh, my Strength, I watch for you,</p>\n<p class=\"q2\">for God is my high tower.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> My God will go before me with his loving kindness.</p>\n<p class=\"q2\">God will let me look at my enemies in triumph.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Don’t kill them, or my people may forget.</p>\n<p class=\"q2\">Scatter them by your power, and bring them down, Lord our shield.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:17–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:17",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> Don’t let your heart envy sinners,</p>\n<p class=\"q2\">but rather fear the LORD all day long.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,142 @@
+{
+ "date": "2027-06-16",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 38,
+ "title": "Wednesday in the week of After Pentecost 3",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 4 — The Sower",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 16:47–17:13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 68:8–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 1:35–56",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 8:11–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 98",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:11–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 3:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 128",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 17:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Corinthians 3:6–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 14",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:11–12",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 16:47–17:13",
+   "appointed_label": null,
+   "excerpt": "Numbers 17:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Moses laid up the rods before the LORD in the Tent of the Testimony.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> On the next day, Moses went into the Tent of the Testimony; and behold, Aaron’s rod for the house of Levi had sprouted, budded, produced blossoms, and bore ripe almonds.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Moses brought out all the rods from before the LORD to all the children of Israel. They looked, and each man took his rod.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The LORD said to Moses, “Put back the rod of Aaron before the covenant, to be kept for a token against the children of rebellion; that you may make an end of their complaining against me, that they not die.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Moses did so. As the LORD commanded him, so he did.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 1:35–56",
+   "appointed_label": null,
+   "excerpt": "Luke 1:43–47",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">43</sup> Why am I so favored, that the mother of my Lord should come to me?</p>\n<p class=\"p\"><sup class=\"v\">44</sup> For behold, when the voice of your greeting came into my ears, the baby leaped in my womb for joy!</p>\n<p class=\"p\"><sup class=\"v\">45</sup> Blessed is she who believed, for there will be a fulfillment of the things which have been spoken to her from the Lord!”</p>\n<p class=\"p\"><sup class=\"v\">46</sup> Mary said,</p>\n<p class=\"q1\">“My soul magnifies the Lord.</p>\n<p class=\"q2\"><sup class=\"v\">47</sup> My spirit has rejoiced in God my Savior,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 68:8–19",
+   "appointed_label": null,
+   "excerpt": "Psalm 68:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> Why do you look in envy, you rugged mountains,</p>\n<p class=\"q2\">at the mountain where God chooses to reign?</p>\n<p class=\"q2\">Yes, the LORD will dwell there forever.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> The chariots of God are tens of thousands and thousands of thousands.</p>\n<p class=\"q2\">The Lord is among them, from Sinai, into the sanctuary.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> You have ascended on high.</p>\n<p class=\"q2\">You have led away captives.</p>\n<p class=\"q1\">You have received gifts among people,</p>\n<p class=\"q2\">yes, among the rebellious also, that the LORD God might dwell there.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> Blessed be the Lord, who daily bears our burdens,</p>\n<p class=\"q2\">even the God who is our salvation. <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 24:11–12",
+   "appointed_label": null,
+   "excerpt": "Proverbs 24:12",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> If you say, “Behold, we didn’t know this,”</p>\n<p class=\"q2\">doesn’t he who weighs the hearts consider it?</p>\n<p class=\"q1\">He who keeps your soul, doesn’t he know it?</p>\n<p class=\"q2\">Shall he not give to every man according to his work?</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 17:1–10, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

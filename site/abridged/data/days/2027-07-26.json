@@ -1,0 +1,142 @@
+{
+ "date": "2027-07-26",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 44,
+ "title": "Monday in the week of After Pentecost 9",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 9 — A House of Prayer for All Peoples",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 32:14–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 94",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 9:46–59",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Mark 9:22–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 139:1–12",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 1:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 149",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 25:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Acts 13:46–47",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 97",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:7–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 32:14–30",
+   "appointed_label": null,
+   "excerpt": "Numbers 32:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> “Behold, you have risen up in your fathers’ place, an increase of sinful men, to increase the fierce anger of the LORD toward Israel.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For if you turn away from after him, he will yet again leave them in the wilderness; and you will destroy all these people.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> They came near to him, and said, “We will build sheepfolds here for our livestock, and cities for our little ones;</p>\n<p class=\"p\"><sup class=\"v\">17</sup> but we ourselves will be ready armed to go before the children of Israel, until we have brought them to their place. Our little ones shall dwell in the fortified cities because of the inhabitants of the land.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 9:46–59",
+   "appointed_label": null,
+   "excerpt": "Luke 9:54–57",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">54</sup> When his disciples, James and John, saw this, they said, “Lord, do you want us to command fire to come down from the sky and destroy them, just as Elijah did?”</p>\n<p class=\"p\"><sup class=\"v\">55</sup> But he turned and rebuked them, “You don’t know of what kind of spirit you are.</p>\n<p class=\"p\"><sup class=\"v\">56</sup> For the Son of Man didn’t come to destroy men’s lives, but to save them.”</p>\n<p class=\"p\">They went to another village.</p>\n<p class=\"p\"><sup class=\"v\">57</sup> As they went on the way, a certain man said to him, “I want to follow you wherever you go, Lord.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 94",
+   "appointed_label": null,
+   "excerpt": "Psalm 94:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> Shall the throne of wickedness have fellowship with you,</p>\n<p class=\"q2\">which brings about mischief by statute?</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> They gather themselves together against the soul of the righteous,</p>\n<p class=\"q2\">and condemn the innocent blood.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> But the LORD has been my high tower,</p>\n<p class=\"q2\">my God, the rock of my refuge.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> He has brought on them their own iniquity,</p>\n<p class=\"q2\">and will cut them off in their own wickedness.</p>\n<p class=\"q2\">The LORD, our God, will cut them off.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 27:7–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 27:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Perfume and incense bring joy to the heart;</p>\n<p class=\"q2\">so does earnest counsel from a man’s friend.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 25:1–11, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

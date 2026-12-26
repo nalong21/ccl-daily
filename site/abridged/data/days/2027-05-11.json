@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-11",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 33,
+ "title": "Tuesday in the week of Easter 7",
+ "feast": null,
+ "orientation": "Reflecting on Easter 7 — That They May Be One",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 4:16–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 37:21–40",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 11:29–44",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:33–48",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:19–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 9:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 107:23–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 9:26–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 John 5:19–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:49–64",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:19–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 4:16–28",
+   "appointed_label": null,
+   "excerpt": "Numbers 4:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> The LORD spoke to Moses and to Aaron, saying,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> “Don’t cut off the tribe of the families of the Kohathites from among the Levites;</p>\n<p class=\"p\"><sup class=\"v\">19</sup> but do this to them, that they may live, and not die, when they approach the most holy things: Aaron and his sons shall go in and appoint everyone to his service and to his burden;</p>\n<p class=\"p\"><sup class=\"v\">20</sup> but they shall not go in to see the sanctuary even for a moment, lest they die.”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> The LORD spoke to Moses, saying,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 11:29–44",
+   "appointed_label": null,
+   "excerpt": "John 11:38–42",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">38</sup> Jesus therefore, again groaning in himself, came to the tomb. Now it was a cave, and a stone lay against it.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> Jesus said, “Take away the stone.”</p>\n<p class=\"p\">Martha, the sister of him who was dead, said to him, “Lord, by this time there is a stench, for he has been dead four days.”</p>\n<p class=\"p\"><sup class=\"v\">40</sup> Jesus said to her, “Didn’t I tell you that if you believed, you would see God’s glory?”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> So they took away the stone from the place where the dead man was lying. Jesus lifted up his eyes and said, “Father, I thank you that you listened to me.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> I know that you always listen to me, but because of the multitude standing around I said this, that they may believe that you sent me.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 37:21–40",
+   "appointed_label": null,
+   "excerpt": "Psalm 37:31–34",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">31</sup> The law of his God is in his heart.</p>\n<p class=\"q2\">None of his steps shall slide.</p>\n<p class=\"q1\"><sup class=\"v\">32</sup> The wicked watch the righteous,</p>\n<p class=\"q2\">and seek to kill him.</p>\n<p class=\"q1\"><sup class=\"v\">33</sup> The LORD will not leave him in his hand,</p>\n<p class=\"q2\">nor condemn him when he is judged.</p>\n<p class=\"q1\"><sup class=\"v\">34</sup> Wait for the LORD, and keep his way,</p>\n<p class=\"q2\">and he will exalt you to inherit the land.</p>\n<p class=\"q2\">When the wicked are cut off, you shall see it.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:19–20",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:20",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> There is precious treasure and oil in the dwelling of the wise,</p>\n<p class=\"q2\">but a foolish man swallows it up.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 9:26–35, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

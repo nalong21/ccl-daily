@@ -1,0 +1,143 @@
+{
+ "date": "2027-05-15",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 33,
+ "title": "Saturday in the week of Easter 7",
+ "feast": null,
+ "orientation": "Preparing for The Day of Pentecost — The Spirit Poured Out; Torah Written on the Heart",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 11:24–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 40",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 2:1–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:161–168",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:30–22:1",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Numbers 11:24–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 119:169–176",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 104:24–34, 35b",
+   "label": "Alternative"
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Acts 2:1–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Colossians 1:15–20",
+   "label": "Song of Christ (Colossians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 14:8–17, 25–27",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 11:24–30",
+   "appointed_label": null,
+   "excerpt": "Numbers 11:25–29",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> The LORD came down in the cloud, and spoke to him, and took of the Spirit that was on him, and put it on the seventy elders. When the Spirit rested on them, they prophesied, but they did so no more.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> But two men remained in the camp. The name of one was Eldad, and the name of the other Medad; and the Spirit rested on them. They were of those who were written, but had not gone out to the Tent; and they prophesied in the camp.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> A young man ran, and told Moses, and said, “Eldad and Medad are prophesying in the camp!”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Joshua the son of Nun, the servant of Moses, one of his chosen men, answered, “My lord Moses, forbid them!”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Moses said to him, “Are you jealous for my sake? I wish that all the LORD’s people were prophets, that the LORD would put his Spirit on them!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 2:1–21",
+   "appointed_label": null,
+   "excerpt": "Acts 2:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> ‘It will be in the last days, says God,</p>\n<p class=\"q2\">that I will pour out my Spirit on all flesh.</p>\n<p class=\"q1\">Your sons and your daughters will prophesy.</p>\n<p class=\"q2\">Your young men will see visions.</p>\n<p class=\"q2\">Your old men will dream dreams.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> Yes, and on my servants and on my handmaidens in those days,</p>\n<p class=\"q2\">I will pour out my Spirit, and they will prophesy.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> I will show wonders in the sky above,</p>\n<p class=\"q2\">and signs on the earth beneath:</p>\n<p class=\"q2\">blood, and fire, and billows of smoke.</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> The sun will be turned into darkness,</p>\n<p class=\"q2\">and the moon into blood,</p>\n<p class=\"q2\">before the great and glorious day of the Lord comes.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> It will be that whoever will call on the name of the Lord will be saved.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 14:8–17, 25–27",
+   "appointed_label": null,
+   "excerpt": "John 14:25–27",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> “I have said these things to you while still living with you.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> But the Counselor, the Holy Spirit, whom the Father will send in my name, will teach you all things, and will remind you of all that I said to you.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Peace I leave with you. My peace I give to you; not as the world gives, I give to you. Don’t let your heart be troubled, neither let it be fearful.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 40",
+   "appointed_label": null,
+   "excerpt": "Psalm 40:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> Then I said, “Behold, I have come.</p>\n<p class=\"q2\">It is written about me in the book in the scroll.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> I delight to do your will, my God.</p>\n<p class=\"q2\">Yes, your law is within my heart.”</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> I have proclaimed glad news of righteousness in the great assembly.</p>\n<p class=\"q2\">Behold, I will not seal my lips, LORD, you know.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> I have not hidden your righteousness within my heart.</p>\n<p class=\"q2\">I have declared your faithfulness and your salvation.</p>\n<p class=\"q2\">I have not concealed your loving kindness and your truth from the great assembly.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:30–22:1",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:31",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">31</sup> The horse is prepared for the day of battle;</p>\n<p class=\"q2\">but victory is with the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

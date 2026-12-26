@@ -1,0 +1,142 @@
+{
+ "date": "2027-08-12",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 46,
+ "title": "Thursday in the week of After Pentecost 11",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 12 — Where Two or Three Gather",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 5:9–6:6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 106:16–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 13:6–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Peter 5:5–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 6",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:19–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 7:7–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 9:10–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 28:23–31",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Romans 14:3–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 62",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:19–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 5:9–6:6",
+   "appointed_label": null,
+   "excerpt": "Joshua 5:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> The LORD said to Joshua, “Today I have rolled away the reproach of Egypt from you.” Therefore the name of that place was called Gilgal to this day.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The children of Israel encamped in Gilgal. They kept the Passover on the fourteenth day of the month at evening in the plains of Jericho.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> They ate unleavened cakes and parched grain of the produce of the land on the next day after the Passover, in the same day.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> The manna ceased on the next day, after they had eaten of the produce of the land. The children of Israel didn’t have manna any more, but they ate of the fruit of the land of Canaan that year.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 13:6–19",
+   "appointed_label": null,
+   "excerpt": "Luke 13:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> He spoke this parable. “A certain man had a fig tree planted in his vineyard, and he came seeking fruit on it and found none.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> He said to the vine dresser, ‘Behold, these three years I have come looking for fruit on this fig tree, and found none. Cut it down! Why does it waste the soil?’</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He answered, ‘Lord, leave it alone this year also, until I dig around it and fertilize it.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> If it bears fruit, fine; but if not, after that, you can cut it down.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 106:16–32",
+   "appointed_label": null,
+   "excerpt": "Psalm 106:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">21</sup> They forgot God, their Savior,</p>\n<p class=\"q2\">who had done great things in Egypt,</p>\n<p class=\"q2\"><sup class=\"v\">22</sup> wondrous works in the land of Ham,</p>\n<p class=\"q2\">and awesome things by the Red Sea.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> Therefore he said that he would destroy them,</p>\n<p class=\"q2\">had Moses, his chosen, not stood before him in the breach,</p>\n<p class=\"q2\">to turn away his wrath, so that he wouldn’t destroy them.</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> Yes, they despised the pleasant land.</p>\n<p class=\"q2\">They didn’t believe his word,</p>\n<p class=\"q2\"><sup class=\"v\">25</sup> but murmured in their tents,</p>\n<p class=\"q2\">and didn’t listen to the LORD’s voice.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 28:19–20",
+   "appointed_label": null,
+   "excerpt": "Proverbs 28:20",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> A faithful man is rich with blessings;</p>\n<p class=\"q2\">but one who is eager to be rich will not go unpunished.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 28:23–31, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

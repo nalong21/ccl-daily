@@ -1,0 +1,149 @@
+{
+ "date": "2027-01-01",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 14,
+ "title": "Friday in the week of First Sunday after Christmas",
+ "feast": null,
+ "orientation": "Preparing for The Epiphany — Light to the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 30:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 10:29–11:1",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Corinthians 2:6–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 8",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:23–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 36:22–37:7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:14–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Philippians 3:13–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 2:10–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:23–24",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 30:1–16",
+   "appointed_label": null,
+   "excerpt": "Exodus 30:10–14",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> Aaron shall make atonement on its horns once in the year; with the blood of the sin offering of atonement once in the year he shall make atonement for it throughout your generations. It is most holy to the LORD.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">12</sup> “When you take a census of the children of Israel, according to those who are counted among them, then each man shall give a ransom for his soul to the LORD when you count them, that there be no plague among them when you count them.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> They shall give this, everyone who passes over to those who are counted, half a shekel according to the shekel of the sanctuary (the shekel is twenty gerahs); half a shekel for an offering to the LORD.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Everyone who passes over to those who are counted, from twenty years old and upward, shall give the offering to the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Philippians 3:13–21",
+   "appointed_label": null,
+   "excerpt": "Philippians 3:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> Brothers, be imitators together of me, and note those who walk this way, even as you have us for an example.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For many walk, of whom I told you often, and now tell you even weeping, as the enemies of the cross of Christ,</p>\n<p class=\"p\"><sup class=\"v\">19</sup> whose end is destruction, whose god is the belly, and whose glory is in their shame, who think about earthly things.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> For our citizenship is in heaven, from where we also wait for a Savior, the Lord Jesus Christ,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 10:29–11:1",
+   "appointed_label": null,
+   "excerpt": "Matthew 10:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> For I came to set a man at odds against his father, and a daughter against her mother, and a daughter-in-law against her mother-in-law.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> A man’s foes will be those of his own household.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> He who loves father or mother more than me is not worthy of me; and he who loves son or daughter more than me isn’t worthy of me.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> He who doesn’t take his cross and follow after me isn’t worthy of me.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 78:1–16",
+   "appointed_label": null,
+   "excerpt": "Psalm 78:10–14",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> They didn’t keep God’s covenant,</p>\n<p class=\"q2\">and refused to walk in his law.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> They forgot his doings,</p>\n<p class=\"q2\">his wondrous deeds that he had shown them.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> He did marvelous things in the sight of their fathers,</p>\n<p class=\"q2\">in the land of Egypt, in the field of Zoan.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> He split the sea, and caused them to pass through.</p>\n<p class=\"q2\">He made the waters stand as a heap.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> In the daytime he also led them with a cloud,</p>\n<p class=\"q2\">and all night with a light of fire.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:23–24",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:24",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> There is one who scatters, and increases yet more.</p>\n<p class=\"q2\">There is one who withholds more than is appropriate, but gains poverty.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

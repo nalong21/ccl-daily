@@ -1,0 +1,142 @@
+{
+ "date": "2027-04-30",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 31,
+ "title": "Friday in the week of Easter 5",
+ "feast": null,
+ "orientation": "Preparing for Easter 6 — I Will Not Leave You Comfortless",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 1:54–2:17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 8:59–9:16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 5:26–27",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 6",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:27–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 5:8–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 106:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 7:57–8:8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Romans 1:19–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 12",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:27–29",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 1:54–2:17",
+   "appointed_label": null,
+   "excerpt": "Numbers 2:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The LORD spoke to Moses and to Aaron, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “The children of Israel shall encamp every man by his own standard, with the banners of their fathers’ houses. They shall encamp around the Tent of Meeting at a distance from it.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> “Those who encamp on the east side toward the sunrise shall be of the standard of the camp of Judah, according to their divisions. The prince of the children of Judah shall be Nahshon the son of Amminadab.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> His division, and those who were counted of them, were seventy-four thousand six hundred.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 8:59–9:16",
+   "appointed_label": null,
+   "excerpt": "John 9:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> As he passed by, he saw a man blind from birth.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> His disciples asked him, “Rabbi, who sinned, this man or his parents, that he was born blind?”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Jesus answered, “This man didn’t sin, nor did his parents, but that the works of God might be revealed in him.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> I must work the works of him who sent me while it is day. The night is coming, when no one can work.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 31:1–12",
+   "appointed_label": null,
+   "excerpt": "Psalm 31:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Into your hand I commend my spirit.</p>\n<p class=\"q2\">You redeem me, LORD, God of truth.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> I hate those who regard lying vanities,</p>\n<p class=\"q2\">but I trust in the LORD.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> I will be glad and rejoice in your loving kindness,</p>\n<p class=\"q2\">for you have seen my affliction.</p>\n<p class=\"q2\">You have known my soul in adversities.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> You have not shut me up into the hand of the enemy.</p>\n<p class=\"q2\">You have set my feet in a large place.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Have mercy on me, LORD, for I am in distress.</p>\n<p class=\"q2\">My eye, my soul, and my body waste away with grief.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:27–29",
+   "appointed_label": null,
+   "excerpt": "Proverbs 20:27",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">27</sup> The spirit of man is the LORD’s lamp,</p>\n<p class=\"q2\">searching all his innermost parts.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 7:57–8:8, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

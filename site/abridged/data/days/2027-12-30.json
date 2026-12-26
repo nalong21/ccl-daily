@@ -1,0 +1,149 @@
+{
+ "date": "2027-12-30",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 14,
+ "title": "Thursday in the week of First Sunday after Christmas",
+ "feast": null,
+ "orientation": "Preparing for The Epiphany — Light to the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 45:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 77:4–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 18:42–19:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Ephesians 1:7–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 105:12–22",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:21–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 19:10–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:8–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 16:1–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Corinthians 2:6–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:21–22",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 45:1–15",
+   "appointed_label": null,
+   "excerpt": "Genesis 45:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> Behold, your eyes see, and the eyes of my brother Benjamin, that it is my mouth that speaks to you.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> You shall tell my father of all my glory in Egypt, and of all that you have seen. You shall hurry and bring my father down here.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> He fell on his brother Benjamin’s neck and wept, and Benjamin wept on his neck.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> He kissed all his brothers, and wept on them. After that his brothers talked with him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 16:1–16",
+   "appointed_label": null,
+   "excerpt": "Romans 16:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> that you receive her in the Lord in a way worthy of the saints, and that you assist her in whatever matter she may need from you, for she herself also has been a helper of many, and of my own self.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Greet Prisca and Aquila, my fellow workers in Christ Jesus,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> who risked their own necks for my life, to whom not only I give thanks, but also all the assemblies of the Gentiles.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Greet the assembly that is in their house. Greet Epaenetus, my beloved, who is the first fruits of Achaia to Christ.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 18:42–19:10",
+   "appointed_label": null,
+   "excerpt": "Luke 19:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> When Jesus came to the place, he looked up and saw him, and said to him, “Zacchaeus, hurry and come down, for today I must stay at your house.”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> He hurried, came down, and received him joyfully.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> When they saw it, they all murmured, saying, “He has gone in to lodge with a man who is a sinner.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Zacchaeus stood and said to the Lord, “Behold, Lord, half of my goods I give to the poor. If I have wrongfully exacted anything of anyone, I restore four times as much.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Jesus said to him, “Today, salvation has come to this house, because he also is a son of Abraham.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 77:4–20",
+   "appointed_label": null,
+   "excerpt": "Psalm 77:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> I remember my song in the night.</p>\n<p class=\"q2\">I consider in my own heart;</p>\n<p class=\"q2\">my spirit diligently inquires:</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> “Will the Lord reject us forever?</p>\n<p class=\"q2\">Will he be favorable no more?</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Has his loving kindness vanished forever?</p>\n<p class=\"q2\">Does his promise fail for generations?</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Has God forgotten to be gracious?</p>\n<p class=\"q2\">Has he, in anger, withheld his compassion?” <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:21–22",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> Like a gold ring in a pig’s snout,</p>\n<p class=\"q2\">is a beautiful woman who lacks discretion.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

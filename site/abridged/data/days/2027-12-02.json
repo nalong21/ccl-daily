@@ -1,0 +1,137 @@
+{
+ "date": "2027-12-02",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 10,
+ "title": "Thursday in the week of Advent I",
+ "feast": null,
+ "orientation": "Preparing for Advent II — Comfort in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 36:1–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 57",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 12:29–40",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:33–36",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 11:16–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 55:8–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 8:12–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:33–36",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 36:1–19",
+   "appointed_label": null,
+   "excerpt": "Genesis 36:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now this is the history of the generations of Esau (that is, Edom).</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Esau took his wives from the daughters of Canaan: Adah the daughter of Elon, the Hittite; and Oholibamah the daughter of Anah, the daughter of Zibeon, the Hivite;</p>\n<p class=\"p\"><sup class=\"v\">3</sup> and Basemath, Ishmael’s daughter, sister of Nebaioth.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Adah bore to Esau Eliphaz. Basemath bore Reuel.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 8:12–25",
+   "appointed_label": null,
+   "excerpt": "Romans 8:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> For if you live after the flesh, you must die; but if by the Spirit you put to death the deeds of the body, you will live.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> For as many as are led by the Spirit of God, these are children of God.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For you didn’t receive the spirit of bondage again to fear, but you received the Spirit of adoption, by whom we cry, “Abba! Father!”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The Spirit himself testifies with our spirit that we are children of God;</p>\n<p class=\"p\"><sup class=\"v\">17</sup> and if children, then heirs—heirs of God and joint heirs with Christ, if indeed we suffer with him, that we may also be glorified with him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 12:29–40",
+   "appointed_label": null,
+   "excerpt": "Luke 12:29–32",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> “Don’t seek what you will eat or what you will drink; neither be anxious.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> For the nations of the world seek after all of these things, but your Father knows that you need these things.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> But seek God’s Kingdom, and all these things will be added to you.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> “Don’t be afraid, little flock, for it is your Father’s good pleasure to give you the Kingdom.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 57",
+   "appointed_label": null,
+   "excerpt": "Psalm 57:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Be merciful to me, God, be merciful to me,</p>\n<p class=\"q2\">for my soul takes refuge in you.</p>\n<p class=\"q1\">Yes, in the shadow of your wings, I will take refuge,</p>\n<p class=\"q2\">until disaster has passed.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> I cry out to God Most High,</p>\n<p class=\"q1\">to God who accomplishes my requests for me.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> He will send from heaven, and save me,</p>\n<p class=\"q2\">he rebukes the one who is pursuing me. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\">God will send out his loving kindness and his truth.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> My soul is among lions.</p>\n<p class=\"q2\">I lie among those who are set on fire,</p>\n<p class=\"q2\">even the sons of men, whose teeth are spears and arrows,</p>\n<p class=\"q2\">and their tongue a sharp sword.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 8:33–36",
+   "appointed_label": null,
+   "excerpt": "Proverbs 8:35",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">35</sup> For whoever finds me finds life,</p>\n<p class=\"q2\">and will obtain favor from the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

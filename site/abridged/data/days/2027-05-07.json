@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-07",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 32,
+ "title": "Friday in the week of Easter 6",
+ "feast": null,
+ "orientation": "Preparing for Easter 7 — That They May Be One",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 3:38–4:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 35:15–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 10:31–11:7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 82",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:12–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 8:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 107:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 9:5–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 10:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 16",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:12–13",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 3:38–4:3",
+   "appointed_label": null,
+   "excerpt": "Numbers 3:47–51",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">47</sup> you shall take five shekels apiece for each one; according to the shekel of the sanctuary you shall take them (the shekel is twenty gerahs);</p>\n<p class=\"p\"><sup class=\"v\">48</sup> and you shall give the money, with which their remainder is redeemed, to Aaron and to his sons.”</p>\n<p class=\"p\"><sup class=\"v\">49</sup> Moses took the redemption money from those who exceeded the number of those who were redeemed by the Levites;</p>\n<p class=\"p\"><sup class=\"v\">50</sup> from the firstborn of the children of Israel he took the money, one thousand three hundred sixty-five shekels, according to the shekel of the sanctuary;</p>\n<p class=\"p\"><sup class=\"v\">51</sup> and Moses gave the redemption money to Aaron and to his sons, according to the LORD’s word, as the LORD commanded Moses.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 10:31–11:7",
+   "appointed_label": null,
+   "excerpt": "John 11:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> It was that Mary who had anointed the Lord with ointment and wiped his feet with her hair, whose brother Lazarus was sick.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> The sisters therefore sent to him, saying, “Lord, behold, he for whom you have great affection is sick.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But when Jesus heard it, he said, “This sickness is not to death, but for the glory of God, that God’s Son may be glorified by it.”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Now Jesus loved Martha, and her sister, and Lazarus.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 35:15–28",
+   "appointed_label": null,
+   "excerpt": "Psalm 35:23–27",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> Wake up! Rise up to defend me, my God!</p>\n<p class=\"q2\">My Lord, contend for me!</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> Vindicate me, LORD my God, according to your righteousness.</p>\n<p class=\"q2\">Don’t let them gloat over me.</p>\n<p class=\"q1\"><sup class=\"v\">25</sup> Don’t let them say in their heart, “Aha! That’s the way we want it!”</p>\n<p class=\"q2\">Don’t let them say, “We have swallowed him up!”</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> Let them be disappointed and confounded together who rejoice at my calamity.</p>\n<p class=\"q2\">Let them be clothed with shame and dishonor who magnify themselves against me.</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> Let those who favor my righteous cause shout for joy and be glad.</p>\n<p class=\"q2\">Yes, let them say continually, “May the LORD be magnified,</p>\n<p class=\"q2\">who has pleasure in the prosperity of his servant!”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:12–13",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:12",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> The Righteous One considers the house of the wicked,</p>\n<p class=\"q2\">and brings the wicked to ruin.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 9:5–14, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

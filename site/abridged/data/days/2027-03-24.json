@@ -1,0 +1,143 @@
+{
+ "date": "2027-03-24",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 26,
+ "title": "Wednesday in the week of Palm / Passion Sunday",
+ "feast": null,
+ "orientation": "Preparing for Maundy Thursday (the Passover Meal) — the New Commandment",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 16:15–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 146",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 27:54–66",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Corinthians 5:6–7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 21",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:24–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 65:20–66:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 16:17–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 116",
+   "label": "The Hallel (Holy Week)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:24–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 16:15–28",
+   "appointed_label": null,
+   "excerpt": "Leviticus 16:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> “Then he shall kill the goat of the sin offering that is for the people, and bring his blood within the veil, and do with his blood as he did with the blood of the bull, and sprinkle it on the mercy seat and before the mercy seat.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> He shall make atonement for the Holy Place, because of the uncleanness of the children of Israel, and because of their transgressions, even all their sins; and so he shall do for the Tent of Meeting that dwells with them in the middle of their uncleanness.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> No one shall be in the Tent of Meeting when he enters to make atonement in the Holy Place, until he comes out, and has made atonement for himself and for his household, and for all the assembly of Israel.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> “He shall go out to the altar that is before the LORD and make atonement for it, and shall take some of the bull’s blood, and some of the goat’s blood, and put it around on the horns of the altar.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 16:17–27",
+   "appointed_label": null,
+   "excerpt": "Romans 16:24–27",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> The grace of our Lord Jesus Christ be with you all! Amen.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> <span class=\"omit\">[In the WEB these verses stand at Romans 14:24–26.]</span> Now to him who is able to establish you according to my Good News and the preaching of Jesus Christ, according to the revelation of the mystery which has been kept secret through long ages,</p>\n<p class=\"p\"><sup class=\"v\">26</sup> but now is revealed, and by the Scriptures of the prophets, according to the commandment of the eternal God, is made known for obedience of faith to all the nations;</p>\n<p class=\"p\"><sup class=\"v\">27</sup> to the only wise God, through Jesus Christ, to whom be the glory forever! Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 27:54–66",
+   "appointed_label": null,
+   "excerpt": "Matthew 27:57–60",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">57</sup> When evening had come, a rich man from Arimathaea named Joseph, who himself was also Jesus’ disciple, came.</p>\n<p class=\"p\"><sup class=\"v\">58</sup> This man went to Pilate and asked for Jesus’ body. Then Pilate commanded the body to be given up.</p>\n<p class=\"p\"><sup class=\"v\">59</sup> Joseph took the body and wrapped it in a clean linen cloth</p>\n<p class=\"p\"><sup class=\"v\">60</sup> and laid it in his own new tomb, which he had cut out in the rock. Then he rolled a large stone against the door of the tomb, and departed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 146",
+   "appointed_label": null,
+   "excerpt": "Psalm 146:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD!</p>\n<p class=\"q2\">Praise the LORD, my soul.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> While I live, I will praise the LORD.</p>\n<p class=\"q2\">I will sing praises to my God as long as I exist.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Don’t put your trust in princes,</p>\n<p class=\"q2\">in a son of man in whom there is no help.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> His spirit departs, and he returns to the earth.</p>\n<p class=\"q2\">In that very day, his thoughts perish.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Blessed is he who has the God of Jacob for his help,</p>\n<p class=\"q2\">whose hope is in the LORD, his God,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:24–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> Also to punish the righteous is not good,</p>\n<p class=\"q2\">nor to flog officials for their integrity.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2027-03-04",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 23,
+ "title": "Thursday in the week of Lent 3",
+ "feast": null,
+ "orientation": "Preparing for Lent 4 — The Blood Is the Life: Once for All",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 11:39–12:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 126; 127",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 24:36–51",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 5:15–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 99",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 58:13–59:8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 86:10–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 10:20–11:6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 7",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:9–11",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 11:39–12:5",
+   "appointed_label": null,
+   "excerpt": "Leviticus 12:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “Speak to the children of Israel, saying, ‘If a woman conceives, and bears a male child, then she shall be unclean seven days; as in the days of her monthly period she shall be unclean.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> In the eighth day the flesh of his foreskin shall be circumcised.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> She shall continue in the blood of purification thirty-three days. She shall not touch any holy thing, nor come into the sanctuary, until the days of her purifying are completed.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But if she bears a female child, then she shall be unclean two weeks, as in her period; and she shall continue in the blood of purification sixty-six days.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 10:20–11:6",
+   "appointed_label": null,
+   "excerpt": "Romans 11:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> God didn’t reject his people, whom he foreknew. Or don’t you know what the Scripture says about Elijah? How he pleads with God against Israel:</p>\n<p class=\"p\"><sup class=\"v\">3</sup> “Lord, they have killed your prophets. They have broken down your altars. I am left alone, and they seek my life.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But how does God answer him? “I have reserved for myself seven thousand men who have not bowed the knee to Baal.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 24:36–51",
+   "appointed_label": null,
+   "excerpt": "Matthew 24:45–48",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">45</sup> “Who then is the faithful and wise servant, whom his lord has set over his household, to give them their food in due season?</p>\n<p class=\"p\"><sup class=\"v\">46</sup> Blessed is that servant whom his lord finds doing so when he comes.</p>\n<p class=\"p\"><sup class=\"v\">47</sup> Most certainly I tell you that he will set him over all that he has.</p>\n<p class=\"p\"><sup class=\"v\">48</sup> But if that evil servant should say in his heart, ‘My lord is delaying his coming,’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 126; 127",
+   "appointed_label": null,
+   "excerpt": "Psalm 126:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> When the LORD brought back those who returned to Zion,</p>\n<p class=\"q2\">we were like those who dream.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Then our mouth was filled with laughter,</p>\n<p class=\"q2\">and our tongue with singing.</p>\n<p class=\"q1\">Then they said among the nations,</p>\n<p class=\"q2\">“The LORD has done great things for them.”</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> The LORD has done great things for us,</p>\n<p class=\"q2\">and we are glad.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Restore our fortunes again, LORD,</p>\n<p class=\"q2\">like the streams in the Negev.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 126; 127); kept Psalm 126 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:9–11",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:11",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> Honest balances and scales are the LORD’s;</p>\n<p class=\"q2\">all the weights in the bag are his work.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

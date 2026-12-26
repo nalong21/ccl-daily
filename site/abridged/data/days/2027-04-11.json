@@ -1,0 +1,124 @@
+{
+ "date": "2027-04-11",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 29,
+ "title": "Easter 3 — The Ransomed Return with Singing",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:9–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 15:1–18",
+   "label": "Alternative"
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 116:1–4, 12–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 2:14a, 36–41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Luke 24:13–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Hebrews 13:20–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 51:9–11",
+   "appointed_label": null,
+   "excerpt": "Isaiah 51:9–11",
+   "verse_count": 3,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Awake, awake, put on strength, arm of the LORD!</p>\n<p class=\"q2\">Awake, as in the days of old,</p>\n<p class=\"q2\">the generations of ancient times.</p>\n<p class=\"q1\">Isn’t it you who cut Rahab in pieces,</p>\n<p class=\"q2\">who pierced the monster?</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Isn’t it you who dried up the sea,</p>\n<p class=\"q2\">the waters of the great deep;</p>\n<p class=\"q2\">who made the depths of the sea a way for the redeemed to pass over?</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Those ransomed by the LORD will return,</p>\n<p class=\"q2\">and come with singing to Zion.</p>\n<p class=\"q2\">Everlasting joy shall be on their heads.</p>\n<p class=\"q1\">They will obtain gladness and joy.</p>\n<p class=\"q2\">Sorrow and sighing shall flee away.</p>",
+   "notes": [],
+   "gloss": "art thou not it which hath dried the sea; the redeemed of the LORD shall return, and come with singing unto Zion"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 2:14a, 36–41",
+   "appointed_label": null,
+   "excerpt": "Acts 2:36–39",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> “Let all the house of Israel therefore know certainly that God has made him both Lord and Christ, this Jesus whom you crucified.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> Now when they heard this, they were cut to the heart, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Peter said to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> For the promise is to you and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”</p>",
+   "notes": [],
+   "gloss": "the promise is to all that are afar off"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Luke 24:13–35",
+   "appointed_label": null,
+   "excerpt": "Luke 24:15–19",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> While they talked and questioned together, Jesus himself came near, and went with them.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> But their eyes were kept from recognizing him.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> He said to them, “What are you talking about as you walk, and are sad?”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> One of them, named Cleopas, answered him, “Are you the only stranger in Jerusalem who doesn’t know the things which have happened there in these days?”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> He said to them, “What things?”</p>\n<p class=\"p\">They said to him, “The things concerning Jesus the Nazarene, who was a prophet mighty in deed and word before God and all the people;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 116:1–4, 12–19",
+   "appointed_label": null,
+   "excerpt": "Psalm 116:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> What will I give to the LORD for all his benefits toward me?</p>\n<p class=\"q2\"><sup class=\"v\">13</sup> I will take the cup of salvation, and call on the LORD’s name.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> I will pay my vows to the LORD,</p>\n<p class=\"q2\">yes, in the presence of all his people.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> Precious in the LORD’s sight is the death of his saints.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> LORD, truly I am your servant.</p>\n<p class=\"q2\">I am your servant, the son of your servant girl.</p>\n<p class=\"q2\">You have freed me from my chains.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,130 @@
+{
+ "date": "2027-05-03",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 32,
+ "title": "Monday in the week of Easter 6",
+ "feast": null,
+ "orientation": "Reflecting on Easter 6 — I Will Not Leave You Comfortless",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 2:18–3:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 9:17–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 66",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:2–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 5:13–6:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 106:9–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 8:9–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 7",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:2–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 2:18–3:2",
+   "appointed_label": null,
+   "excerpt": "Numbers 2:31–34",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">31</sup> “All who were counted of the camp of Dan were one hundred fifty-seven thousand six hundred. They shall set out last by their standards.”</p>\n<p class=\"p\"><sup class=\"v\">32</sup> These are those who were counted of the children of Israel by their fathers’ houses. All who were counted of the camps according to their armies were six hundred three thousand five hundred fifty.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> But the Levites were not counted among the children of Israel, as the LORD commanded Moses.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> Thus the children of Israel did. According to all that the LORD commanded Moses, so they encamped by their standards, and so they set out, everyone by their families, according to their fathers’ houses.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 9:17–34",
+   "appointed_label": null,
+   "excerpt": "John 9:29–33",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> We know that God has spoken to Moses. But as for this man, we don’t know where he comes from.”</p>\n<p class=\"p\"><sup class=\"v\">30</sup> The man answered them, “How amazing! You don’t know where he comes from, yet he opened my eyes.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> We know that God doesn’t listen to sinners, but if anyone is a worshiper of God and does his will, he listens to him.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> Since the world began it has never been heard of that anyone opened the eyes of someone born blind.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> If this man were not from God, he could do nothing.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 34",
+   "appointed_label": null,
+   "excerpt": "Psalm 34:15–19",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">15</sup> The LORD’s eyes are toward the righteous.</p>\n<p class=\"q2\">His ears listen to their cry.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> The LORD’s face is against those who do evil,</p>\n<p class=\"q2\">to cut off their memory from the earth.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> The righteous cry, and the LORD hears,</p>\n<p class=\"q2\">and delivers them out of all their troubles.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> The LORD is near to those who have a broken heart,</p>\n<p class=\"q2\">and saves those who have a crushed spirit.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> Many are the afflictions of the righteous,</p>\n<p class=\"q2\">but the LORD delivers him out of them all.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:2–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:3",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> To do righteousness and justice</p>\n<p class=\"q2\">is more acceptable to the LORD than sacrifice.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 8:9–23, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

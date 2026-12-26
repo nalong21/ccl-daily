@@ -1,0 +1,136 @@
+{
+ "date": "2027-05-12",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 33,
+ "title": "Wednesday in the week of Easter 7",
+ "feast": null,
+ "orientation": "Preparing for The Day of Pentecost — The Spirit Poured Out; Torah Written on the Heart",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 4:29–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 11:45–12:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 7:37–39",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:65–80",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:21–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 9:9–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 107:33–43",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 9:36–43",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:81–96",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 21:21–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 4:29–45",
+   "appointed_label": null,
+   "excerpt": "Numbers 4:37–41",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">37</sup> These are those who were counted of the families of the Kohathites, all who served in the Tent of Meeting, whom Moses and Aaron counted according to the commandment of the LORD by Moses.</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Those who were counted of the sons of Gershon, by their families, and by their fathers’ houses,</p>\n<p class=\"p\"><sup class=\"v\">39</sup> from thirty years old and upward even to fifty years old—everyone who entered into the service for work in the Tent of Meeting,</p>\n<p class=\"p\"><sup class=\"v\">40</sup> even those who were counted of them, by their families, by their fathers’ houses, were two thousand six hundred thirty.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> These are those who were counted of the families of the sons of Gershon, all who served in the Tent of Meeting, whom Moses and Aaron counted according to the commandment of the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 11:45–12:8",
+   "appointed_label": null,
+   "excerpt": "John 11:51–54",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">51</sup> Now he didn’t say this of himself, but being high priest that year, he prophesied that Jesus would die for the nation,</p>\n<p class=\"p\"><sup class=\"v\">52</sup> and not for the nation only, but that he might also gather together into one the children of God who are scattered abroad.</p>\n<p class=\"p\"><sup class=\"v\">53</sup> So from that day forward they took counsel that they might put him to death.</p>\n<p class=\"p\"><sup class=\"v\">54</sup> Jesus therefore walked no more openly among the Jews, but departed from there into the country near the wilderness, to a city called Ephraim. He stayed there with his disciples.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 38",
+   "appointed_label": null,
+   "excerpt": "Psalm 38:6–10",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> I am in pain and bowed down greatly.</p>\n<p class=\"q2\">I go mourning all day long.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For my waist is filled with burning.</p>\n<p class=\"q2\">There is no soundness in my flesh.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> I am faint and severely bruised.</p>\n<p class=\"q2\">I have groaned by reason of the anguish of my heart.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Lord, all my desire is before you.</p>\n<p class=\"q2\">My groaning is not hidden from you.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> My heart throbs.</p>\n<p class=\"q2\">My strength fails me.</p>\n<p class=\"q2\">As for the light of my eyes, it has also left me.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 21:21–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:23",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> Whoever guards his mouth and his tongue</p>\n<p class=\"q2\">keeps his soul from troubles.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 9:36–43, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-20",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 4,
+ "title": "Wednesday in the week of Blind Bartimaeus",
+ "feast": null,
+ "orientation": "Preparing for The Widow's Offering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 22:15–23:9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 22:17–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 5:4–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 8",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:27–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 1:1–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 37:17–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Jude 1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Romans 4:17–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 71:1–12",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:27–30",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 22:15–23:9",
+   "appointed_label": null,
+   "excerpt": "Genesis 22:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> The LORD’s angel called to Abraham a second time out of the sky,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> and said, “‘I have sworn by myself,’ says the LORD, ‘because you have done this thing, and have not withheld your son, your only son,</p>\n<p class=\"p\"><sup class=\"v\">17</sup> that I will bless you greatly, and I will multiply your offspring greatly like the stars of the heavens, and like the sand which is on the seashore. Your offspring will possess the gate of his enemies.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> All the nations of the earth will be blessed by your offspring, because you have obeyed my voice.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Jude 1–4",
+   "appointed_label": null,
+   "excerpt": "Jude 1:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Jude, a servant of Jesus Christ, and brother of James, to those who are called, sanctified by God the Father, and kept for Jesus Christ:</p>\n<p class=\"p\"><sup class=\"v\">2</sup> May mercy, peace, and love be multiplied to you.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Beloved, while I was very eager to write to you about our common salvation, I was constrained to write to you exhorting you to contend earnestly for the faith which was once for all delivered to the saints.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For there are certain men who crept in secretly, even those who were long ago written about for this condemnation: ungodly men, turning the grace of our God into indecency, and denying our only Master, God, and Lord, Jesus Christ.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 5:4–14",
+   "appointed_label": null,
+   "excerpt": "Luke 5:8–12",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> But Simon Peter, when he saw it, fell down at Jesus’ knees, saying, “Depart from me, for I am a sinful man, Lord.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> For he was amazed, and all who were with him, at the catch of fish which they had caught;</p>\n<p class=\"p\"><sup class=\"v\">10</sup> and so also were James and John, sons of Zebedee, who were partners with Simon.</p>\n<p class=\"p\">Jesus said to Simon, “Don’t be afraid. From now on you will be catching people alive.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> When they had brought their boats to land, they left everything, and followed him.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> While he was in one of the cities, behold, there was a man full of leprosy. When he saw Jesus, he fell on his face and begged him, saying, “Lord, if you want to, you can make me clean.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 22:17–31",
+   "appointed_label": null,
+   "excerpt": "Psalm 22:26–30",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> The humble shall eat and be satisfied.</p>\n<p class=\"q2\">They shall praise the LORD who seek after him.</p>\n<p class=\"q2\">Let your hearts live forever.</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> All the ends of the earth shall remember and turn to the LORD.</p>\n<p class=\"q2\">All the relatives of the nations shall worship before you.</p>\n<p class=\"q1\"><sup class=\"v\">28</sup> For the kingdom is the LORD’s.</p>\n<p class=\"q2\">He is the ruler over the nations.</p>\n<p class=\"q1\"><sup class=\"v\">29</sup> All the rich ones of the earth shall eat and worship.</p>\n<p class=\"q2\">All those who go down to the dust shall bow before him,</p>\n<p class=\"q2\">even he who can’t keep his soul alive.</p>\n<p class=\"q1\"><sup class=\"v\">30</sup> Posterity shall serve him.</p>\n<p class=\"q2\">Future generations shall be told about the Lord.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 3:27–30",
+   "appointed_label": null,
+   "excerpt": "Proverbs 3:30",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">30</sup> Don’t strive with a man without cause,</p>\n<p class=\"q2\">if he has done you no harm.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

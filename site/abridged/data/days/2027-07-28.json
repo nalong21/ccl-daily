@@ -1,0 +1,136 @@
+{
+ "date": "2027-07-28",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 44,
+ "title": "Wednesday in the week of After Pentecost 9",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 10 — You Are the Christ",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 33:50–34:9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 96",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 10:13–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 8",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:12–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 2:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 1",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 25:22–26:1",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Ephesians 2:19–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 140",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:12–13",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 33:50–34:9",
+   "appointed_label": null,
+   "excerpt": "Numbers 33:50–53",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">50</sup> The LORD spoke to Moses in the plains of Moab by the Jordan at Jericho, saying,</p>\n<p class=\"p\"><sup class=\"v\">51</sup> Speak to the children of Israel, and tell them, “When you pass over the Jordan into the land of Canaan,</p>\n<p class=\"p\"><sup class=\"v\">52</sup> then you shall drive out all the inhabitants of the land from before you, destroy all their stone idols, destroy all their molten images, and demolish all their high places.</p>\n<p class=\"p\"><sup class=\"v\">53</sup> You shall take possession of the land, and dwell therein; for I have given the land to you to possess it.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 10:13–24",
+   "appointed_label": null,
+   "excerpt": "Luke 10:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> He said to them, “I saw Satan having fallen like lightning from heaven.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Behold, I give you authority to tread on serpents and scorpions, and over all the power of the enemy. Nothing will in any way hurt you.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Nevertheless, don’t rejoice in this, that the spirits are subject to you, but rejoice that your names are written in heaven.”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> In that same hour, Jesus rejoiced in the Holy Spirit, and said, “I thank you, O Father, Lord of heaven and earth, that you have hidden these things from the wise and understanding, and revealed them to little children. Yes, Father, for so it was well-pleasing in your sight.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 96",
+   "appointed_label": null,
+   "excerpt": "Psalm 96:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> Ascribe to the LORD, you families of nations,</p>\n<p class=\"q2\">ascribe to the LORD glory and strength.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Ascribe to the LORD the glory due to his name.</p>\n<p class=\"q2\">Bring an offering, and come into his courts.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Worship the LORD in holy array.</p>\n<p class=\"q2\">Tremble before him, all the earth.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Say among the nations, “The LORD reigns.”</p>\n<p class=\"q2\">The world is also established.</p>\n<p class=\"q2\">It can’t be moved.</p>\n<p class=\"q2\">He will judge the peoples with equity.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 27:12–13",
+   "appointed_label": null,
+   "excerpt": "Proverbs 27:13",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> Take his garment when he puts up collateral for a stranger.</p>\n<p class=\"q2\">Hold it for a wayward woman!</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Epistle",
+   "reason": "No Epistle is appointed. The evening New Testament is Acts 25:22–26:1, which is Acts rather than an Epistle, so it was not substituted."
+  }
+ ],
+ "notes": []
+}

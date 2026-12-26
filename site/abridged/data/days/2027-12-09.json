@@ -1,0 +1,149 @@
+{
+ "date": "2027-12-09",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 11,
+ "title": "Thursday in the week of Advent II",
+ "feast": null,
+ "orientation": "Preparing for Advent III — A Witness to the Light",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 38:12–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 63",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 13:24–33",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 1:29–33",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:4–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 13:24–14:9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 58",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 9:27–10:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 3:2–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:4–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 38:12–24",
+   "appointed_label": null,
+   "excerpt": "Genesis 38:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> After many days, Shua’s daughter, the wife of Judah, died. Judah was comforted, and went up to his sheep shearers to Timnah, he and his friend Hirah, the Adullamite.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Tamar was told, “Behold, your father-in-law is going up to Timnah to shear his sheep.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> She took off the garments of her widowhood, and covered herself with her veil, and wrapped herself, and sat in the gate of Enaim, which is on the way to Timnah; for she saw that Shelah was grown up, and she wasn’t given to him as a wife.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> When Judah saw her, he thought that she was a prostitute, for she had covered her face.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 9:27–10:4",
+   "appointed_label": null,
+   "excerpt": "Romans 10:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Brothers, my heart’s desire and my prayer to God is for Israel, that they may be saved.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> For I testify about them that they have a zeal for God, but not according to knowledge.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For being ignorant of God’s righteousness, and seeking to establish their own righteousness, they didn’t subject themselves to the righteousness of God.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For Christ is the fulfillment of the law for righteousness to everyone who believes.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 13:24–33",
+   "appointed_label": null,
+   "excerpt": "Luke 13:25–29",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> When once the master of the house has risen up and has shut the door, and you begin to stand outside and to knock at the door, saying, ‘Lord, Lord, open to us!’ then he will answer and tell you, ‘I don’t know you or where you come from.’</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Then you will begin to say, ‘We ate and drank in your presence, and you taught in our streets.’</p>\n<p class=\"p\"><sup class=\"v\">27</sup> He will say, ‘I tell you, I don’t know where you come from. Depart from me, all you workers of iniquity.’</p>\n<p class=\"p\"><sup class=\"v\">28</sup> There will be weeping and gnashing of teeth when you see Abraham, Isaac, Jacob, and all the prophets in God’s Kingdom, and yourselves being thrown outside.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> They will come from the east, west, north, and south, and will sit down in God’s Kingdom.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 63",
+   "appointed_label": null,
+   "excerpt": "Psalm 63:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> God, you are my God.</p>\n<p class=\"q2\">I will earnestly seek you.</p>\n<p class=\"q1\">My soul thirsts for you.</p>\n<p class=\"q2\">My flesh longs for you,</p>\n<p class=\"q2\">in a dry and weary land, where there is no water.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> So I have seen you in the sanctuary,</p>\n<p class=\"q2\">watching your power and your glory.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Because your loving kindness is better than life,</p>\n<p class=\"q2\">my lips shall praise you.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> So I will bless you while I live.</p>\n<p class=\"q2\">I will lift up my hands in your name.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 10:4–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 10:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> He who gathers in summer is a wise son,</p>\n<p class=\"q2\">but he who sleeps during the harvest is a son who causes shame.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}
