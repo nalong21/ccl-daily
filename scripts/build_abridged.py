@@ -2,10 +2,10 @@
 """Build the abridged 2027 civil-year preview from the existing daily JSON.
 
 Reads site/data/days/*.json (World English Bible, Updated) and writes:
-  site/abridged/data/index.json
-  site/abridged/data/days/YYYY-MM-DD.json
+  site/inhabit-2027/data/index.json
+  site/inhabit-2027/data/days/YYYY-MM-DD.json
   reports/abridged-2027-review.txt
-  site/abridged/review.html
+  site/inhabit-2027/review.html
 
 Covers 2027-01-01 through 2027-12-31. Dates through 2027-09-25 are lectionary
 Year 1; dates from 2027-09-26 are lectionary Year 2. Readings are not shifted.
@@ -22,7 +22,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DAY_DIR = ROOT / "site" / "data" / "days"
-OUT_DIR = ROOT / "site" / "abridged"
+OUT_DIR = ROOT / "site" / "inhabit-2027"
 OUT_DAYS = OUT_DIR / "data" / "days"
 REVIEW_TXT = ROOT / "reports" / "abridged-2027-review.txt"
 REVIEW_HTML = OUT_DIR / "review.html"
@@ -628,7 +628,7 @@ def write_review(days: list[dict]) -> None:
         "<meta name='viewport' content='width=device-width, initial-scale=1'>",
         "<title>Inhabit Readings for 2027</title>",
         "<link rel='stylesheet' href='../style.css'>",
-        "<link rel='stylesheet' href='abridged.css'>",
+        "<link rel='stylesheet' href='inhabit-2027.css'>",
         "<script src='theme.js'></script>",
         "</head><body>",
         "<header class='masthead'><p class='series'><a href='./'>Inhabit Readings for 2027</a></p>",
