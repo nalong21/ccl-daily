@@ -8,7 +8,9 @@ html[data-bg="night"]{--ink:#f0ebe3;--muted:#c2b8ac;--rule:#4a453e;--paper:#1614
 .bgpick button,.speakbar button,.readone,.voicepick select{font:inherit;font-size:.95rem;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:.28rem .65rem;min-height:2.3rem;cursor:pointer}
 .voicepick{display:flex;gap:.4rem;align-items:center;color:var(--muted);font-size:.95rem}
 .voicepick select{max-width:16rem;background:var(--paper)}
-.bgpick button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.bgpick button[aria-pressed="true"],.officepick button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.officepick{display:flex;gap:.4rem;justify-content:center;margin:.2rem 0 .8rem}
+.officepick button{font:inherit;font-size:.95rem;color:var(--ink);background:transparent;border:1px solid var(--rule);border-radius:4px;padding:.28rem .8rem;min-height:2.3rem;cursor:pointer}
 .speak-note{text-align:center;color:var(--muted);font-style:italic;font-size:.92rem;margin:.3rem 0}
 .readone{display:block;margin:.2rem auto .8rem}
 .fromline{text-align:center;color:var(--muted);font-size:.92rem;font-style:italic;margin:-.5rem 0 .8rem}
@@ -23,7 +25,7 @@ main.review{max-width:var(--measure);margin:0 auto;padding:0 1.25rem 2rem}
 .review-day .orient{margin:.2rem 0 .6rem;font-style:italic;color:var(--muted)}
 .passagelist,.reflection{margin:1.4rem 0}
 .passagelist h2,.reflection h2{font-variant:small-caps;letter-spacing:.08em;font-weight:normal;font-size:1rem;color:var(--muted);text-align:center;margin:0 0 .5rem}
-.passages{margin:.35rem 0;line-height:1.55}
+.passages{margin:.35rem 0;line-height:1.55;text-align:center}
 .passlabel{font-variant:small-caps;letter-spacing:.04em;color:var(--muted)}
 .reflection p{margin:0 0 .9rem}
 .reflection .placeholder{text-align:center;color:var(--muted);font-style:italic}

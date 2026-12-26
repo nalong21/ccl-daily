@@ -3,7 +3,15 @@
   var $ = function (id) { return document.getElementById(id); };
   var idx = null;
   var reflections = {};
-  var state = { date: null };
+  var currentDay = null;
+  var state = { date: null, office: null, officeChosen: false };
+  var GOSPEL_BOOKS = { Matthew: 1, Mark: 1, Luke: 1, John: 1 };
+  var EPISTLE_BOOKS = {
+    Romans: 1, '1 Corinthians': 1, '2 Corinthians': 1, Galatians: 1, Ephesians: 1,
+    Philippians: 1, Colossians: 1, '1 Thessalonians': 1, '2 Thessalonians': 1,
+    '1 Timothy': 1, '2 Timothy': 1, Titus: 1, Philemon: 1, Hebrews: 1, James: 1,
+    '1 Peter': 1, '2 Peter': 1, '1 John': 1, '2 John': 1, '3 John': 1, Jude: 1
+  };
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 
   function pad(n) { return (n < 10 ? '0' : '') + n; }
@@ -302,31 +310,68 @@
     $('stop-read').onclick = stopSpeech;
   }
 
-  function passageLine(office, cites) {
-    if (!cites.length) return '';
-    return '<p class="passages"><span class="passlabel">' + esc(office) + ':</span> ' + esc(cites.join(' · ')) + '</p>';
+  function officeFromClock() {
+    return new Date().getHours() >= 16 ? 'evening' : 'morning';
   }
-  function listsFromAppointed(day) {
-    var morning = [], evening = [];
-    (day.appointed || []).forEach(function (item) {
-      var cite = item.cite;
-      if (item.label) cite += ' (' + item.label + ')';
-      if (item.office === 'evening') evening.push(cite);
-      else morning.push(cite);
+  function bookOf(cite) {
+    var m = String(cite).match(/^(?:[1-3] )?[A-Za-z]+(?: [A-Za-z]+)*/);
+    if (!m) return '';
+    var book = m[0];
+    if (/^[1-3] /.test(cite)) return cite.split(' ').slice(0, 2).join(' ');
+    return book.split(' ')[0] === 'Song' ? 'Song of Songs' : book.split(' ')[0];
+  }
+  function readingLabel(item) {
+    if (item.heading === 'First Testament') return 'First Testament';
+    if (item.heading === 'Psalm' || item.heading === 'Proper Psalm') return 'Psalm';
+    var book = bookOf(item.cite);
+    if (book === 'Acts') return 'Acts';
+    if (GOSPEL_BOOKS[book]) return 'Gospel';
+    if (EPISTLE_BOOKS[book]) return 'Epistle';
+    if (item.heading === 'Gospel' || item.heading === 'Epistle') return item.heading;
+    return 'New Testament';
+  }
+  function citeText(item) {
+    return item.label ? item.cite + ' (' + item.label + ')' : item.cite;
+  }
+  function anchorsFor(day, office) {
+    var rows = (day.appointed || []).filter(function (item) { return item.office === office; });
+    var first = rows.filter(function (item) { return item.heading === 'First Testament' && item.label !== 'Alternative'; });
+    if (!first.length) first = rows.filter(function (item) { return item.heading === 'First Testament'; });
+    var psalms = rows.filter(function (item) { return item.heading === 'Psalm' || item.heading === 'Proper Psalm'; });
+    var mainPsalms = psalms.filter(function (item) { return !item.label; });
+    if (!mainPsalms.length) mainPsalms = psalms.filter(function (item) { return item.label !== 'Alternative'; });
+    var nt = rows.filter(function (item) {
+      return (item.heading === 'New Testament' || item.heading === 'Epistle' || item.heading === 'Gospel') && item.label !== 'Alternative epistle';
     });
-    return { morning: morning, evening: evening };
+    return first.concat(mainPsalms, nt);
   }
-  function renderPassages(day, draft) {
-    if (draft && draft.morning) {
-      return passageLine('Morning', [draft.morning]) + passageLine('Evening', [draft.evening || '']);
-    }
-    var lists = listsFromAppointed(day);
-    return passageLine('Morning', lists.morning) + passageLine('Evening', lists.evening);
+  function renderOfficeToggle() {
+    return '<div class="officepick" role="group" aria-label="Morning or evening">' +
+      '<button type="button" data-office="morning" aria-pressed="' + (state.office === 'morning') + '">Morning</button>' +
+      '<button type="button" data-office="evening" aria-pressed="' + (state.office === 'evening') + '">Evening</button>' +
+      '</div>';
+  }
+  function renderPassages(day) {
+    var rows = anchorsFor(day, state.office);
+    var h = '<section class="passagelist"><h2>Passages</h2>' + renderOfficeToggle();
+    if (!rows.length) h += '<p class="placeholder">No anchor readings are appointed for this office.</p>';
+    rows.forEach(function (item) {
+      h += '<p class="passages"><span class="passlabel">' + esc(readingLabel(item)) + ':</span> ' + esc(citeText(item)) + '</p>';
+    });
+    return h + '</section>';
+  }
+  function reflectionParagraphs(draft, office) {
+    if (!draft) return null;
+    var own = office === 'evening' ? draft.eveningParagraphs : draft.morningParagraphs;
+    if (own && own.length) return own;
+    if (draft.paragraphs && draft.paragraphs.length) return draft.paragraphs;
+    return null;
   }
   function renderReflection(draft) {
+    var paragraphs = reflectionParagraphs(draft, state.office);
     var h = '<section class="reflection"><h2>Reflection</h2>';
-    if (draft && draft.paragraphs && draft.paragraphs.length) {
-      draft.paragraphs.forEach(function (p) { h += '<p>' + esc(p) + '</p>'; });
+    if (paragraphs) {
+      paragraphs.forEach(function (p) { h += '<p>' + esc(p) + '</p>'; });
     } else {
       h += '<p class="placeholder">Reflection coming soon.</p>';
     }
@@ -359,7 +404,7 @@
     if (day.feast) h += '<p class="feast">' + esc(day.feast) + '</p>';
     if (day.orientation) h += '<p class="orient">' + esc(day.orientation) + '</p>';
     h += '<p class="orient">Lectionary Year ' + day.year + (day.week ? ' · Week ' + day.week : '') + '</p></div>';
-    h += '<section class="passagelist"><h2>Passages</h2>' + renderPassages(day, draft) + '</section>';
+    h += renderPassages(day);
     h += renderReflection(draft);
     h += renderDig(day);
     h += '<p class="fulllink"><a href="https://nalong21.github.io/ccl-daily/?date=' + esc(day.date) + '">Read the full readings</a></p>';
@@ -382,7 +427,7 @@
     if (state.date < idx.first || state.date > idx.last) return outOfRange();
     var want = state.date;
     fetch('data/days/' + want + '.json').then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
-      .then(function (day) { if (want === state.date) render(day); })
+      .then(function (day) { if (want === state.date) { currentDay = day; render(day); } })
       .catch(function () { $('main').innerHTML = '<p class="quiet">The readings could not be loaded. Please try again.</p>'; });
   }
 
@@ -393,6 +438,18 @@
   $('main').addEventListener('click', function (e) {
     var a = e.target.closest('a[data-date]');
     if (a) { e.preventDefault(); go(a.getAttribute('data-date'), true); window.scrollTo(0, 0); return; }
+    var officeBtn = e.target.closest('[data-office]');
+    if (officeBtn) {
+      state.office = officeBtn.getAttribute('data-office');
+      state.officeChosen = true;
+      if (currentDay) {
+        var list = document.querySelector('.passagelist');
+        if (list) list.outerHTML = renderPassages(currentDay);
+        var reflection = document.querySelector('.reflection');
+        if (reflection) reflection.outerHTML = renderReflection(reflections[currentDay.date] || null);
+      }
+      return;
+    }
     var btn = e.target.closest('.readone');
     if (!btn) return;
     var section = btn.closest('section.part');
@@ -407,6 +464,7 @@
 
   setupReader();
   readState();
+  state.office = officeFromClock();
   Promise.all([
     fetch('data/index.json').then(function (r) { return r.json(); }),
     fetch('data/reflections.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
