@@ -271,6 +271,32 @@
     speakQueue = lines.filter(Boolean);
     speakNext();
   }
+  function visibleText(node) {
+    return node ? node.textContent.replace(/\s+/g, ' ').trim() : '';
+  }
+  function passageSpeech() {
+    var lines = [];
+    var office = state.office === 'evening' ? 'Evening.' : 'Morning.';
+    lines.push(office);
+    document.querySelectorAll('.passagelist .passages, .passagelist .placeholder').forEach(function (node) {
+      var text = visibleText(node);
+      if (text) lines.push(text);
+    });
+    return lines;
+  }
+  function reflectionSpeech() {
+    var reflection = document.querySelector('.reflection');
+    if (!reflection) return '';
+    var parts = [];
+    reflection.querySelectorAll('p').forEach(function (node) {
+      var text = visibleText(node);
+      if (text) parts.push(text);
+    });
+    return parts.length ? 'Reflection. ' + parts.join(' ') : '';
+  }
+  function defaultViewSpeech() {
+    return passageSpeech().concat([reflectionSpeech()]);
+  }
   function setupReader() {
     if (window.InhabitTheme) window.InhabitTheme.apply(window.InhabitTheme.read());
     document.querySelectorAll('[data-bg-choice]').forEach(function (btn) {
@@ -294,18 +320,7 @@
       return;
     }
     $('read-day').onclick = function () {
-      var dig = document.getElementById('dig');
-      var note = $('voice-note');
-      if (!dig || !dig.open) {
-        if (note) note.textContent = 'Open Dig deeper to hear the abridged scripture.';
-        return;
-      }
-      var lines = [];
-      dig.querySelectorAll('section.part').forEach(function (section) {
-        var line = portionSpeech(section);
-        if (line) lines.push(line);
-      });
-      speakLines(lines);
+      speakLines(defaultViewSpeech());
     };
     $('stop-read').onclick = stopSpeech;
   }
@@ -375,6 +390,7 @@
     } else {
       h += '<p class="placeholder">Reflection coming soon.</p>';
     }
+    if (speechReady()) h += '<button type="button" class="readone readreflection">Read aloud</button>';
     return h + '</section>';
   }
   function renderDig(day) {
@@ -448,6 +464,11 @@
         var reflection = document.querySelector('.reflection');
         if (reflection) reflection.outerHTML = renderReflection(reflections[currentDay.date] || null);
       }
+      return;
+    }
+    var reflectionBtn = e.target.closest('.readreflection');
+    if (reflectionBtn) {
+      speakLines([reflectionSpeech()]);
       return;
     }
     var btn = e.target.closest('.readone');
