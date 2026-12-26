@@ -25,10 +25,10 @@ main.review{max-width:var(--measure);margin:0 auto;padding:0 1.25rem 2rem}
 .passlabel{font-variant:small-caps;letter-spacing:.04em;color:var(--muted)}
 .reflection p{margin:0 0 .9rem}
 .reflection .placeholder{text-align:center;color:var(--muted);font-style:italic}
-details.dig{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:1.6rem 0;padding:.4rem 0}
-details.dig summary{display:block;cursor:pointer;list-style:none;text-align:center;font-variant:small-caps;letter-spacing:.06em;color:var(--muted);padding:.45rem .6rem;min-height:2.4rem}
-details.dig summary::-webkit-details-marker{display:none}
-details.dig summary::before{content:"+\2002"}
-details.dig[open] summary::before{content:"\2013\2002"}
-details.dig[open] summary{color:var(--accent)}
-.fulllink{text-align:center;margin:1.4rem 0 0}
+details.dig,details.full{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:1.6rem 0;padding:.4rem 0}
+details.dig summary,details.full summary{display:block;cursor:pointer;list-style:none;text-align:center;font-variant:small-caps;letter-spacing:.06em;color:var(--muted);padding:.45rem .6rem;min-height:2.4rem}
+details.dig summary::-webkit-details-marker,details.full summary::-webkit-details-marker{display:none}
+details.dig summary::before,details.full summary::before{content:"+\2002"}
+details.dig[open] summary::before,details.full[open] summary::before{content:"\2013\2002"}
+details.dig[open] summary,details.full[open] summary{color:var(--accent)}
+details.full .gloss{text-align:center;font-style:italic;color:var(--muted);margin:-.4rem 0 .8rem}

@@ -21,6 +21,93 @@
   function addDays(s, n) { var d = parse(s); d.setDate(d.getDate() + n); return iso(d); }
   function longDate(s) { var d = parse(s); return ['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'][d.getDay()] + ', ' + MONTHS[d.getMonth()] + ' ' + d.getDate() + ', ' + d.getFullYear(); }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function md(s) { return esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>'); }
+  var fullDays = {};
+  var companions = null;
+  var companionsPromise = null;
+  function loadCompanions() {
+    if (!companionsPromise) {
+      companionsPromise = fetch('../data/psalter_companions.json').then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return r.json();
+      }).then(function (j) { companions = j; }).catch(function () { companions = {}; });
+    }
+    return companionsPromise;
+  }
+  function loadFullDay(date) {
+    if (fullDays[date]) return Promise.resolve(fullDays[date]);
+    return fetch('../data/days/' + date + '.json').then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (day) { fullDays[date] = day; return day; });
+  }
+  function companionBoxes(reading) {
+    if (!reading.ps || !reading.ps.length || !companions) return '';
+    var items = reading.ps.map(function (k) { return companions[k]; }).filter(Boolean);
+    if (!items.length) return '';
+    function box(title, field) {
+      var h = '<details><summary>' + title + '</summary><div class="compbody">';
+      items.forEach(function (entry) {
+        if (items.length > 1) h += '<p class="comphead">' + esc(entry.h) + '</p>';
+        h += '<p>' + esc(entry[field]) + '</p>';
+      });
+      return h + '</div></details>';
+    }
+    return '<div class="companions">' + box('Collect upon this Psalm', 'c') + box('Devotional thought', 't') + '</div>';
+  }
+  function renderFullReading(reading) {
+    var h = '<div class="reading">';
+    if (reading.label) h += '<p class="label">' + md(reading.label) + '</p>';
+    h += '<p class="cite">' + (reading.title ? '<span class="rl">' + md(reading.title) + '</span>' : '') + esc(reading.cite) + (reading.more ? ' …' : '') + '</p>';
+    if (reading.gloss) h += '<p class="gloss">' + md(reading.gloss) + '</p>';
+    if (reading.partial) h += '<p class="partial">Part-verses are shown in full.</p>';
+    h += '<div class="text">' + (reading.html || '<p class="note">Text unavailable.</p>') + '</div>' + companionBoxes(reading) + '</div>';
+    return h;
+  }
+  function renderFullPart(part) {
+    if (part.sub) return '<h3 class="subhead">' + md(part.heading) + '</h3>';
+    var h = '<section class="part"><h2>' + md(part.heading) + '</h2>';
+    if (part.link) h += '<p class="link">' + md(part.link) + '</p>';
+    (part.readings || []).forEach(function (reading) { h += renderFullReading(reading); });
+    (part.notes || []).forEach(function (note) { h += '<p class="note">' + md(note) + '</p>'; });
+    return h + '</section>';
+  }
+  function renderOptional(optional) {
+    var h = '<details class="optional"><summary>Optional observance</summary><p class="note">' + md(optional.note) + '</p>';
+    if (optional.page) h += '<p class="ofeast"><a href="../feasts/' + esc(optional.page) + '.html">See the ' + md(optional.page_title) + ' page</a></p>';
+    if (optional.title) h += '<p class="label">' + md(optional.title) + '</p>';
+    (optional.parts || []).forEach(function (part) { h += renderFullPart(part); });
+    return h + '</details>';
+  }
+  function renderFullOffice(day) {
+    var office = day.offices && day.offices[state.office];
+    if (!office) return '<p class="quiet">The full readings for this office are not available.</p>';
+    var h = '<h2 class="office-title">' + md(office.title || (state.office === 'evening' ? 'Evening Prayer' : 'Morning Prayer')) + '</h2>';
+    if (office.note) h += '<p class="note">' + md(office.note) + '</p>';
+    (office.parts || []).forEach(function (part, i) {
+      if (i && !part.sub && !office.parts[i - 1].sub) h += '<hr class="rule">';
+      h += renderFullPart(part);
+    });
+    if (day.optional) h += renderOptional(day.optional);
+    return h;
+  }
+  function renderFullSection() {
+    return '<details class="full" id="full"><summary>Read the full readings</summary><div class="fullbody" id="fullbody"></div></details>';
+  }
+  function fillFullReadings() {
+    var details = document.getElementById('full');
+    var body = document.getElementById('fullbody');
+    if (!details || !body || !details.open) return;
+    var date = state.date;
+    body.innerHTML = '<p class="quiet">Loading the full readings…</p>';
+    Promise.all([loadFullDay(date), loadCompanions()]).then(function (res) {
+      if (date !== state.date || !details.open) return;
+      body.innerHTML = renderFullOffice(res[0]);
+    }).catch(function () {
+      if (date !== state.date || !details.open) return;
+      body.innerHTML = '<p class="quiet">The full readings could not be loaded.</p>';
+    });
+  }
   function clamp(date) {
     if (!idx) return date;
     if (date < idx.first) return idx.first;
@@ -159,7 +246,7 @@
     h += renderPassages(day);
     h += renderReflection(draft);
     h += renderDig(day);
-    h += '<p class="fulllink"><a href="https://nalong21.github.io/ccl-daily/?date=' + esc(day.date) + '">Read the full readings</a></p>';
+    h += renderFullSection();
     $('main').innerHTML = h;
     document.title = 'Inhabit Readings for 2027';
   }
@@ -198,10 +285,14 @@
         if (list) list.outerHTML = renderPassages(currentDay);
         var reflection = document.querySelector('.reflection');
         if (reflection) reflection.outerHTML = renderReflection(reflections[currentDay.date] || null);
+        fillFullReadings();
       }
       return;
     }
   });
+  $('main').addEventListener('toggle', function (e) {
+    if (e.target && e.target.id === 'full' && e.target.open) fillFullReadings();
+  }, true);
   window.onpopstate = function () { readState(); show(); };
   document.addEventListener('keydown', function (e) {
     if (e.target.tagName === 'INPUT') return;

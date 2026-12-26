@@ -1,16 +1,20 @@
-# Preview the daily site, the Principal Service draft, and the abridged 2027 readings on GitHub Pages.
+# Preview the daily site, the Principal Service pages, and Inhabit Readings for 2027 on GitHub Pages.
 # Does not deploy to Netlify and does not publish from main.
 #
-# Daily pages come from cursor/daily-preview-d38b (site/, except /principal/ and /abridged/).
-# Principal pages come from cursor/principal-service-tables-3794 (site/principal/).
-# Abridged 2027 pages come from this branch (site/abridged/).
-# A push to this branch rebuilds the combined preview.
+# Daily pages come from cursor/daily-preview-d38b (site/, except /principal/, /inhabit-2027/, and the old /abridged/ redirect).
+# Principal pages come from principal-service (site/principal/).
+# Inhabit Readings for 2027 come from this branch (site/inhabit-2027/).
+# The old /abridged/ address redirects to /inhabit-2027/.
+# A push to inhabit-2027 rebuilds the combined preview.
+# cursor/abridged-year-1-0c40 is also a trigger because the github-pages
+# environment currently allows that branch and does not yet allow inhabit-2027.
 
 name: Preview on GitHub Pages
 
 on:
   push:
     branches:
+      - inhabit-2027
       - cursor/abridged-year-1-0c40
   workflow_dispatch:
 
@@ -37,18 +41,18 @@ jobs:
           path: daily
           persist-credentials: false
 
-      - name: Check out Principal Service draft
+      - name: Check out Principal Service
         uses: actions/checkout@v4
         with:
-          ref: cursor/principal-service-tables-3794
+          ref: principal-service
           path: principal
           persist-credentials: false
 
-      - name: Check out abridged 2027 preview
+      - name: Check out Inhabit Readings for 2027
         uses: actions/checkout@v4
         with:
-          ref: cursor/abridged-year-1-0c40
-          path: abridged
+          ref: inhabit-2027
+          path: inhabit
           persist-credentials: false
 
       - name: Assemble site from the preview branches
@@ -56,21 +60,25 @@ jobs:
           set -euo pipefail
           test -f daily/site/index.html
           test -f principal/site/principal/index.html
-          test -f abridged/site/abridged/index.html
+          test -f inhabit/site/inhabit-2027/index.html
+          test -f inhabit/site/abridged/index.html
           rm -rf _site
           mkdir -p _site
           cp -a daily/site/. _site/
-          rm -rf _site/principal
+          rm -rf _site/principal _site/inhabit-2027 _site/abridged
           cp -a principal/site/principal _site/principal
-          rm -rf _site/abridged
-          cp -a abridged/site/abridged _site/abridged
+          cp -a inhabit/site/inhabit-2027 _site/inhabit-2027
+          cp -a inhabit/site/abridged _site/abridged
           touch _site/.nojekyll
           test -f _site/index.html
           test -f _site/principal/index.html
           test -f _site/principal/year-1.html
+          test -f _site/inhabit-2027/index.html
           test -f _site/abridged/index.html
-          grep -q 'Inhabit Readings for 2027' _site/abridged/index.html
+          grep -q 'Inhabit Readings for 2027' _site/inhabit-2027/index.html
+          grep -q 'Principal Service' _site/principal/index.html
           grep -q 'Covenant Coherence Lectionary — Daily Readings' _site/index.html
+          grep -q 'inhabit-2027' _site/abridged/index.html
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
