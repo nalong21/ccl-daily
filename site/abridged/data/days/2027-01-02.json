@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-02",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 14,
+ "title": "Saturday in the week of First Sunday after Christmas",
+ "feast": null,
+ "orientation": "Preparing for The Epiphany — Light to the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 60:1–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:17–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Ephesians 3:1–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 72",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:25–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 60:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 72:1–7, 10–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Ephesians 3:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 60:1–3",
+   "label": "Song of Isaiah (Surge, Illuminare)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 2:1–12",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 60:1–6",
+   "appointed_label": null,
+   "excerpt": "Isaiah 60:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> “Arise, shine; for your light has come,</p>\n<p class=\"q2\">and the LORD’s glory has risen on you!</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> For behold, darkness will cover the earth,</p>\n<p class=\"q2\">and thick darkness the peoples;</p>\n<p class=\"q1\">but the LORD will arise on you,</p>\n<p class=\"q2\">and his glory shall be seen on you.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Nations will come to your light,</p>\n<p class=\"q2\">and kings to the brightness of your rising.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> “Lift up your eyes all around, and see:</p>\n<p class=\"q2\">they all gather themselves together.</p>\n<p class=\"q2\">They come to you.</p>\n<p class=\"q1\">Your sons will come from far away,</p>\n<p class=\"q2\">and your daughters will be carried in arms.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Then you shall see and be radiant,</p>\n<p class=\"q2\">and your heart will thrill and be enlarged;</p>\n<p class=\"q1\">because the abundance of the sea will be turned to you.</p>\n<p class=\"q2\">The wealth of the nations will come to you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Ephesians 3:1–12",
+   "appointed_label": null,
+   "excerpt": "Ephesians 3:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> of which I was made a servant according to the gift of that grace of God which was given me according to the working of his power.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> To me, the very least of all saints, was this grace given, to preach to the Gentiles the unsearchable riches of Christ,</p>\n<p class=\"p\"><sup class=\"v\">9</sup> and to make all men see what is the administration of the mystery which for ages has been hidden in God, who created all things through Jesus Christ,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> to the intent that now through the assembly the manifold wisdom of God might be made known to the principalities and the powers in the heavenly places,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> according to the eternal purpose which he accomplished in Christ Jesus our Lord.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 2:1–12",
+   "appointed_label": null,
+   "excerpt": "Matthew 2:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now when Jesus was born in Bethlehem of Judea in the days of King Herod, behold, wise men from the east came to Jerusalem, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “Where is he who is born King of the Jews? For we saw his star in the east, and have come to worship him.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> When King Herod heard it, he was troubled, and all Jerusalem with him.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Gathering together all the chief priests and scribes of the people, he asked them where the Christ would be born.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 78:17–35",
+   "appointed_label": null,
+   "excerpt": "Psalm 78:31–35",
+   "verse_count": 5,
+   "html": "<p class=\"q2\"><sup class=\"v\">31</sup> when the anger of God went up against them,</p>\n<p class=\"q2\">killed some of their strongest,</p>\n<p class=\"q2\">and struck down the young men of Israel.</p>\n<p class=\"q1\"><sup class=\"v\">32</sup> For all this they still sinned,</p>\n<p class=\"q2\">and didn’t believe in his wondrous works.</p>\n<p class=\"q1\"><sup class=\"v\">33</sup> Therefore he consumed their days in vanity,</p>\n<p class=\"q2\">and their years in terror.</p>\n<p class=\"q1\"><sup class=\"v\">34</sup> When he killed them, then they inquired after him.</p>\n<p class=\"q2\">They returned and sought God earnestly.</p>\n<p class=\"q1\"><sup class=\"v\">35</sup> They remembered that God was their rock,</p>\n<p class=\"q2\">the Most High God, their redeemer.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:25–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> People curse someone who withholds grain,</p>\n<p class=\"q2\">but blessing will be on the head of him who sells it.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,118 @@
+{
+ "date": "2027-11-07",
+ "weekday": "Sunday",
+ "year": 2,
+ "week": 7,
+ "title": "The Temple Thrown Down",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Daniel 7:9–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 113",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:11–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "1 Chronicles 29:10–13",
+   "label": "Song of Praise (1 Chronicles 29)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Mark 13:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 14:9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Daniel 7:9–14",
+   "appointed_label": null,
+   "excerpt": "Daniel 7:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> “I watched at that time because of the voice of the arrogant words which the horn spoke. I watched even until the animal was slain, and its body destroyed, and it was given to be burned with fire.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> As for the rest of the animals, their dominion was taken away; yet their lives were prolonged for a season and a time.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> “I saw in the night visions, and behold, there came with the clouds of the sky one like a son of man, and he came even to the Ancient of Days, and they brought him near before him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Dominion was given him, and glory, and a kingdom, that all the peoples, nations, and languages should serve him. His dominion is an everlasting dominion, which will not pass away, and his kingdom one that will not be destroyed.</p>",
+   "notes": [],
+   "gloss": "the Ancient of Days; the son of man's everlasting dominion"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 10:11–25",
+   "appointed_label": null,
+   "excerpt": "Hebrews 10:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> and having a great priest over God’s house,</p>\n<p class=\"p\"><sup class=\"v\">22</sup> let’s draw near with a true heart in fullness of faith, having our hearts sprinkled from an evil conscience and having our body washed with pure water,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> let’s hold fast the confession of our hope without wavering; for he who promised is faithful.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Let’s consider how to provoke one another to love and good works,</p>\n<p class=\"p\"><sup class=\"v\">25</sup> not forsaking our own assembling together, as the custom of some is, but exhorting one another, and so much the more as you see the Day approaching.</p>",
+   "notes": [],
+   "gloss": "one sacrifice for all time; hold fast; the Day drawing near"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Mark 13:1–8",
+   "appointed_label": null,
+   "excerpt": "Mark 13:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> As he went out of the temple, one of his disciples said to him, “Teacher, see what kind of stones and what kind of buildings!”</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Jesus said to him, “Do you see these great buildings? There will not be left here one stone on another, which will not be thrown down.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> As he sat on the Mount of Olives opposite the temple, Peter, James, John, and Andrew asked him privately,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> “Tell us, when will these things be? What is the sign that these things are all about to be fulfilled?”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Jesus, answering, began to tell them, “Be careful that no one leads you astray.</p>",
+   "notes": [],
+   "gloss": "not one stone left; the birth pangs"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 113",
+   "appointed_label": null,
+   "excerpt": "Psalm 113:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> Blessed be the LORD’s name,</p>\n<p class=\"q2\">from this time forward and forever more.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> From the rising of the sun to its going down,</p>\n<p class=\"q2\">the LORD’s name is to be praised.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> The LORD is high above all nations,</p>\n<p class=\"q2\">his glory above the heavens.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Who is like the LORD, our God,</p>\n<p class=\"q2\">who has his seat on high,</p>\n<p class=\"q2\"><sup class=\"v\">6</sup> who stoops down to see in heaven and on the earth?</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

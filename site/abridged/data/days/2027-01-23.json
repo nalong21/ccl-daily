@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-23",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 17,
+ "title": "Saturday in the week of Epiphany 2",
+ "feast": null,
+ "orientation": "Preparing for The Transfiguration",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 24:12–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "2 Peter 1:16–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 116",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:11–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Exodus 24:12–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "2 Peter 1:16–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Philippians 2:6–11",
+   "label": "Song of Christ (Philippians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 17:1–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 24:12–18",
+   "appointed_label": null,
+   "excerpt": "Exodus 24:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> The LORD said to Moses, “Come up to me on the mountain, and stay here, and I will give you the stone tablets with the law and the commands that I have written, that you may teach them.”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Moses rose up with Joshua, his servant, and Moses went up onto God’s Mountain.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> He said to the elders, “Wait here for us, until we come again to you. Behold, Aaron and Hur are with you. Whoever is involved in a dispute can go to them.”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Moses went up on the mountain, and the cloud covered the mountain.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The LORD’s glory settled on Mount Sinai, and the cloud covered it six days. The seventh day he called to Moses out of the middle of the cloud.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "2 Peter 1:16–21",
+   "appointed_label": null,
+   "excerpt": "2 Peter 1:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> For we didn’t follow cunningly devised fables when we made known to you the power and coming of our Lord Jesus Christ, but we were eyewitnesses of his majesty.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For he received from God the Father honor and glory when the voice came to him from the Majestic Glory, “This is my beloved Son, in whom I am well pleased.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> We heard this voice come out of heaven when we were with him on the holy mountain.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> We have the more sure word of prophecy; and you do well that you heed it as to a lamp shining in a dark place, until the day dawns and the morning star arises in your hearts,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 17:1–9",
+   "appointed_label": null,
+   "excerpt": "Matthew 17:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After six days, Jesus took with him Peter, James, and John his brother, and brought them up into a high mountain by themselves.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> He was changed before them. His face shone like the sun, and his garments became as white as the light.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Behold, Moses and Elijah appeared to them talking with him.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Peter answered and said to Jesus, “Lord, it is good for us to be here. If you want, let’s make three tents here: one for you, one for Moses, and one for Elijah.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 91",
+   "appointed_label": null,
+   "excerpt": "Psalm 91:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> He who dwells in the secret place of the Most High</p>\n<p class=\"q2\">will rest in the shadow of the Almighty.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> I will say of the LORD, “He is my refuge and my fortress;</p>\n<p class=\"q2\">my God, in whom I trust.”</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For he will deliver you from the snare of the fowler,</p>\n<p class=\"q2\">and from the deadly pestilence.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> He will cover you with his feathers.</p>\n<p class=\"q2\">Under his wings you will take refuge.</p>\n<p class=\"q2\">His faithfulness is your shield and rampart.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 13:11–13",
+   "appointed_label": null,
+   "excerpt": "Proverbs 13:13",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> Whoever despises instruction will pay for it,</p>\n<p class=\"q2\">but he who respects a command will be rewarded.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,143 @@
+{
+ "date": "2027-07-09",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 41,
+ "title": "Friday in the week of After Pentecost 6",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 7 — The Bread in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 27:1–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 81",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 7:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 86",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:27–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Obadiah 1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 141",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 21:35–22:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 9:12–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 101",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:27–28",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 27:1–17",
+   "appointed_label": null,
+   "excerpt": "Numbers 27:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> because in the strife of the congregation, you rebelled against my word in the wilderness of Zin, to honor me as holy at the waters before their eyes.” (These are the waters of Meribah of Kadesh in the wilderness of Zin.)</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Moses spoke to the LORD, saying,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> “Let the LORD, the God of the spirits of all flesh, appoint a man over the congregation,</p>\n<p class=\"p\"><sup class=\"v\">17</sup> who may go out before them, and who may come in before them, and who may lead them out, and who may bring them in, that the congregation of the LORD may not be as sheep which have no shepherd.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 21:35–22:2",
+   "appointed_label": null,
+   "excerpt": "Acts 21:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> When he came to the stairs, he was carried by the soldiers because of the violence of the crowd;</p>\n<p class=\"p\"><sup class=\"v\">36</sup> for the multitude of the people followed after, crying out, “Away with him!”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> As Paul was about to be brought into the barracks, he asked the commanding officer, “May I speak to you?”</p>\n<p class=\"p\">He said, “Do you know Greek?</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Aren’t you then the Egyptian who before these days stirred up to sedition and led out into the wilderness the four thousand men of the Assassins?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 7:1–15",
+   "appointed_label": null,
+   "excerpt": "Luke 7:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After he had finished speaking in the hearing of the people, he entered into Capernaum.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> A certain centurion’s servant, who was dear to him, was sick and at the point of death.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> When he heard about Jesus, he sent to him elders of the Jews, asking him to come and save his servant.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> When they came to Jesus, they begged him earnestly, saying, “He is worthy for you to do this for him,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 81",
+   "appointed_label": null,
+   "excerpt": "Psalm 81:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> There shall be no strange god in you,</p>\n<p class=\"q2\">neither shall you worship any foreign god.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> I am the LORD, your God,</p>\n<p class=\"q2\">who brought you up out of the land of Egypt.</p>\n<p class=\"q2\">Open your mouth wide, and I will fill it.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> But my people didn’t listen to my voice.</p>\n<p class=\"q2\">Israel desired none of me.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> So I let them go after the stubbornness of their hearts,</p>\n<p class=\"q2\">that they might walk in their own counsels.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:27–28",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:28",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> Like a city that is broken down and without walls</p>\n<p class=\"q2\">is a man whose spirit is without restraint.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

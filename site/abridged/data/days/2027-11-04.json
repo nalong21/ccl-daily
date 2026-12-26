@@ -1,0 +1,143 @@
+{
+ "date": "2027-11-04",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 6,
+ "title": "Thursday in the week of All Saints",
+ "feast": null,
+ "orientation": "Preparing for The Temple Thrown Down",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 27:11–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 35:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 7:49–8:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 10:1–2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 141",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:20–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 5:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 43",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 5:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 94:12–23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:20–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 27:11–25",
+   "appointed_label": null,
+   "excerpt": "Genesis 27:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> She gave the savory food and the bread, which she had prepared, into the hand of her son Jacob.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> He came to his father, and said, “My father?”</p>\n<p class=\"p\">He said, “Here I am. Who are you, my son?”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Jacob said to his father, “I am Esau your firstborn. I have done what you asked me to do. Please arise, sit and eat of my venison, that your soul may bless me.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Isaac said to his son, “How is it that you have found it so quickly, my son?”</p>\n<p class=\"p\">He said, “Because the LORD your God gave me success.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 5:1–11",
+   "appointed_label": null,
+   "excerpt": "James 5:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Be patient therefore, brothers, until the coming of the Lord. Behold, the farmer waits for the precious fruit of the earth, being patient over it, until it receives the early and late rain.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> You also be patient. Establish your hearts, for the coming of the Lord is at hand.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Don’t grumble, brothers, against one another, so that you won’t be judged. Behold, the judge stands at the door.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Take, brothers, for an example of suffering and of perseverance, the prophets who spoke in the name of the Lord.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 7:49–8:10",
+   "appointed_label": null,
+   "excerpt": "Luke 8:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Soon afterwards, he went about through cities and villages, preaching and bringing the good news of God’s Kingdom. With him were the twelve,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> and certain women who had been healed of evil spirits and infirmities: Mary who was called Magdalene, from whom seven demons had gone out;</p>\n<p class=\"p\"><sup class=\"v\">3</sup> and Joanna, the wife of Chuzas, Herod’s steward; Susanna; and many others who served them from their possessions.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> When a great multitude came together and people from every city were coming to him, he spoke by a parable:</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 35:1–14",
+   "appointed_label": null,
+   "excerpt": "Psalm 35:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> Unrighteous witnesses rise up.</p>\n<p class=\"q2\">They ask me about things that I don’t know about.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> They reward me evil for good,</p>\n<p class=\"q2\">to the bereaving of my soul.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> But as for me, when they were sick, my clothing was sackcloth.</p>\n<p class=\"q2\">I afflicted my soul with fasting.</p>\n<p class=\"q2\">My prayer returned into my own bosom.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> I behaved myself as though it had been my friend or my brother.</p>\n<p class=\"q2\">I bowed down mourning, as one who mourns his mother.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 5:20–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 5:21",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">21</sup> For the ways of man are before the LORD’s eyes.</p>\n<p class=\"q2\">He examines all his paths.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

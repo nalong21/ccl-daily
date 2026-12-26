@@ -1,0 +1,144 @@
+{
+ "date": "2027-04-23",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 30,
+ "title": "Friday in the week of Easter 4",
+ "feast": null,
+ "orientation": "Preparing for Easter 5 — The Way, the Truth, the Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 26:21–39",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 23; 24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 7:28–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 32",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 2:16–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 104:28–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 7:2–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 16:3–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 22:21–31",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:9–11",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 26:21–39",
+   "appointed_label": null,
+   "excerpt": "Leviticus 26:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> I will send the wild animals among you, which will rob you of your children, destroy your livestock, and make you few in number. Your roads will become desolate.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> “‘If by these things you won’t be turned back to me, but will walk contrary to me,</p>\n<p class=\"p\"><sup class=\"v\">24</sup> then I will also walk contrary to you; and I will strike you, even I, seven times for your sins.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> I will bring a sword upon you that will execute the vengeance of the covenant. You will be gathered together within your cities, and I will send the pestilence among you. You will be delivered into the hand of the enemy.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 7:2–8",
+   "appointed_label": null,
+   "excerpt": "Acts 7:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> Then he came out of the land of the Chaldaeans and lived in Haran. From there, when his father was dead, God moved him into this land where you are now living.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> He gave him no inheritance in it, no, not so much as to set his foot on. He promised that he would give it to him for a possession, and to his offspring after him, when he still had no child.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> God spoke in this way: that his offspring would live as aliens in a strange land, and that they would be enslaved and mistreated for four hundred years.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> ‘I will judge the nation to which they will be in bondage,’ said God, ‘and after that they will come out and serve me in this place.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 7:28–45",
+   "appointed_label": null,
+   "excerpt": "John 7:39–42",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> But he said this about the Spirit, which those believing in him were to receive. For the Holy Spirit was not yet given, because Jesus wasn’t yet glorified.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> Many of the multitude therefore, when they heard these words, said, “This is truly the prophet.”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Others said, “This is the Christ.” But some said, “What, does the Christ come out of Galilee?</p>\n<p class=\"p\"><sup class=\"v\">42</sup> Hasn’t the Scripture said that the Christ comes of the offspring of David, and from Bethlehem, the village where David was?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 23; 24",
+   "appointed_label": null,
+   "excerpt": "Psalm 23:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> He restores my soul.</p>\n<p class=\"q2\">He guides me in the paths of righteousness for his name’s sake.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Even though I walk through the valley of the shadow of death,</p>\n<p class=\"q2\">I will fear no evil, for you are with me.</p>\n<p class=\"q1\">Your rod and your staff,</p>\n<p class=\"q2\">they comfort me.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> You prepare a table before me</p>\n<p class=\"q2\">in the presence of my enemies.</p>\n<p class=\"q1\">You anoint my head with oil.</p>\n<p class=\"q2\">My cup runs over.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Surely goodness and loving kindness shall follow me all the days of my life,</p>\n<p class=\"q2\">and I will dwell in the LORD’s house forever.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 23; 24); kept Psalm 23 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:9–11",
+   "appointed_label": null,
+   "excerpt": "Proverbs 20:10",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> Differing weights and differing measures,</p>\n<p class=\"q2\">both of them alike are an abomination to the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

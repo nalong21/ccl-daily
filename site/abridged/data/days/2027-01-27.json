@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-27",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 18,
+ "title": "Wednesday in the week of The Transfiguration",
+ "feast": null,
+ "orientation": "Preparing for Second Sunday before Lent — Descended, Then Exalted; the Forgiving Savior",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 39:27–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 96",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 16:12–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 87",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:20–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 44:9–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 74:8–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 1:13–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 115",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:20–22",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 39:27–43",
+   "appointed_label": null,
+   "excerpt": "Exodus 39:29–32",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> the sash of fine twined linen, blue, purple, and scarlet, the work of the embroiderer, as the LORD commanded Moses.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> They made the plate of the holy crown of pure gold, and wrote on it an inscription, like the engravings of a signet: “HOLY TO THE LORD”.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> They tied to it a lace of blue, to fasten it on the turban above, as the LORD commanded Moses.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> Thus all the work of the tabernacle of the Tent of Meeting was finished. The children of Israel did according to all that the LORD commanded Moses; so they did.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 1:13–21",
+   "appointed_label": null,
+   "excerpt": "Romans 1:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> For I am not ashamed of the Good News of Christ, because it is the power of God for salvation for everyone who believes, for the Jew first, and also for the Greek.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For in it is revealed God’s righteousness from faith to faith. As it is written, “But the righteous shall live by faith.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For the wrath of God is revealed from heaven against all ungodliness and unrighteousness of men who suppress the truth in unrighteousness,</p>\n<p class=\"p\"><sup class=\"v\">19</sup> because that which is known of God is revealed in them, for God revealed it to them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 16:12–21",
+   "appointed_label": null,
+   "excerpt": "Matthew 16:16–20",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> Simon Peter answered, “You are the Christ, the Son of the living God.”</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> I will give to you the keys of the Kingdom of Heaven, and whatever you bind on earth will have been bound in heaven; and whatever you release on earth will have been released in heaven.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Then he commanded the disciples that they should tell no one that he was Jesus the Christ.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 96",
+   "appointed_label": null,
+   "excerpt": "Psalm 96:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> Honor and majesty are before him.</p>\n<p class=\"q2\">Strength and beauty are in his sanctuary.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Ascribe to the LORD, you families of nations,</p>\n<p class=\"q2\">ascribe to the LORD glory and strength.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Ascribe to the LORD the glory due to his name.</p>\n<p class=\"q2\">Bring an offering, and come into his courts.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Worship the LORD in holy array.</p>\n<p class=\"q2\">Tremble before him, all the earth.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 13:20–22",
+   "appointed_label": null,
+   "excerpt": "Proverbs 13:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> A good man leaves an inheritance to his children’s children,</p>\n<p class=\"q2\">but the wealth of the sinner is stored for the righteous.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

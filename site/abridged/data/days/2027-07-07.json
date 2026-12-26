@@ -1,0 +1,149 @@
+{
+ "date": "2027-07-07",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 41,
+ "title": "Wednesday in the week of After Pentecost 6",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 7 — The Bread in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 25:6–26:4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 79",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 6:20–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "2 Peter 1:1–2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 37:21–30",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:21–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 9:6–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 139:17–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 21:17–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 6:31–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 104:1–8",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:21–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 25:6–26:4",
+   "appointed_label": null,
+   "excerpt": "Numbers 25:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> “Phinehas, the son of Eleazar, the son of Aaron the priest, has turned my wrath away from the children of Israel, in that he was jealous with my jealousy among them, so that I didn’t consume the children of Israel in my jealousy.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Therefore say, ‘Behold, I give to him my covenant of peace.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> It shall be to him, and to his offspring after him, the covenant of an everlasting priesthood, because he was jealous for his God, and made atonement for the children of Israel.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 21:17–25",
+   "appointed_label": null,
+   "excerpt": "Acts 21:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> The day following, Paul went in with us to James; and all the elders were present.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> When he had greeted them, he reported one by one the things which God had worked among the Gentiles through his ministry.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> They, when they heard it, glorified God. They said to him, “You see, brother, how many thousands there are among the Jews of those who have believed, and they are all zealous for the law.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> They have been informed about you, that you teach all the Jews who are among the Gentiles to forsake Moses, telling them not to circumcise their children and not to walk after the customs.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 6:20–37",
+   "appointed_label": null,
+   "excerpt": "Luke 6:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> He lifted up his eyes to his disciples, and said:</p>\n<p class=\"q1\">“Blessed are you who are poor,</p>\n<p class=\"q2\">for God’s Kingdom is yours.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> Blessed are you who hunger now,</p>\n<p class=\"q2\">for you will be filled.</p>\n<p class=\"q1\">Blessed are you who weep now,</p>\n<p class=\"q2\">for you will laugh.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> Blessed are you when men hate you, and when they exclude and mock you, and throw out your name as evil, for the Son of Man’s sake.</p>\n<p class=\"q2\"><sup class=\"v\">23</sup> Rejoice in that day and leap for joy, for behold, your reward is great in heaven, for their fathers did the same thing to the prophets.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 79",
+   "appointed_label": null,
+   "excerpt": "Psalm 79:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Help us, God of our salvation, for the glory of your name.</p>\n<p class=\"q2\">Deliver us, and forgive our sins, for your name’s sake.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Why should the nations say, “Where is their God?”</p>\n<p class=\"q2\">Let it be known among the nations, before our eyes,</p>\n<p class=\"q2\">that vengeance for your servants’ blood is being poured out.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Let the sighing of the prisoner come before you.</p>\n<p class=\"q2\">According to the greatness of your power, preserve those who are sentenced to death.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> Pay back to our neighbors seven times into their bosom</p>\n<p class=\"q2\">their reproach with which they have reproached you, Lord.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:21–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> for you will heap coals of fire on his head,</p>\n<p class=\"q2\">and the LORD will reward you.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,118 @@
+{
+ "date": "2027-10-03",
+ "weekday": "Sunday",
+ "year": 2,
+ "week": 2,
+ "title": "The Day of Atonement",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 16:6–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 9:24–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "1 Peter 2:21–25",
+   "label": "Song of the Servant (1 Peter)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 1:29–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 14:9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 16:6–22",
+   "appointed_label": null,
+   "excerpt": "Leviticus 16:6–10",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> “Aaron shall offer the bull of the sin offering, which is for himself, and make atonement for himself and for his house.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> He shall take the two goats, and set them before the LORD at the door of the Tent of Meeting.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Aaron shall cast lots for the two goats: one lot for the LORD, and the other lot for the scapegoat.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Aaron shall present the goat on which the lot fell for the LORD, and offer him for a sin offering.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> But the goat on which the lot fell for the scapegoat shall be presented alive before the LORD, to make atonement for him, to send him away as the scapegoat into the wilderness.</p>",
+   "notes": [],
+   "gloss": "the two goats; the scapegoat"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 9:24–28",
+   "appointed_label": null,
+   "excerpt": "Hebrews 9:24–28",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> For Christ hasn’t entered into holy places made with hands, which are representations of the true, but into heaven itself, now to appear in the presence of God for us;</p>\n<p class=\"p\"><sup class=\"v\">25</sup> nor yet that he should offer himself often, as the high priest enters into the holy place year by year with blood not his own,</p>\n<p class=\"p\"><sup class=\"v\">26</sup> or else he must have suffered often since the foundation of the world. But now once at the end of the ages, he has been revealed to put away sin by the sacrifice of himself.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Inasmuch as it is appointed for men to die once, and after this, judgment,</p>\n<p class=\"p\"><sup class=\"v\">28</sup> so Christ also, having been offered once to bear the sins of many, will appear a second time, not to deal with sin, but to save those who are eagerly waiting for him.</p>",
+   "notes": [],
+   "gloss": "Christ entered once for all to bear the sins of many"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 1:29–34",
+   "appointed_label": null,
+   "excerpt": "John 1:29–33",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!</p>\n<p class=\"p\"><sup class=\"v\">30</sup> This is he of whom I said, ‘After me comes a man who is preferred before me, for he was before me.’</p>\n<p class=\"p\"><sup class=\"v\">31</sup> I didn’t know him, but for this reason I came baptizing in water, that he would be revealed to Israel.”</p>\n<p class=\"p\"><sup class=\"v\">32</sup> John testified, saying, “I have seen the Spirit descending like a dove out of heaven, and it remained on him.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> I didn’t recognize him, but he who sent me to baptize in water said to me, ‘On whomever you will see the Spirit descending and remaining on him is he who baptizes in the Holy Spirit.’</p>",
+   "notes": [],
+   "gloss": "behold the Lamb of God who takes away the sin of the world"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 32",
+   "appointed_label": null,
+   "excerpt": "Psalm 32:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Blessed is he whose disobedience is forgiven,</p>\n<p class=\"q2\">whose sin is covered.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Blessed is the man to whom the LORD doesn’t impute iniquity,</p>\n<p class=\"q2\">in whose spirit there is no deceit.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> When I kept silence, my bones wasted away through my groaning all day long.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For day and night your hand was heavy on me.</p>\n<p class=\"q2\">My strength was sapped in the heat of summer. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">5</sup> I acknowledged my sin to you.</p>\n<p class=\"q2\">I didn’t hide my iniquity.</p>\n<p class=\"q1\">I said, I will confess my transgressions to the LORD,</p>\n<p class=\"q2\">and you forgave the iniquity of my sin. <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": "blessed is the one whose sin is covered"
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

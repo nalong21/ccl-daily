@@ -1,0 +1,149 @@
+{
+ "date": "2027-11-17",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 8,
+ "title": "Wednesday in the week of Thanksgiving",
+ "feast": null,
+ "orientation": "Preparing for Christ the King — The King of Truth; the Consummate Ingathering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 31:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 44:9–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 9:46–59",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Timothy 6:13–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 103",
+   "label": "Psalm 103 (Thanksgiving week)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 7:27–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 49:1–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 3:19–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Revelation 11:15–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 85",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:9–11",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 31:1–16",
+   "appointed_label": null,
+   "excerpt": "Genesis 31:3–7",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> The LORD said to Jacob, “Return to the land of your fathers, and to your relatives, and I will be with you.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Jacob sent and called Rachel and Leah to the field to his flock,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> and said to them, “I see the expression on your father’s face, that it is not toward me as before; but the God of my father has been with me.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> You know that I have served your father with all of my strength.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Your father has deceived me, and changed my wages ten times, but God didn’t allow him to hurt me.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 3:19–26",
+   "appointed_label": null,
+   "excerpt": "Romans 3:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> But now apart from the law, a righteousness of God has been revealed, being testified by the law and the prophets;</p>\n<p class=\"p\"><sup class=\"v\">22</sup> even the righteousness of God through faith in Jesus Christ to all and on all those who believe. For there is no distinction,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> for all have sinned, and fall short of the glory of God;</p>\n<p class=\"p\"><sup class=\"v\">24</sup> being justified freely by his grace through the redemption that is in Christ Jesus,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 9:46–59",
+   "appointed_label": null,
+   "excerpt": "Luke 9:54–57",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">54</sup> When his disciples, James and John, saw this, they said, “Lord, do you want us to command fire to come down from the sky and destroy them, just as Elijah did?”</p>\n<p class=\"p\"><sup class=\"v\">55</sup> But he turned and rebuked them, “You don’t know of what kind of spirit you are.</p>\n<p class=\"p\"><sup class=\"v\">56</sup> For the Son of Man didn’t come to destroy men’s lives, but to save them.”</p>\n<p class=\"p\">They went to another village.</p>\n<p class=\"p\"><sup class=\"v\">57</sup> As they went on the way, a certain man said to him, “I want to follow you wherever you go, Lord.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 44:9–26",
+   "appointed_label": null,
+   "excerpt": "Psalm 44:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> If we have forgotten the name of our God,</p>\n<p class=\"q2\">or spread out our hands to a strange god,</p>\n<p class=\"q2\"><sup class=\"v\">21</sup> won’t God search this out?</p>\n<p class=\"q2\">For he knows the secrets of the heart.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> Yes, for your sake we are killed all day long.</p>\n<p class=\"q2\">We are regarded as sheep for the slaughter.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> Wake up!</p>\n<p class=\"q2\">Why do you sleep, Lord?</p>\n<p class=\"q1\">Arise!</p>\n<p class=\"q2\">Don’t reject us forever.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 7:9–11",
+   "appointed_label": null,
+   "excerpt": "Proverbs 7:11",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> She is loud and defiant.</p>\n<p class=\"q2\">Her feet don’t stay in her house.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

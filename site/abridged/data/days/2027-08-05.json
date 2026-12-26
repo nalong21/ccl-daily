@@ -1,0 +1,149 @@
+{
+ "date": "2027-08-05",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 45,
+ "title": "Thursday in the week of After Pentecost 10",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 11 — Take Up Your Cross",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 1:16–2:14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 103",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 11:46–12:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 9:22–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 81",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:6–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 5:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 7:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 27:21–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 19:28–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:6–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 1:16–2:14",
+   "appointed_label": null,
+   "excerpt": "Joshua 2:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> She said to the men, “I know that the LORD has given you the land, and that the fear of you has fallen upon us, and that all the inhabitants of the land melt away before you.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> For we have heard how the LORD dried up the water of the Red Sea before you, when you came out of Egypt; and what you did to the two kings of the Amorites, who were beyond the Jordan, to Sihon and to Og, whom you utterly destroyed.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> As soon as we had heard it, our hearts melted, and there wasn’t any more spirit in any man, because of you: for the LORD your God, he is God in heaven above, and on earth beneath.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Now therefore, please swear to me by the LORD, since I have dealt kindly with you, that you also will deal kindly with my father’s house, and give me a true sign;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 27:21–32",
+   "appointed_label": null,
+   "excerpt": "Acts 27:24–28",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> saying, ‘Don’t be afraid, Paul. You must stand before Caesar. Behold, God has granted you all those who sail with you.’</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Therefore, sirs, cheer up! For I believe God, that it will be just as it has been spoken to me.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> But we must run aground on a certain island.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> But when the fourteenth night had come, as we were driven back and forth in the Adriatic Sea, about midnight the sailors surmised that they were drawing near to some land.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> They took soundings and found twenty fathoms. After a little while, they took soundings again, and found fifteen fathoms.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 11:46–12:5",
+   "appointed_label": null,
+   "excerpt": "Luke 12:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> But there is nothing covered up that will not be revealed, nor hidden that will not be known.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Therefore whatever you have said in the darkness will be heard in the light. What you have spoken in the ear in the inner rooms will be proclaimed on the housetops.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> “I tell you, my friends, don’t be afraid of those who kill the body, and after that have no more that they can do.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But I will warn you whom you should fear. Fear him who after he has killed, has power to cast into Gehenna. Yes, I tell you, fear him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 103",
+   "appointed_label": null,
+   "excerpt": "Psalm 103:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> But the LORD’s loving kindness is from everlasting to everlasting with those who fear him,</p>\n<p class=\"q2\">his righteousness to children’s children,</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> to those who keep his covenant,</p>\n<p class=\"q2\">to those who remember to obey his precepts.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> The LORD has established his throne in the heavens.</p>\n<p class=\"q2\">His kingdom rules over all.</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> Praise the LORD, you angels of his,</p>\n<p class=\"q2\">who are mighty in strength, who fulfill his word,</p>\n<p class=\"q2\">obeying the voice of his word.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> Praise the LORD, all you armies of his,</p>\n<p class=\"q2\">you servants of his, who do his pleasure.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 28:6–8",
+   "appointed_label": null,
+   "excerpt": "Proverbs 28:8",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> He who increases his wealth by excessive interest</p>\n<p class=\"q2\">gathers it for one who has pity on the poor.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

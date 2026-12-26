@@ -1,0 +1,149 @@
+{
+ "date": "2027-09-17",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 51,
+ "title": "Friday in the week of Elul 3",
+ "feast": null,
+ "orientation": "Preparing for Elul 4 — The Wedding Banquet",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 22:9–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 142",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 23:1–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 14:15–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 93",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 31:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 9:13–10:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 John 5:13–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Corinthians 1:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 5",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 31:9–11",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 22:9–20",
+   "appointed_label": null,
+   "excerpt": "Joshua 22:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> “The whole congregation of the LORD says, ‘What trespass is this that you have committed against the God of Israel, to turn away today from following the LORD, in that you have built yourselves an altar, to rebel today against the LORD?</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Is the iniquity of Peor too little for us, from which we have not cleansed ourselves to this day, although there came a plague on the congregation of the LORD,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> that you must turn away today from following the LORD? It will be, since you rebel today against the LORD, that tomorrow he will be angry with the whole congregation of Israel.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> However, if the land of your possession is unclean, then pass over to the land of the possession of the LORD, in which the LORD’s tabernacle dwells, and take possession among us; but don’t rebel against the LORD, nor rebel against us, in building an altar other than the LORD our God’s altar.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 John 5:13–21",
+   "appointed_label": null,
+   "excerpt": "1 John 5:16–20",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> If anyone sees his brother sinning a sin not leading to death, he shall ask, and God will give him life for those who sin not leading to death. There is sin leading to death. I don’t say that he should make a request concerning this.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> All unrighteousness is sin, and there is sin not leading to death.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> We know that whoever is born of God doesn’t sin, but he who was born of God keeps himself, and the evil one doesn’t touch him.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> We know that we are of God, and the whole world lies in the power of the evil one.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> We know that the Son of God has come and has given us an understanding, that we know him who is true; and we are in him who is true, in his Son Jesus Christ. This is the true God and eternal life.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 23:1–19",
+   "appointed_label": null,
+   "excerpt": "Luke 23:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The whole company of them rose up and brought him before Pilate.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> They began to accuse him, saying, “We found this man perverting the nation, forbidding paying taxes to Caesar, and saying that he himself is Christ, a king.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Pilate asked him, “Are you the King of the Jews?”</p>\n<p class=\"p\">He answered him, “So you say.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Pilate said to the chief priests and the multitudes, “I find no basis for a charge against this man.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 142",
+   "appointed_label": null,
+   "excerpt": "Psalm 142:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> I cry with my voice to the LORD.</p>\n<p class=\"q2\">With my voice, I ask the LORD for mercy.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> I pour out my complaint before him.</p>\n<p class=\"q2\">I tell him my troubles.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> When my spirit was overwhelmed within me,</p>\n<p class=\"q2\">you knew my route.</p>\n<p class=\"q1\">On the path in which I walk,</p>\n<p class=\"q2\">they have hidden a snare for me.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Look on my right, and see;</p>\n<p class=\"q2\">for there is no one who is concerned for me.</p>\n<p class=\"q2\">Refuge has fled from me.</p>\n<p class=\"q2\">No one cares for my soul.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> I cried to you, LORD.</p>\n<p class=\"q2\">I said, “You are my refuge,</p>\n<p class=\"q2\">my portion in the land of the living.”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 31:9–11",
+   "appointed_label": null,
+   "excerpt": "Proverbs 31:11",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> The heart of her husband trusts in her.</p>\n<p class=\"q2\">He shall have no lack of gain.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

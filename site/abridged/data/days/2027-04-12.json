@@ -1,0 +1,138 @@
+{
+ "date": "2027-04-12",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 29,
+ "title": "Monday in the week of Easter 3",
+ "feast": null,
+ "orientation": "Reflecting on Easter 3 — The Ransomed Return with Singing",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 22:17–23:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 15; 16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 4:43–5:6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 33:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:14–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Song of Songs 6:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 101",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 4:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 20",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:14–16",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 22:17–23:3",
+   "appointed_label": null,
+   "excerpt": "Leviticus 22:29–33",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> “When you sacrifice a sacrifice of thanksgiving to the LORD, you shall sacrifice it so that you may be accepted.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> It shall be eaten on the same day; you shall leave none of it until the morning. I am the LORD.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> “Therefore you shall keep my commandments, and do them. I am the LORD.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> You shall not profane my holy name, but I will be made holy among the children of Israel. I am the LORD who makes you holy,</p>\n<p class=\"p\"><sup class=\"v\">33</sup> who brought you out of the land of Egypt, to be your God. I am the LORD.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 4:1–12",
+   "appointed_label": null,
+   "excerpt": "Acts 4:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> When they had stood Peter and John in the middle of them, they inquired, “By what power, or in what name, have you done this?”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Then Peter, filled with the Holy Spirit, said to them, “You rulers of the people and elders of Israel,</p>\n<p class=\"p\"><sup class=\"v\">9</sup> if we are examined today concerning a good deed done to a crippled man, by what means this man has been healed,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> may it be known to you all, and to all the people of Israel, that in the name of Jesus Christ of Nazareth, whom you crucified, whom God raised from the dead, this man stands here before you whole in him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 4:43–5:6",
+   "appointed_label": null,
+   "excerpt": "John 4:44–47",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">44</sup> For Jesus himself testified that a prophet has no honor in his own country.</p>\n<p class=\"p\"><sup class=\"v\">45</sup> So when he came into Galilee, the Galileans received him, having seen all the things that he did in Jerusalem at the feast, for they also went to the feast.</p>\n<p class=\"p\"><sup class=\"v\">46</sup> Jesus came therefore again to Cana of Galilee, where he made the water into wine. There was a certain nobleman whose son was sick at Capernaum.</p>\n<p class=\"p\"><sup class=\"v\">47</sup> When he heard that Jesus had come out of Judea into Galilee, he went to him and begged him that he would come down and heal his son, for he was at the point of death.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 15; 16",
+   "appointed_label": null,
+   "excerpt": "Psalm 15:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> LORD, who shall dwell in your sanctuary?</p>\n<p class=\"q2\">Who shall live on your holy hill?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> He who walks blamelessly and does what is right,</p>\n<p class=\"q2\">and speaks truth in his heart;</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> he who doesn’t slander with his tongue,</p>\n<p class=\"q2\">nor does evil to his friend,</p>\n<p class=\"q2\">nor casts slurs against his fellow man;</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> in whose eyes a vile man is despised,</p>\n<p class=\"q2\">but who honors those who fear the LORD;</p>\n<p class=\"q2\">he who keeps an oath even when it hurts, and doesn’t change;</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> he who doesn’t lend out his money for usury,</p>\n<p class=\"q2\">nor take a bribe against the innocent.</p>\n<p class=\"q1\">He who does these things shall never be shaken.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 15; 16); kept Psalm 15 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 19:14–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 19:14",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> House and riches are an inheritance from fathers,</p>\n<p class=\"q2\">but a prudent wife is from the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

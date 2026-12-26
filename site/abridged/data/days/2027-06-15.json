@@ -1,0 +1,150 @@
+{
+ "date": "2027-06-15",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 38,
+ "title": "Tuesday in the week of After Pentecost 3",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 3 — My Yoke Is Easy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 16:31–46",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 67; 68:1–7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 1:18–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Galatians 5:1–2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 132",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:8–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 2:6–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 127",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 16:29–40",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Romans 3:3–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 50:12–23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:8–10",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 16:31–46",
+   "appointed_label": null,
+   "excerpt": "Numbers 16:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> Fire came out from the LORD, and devoured the two hundred fifty men who offered the incense.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">37</sup> “Speak to Eleazar the son of Aaron the priest, that he take up the censers out of the burning, and scatter the fire away from the camp; for they are holy,</p>\n<p class=\"p\"><sup class=\"v\">38</sup> even the censers of those who sinned against their own lives. Let them be beaten into plates for a covering of the altar, for they offered them before the LORD. Therefore they are holy. They shall be a sign to the children of Israel.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 16:29–40",
+   "appointed_label": null,
+   "excerpt": "Acts 16:31–34",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">31</sup> They said, “Believe in the Lord Jesus Christ, and you will be saved, you and your household.”</p>\n<p class=\"p\"><sup class=\"v\">32</sup> They spoke the word of the Lord to him, and to all who were in his house.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> He took them the same hour of the night and washed their stripes, and was immediately baptized, he and all his household.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> He brought them up into his house and set food before them, and rejoiced greatly with all his household, having believed in God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 1:18–34",
+   "appointed_label": null,
+   "excerpt": "Luke 1:24–28",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> After these days Elizabeth his wife conceived, and she hid herself five months, saying,</p>\n<p class=\"p\"><sup class=\"v\">25</sup> “Thus has the Lord done to me in the days in which he looked at me, to take away my reproach among men.”</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Now in the sixth month, the angel Gabriel was sent from God to a city of Galilee named Nazareth,</p>\n<p class=\"p\"><sup class=\"v\">27</sup> to a virgin pledged to be married to a man whose name was Joseph, of David’s house. The virgin’s name was Mary.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Having come in, the angel said to her, “Rejoice, you highly favored one! The Lord is with you. Blessed are you among women!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 67; 68:1–7",
+   "appointed_label": null,
+   "excerpt": "Psalm 67:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> let the peoples praise you, God.</p>\n<p class=\"q2\">Let all the peoples praise you.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Oh let the nations be glad and sing for joy,</p>\n<p class=\"q2\">for you will judge the peoples with equity,</p>\n<p class=\"q2\">and govern the nations on earth. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Let the peoples praise you, God.</p>\n<p class=\"q2\">Let all the peoples praise you.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> The earth has yielded its increase.</p>\n<p class=\"q2\">God, even our own God, will bless us.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 67; 68:1–7); kept Psalm 67 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 24:8–10",
+   "appointed_label": null,
+   "excerpt": "Proverbs 24:10",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> If you falter in the time of trouble,</p>\n<p class=\"q2\">your strength is small.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

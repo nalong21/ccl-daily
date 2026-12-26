@@ -1,0 +1,118 @@
+{
+ "date": "2027-02-21",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 22,
+ "title": "Lent 2 — The Sin Offering: Sin's Reach",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 4:27–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 51:1–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 10:1–4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "1 Peter 2:21–25",
+   "label": "Song of the Servant (1 Peter)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 3:1–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Matthew 11:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 4:27–31",
+   "appointed_label": null,
+   "excerpt": "Leviticus 4:27–31",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> “‘If anyone of the common people sins unwittingly, in doing any of the things which the LORD has commanded not to be done, and is guilty,</p>\n<p class=\"p\"><sup class=\"v\">28</sup> if his sin which he has sinned is made known to him, then he shall bring for his offering a goat, a female without defect, for his sin which he has sinned.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> He shall lay his hand on the head of the sin offering, and kill the sin offering in the place of burnt offering.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> The priest shall take some of its blood with his finger, and put it on the horns of the altar of burnt offering; and the rest of its blood he shall pour out at the base of the altar.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> All its fat he shall take away, like the fat is taken away from the sacrifice of peace offerings; and the priest shall burn it on the altar for a pleasant aroma to the LORD; and the priest shall make atonement for him, and he will be forgiven.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 10:1–4",
+   "appointed_label": null,
+   "excerpt": "Hebrews 10:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> For the law, having a shadow of the good to come, not the very image of the things, can never with the same sacrifices year by year, which they offer continually, make perfect those who draw near.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Or else wouldn’t they have ceased to be offered, because the worshipers, having been once cleansed, would have had no more consciousness of sins?</p>\n<p class=\"p\"><sup class=\"v\">3</sup> But in those sacrifices there is a yearly reminder of sins.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For it is impossible that the blood of bulls and goats should take away sins.</p>",
+   "notes": [],
+   "gloss": "the blood that can never take away sins"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 3:1–17",
+   "appointed_label": null,
+   "excerpt": "John 3:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> He came to Jesus by night and said to him, “Rabbi, we know that you are a teacher who has come from God, for no one can do these signs that you do, unless God is with him.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Jesus answered him, “Most certainly I tell you, unless one is born anew, he can’t see God’s Kingdom.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Nicodemus said to him, “How can a man be born when he is old? Can he enter a second time into his mother’s womb and be born?”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Jesus answered, “Most certainly I tell you, unless one is born of water and Spirit, he can’t enter into God’s Kingdom.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 51:1–12",
+   "appointed_label": null,
+   "excerpt": "Psalm 51:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Have mercy on me, God, according to your loving kindness.</p>\n<p class=\"q2\">According to the multitude of your tender mercies, blot out my transgressions.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Wash me thoroughly from my iniquity.</p>\n<p class=\"q2\">Cleanse me from my sin.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For I know my transgressions.</p>\n<p class=\"q2\">My sin is constantly before me.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Against you, and you only, I have sinned,</p>\n<p class=\"q2\">and done that which is evil in your sight,</p>\n<p class=\"q1\">so you may be proved right when you speak,</p>\n<p class=\"q2\">and justified when you judge.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Behold, I was born in iniquity.</p>\n<p class=\"q2\">My mother conceived me in sin.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

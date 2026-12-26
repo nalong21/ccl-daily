@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-11",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 16,
+ "title": "Monday in the week of Baptism of the Lord",
+ "feast": null,
+ "orientation": "Reflecting on Baptism of the Lord — Beloved Son",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 33:12–34:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 83:9–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 12:38–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:1–16",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:10–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 38:21–39:8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 69:17–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Galatians 2:11–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 3:21–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:17–32",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:10–12",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 33:12–34:3",
+   "appointed_label": null,
+   "excerpt": "Exodus 33:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> The LORD said to Moses, “I will do this thing also that you have spoken; for you have found favor in my sight, and I know you by name.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Moses said, “Please show me your glory.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> He said, “I will make all my goodness pass before you, and will proclaim the LORD’s name before you. I will be gracious to whom I will be gracious, and will show mercy on whom I will show mercy.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> He said, “You cannot see my face, for man may not see me and live.”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> The LORD also said, “Behold, there is a place by me, and you shall stand on the rock.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Galatians 2:11–21",
+   "appointed_label": null,
+   "excerpt": "Galatians 2:16–20",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> yet knowing that a man is not justified by the works of the law but through faith in Jesus Christ, even we believed in Christ Jesus, that we might be justified by faith in Christ and not by the works of the law, because no flesh will be justified by the works of the law.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> But if while we sought to be justified in Christ, we ourselves also were found sinners, is Christ a servant of sin? Certainly not!</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For if I build up again those things which I destroyed, I prove myself a law-breaker.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> For I through the law died to the law, that I might live to God.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> I have been crucified with Christ, and it is no longer I who live, but Christ lives in me. That life which I now live in the flesh, I live by faith in the Son of God, who loved me and gave himself up for me.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 12:38–45",
+   "appointed_label": null,
+   "excerpt": "Matthew 12:40–43",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">40</sup> For as Jonah was three days and three nights in the belly of the huge fish, so will the Son of Man be three days and three nights in the heart of the earth.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> The men of Nineveh will stand up in the judgment with this generation and will condemn it, for they repented at the preaching of Jonah; and behold, someone greater than Jonah is here.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> The Queen of the South will rise up in the judgment with this generation and will condemn it, for she came from the ends of the earth to hear the wisdom of Solomon; and behold, someone greater than Solomon is here.</p>\n<p class=\"p\"><sup class=\"v\">43</sup> “When an unclean spirit has gone out of a man, he passes through waterless places seeking rest, and doesn’t find it.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 83:9–18",
+   "appointed_label": null,
+   "excerpt": "Psalm 83:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"q2\"><sup class=\"v\">15</sup> so pursue them with your tempest,</p>\n<p class=\"q2\">and terrify them with your storm.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> Fill their faces with confusion,</p>\n<p class=\"q2\">that they may seek your name, LORD.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> Let them be disappointed and dismayed forever.</p>\n<p class=\"q2\">Yes, let them be confounded and perish;</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> that they may know that you alone, whose name is the LORD,</p>\n<p class=\"q2\">are the Most High over all the earth.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 12:10–12",
+   "appointed_label": null,
+   "excerpt": "Proverbs 12:12",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> The wicked desires the plunder of evil men,</p>\n<p class=\"q2\">but the root of the righteous flourishes.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

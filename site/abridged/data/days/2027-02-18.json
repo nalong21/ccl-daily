@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-18",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 21,
+ "title": "Thursday in the week of Lent 1",
+ "feast": null,
+ "orientation": "Preparing for Lent 2 — The Sin Offering: Sin's Reach",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 7:19–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 109:17–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 21:28–40",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 147",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:10–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:21–52:6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 80:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 7:13–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 65",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:10–12",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 7:19–34",
+   "appointed_label": null,
+   "excerpt": "Leviticus 7:29–32",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> “Speak to the children of Israel, saying, ‘He who offers the sacrifice of his peace offerings to the LORD shall bring his offering to the LORD out of the sacrifice of his peace offerings.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> With his own hands he shall bring the offerings of the LORD made by fire. He shall bring the fat with the breast, that the breast may be waved for a wave offering before the LORD.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> The priest shall burn the fat on the altar, but the breast shall be Aaron’s and his sons’.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> The right thigh you shall give to the priest for a heave offering out of the sacrifices of your peace offerings.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 7:13–25",
+   "appointed_label": null,
+   "excerpt": "Romans 7:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Did then that which is good become death to me? May it never be! But sin, that it might be shown to be sin, was producing death in me through that which is good; that through the commandment sin might become exceedingly sinful.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> For we know that the law is spiritual, but I am fleshly, sold under sin.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For I don’t understand what I am doing. For I don’t practice what I desire to do; but what I hate, that I do.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> But if what I don’t desire, that I do, I consent to the law that it is good.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> So now it is no more I that do it, but sin which dwells in me.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 21:28–40",
+   "appointed_label": null,
+   "excerpt": "Matthew 21:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> But what do you think? A man had two sons, and he came to the first, and said, ‘Son, go work today in my vineyard.’</p>\n<p class=\"p\"><sup class=\"v\">29</sup> He answered, ‘I will not,’ but afterward he changed his mind, and went.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> He came to the second, and said the same thing. He answered, ‘I’m going, sir,’ but he didn’t go.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> Which of the two did the will of his father?”</p>\n<p class=\"p\">They said to him, “The first.”</p>\n<p class=\"p\">Jesus said to them, “Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 109:17–31",
+   "appointed_label": null,
+   "excerpt": "Psalm 109:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> He clothed himself also with cursing as with his garment.</p>\n<p class=\"q2\">It came into his inward parts like water,</p>\n<p class=\"q2\">like oil into his bones.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> Let it be to him as the clothing with which he covers himself,</p>\n<p class=\"q2\">for the belt that is always around him.</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> This is the reward of my adversaries from the LORD,</p>\n<p class=\"q2\">of those who speak evil against my soul.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> But deal with me, GOD the Lord, for your name’s sake,</p>\n<p class=\"q2\">because your loving kindness is good, deliver me;</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:10–12",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:11",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> Sheol and Abaddon are before the LORD—</p>\n<p class=\"q2\">how much more then the hearts of the children of men!</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

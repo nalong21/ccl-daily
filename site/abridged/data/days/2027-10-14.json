@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-14",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 3,
+ "title": "Thursday in the week of The Feast of Tabernacles",
+ "feast": null,
+ "orientation": "Preparing for Blind Bartimaeus",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 20:6–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 18:35–50",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 4:1–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 2:17–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:97–112",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:6–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Zephaniah 2:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 35:22–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "2 Peter 2:4–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:113–128",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:6–10",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 20:6–18",
+   "appointed_label": null,
+   "excerpt": "Genesis 20:9–13",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> Then Abimelech called Abraham, and said to him, “What have you done to us? How have I sinned against you, that you have brought on me and on my kingdom a great sin? You have done deeds to me that ought not to be done!”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Abimelech said to Abraham, “What did you see, that you have done this thing?”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Abraham said, “Because I thought, ‘Surely the fear of God is not in this place. They will kill me for my wife’s sake.’</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Besides, she is indeed my sister, the daughter of my father, but not the daughter of my mother; and she became my wife.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> When God caused me to wander from my father’s house, I said to her, ‘This is your kindness which you shall show to me. Everywhere that we go, say of me, “He is my brother.”’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "2 Peter 2:4–16",
+   "appointed_label": null,
+   "excerpt": "2 Peter 2:9–13",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> then the Lord knows how to deliver the godly out of temptation and to keep the unrighteous under punishment for the day of judgment,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> but chiefly those who walk after the flesh in the lust of defilement and despise authority. Daring, self-willed, they are not afraid to speak evil of dignitaries,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> whereas angels, though greater in might and power, don’t bring a slanderous judgment against them before the Lord.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> But these, as unreasoning creatures, born natural animals to be taken and destroyed, speaking evil in matters about which they are ignorant, will in their destroying surely be destroyed,</p>\n<p class=\"p\"><sup class=\"v\">13</sup> receiving the wages of unrighteousness; people who count it pleasure to revel in the daytime, spots and defects, reveling in their deceit while they feast with you;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 4:1–11",
+   "appointed_label": null,
+   "excerpt": "Luke 4:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Jesus, full of the Holy Spirit, returned from the Jordan and was led by the Spirit into the wilderness</p>\n<p class=\"p\"><sup class=\"v\">2</sup> for forty days, being tempted by the devil. He ate nothing in those days. Afterward, when they were completed, he was hungry.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> The devil said to him, “If you are the Son of God, command this stone to become bread.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Jesus answered him, saying, “It is written, ‘Man shall not live by bread alone, but by every word of God.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 18:35–50",
+   "appointed_label": null,
+   "excerpt": "Psalm 18:46–49",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">46</sup> The LORD lives! Blessed be my rock.</p>\n<p class=\"q2\">Exalted be the God of my salvation,</p>\n<p class=\"q1\"><sup class=\"v\">47</sup> even the God who executes vengeance for me,</p>\n<p class=\"q2\">and subdues peoples under me.</p>\n<p class=\"q1\"><sup class=\"v\">48</sup> He rescues me from my enemies.</p>\n<p class=\"q2\">Yes, you lift me up above those who rise up against me.</p>\n<p class=\"q2\">You deliver me from the violent man.</p>\n<p class=\"q1\"><sup class=\"v\">49</sup> Therefore I will give thanks to you, LORD, among the nations,</p>\n<p class=\"q2\">and will sing praises to your name.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 3:6–10",
+   "appointed_label": null,
+   "excerpt": "Proverbs 3:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Honor the LORD with your substance,</p>\n<p class=\"q2\">with the first fruits of all your increase;</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

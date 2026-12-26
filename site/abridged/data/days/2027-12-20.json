@@ -1,0 +1,144 @@
+{
+ "date": "2027-12-20",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 13,
+ "title": "Monday in the week of Advent IV",
+ "feast": null,
+ "orientation": "Reflecting on Advent IV — The House and the Throne",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 41:46–57",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 70; 71:1–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 16:3–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 1:17–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 16:14–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 62",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 12:9–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:28–30",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 41:46–57",
+   "appointed_label": null,
+   "excerpt": "Genesis 41:49–52",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">49</sup> Joseph laid up grain as the sand of the sea, very much, until he stopped counting, for it was without number.</p>\n<p class=\"p\"><sup class=\"v\">50</sup> To Joseph were born two sons before the year of famine came, whom Asenath, the daughter of Potiphera priest of On, bore to him.</p>\n<p class=\"p\"><sup class=\"v\">51</sup> Joseph called the name of the firstborn Manasseh, “For”, he said, “God has made me forget all my toil, and all my father’s house.”</p>\n<p class=\"p\"><sup class=\"v\">52</sup> The name of the second, he called Ephraim: “For God has made me fruitful in the land of my affliction.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 12:9–20",
+   "appointed_label": null,
+   "excerpt": "Romans 12:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> Let love be without hypocrisy. Abhor that which is evil. Cling to that which is good.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> In love of the brothers be tenderly affectionate to one another; in honor prefer one another,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> not lagging in diligence, fervent in spirit, serving the Lord,</p>\n<p class=\"p\"><sup class=\"v\">12</sup> rejoicing in hope, enduring in troubles, continuing steadfastly in prayer,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 16:3–15",
+   "appointed_label": null,
+   "excerpt": "Luke 16:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> “The manager said within himself, ‘What will I do, seeing that my lord is taking away the management position from me? I don’t have strength to dig. I am ashamed to beg.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> I know what I will do, so that when I am removed from management, they may receive me into their houses.’</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Calling each one of his lord’s debtors to him, he said to the first, ‘How much do you owe to my lord?’</p>\n<p class=\"p\"><sup class=\"v\">6</sup> He said, ‘A hundred batos of oil.’ He said to him, ‘Take your bill, and sit down quickly and write fifty.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 70; 71:1–10",
+   "appointed_label": null,
+   "excerpt": "Psalm 70:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Hurry, God, to deliver me.</p>\n<p class=\"q2\">Come quickly to help me, LORD.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Let them be disappointed and confounded who seek my soul.</p>\n<p class=\"q2\">Let those who desire my ruin be turned back in disgrace.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Let them be turned because of their shame</p>\n<p class=\"q2\">who say, “Aha! Aha!”</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Let all those who seek you rejoice and be glad in you.</p>\n<p class=\"q2\">Let those who love your salvation continually say,</p>\n<p class=\"q2\">“Let God be exalted!”</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> But I am poor and needy.</p>\n<p class=\"q2\">Come to me quickly, God.</p>\n<p class=\"q1\">You are my help and my deliverer.</p>\n<p class=\"q2\">LORD, don’t delay.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 70; 71:1–10); kept Psalm 70 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 10:28–30",
+   "appointed_label": null,
+   "excerpt": "Proverbs 10:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> The way of the LORD is a stronghold to the upright,</p>\n<p class=\"q2\">but it is a destruction to the workers of iniquity.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

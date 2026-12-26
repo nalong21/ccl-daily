@@ -1,0 +1,144 @@
+{
+ "date": "2027-03-09",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 24,
+ "title": "Tuesday in the week of Lent 4",
+ "feast": null,
+ "orientation": "Reflecting on Lent 4 — The Blood Is the Life: Once for All",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 13:9–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 133; 134",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 25:31–44",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 24",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:20–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 60:8–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 88:8–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 11:25–36",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 5:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:20–22",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 13:9–23",
+   "appointed_label": null,
+   "excerpt": "Leviticus 13:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> “When the plague of leprosy is in a man, then he shall be brought to the priest;</p>\n<p class=\"p\"><sup class=\"v\">10</sup> and the priest shall examine him. Behold, if there is a white swelling in the skin, and it has turned the hair white, and there is raw flesh in the swelling,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> it is a chronic leprosy in the skin of his body, and the priest shall pronounce him unclean. He shall not isolate him, for he is already unclean.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> “If the leprosy breaks out all over the skin, and the leprosy covers all the skin of the infected person from his head even to his feet, as far as it appears to the priest,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 11:25–36",
+   "appointed_label": null,
+   "excerpt": "Romans 11:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">27</sup> This is my covenant with them,</p>\n<p class=\"q2\">when I will take away their sins.”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Concerning the Good News, they are enemies for your sake. But concerning the election, they are beloved for the fathers’ sake.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> For the gifts and the calling of God are irrevocable.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> For as you in time past were disobedient to God, but now have obtained mercy by their disobedience,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 25:31–44",
+   "appointed_label": null,
+   "excerpt": "Matthew 25:34–37",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">34</sup> Then the King will tell those on his right hand, ‘Come, blessed of my Father, inherit the Kingdom prepared for you from the foundation of the world;</p>\n<p class=\"p\"><sup class=\"v\">35</sup> for I was hungry and you gave me food to eat. I was thirsty and you gave me drink. I was a stranger and you took me in.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> I was naked and you clothed me. I was sick and you visited me. I was in prison and you came to me.’</p>\n<p class=\"p\"><sup class=\"v\">37</sup> “Then the righteous will answer him, saying, ‘Lord, when did we see you hungry and feed you, or thirsty and give you a drink?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 133; 134",
+   "appointed_label": null,
+   "excerpt": "Psalm 133:1–3",
+   "verse_count": 3,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> See how good and how pleasant it is</p>\n<p class=\"q2\">for brothers to live together in unity!</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> It is like the precious oil on the head,</p>\n<p class=\"q2\">that ran down on the beard,</p>\n<p class=\"q2\">even Aaron’s beard,</p>\n<p class=\"q2\">that came down on the edge of his robes,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> like the dew of Hermon,</p>\n<p class=\"q2\">that comes down on the hills of Zion;</p>\n<p class=\"q2\">for there the LORD gives the blessing,</p>\n<p class=\"q2\">even life forever more.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 133; 134); kept Psalm 133 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:20–22",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> Understanding is a fountain of life to one who has it,</p>\n<p class=\"q2\">but the punishment of fools is their folly.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

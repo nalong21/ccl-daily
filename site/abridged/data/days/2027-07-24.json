@@ -1,0 +1,138 @@
+{
+ "date": "2027-07-24",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 43,
+ "title": "Saturday in the week of After Pentecost 8",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 9 — A House of Prayer for All Peoples",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 56:1, 6–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 92; 93",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "1 Peter 2:9–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 50:12–23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:4–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 56:1, 6–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 67",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "1 Peter 2:9–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Ephesians 1:3–10",
+   "label": "Song of Blessing (Ephesians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 15:10–28",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 56:1, 6–8",
+   "appointed_label": null,
+   "excerpt": "Isaiah 56:1, 6–8",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The LORD says:</p>\n<p class=\"q1\">“Maintain justice</p>\n<p class=\"q2\">and do what is right,</p>\n<p class=\"q1\">for my salvation is near</p>\n<p class=\"q2\">and my righteousness will soon be revealed.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Also the foreigners who join themselves to the LORD</p>\n<p class=\"q2\">to serve him,</p>\n<p class=\"q1\">and to love the LORD’s name,</p>\n<p class=\"q2\">to be his servants,</p>\n<p class=\"q1\">everyone who keeps the Sabbath from profaning it,</p>\n<p class=\"q2\">and holds fast my covenant,</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> I will bring these to my holy mountain,</p>\n<p class=\"q2\">and make them joyful in my house of prayer.</p>\n<p class=\"q1\">Their burnt offerings and their sacrifices will be accepted on my altar;</p>\n<p class=\"q2\">for my house will be called a house of prayer for all peoples.”</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> The Lord GOD, who gathers the outcasts of Israel, says,</p>\n<p class=\"q2\">“I will yet gather others to him,</p>\n<p class=\"q2\">in addition to his own who are gathered.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "1 Peter 2:9–10",
+   "appointed_label": null,
+   "excerpt": "1 Peter 2:9–10",
+   "verse_count": 2,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> But you are a chosen race, a royal priesthood, a holy nation, a people for God’s own possession, that you may proclaim the excellence of him who called you out of darkness into his marvelous light.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> In the past, you were not a people, but now are God’s people, who had not obtained mercy, but now have obtained mercy.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 15:10–28",
+   "appointed_label": null,
+   "excerpt": "Matthew 15:21–25",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Jesus went out from there and withdrew into the region of Tyre and Sidon.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Behold, a Canaanite woman came out from those borders and cried, saying, “Have mercy on me, Lord, you son of David! My daughter is severely possessed by a demon!”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> But he answered her not a word.</p>\n<p class=\"p\">His disciples came and begged him, saying, “Send her away; for she cries after us.”</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But he answered, “I wasn’t sent to anyone but the lost sheep of the house of Israel.”</p>\n<p class=\"p\"><sup class=\"v\">25</sup> But she came and worshiped him, saying, “Lord, help me.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 92; 93",
+   "appointed_label": null,
+   "excerpt": "Psalm 92:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> The righteous shall flourish like the palm tree.</p>\n<p class=\"q2\">He will grow like a cedar in Lebanon.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> They are planted in the LORD’s house.</p>\n<p class=\"q2\">They will flourish in our God’s courts.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> They will still produce fruit in old age.</p>\n<p class=\"q2\">They will be full of sap and green,</p>\n<p class=\"q2\"><sup class=\"v\">15</sup> to show that the LORD is upright.</p>\n<p class=\"q1\">He is my rock,</p>\n<p class=\"q2\">and there is no unrighteousness in him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 92; 93); kept Psalm 92 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 27:4–6",
+   "appointed_label": null,
+   "excerpt": "Proverbs 27:6",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> The wounds of a friend are faithful,</p>\n<p class=\"q2\">although the kisses of an enemy are profuse.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

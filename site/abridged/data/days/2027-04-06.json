@@ -1,0 +1,137 @@
+{
+ "date": "2027-04-06",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 28,
+ "title": "Tuesday in the week of Easter 2",
+ "feast": null,
+ "orientation": "Reflecting on Easter 2 — A New Thing",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 20:7–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 3:9–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 1",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:2–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Song of Songs 4:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 97",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 2:38–47",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 45",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:2–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 20:7–21",
+   "appointed_label": null,
+   "excerpt": "Leviticus 20:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> “‘If a man takes a wife and her mother, it is wickedness. They shall be burned with fire, both he and they, that there may be no wickedness among you.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> “‘If a man lies with an animal, he shall surely be put to death; and you shall kill the animal.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> “‘If a woman approaches any animal and lies with it, you shall kill the woman and the animal. They shall surely be put to death. Their blood shall be upon them.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> “‘If a man takes his sister—his father’s daughter, or his mother’s daughter—and sees her nakedness, and she sees his nakedness, it is a shameful thing. They shall be cut off in the sight of the children of their people. He has uncovered his sister’s nakedness. He shall bear his iniquity.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 2:38–47",
+   "appointed_label": null,
+   "excerpt": "Acts 2:38–41",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">38</sup> Peter said to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> For the promise is to you and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”</p>\n<p class=\"p\"><sup class=\"v\">40</sup> With many other words he testified and exhorted them, saying, “Save yourselves from this crooked generation!”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Then those who gladly received his word were baptized. There were added that day about three thousand souls.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 3:9–21",
+   "appointed_label": null,
+   "excerpt": "John 3:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> that whoever believes in him should not perish, but have eternal life.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> For God so loved the world, that he gave his only born Son, that whoever believes in him should not perish, but have eternal life.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For God didn’t send his Son into the world to judge the world, but that the world should be saved through him.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> He who believes in him is not judged. He who doesn’t believe has been judged already, because he has not believed in the name of the only born Son of God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 9",
+   "appointed_label": null,
+   "excerpt": "Psalm 9:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> But the LORD reigns forever.</p>\n<p class=\"q2\">He has prepared his throne for judgment.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> He will judge the world in righteousness.</p>\n<p class=\"q2\">He will administer judgment to the peoples in uprightness.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> The LORD will also be a high tower for the oppressed;</p>\n<p class=\"q2\">a high tower in times of trouble.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Those who know your name will put their trust in you,</p>\n<p class=\"q2\">for you, LORD, have not forsaken those who seek you.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 19:2–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 19:3",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> The foolishness of man subverts his way;</p>\n<p class=\"q2\">his heart rages against the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-25",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 22,
+ "title": "Thursday in the week of Lent 2",
+ "feast": null,
+ "orientation": "Preparing for Lent 3 — The Fire Never Out: Holy Insufficiency",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 9:8–10:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 116",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 23:14–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 18:1–10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:25–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 55:6–56:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 83:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 9:6–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 148",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:25–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 9:8–10:2",
+   "appointed_label": null,
+   "excerpt": "Leviticus 10:1–2",
+   "verse_count": 2,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Nadab and Abihu, the sons of Aaron, each took his censer, and put fire in it, and laid incense on it, and offered strange fire before the LORD, which he had not commanded them.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Fire came out from before the LORD, and devoured them, and they died before the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 9:6–18",
+   "appointed_label": null,
+   "excerpt": "Romans 9:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> For being not yet born, neither having done anything good or bad, that the purpose of God according to election might stand, not of works, but of him who calls,</p>\n<p class=\"p\"><sup class=\"v\">12</sup> it was said to her, “The elder will serve the younger.”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Even as it is written, “Jacob I loved, but Esau I hated.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> What shall we say then? Is there unrighteousness with God? May it never be!</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 23:14–24",
+   "appointed_label": null,
+   "excerpt": "Matthew 23:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> “But woe to you, scribes and Pharisees, hypocrites! Because you shut up the Kingdom of Heaven against men; for you don’t enter in yourselves, neither do you allow those who are entering in to enter.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Woe to you, scribes and Pharisees, hypocrites! For you travel around by sea and land to make one proselyte; and when he becomes one, you make him twice as much a son of Gehenna as yourselves.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> “Woe to you, you blind guides, who say, ‘Whoever swears by the temple, it is nothing; but whoever swears by the gold of the temple, he is obligated.’</p>\n<p class=\"p\"><sup class=\"v\">17</sup> You blind fools! For which is greater, the gold or the temple that sanctifies the gold?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 116",
+   "appointed_label": null,
+   "excerpt": "Psalm 116:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> Then I called on the LORD’s name:</p>\n<p class=\"q2\">“LORD, I beg you, deliver my soul.”</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> The LORD is gracious and righteous.</p>\n<p class=\"q2\">Yes, our God is merciful.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> The LORD preserves the simple.</p>\n<p class=\"q2\">I was brought low, and he saved me.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Return to your rest, my soul,</p>\n<p class=\"q2\">for the LORD has dealt bountifully with you.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:25–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> The LORD detests the thoughts of the wicked,</p>\n<p class=\"q2\">but the thoughts of the pure are pleasing.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

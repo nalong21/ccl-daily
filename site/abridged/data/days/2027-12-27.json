@@ -1,0 +1,137 @@
+{
+ "date": "2027-12-27",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 14,
+ "title": "Monday in the week of First Sunday after Christmas",
+ "feast": null,
+ "orientation": "Reflecting on First Sunday after Christmas — A Light for the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 43:23–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 74:12–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 17:37–18:14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:13–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 18:11–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 66:16–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 15:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:13–15",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 43:23–34",
+   "appointed_label": null,
+   "excerpt": "Genesis 43:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> He said, “Peace be to you. Don’t be afraid. Your God, and the God of your father, has given you treasure in your sacks. I received your money.” He brought Simeon out to them.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> The man brought the men into Joseph’s house, and gave them water, and they washed their feet. He gave their donkeys fodder.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> They prepared the present for Joseph’s coming at noon, for they heard that they should eat bread there.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> When Joseph came home, they brought him the present which was in their hand into the house, and bowed themselves down to the earth before him.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 15:1–12",
+   "appointed_label": null,
+   "excerpt": "Romans 15:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> Now the God of perseverance and of encouragement grant you to be of the same mind with one another according to Christ Jesus,</p>\n<p class=\"p\"><sup class=\"v\">6</sup> that with one accord you may with one mouth glorify the God and Father of our Lord Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Therefore accept one another, even as Christ also accepted you, to the glory of God.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Now I say that Christ has been made a servant of the circumcision for the truth of God, that he might confirm the promises given to the fathers,</p>\n<p class=\"p\"><sup class=\"v\">9</sup> and that the Gentiles might glorify God for his mercy. As it is written,</p>\n<p class=\"q1\">“Therefore I will give praise to you among the Gentiles</p>\n<p class=\"q2\">and sing to your name.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 17:37–18:14",
+   "appointed_label": null,
+   "excerpt": "Luke 18:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> “Two men went up into the temple to pray; one was a Pharisee, and the other was a tax collector.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The Pharisee stood and prayed by himself like this: ‘God, I thank you that I am not like the rest of men: extortionists, unrighteous, adulterers, or even like this tax collector.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> I fast twice a week. I give tithes of all that I get.’</p>\n<p class=\"p\"><sup class=\"v\">13</sup> But the tax collector, standing far away, wouldn’t even lift up his eyes to heaven, but beat his chest, saying, ‘God, be merciful to me, a sinner!’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 74:12–23",
+   "appointed_label": null,
+   "excerpt": "Psalm 74:16–20",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> The day is yours, the night is also yours.</p>\n<p class=\"q2\">You have prepared the light and the sun.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> You have set all the boundaries of the earth.</p>\n<p class=\"q2\">You have made summer and winter.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> Remember this, that the enemy has mocked you, LORD.</p>\n<p class=\"q2\">Foolish people have blasphemed your name.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> Don’t deliver the soul of your dove to wild beasts.</p>\n<p class=\"q2\">Don’t forget the life of your poor forever.</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> Honor your covenant,</p>\n<p class=\"q2\">for haunts of violence fill the dark places of the earth.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:13–15",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:13",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> One who brings gossip betrays a confidence,</p>\n<p class=\"q2\">but one who is of a trustworthy spirit is one who keeps a secret.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

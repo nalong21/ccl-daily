@@ -1,0 +1,124 @@
+{
+ "date": "2027-04-04",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 28,
+ "title": "Easter 2 — A New Thing",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 43:16–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 14:10–31",
+   "label": "Alternative"
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 2:14a, 22–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Exodus 15:1–18",
+   "label": "Song of Moses (Cantemus Domino)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 20:19–31",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Matthew 11:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 134",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 43:16–21",
+   "appointed_label": null,
+   "excerpt": "Isaiah 43:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> The LORD, who makes a way in the sea,</p>\n<p class=\"q2\">and a path in the mighty waters,</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> who brings out the chariot and horse,</p>\n<p class=\"q2\">the army and the mighty man</p>\n<p class=\"q2\">(they lie down together, they shall not rise;</p>\n<p class=\"q2\">they are extinct, they are quenched like a wick) says:</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> “Don’t remember the former things,</p>\n<p class=\"q2\">and don’t consider the things of old.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> Behold, I will do a new thing.</p>\n<p class=\"q2\">It springs out now.</p>\n<p class=\"q2\">Don’t you know it?</p>\n<p class=\"q1\">I will even make a way in the wilderness,</p>\n<p class=\"q2\">and rivers in the desert.</p>",
+   "notes": [],
+   "gloss": "which maketh a way in the sea; remember ye not the former things; I will do a new thing"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 2:14a, 22–32",
+   "appointed_label": null,
+   "excerpt": "Acts 2:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> “Men of Israel, hear these words! Jesus of Nazareth, a man approved by God to you by mighty works and wonders and signs which God did by him among you, even as you yourselves know,</p>\n<p class=\"p\"><sup class=\"v\">23</sup> him, being delivered up by the determined counsel and foreknowledge of God, you have taken by the hand of lawless men, crucified and killed;</p>\n<p class=\"p\"><sup class=\"v\">24</sup> whom God raised up, having freed him from the agony of death, because it was not possible that he should be held by it.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> For David says concerning him,</p>\n<p class=\"q1\">‘I saw the Lord always before my face,</p>\n<p class=\"q2\">for he is on my right hand, that I should not be moved.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 20:19–31",
+   "appointed_label": null,
+   "excerpt": "John 20:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> Thomas answered him, “My Lord and my God!”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Jesus said to him, “Because you have seen me, you have believed. Blessed are those who have not seen and have believed.”</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Therefore Jesus did many other signs in the presence of his disciples, which are not written in this book;</p>\n<p class=\"p\"><sup class=\"v\">31</sup> but these are written that you may believe that Jesus is the Christ, the Son of God, and that believing you may have life in his name.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 16",
+   "appointed_label": null,
+   "excerpt": "Psalm 16:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Preserve me, God, for I take refuge in you.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> My soul, you have said to the LORD, “You are my Lord.</p>\n<p class=\"q2\">Apart from you I have no good thing.”</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> As for the saints who are on the earth,</p>\n<p class=\"q2\">they are the excellent ones in whom is all my delight.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Their sorrows shall be multiplied who give gifts to another god.</p>\n<p class=\"q2\">Their drink offerings of blood I will not offer,</p>\n<p class=\"q2\">nor take their names on my lips.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

@@ -1,0 +1,137 @@
+{
+ "date": "2027-11-13",
+ "weekday": "Saturday",
+ "year": 2,
+ "week": 7,
+ "title": "Saturday in the week of The Temple Thrown Down",
+ "feast": null,
+ "orientation": "Preparing for Thanksgiving — Your Sorrow Shall Be Turned into Joy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Ruth 2:8–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Revelation 15:2–4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 99",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:32–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ruth 2:8–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 104:10–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Revelation 15:2–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 16:16–24",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Ruth 2:8–12",
+   "appointed_label": null,
+   "excerpt": "Ruth 2:8–12",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Then Boaz said to Ruth, “Listen, my daughter. Don’t go to glean in another field, and don’t go from here, but stay here close to my maidens.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Let your eyes be on the field that they reap, and go after them. Haven’t I commanded the young men not to touch you? When you are thirsty, go to the vessels, and drink from that which the young men have drawn.”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Then she fell on her face and bowed herself to the ground, and said to him, “Why have I found favor in your sight, that you should take knowledge of me, since I am a foreigner?”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Boaz answered her, “I have been told all about what you have done for your mother-in-law since the death of your husband, and how you have left your father, your mother, and the land of your birth, and have come to a people that you didn’t know before.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> May the LORD repay your work, and a full reward be given to you from the LORD, the God of Israel, under whose wings you have come to take refuge.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Revelation 15:2–4",
+   "appointed_label": null,
+   "excerpt": "Revelation 15:2–4",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> I saw something like a sea of glass mixed with fire, and those who overcame the beast, his image, and the number of his name, standing on the sea of glass, having harps of God.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> They sang the song of Moses, the servant of God, and the song of the Lamb, saying,</p>\n<p class=\"q1\">“Great and marvelous are your works, Lord God, the Almighty!</p>\n<p class=\"q2\">Righteous and true are your ways, you King of the nations.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Who wouldn’t fear you, Lord,</p>\n<p class=\"q2\">and glorify your name?</p>\n<p class=\"q1\">For you only are holy.</p>\n<p class=\"q2\">For all the nations will come and worship before you.</p>\n<p class=\"q2\">For your righteous acts have been revealed.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 16:16–24",
+   "appointed_label": null,
+   "excerpt": "John 16:20–24",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> Most certainly I tell you that you will weep and lament, but the world will rejoice. You will be sorrowful, but your sorrow will be turned into joy.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> A woman, when she gives birth, has sorrow because her time has come. But when she has delivered the child, she doesn’t remember the anguish any more, for the joy that a human being is born into the world.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Therefore you now have sorrow, but I will see you again, and your heart will rejoice, and no one will take your joy away from you.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> “In that day you will ask me no questions. Most certainly I tell you, whatever you may ask of the Father in my name, he will give it to you.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Until now, you have asked nothing in my name. Ask, and you will receive, that your joy may be made full.</p>",
+   "notes": [],
+   "gloss": "your sorrow shall be turned into joy… ask, and ye shall receive, that your joy may be full"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 41",
+   "appointed_label": null,
+   "excerpt": "Psalm 41:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Blessed is he who considers the poor.</p>\n<p class=\"q2\">The LORD will deliver him in the day of evil.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The LORD will preserve him, and keep him alive.</p>\n<p class=\"q2\">He shall be blessed on the earth,</p>\n<p class=\"q2\">and he will not surrender him to the will of his enemies.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> The LORD will sustain him on his sickbed,</p>\n<p class=\"q2\">and restore him from his bed of illness.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> I said, “LORD, have mercy on me!</p>\n<p class=\"q2\">Heal me, for I have sinned against you.”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 6:32–35",
+   "appointed_label": null,
+   "excerpt": "Proverbs 6:35",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">35</sup> He won’t regard any ransom,</p>\n<p class=\"q2\">neither will he rest content, though you give many gifts.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

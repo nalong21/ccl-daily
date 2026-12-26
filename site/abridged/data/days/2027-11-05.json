@@ -1,0 +1,149 @@
+{
+ "date": "2027-11-05",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 6,
+ "title": "Friday in the week of All Saints",
+ "feast": null,
+ "orientation": "Preparing for The Temple Thrown Down",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 27:26–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 35:15–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 8:11–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 12:28–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 65",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 5:10–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 44:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 5:12–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Peter 3:21–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 3",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:1–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 27:26–38",
+   "appointed_label": null,
+   "excerpt": "Genesis 27:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> His father Isaac said to him, “Come near now, and kiss me, my son.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> He came near, and kissed him. He smelled the smell of his clothing, and blessed him, and said,</p>\n<p class=\"q1\">“Behold, the smell of my son</p>\n<p class=\"q2\">is as the smell of a field which the LORD has blessed.</p>\n<p class=\"q1\"><sup class=\"v\">28</sup> God give you of the dew of the sky,</p>\n<p class=\"q2\">of the fatness of the earth,</p>\n<p class=\"q2\">and plenty of grain and new wine.</p>\n<p class=\"q1\"><sup class=\"v\">29</sup> Let peoples serve you,</p>\n<p class=\"q2\">and nations bow down to you.</p>\n<p class=\"q1\">Be lord over your brothers.</p>\n<p class=\"q2\">Let your mother’s sons bow down to you.</p>\n<p class=\"q1\">Cursed be everyone who curses you.</p>\n<p class=\"q2\">Blessed be everyone who blesses you.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 5:12–20",
+   "appointed_label": null,
+   "excerpt": "James 5:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> But above all things, my brothers, don’t swear—not by heaven, or by the earth, or by any other oath; but let your “yes” be “yes”, and your “no”, “no”, so that you don’t fall into hypocrisy.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Is any among you suffering? Let him pray. Is any cheerful? Let him sing praises.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Is any among you sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord;</p>\n<p class=\"p\"><sup class=\"v\">15</sup> and the prayer of faith will heal him who is sick, and the Lord will raise him up. If he has committed sins, he will be forgiven.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 8:11–21",
+   "appointed_label": null,
+   "excerpt": "Luke 8:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> “Now the parable is this: The seed is the word of God.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Those along the road are those who hear; then the devil comes and takes away the word from their heart, that they may not believe and be saved.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Those on the rock are they who, when they hear, receive the word with joy; but these have no root. They believe for a while, then fall away in time of temptation.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> What fell among the thorns, these are those who have heard, and as they go on their way they are choked with cares, riches, and pleasures of life; and they bring no fruit to maturity.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 35:15–28",
+   "appointed_label": null,
+   "excerpt": "Psalm 35:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">21</sup> Yes, they opened their mouth wide against me.</p>\n<p class=\"q2\">They said, “Aha! Aha! Our eye has seen it!”</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> You have seen it, LORD. Don’t keep silent.</p>\n<p class=\"q2\">Lord, don’t be far from me.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> Wake up! Rise up to defend me, my God!</p>\n<p class=\"q2\">My Lord, contend for me!</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> Vindicate me, LORD my God, according to your righteousness.</p>\n<p class=\"q2\">Don’t let them gloat over me.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 6:1–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 6:4",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> Give no sleep to your eyes,</p>\n<p class=\"q2\">nor slumber to your eyelids.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

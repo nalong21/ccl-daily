@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-19",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 4,
+ "title": "Tuesday in the week of Blind Bartimaeus",
+ "feast": null,
+ "orientation": "Reflecting on Blind Bartimaeus",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 22:2–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 22:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 4:36–5:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 John 2:1–2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 25:12–22",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:23–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Zephaniah 3:14–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 37:9–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "2 Peter 3:8–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 46",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:23–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 22:2–14",
+   "appointed_label": null,
+   "excerpt": "Genesis 22:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> They came to the place which God had told him of. Abraham built the altar there, and laid the wood in order, bound Isaac his son, and laid him on the altar, on the wood.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Abraham stretched out his hand, and took the knife to kill his son.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The LORD’s angel called to him out of the sky, and said, “Abraham, Abraham!”</p>\n<p class=\"p\">He said, “Here I am.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "2 Peter 3:8–18",
+   "appointed_label": null,
+   "excerpt": "2 Peter 3:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> Regard the patience of our Lord as salvation; even as our beloved brother Paul also, according to the wisdom given to him, wrote to you,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> as also in all of his letters, speaking in them of these things. In those, there are some things that are hard to understand, which the ignorant and unsettled twist, as they also do to the other Scriptures, to their own destruction.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> You therefore, beloved, knowing these things beforehand, beware, lest being carried away with the error of the wicked, you fall from your own steadfastness.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> But grow in the grace and knowledge of our Lord and Savior Jesus Christ. To him be the glory both now and forever. Amen.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 4:36–5:3",
+   "appointed_label": null,
+   "excerpt": "Luke 4:40–43",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">40</sup> When the sun was setting, all those who had any sick with various diseases brought them to him; and he laid his hands on every one of them, and healed them.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Demons also came out of many, crying out and saying, “You are the Christ, the Son of God!” Rebuking them, he didn’t allow them to speak, because they knew that he was the Christ.</p>\n<p class=\"p\"><sup class=\"v\">42</sup> When it was day, he departed and went into an uninhabited place and the multitudes looked for him, and came to him, and held on to him, so that he wouldn’t go away from them.</p>\n<p class=\"p\"><sup class=\"v\">43</sup> But he said to them, “I must preach the good news of God’s Kingdom to the other cities also. For this reason I have been sent.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 22:1–16",
+   "appointed_label": null,
+   "excerpt": "Psalm 22:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> My God, my God, why have you forsaken me?</p>\n<p class=\"q2\">Why are you so far from helping me, and from the words of my groaning?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> My God, I cry in the daytime, but you don’t answer;</p>\n<p class=\"q2\">in the night season, and am not silent.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> But you are holy,</p>\n<p class=\"q2\">you who inhabit the praises of Israel.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Our fathers trusted in you.</p>\n<p class=\"q2\">They trusted, and you delivered them.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 3:23–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 3:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> for the LORD will be your confidence,</p>\n<p class=\"q2\">and will keep your foot from being taken.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2027-05-26",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 35,
+ "title": "Wednesday in the week of Trinity Sunday",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 1 — The Harvest Is Plentiful",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 10:10–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 49:14–20; 50:1–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 16:16–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 24:47–48",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 30",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:22–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Joel 1:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 115:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 12:18–13:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 78:1–10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 22:22–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 10:10–28",
+   "appointed_label": null,
+   "excerpt": "Numbers 10:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> “Also in the day of your gladness, and in your set feasts, and in the beginnings of your months, you shall blow the trumpets over your burnt offerings, and over the sacrifices of your peace offerings; and they shall be to you for a memorial before your God. I am the LORD your God.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> In the second year, in the second month, on the twentieth day of the month, the cloud was taken up from over the tabernacle of the covenant.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> The children of Israel went forward on their journeys out of the wilderness of Sinai; and the cloud stayed in the wilderness of Paran.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> They first went forward according to the commandment of the LORD by Moses.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 12:18–13:2",
+   "appointed_label": null,
+   "excerpt": "Acts 12:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> On an appointed day, Herod dressed himself in royal clothing, sat on the throne, and gave a speech to them.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> The people shouted, “The voice of a god, and not of a man!”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Immediately an angel of the Lord struck him, because he didn’t give God the glory. Then he was eaten by worms and died.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But the word of God grew and multiplied.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 16:16–24",
+   "appointed_label": null,
+   "excerpt": "John 16:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> “A little while, and you will not see me. Again a little while, and you will see me.”</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Some of his disciples therefore said to one another, “What is this that he says to us, ‘A little while, and you won’t see me, and again a little while, and you will see me;’ and, ‘Because I go to the Father’?”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> They said therefore, “What is this that he says, ‘A little while’? We don’t know what he is saying.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Therefore Jesus perceived that they wanted to ask him, and he said to them, “Do you inquire among yourselves concerning this, that I said, ‘A little while, and you won’t see me, and again a little while, and you will see me’?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 49:14–20; 50:1–6",
+   "appointed_label": null,
+   "excerpt": "Psalm 49:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> They are appointed as a flock for Sheol.</p>\n<p class=\"q2\">Death shall be their shepherd.</p>\n<p class=\"q1\">The upright shall have dominion over them in the morning.</p>\n<p class=\"q2\">Their beauty shall decay in Sheol,</p>\n<p class=\"q2\">far from their mansion.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> But God will redeem my soul from the power of Sheol,</p>\n<p class=\"q2\">for he will receive me. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">16</sup> Don’t be afraid when a man is made rich,</p>\n<p class=\"q2\">when the glory of his house is increased;</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> for when he dies he will carry nothing away.</p>\n<p class=\"q2\">His glory won’t descend after him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 49:14–20; 50:1–6); kept Psalm 49 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 22:22–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 22:23",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> for the LORD will plead their case,</p>\n<p class=\"q2\">and plunder the life of those who plunder them.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

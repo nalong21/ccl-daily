@@ -1,0 +1,137 @@
+{
+ "date": "2027-04-29",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 31,
+ "title": "Thursday in the week of Easter 5",
+ "feast": null,
+ "orientation": "Preparing for Easter 6 — I Will Not Leave You Comfortless",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 1:1–19, 47–53",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 8:42–58",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 49",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:24–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 5:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 105:35–45",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 7:44–56",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 132",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:24–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 1:1–19, 47–53",
+   "appointed_label": null,
+   "excerpt": "Numbers 1:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The LORD spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “Take a census of all the congregation of the children of Israel, by their families, by their fathers’ houses, according to the number of the names, every male, one by one,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> from twenty years old and upward, all who are able to go out to war in Israel. You and Aaron shall count them by their divisions.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> With you there shall be a man of every tribe, each one head of his fathers’ house.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 7:44–56",
+   "appointed_label": null,
+   "excerpt": "Acts 7:53–56",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">53</sup> You received the law as it was ordained by angels, and didn’t keep it!”</p>\n<p class=\"p\"><sup class=\"v\">54</sup> Now when they heard these things, they were cut to the heart, and they gnashed at him with their teeth.</p>\n<p class=\"p\"><sup class=\"v\">55</sup> But he, being full of the Holy Spirit, looked up steadfastly into heaven and saw the glory of God, and Jesus standing on the right hand of God,</p>\n<p class=\"p\"><sup class=\"v\">56</sup> and said, “Behold, I see the heavens opened and the Son of Man standing at the right hand of God!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 8:42–58",
+   "appointed_label": null,
+   "excerpt": "John 8:54–58",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">54</sup> Jesus answered, “If I glorify myself, my glory is nothing. It is my Father who glorifies me, of whom you say that he is our God.</p>\n<p class=\"p\"><sup class=\"v\">55</sup> You have not known him, but I know him. If I said, ‘I don’t know him,’ I would be like you, a liar. But I know him and keep his word.</p>\n<p class=\"p\"><sup class=\"v\">56</sup> Your father Abraham rejoiced to see my day. He saw it and was glad.”</p>\n<p class=\"p\"><sup class=\"v\">57</sup> The Jews therefore said to him, “You are not yet fifty years old! Have you seen Abraham?”</p>\n<p class=\"p\"><sup class=\"v\">58</sup> Jesus said to them, “Most certainly, I tell you, before Abraham came into existence, I AM. ”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 30",
+   "appointed_label": null,
+   "excerpt": "Psalm 30:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> I will extol you, LORD, for you have raised me up,</p>\n<p class=\"q2\">and have not made my foes to rejoice over me.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> LORD my God, I cried to you,</p>\n<p class=\"q2\">and you have healed me.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> LORD, you have brought up my soul from Sheol.</p>\n<p class=\"q2\">You have kept me alive, that I should not go down to the pit.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Sing praise to the LORD, you saints of his.</p>\n<p class=\"q2\">Give thanks to his holy name.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:24–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 20:24",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> A man’s steps are from the LORD;</p>\n<p class=\"q2\">how then can man understand his way?</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,149 @@
+{
+ "date": "2027-07-29",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 44,
+ "title": "Thursday in the week of After Pentecost 9",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 10 — You Are the Christ",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 34:10–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 97",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 10:25–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Peter 1:7–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:14–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 2:8–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 26:2–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Mark 8:27–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 27",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 27:14–16",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 34:10–29",
+   "appointed_label": null,
+   "excerpt": "Numbers 34:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Moses commanded the children of Israel, saying, “This is the land which you shall inherit by lot, which the LORD has commanded to give to the nine tribes, and to the half-tribe;</p>\n<p class=\"p\"><sup class=\"v\">14</sup> for the tribe of the children of Reuben according to their fathers’ houses, the tribe of the children of Gad according to their fathers’ houses, and the half-tribe of Manasseh have received their inheritance.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> The two tribes and the half-tribe have received their inheritance beyond the Jordan at Jericho eastward, toward the sunrise.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The LORD spoke to Moses, saying,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 26:2–11",
+   "appointed_label": null,
+   "excerpt": "Acts 26:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> having known me from the first, if they are willing to testify, that after the strictest sect of our religion I lived a Pharisee.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Now I stand here to be judged for the hope of the promise made by God to our fathers,</p>\n<p class=\"p\"><sup class=\"v\">7</sup> which our twelve tribes, earnestly serving night and day, hope to attain. Concerning this hope I am accused by the Jews, King Agrippa!</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Why is it judged incredible with you if God does raise the dead?</p>\n<p class=\"p\"><sup class=\"v\">9</sup> “I myself most certainly thought that I ought to do many things contrary to the name of Jesus of Nazareth.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 10:25–37",
+   "appointed_label": null,
+   "excerpt": "Luke 10:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> He answered, “You shall love the Lord your God with all your heart, with all your soul, with all your strength, and with all your mind; and your neighbor as yourself.”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> He said to him, “You have answered correctly. Do this, and you will live.”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> But he, desiring to justify himself, asked Jesus, “Who is my neighbor?”</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Jesus answered, “A certain man was going down from Jerusalem to Jericho, and he fell among robbers, who both stripped him and beat him, and departed, leaving him half dead.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 97",
+   "appointed_label": null,
+   "excerpt": "Psalm 97:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> Let all them be shamed who serve engraved images,</p>\n<p class=\"q2\">who boast in their idols.</p>\n<p class=\"q2\">Worship him, all you gods!</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Zion heard and was glad.</p>\n<p class=\"q2\">The daughters of Judah rejoiced</p>\n<p class=\"q2\">because of your judgments, LORD.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> For you, LORD, are most high above all the earth.</p>\n<p class=\"q2\">You are exalted far above all gods.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> You who love the LORD, hate evil!</p>\n<p class=\"q2\">He preserves the souls of his saints.</p>\n<p class=\"q2\">He delivers them out of the hand of the wicked.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 27:14–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 27:16",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> restraining her is like restraining the wind,</p>\n<p class=\"q2\">or like grasping oil in his right hand.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

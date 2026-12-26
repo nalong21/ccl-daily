@@ -1,0 +1,149 @@
+{
+ "date": "2027-12-23",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 13,
+ "title": "Thursday in the week of Advent IV",
+ "feast": null,
+ "orientation": "Preparing for The Nativity of the Lord — The Word Tabernacled Among Us",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 42:35–43:10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 73:1–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 17:11–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Titus 2:10–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:5–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 17:19–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 66:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 14:5–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 John 5:11–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:5–7",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 42:35–43:10",
+   "appointed_label": null,
+   "excerpt": "Genesis 42:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> As they emptied their sacks, behold, each man’s bundle of money was in his sack. When they and their father saw their bundles of money, they were afraid.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> Jacob, their father, said to them, “You have bereaved me of my children! Joseph is no more, Simeon is no more, and you want to take Benjamin away. All these things are against me.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> Reuben spoke to his father, saying, “Kill my two sons, if I don’t bring him to you. Entrust him to my care, and I will bring him to you again.”</p>\n<p class=\"p\"><sup class=\"v\">38</sup> He said, “My son shall not go down with you; for his brother is dead, and he only is left. If harm happens to him along the way in which you go, then you will bring down my gray hairs with sorrow to Sheol.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 14:5–12",
+   "appointed_label": null,
+   "excerpt": "Romans 14:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> For if we live, we live to the Lord. Or if we die, we die to the Lord. If therefore we live or die, we are the Lord’s.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> For to this end Christ died, rose, and lived again, that he might be Lord of both the dead and the living.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> But you, why do you judge your brother? Or you again, why do you despise your brother? For we will all stand before the judgment seat of Christ.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> For it is written,</p>\n<p class=\"q1\">“‘As I live,’ says the Lord, ‘to me every knee will bow.</p>\n<p class=\"q2\">Every tongue will confess to God.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 17:11–21",
+   "appointed_label": null,
+   "excerpt": "Luke 17:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> Jesus answered, “Weren’t the ten cleansed? But where are the nine?</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Were there none found who returned to give glory to God, except this foreigner?”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Then he said to him, “Get up, and go your way. Your faith has healed you.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Being asked by the Pharisees when God’s Kingdom would come, he answered them, “God’s Kingdom doesn’t come with observation;</p>\n<p class=\"p\"><sup class=\"v\">21</sup> neither will they say, ‘Look, here!’ or, ‘Look, there!’ for behold, God’s Kingdom is within you.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 73:1–15",
+   "appointed_label": null,
+   "excerpt": "Psalm 73:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Surely God is good to Israel,</p>\n<p class=\"q2\">to those who are pure in heart.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> But as for me, my feet were almost gone.</p>\n<p class=\"q2\">My steps had nearly slipped.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For I was envious of the arrogant,</p>\n<p class=\"q2\">when I saw the prosperity of the wicked.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For there are no struggles in their death,</p>\n<p class=\"q2\">but their strength is firm.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:5–7",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:7",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> When a wicked man dies, hope perishes,</p>\n<p class=\"q2\">and expectation of power comes to nothing.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

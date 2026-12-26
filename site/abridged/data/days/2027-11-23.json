@@ -1,0 +1,149 @@
+{
+ "date": "2027-11-23",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 9,
+ "title": "Tuesday in the week of Christ the King",
+ "feast": null,
+ "orientation": "Reflecting on Christ the King — The King of Truth; the Consummate Ingathering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 32:3–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 49:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 10:38–11:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Mark 14:61–62",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 82",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 9:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 50:16–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 5:1–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 23:2–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 64",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:1–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 32:3–20",
+   "appointed_label": null,
+   "excerpt": "Genesis 32:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Then Jacob was greatly afraid and was distressed. He divided the people who were with him, along with the flocks, the herds, and the camels, into two companies.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He said, “If Esau comes to the one company, and strikes it, then the company which is left will escape.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Jacob said, “God of my father Abraham, and God of my father Isaac, the LORD, who said to me, ‘Return to your country, and to your relatives, and I will do you good,’</p>\n<p class=\"p\"><sup class=\"v\">10</sup> I am not worthy of the least of all the loving kindnesses, and of all the truth, which you have shown to your servant; for with just my staff I crossed over this Jordan; and now I have become two companies.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 5:1–14",
+   "appointed_label": null,
+   "excerpt": "Romans 5:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> But God commends his own love toward us, in that while we were yet sinners, Christ died for us.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Much more then, being now justified by his blood, we will be saved from God’s wrath through him.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> For if while we were enemies, we were reconciled to God through the death of his Son, much more, being reconciled, we will be saved by his life.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Not only so, but we also rejoice in God through our Lord Jesus Christ, through whom we have now received the reconciliation.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 10:38–11:8",
+   "appointed_label": null,
+   "excerpt": "Luke 10:38–41",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">38</sup> As they went on their way, he entered into a certain village, and a certain woman named Martha received him into her house.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> She had a sister called Mary, who also sat at Jesus’ feet and heard his word.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> But Martha was distracted with much serving, and she came up to him, and said, “Lord, don’t you care that my sister left me to serve alone? Ask her therefore to help me.”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Jesus answered her, “Martha, Martha, you are anxious and troubled about many things,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 49:1–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 49:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> I will incline my ear to a proverb.</p>\n<p class=\"q2\">I will solve my riddle on the harp.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Why should I fear in the days of evil,</p>\n<p class=\"q2\">when iniquity at my heels surrounds me?</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Those who trust in their wealth,</p>\n<p class=\"q2\">and boast in the multitude of their riches—</p>\n<p class=\"q2\"><sup class=\"v\">7</sup> none of them can by any means redeem his brother,</p>\n<p class=\"q2\">nor give God a ransom for him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 8:1–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 8:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> You simple, understand prudence!</p>\n<p class=\"q2\">You fools, be of an understanding heart!</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

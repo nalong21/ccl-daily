@@ -1,0 +1,144 @@
+{
+ "date": "2027-08-27",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 48,
+ "title": "Friday in the week of After Pentecost 13",
+ "feast": null,
+ "orientation": "Preparing for Elul 1 — The Labourers in the Vineyard",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 10:23–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 117; 118:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 17:37–18:14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 25:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 29:25–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 4:9–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 17:9–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "2 Peter 1:1–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Ephesians 2:1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 36",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 29:25–27",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 10:23–35",
+   "appointed_label": null,
+   "excerpt": "Joshua 10:29–32",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> Joshua passed from Makkedah, and all Israel with him, to Libnah, and fought against Libnah.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> The LORD delivered it also, with its king, into the hand of Israel. He struck it with the edge of the sword, and all the souls who were in it. He left no one remaining in it. He did to its king as he had done to the king of Jericho.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> Joshua passed from Libnah, and all Israel with him, to Lachish, and encamped against it, and fought against it.</p>\n<p class=\"p\"><sup class=\"v\">32</sup> The LORD delivered Lachish into the hand of Israel. He took it on the second day, and struck it with the edge of the sword, with all the souls who were in it, according to all that he had done to Libnah.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "2 Peter 1:1–15",
+   "appointed_label": null,
+   "excerpt": "2 Peter 1:11–15",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> For thus you will be richly supplied with the entrance into the eternal Kingdom of our Lord and Savior, Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Therefore I will not be negligent to remind you of these things, though you know them and are established in the present truth.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> I think it right, as long as I am in this tent, to stir you up by reminding you,</p>\n<p class=\"p\"><sup class=\"v\">14</sup> knowing that the putting off of my tent comes swiftly, even as our Lord Jesus Christ made clear to me.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Yes, I will make every effort that you may always be able to remember these things even after my departure.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 17:37–18:14",
+   "appointed_label": null,
+   "excerpt": "Luke 18:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> “Two men went up into the temple to pray; one was a Pharisee, and the other was a tax collector.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The Pharisee stood and prayed by himself like this: ‘God, I thank you that I am not like the rest of men: extortionists, unrighteous, adulterers, or even like this tax collector.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> I fast twice a week. I give tithes of all that I get.’</p>\n<p class=\"p\"><sup class=\"v\">13</sup> But the tax collector, standing far away, wouldn’t even lift up his eyes to heaven, but beat his chest, saying, ‘God, be merciful to me, a sinner!’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 117; 118:1–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 117:1–2",
+   "verse_count": 2,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD, all you nations!</p>\n<p class=\"q2\">Extol him, all you peoples!</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> For his loving kindness is great toward us.</p>\n<p class=\"q2\">The LORD’s faithfulness endures forever.</p>\n<p class=\"q1\">Praise the LORD!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 117; 118:1–13); kept Psalm 117 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 29:25–27",
+   "appointed_label": null,
+   "excerpt": "Proverbs 29:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> Many seek the ruler’s favor,</p>\n<p class=\"q2\">but a man’s justice comes from the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

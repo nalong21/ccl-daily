@@ -1,0 +1,124 @@
+{
+ "date": "2027-03-28",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 27,
+ "title": "Easter Day — Christ the Firstfruits",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 25:6–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 118:1–2, 14–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 10:34–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "1 Corinthians 15:20–23",
+   "label": "Alternative epistle"
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Exodus 15:1–18",
+   "label": "Song of Moses (Cantemus Domino)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 28:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Hebrews 13:20–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 25:6–9",
+   "appointed_label": null,
+   "excerpt": "Isaiah 25:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> In this mountain, the LORD of Armies will make all peoples a feast of choice meat, a feast of choice wines, of choice meat full of marrow, of well refined choice wines.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> He will destroy in this mountain the surface of the covering that covers all peoples, and the veil that is spread over all nations.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He has swallowed up death forever! The Lord GOD will wipe away tears from off all faces. He will take the reproach of his people away from off all the earth, for the LORD has spoken it.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> It shall be said in that day, “Behold, this is our God! We have waited for him, and he will save us! This is the LORD! We have waited for him. We will be glad and rejoice in his salvation!”</p>",
+   "notes": [],
+   "gloss": "a feast for all people; he will swallow up death in victory"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 10:34–43",
+   "appointed_label": null,
+   "excerpt": "Acts 10:36–40",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> The word which he sent to the children of Israel, preaching good news of peace by Jesus Christ—he is Lord of all—</p>\n<p class=\"p\"><sup class=\"v\">37</sup> you yourselves know what happened, which was proclaimed throughout all Judea, beginning from Galilee, after the baptism which John preached;</p>\n<p class=\"p\"><sup class=\"v\">38</sup> how God anointed Jesus of Nazareth with the Holy Spirit and with power, who went about doing good and healing all who were oppressed by the devil, for God was with him.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> We are witnesses of everything he did both in the country of the Jews and in Jerusalem; whom they also killed, hanging him on a tree.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> God raised him up the third day and gave him to be revealed,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 28:1–10",
+   "appointed_label": null,
+   "excerpt": "Matthew 28:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Now after the Sabbath, as it began to dawn on the first day of the week, Mary Magdalene and the other Mary came to see the tomb.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Behold, there was a great earthquake, for an angel of the Lord descended from the sky and came and rolled away the stone from the door and sat on it.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> His appearance was like lightning, and his clothing white as snow.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For fear of him, the guards shook, and became like dead men.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> The angel answered the women, “Don’t be afraid, for I know that you seek Jesus, who has been crucified.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 118:1–2, 14–24",
+   "appointed_label": null,
+   "excerpt": "Psalm 118:20–24",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> This is the gate of the LORD;</p>\n<p class=\"q2\">the righteous will enter into it.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> I will give thanks to you, for you have answered me,</p>\n<p class=\"q2\">and have become my salvation.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> The stone which the builders rejected</p>\n<p class=\"q2\">has become the cornerstone.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> This is the LORD’s doing.</p>\n<p class=\"q2\">It is marvelous in our eyes.</p>\n<p class=\"q1\"><sup class=\"v\">24</sup> This is the day that the LORD has made.</p>\n<p class=\"q2\">We will rejoice and be glad in it!</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

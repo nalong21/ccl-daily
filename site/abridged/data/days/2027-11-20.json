@@ -1,0 +1,137 @@
+{
+ "date": "2027-11-20",
+ "weekday": "Saturday",
+ "year": 2,
+ "week": 8,
+ "title": "Saturday in the week of Thanksgiving",
+ "feast": null,
+ "orientation": "Preparing for Christ the King — The King of Truth; the Consummate Ingathering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Daniel 7:13–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 47",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Revelation 1:4–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 103",
+   "label": "Psalm 103 (Thanksgiving week)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:21–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Daniel 7:13–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 93",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Revelation 1:4b–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Philippians 2:6–11",
+   "label": "Song of Christ (Philippians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 18:33–37",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Daniel 7:13–14",
+   "appointed_label": null,
+   "excerpt": "Daniel 7:13–14",
+   "verse_count": 2,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> “I saw in the night visions, and behold, there came with the clouds of the sky one like a son of man, and he came even to the Ancient of Days, and they brought him near before him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Dominion was given him, and glory, and a kingdom, that all the peoples, nations, and languages should serve him. His dominion is an everlasting dominion, which will not pass away, and his kingdom one that will not be destroyed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Revelation 1:4–8",
+   "appointed_label": null,
+   "excerpt": "Revelation 1:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> John, to the seven assemblies that are in Asia: Grace to you and peace from God, who is and who was and who is to come; and from the seven Spirits who are before his throne;</p>\n<p class=\"p\"><sup class=\"v\">5</sup> and from Jesus Christ, the faithful witness, the firstborn of the dead, and the ruler of the kings of the earth. To him who loves us, and washed us from our sins by his blood—</p>\n<p class=\"p\"><sup class=\"v\">6</sup> and he made us to be a Kingdom, priests to his God and Father—to him be the glory and the dominion forever and ever. Amen.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Behold, he is coming with the clouds, and every eye will see him, including those who pierced him. All the tribes of the earth will mourn over him. Even so, Amen.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> “I am the Alpha and the Omega, ” says the Lord God, “who is and who was and who is to come, the Almighty.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 18:33–37",
+   "appointed_label": null,
+   "excerpt": "John 18:33–37",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">33</sup> Pilate therefore entered again into the Praetorium, called Jesus, and said to him, “Are you the King of the Jews?”</p>\n<p class=\"p\"><sup class=\"v\">34</sup> Jesus answered him, “Do you say this by yourself, or did others tell you about me?”</p>\n<p class=\"p\"><sup class=\"v\">35</sup> Pilate answered, “I’m not a Jew, am I? Your own nation and the chief priests delivered you to me. What have you done?”</p>\n<p class=\"p\"><sup class=\"v\">36</sup> Jesus answered, “My Kingdom is not of this world. If my Kingdom were of this world, then my servants would fight, that I wouldn’t be delivered to the Jews. But now my Kingdom is not from here.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> Pilate therefore said to him, “Are you a king then?”</p>\n<p class=\"p\">Jesus answered, “You say that I am a king. For this reason I have been born, and for this reason I have come into the world, that I should testify to the truth. Everyone who is of the truth listens to my voice.”</p>",
+   "notes": [],
+   "gloss": "my kingdom is not of this world; \"for this I was born — to bear witness to the truth\""
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 47",
+   "appointed_label": null,
+   "excerpt": "Psalm 47:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> God has gone up with a shout,</p>\n<p class=\"q2\">the LORD with the sound of a trumpet.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> Sing praises to God! Sing praises!</p>\n<p class=\"q2\">Sing praises to our King! Sing praises!</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For God is the King of all the earth.</p>\n<p class=\"q2\">Sing praises with understanding.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> God reigns over the nations.</p>\n<p class=\"q2\">God sits on his holy throne.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> The princes of the peoples are gathered together,</p>\n<p class=\"q1\">the people of the God of Abraham.</p>\n<p class=\"q2\">For the shields of the earth belong to God.</p>\n<p class=\"q2\">He is greatly exalted!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 7:21–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 7:23",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">23</sup> Until an arrow strikes through his liver,</p>\n<p class=\"q2\">as a bird hurries to the snare,</p>\n<p class=\"q2\">and doesn’t know that it will cost his life.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

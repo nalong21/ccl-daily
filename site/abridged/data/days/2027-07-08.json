@@ -1,0 +1,143 @@
+{
+ "date": "2027-07-08",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 41,
+ "title": "Thursday in the week of After Pentecost 6",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 7 — The Bread in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 26:52–65",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 80",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 6:38–49",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 41",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:24–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 9:11–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 140",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 21:26–34",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Mark 8:2–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 46",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:24–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 26:52–65",
+   "appointed_label": null,
+   "excerpt": "Numbers 26:62–65",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">62</sup> Those who were counted of them were twenty-three thousand, every male from a month old and upward; for they were not counted among the children of Israel, because there was no inheritance given them among the children of Israel.</p>\n<p class=\"p\"><sup class=\"v\">63</sup> These are those who were counted by Moses and Eleazar the priest, who counted the children of Israel in the plains of Moab by the Jordan at Jericho.</p>\n<p class=\"p\"><sup class=\"v\">64</sup> But among these there was not a man of them who were counted by Moses and Aaron the priest, who counted the children of Israel in the wilderness of Sinai.</p>\n<p class=\"p\"><sup class=\"v\">65</sup> For the LORD had said of them, “They shall surely die in the wilderness.” There was not a man left of them, except Caleb the son of Jephunneh, and Joshua the son of Nun.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 21:26–34",
+   "appointed_label": null,
+   "excerpt": "Acts 21:26–29",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> Then Paul took the men, and the next day purified himself and went with them into the temple, declaring the fulfillment of the days of purification, until the offering was offered for every one of them.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> When the seven days were almost completed, the Jews from Asia, when they saw him in the temple, stirred up all the multitude and laid hands on him,</p>\n<p class=\"p\"><sup class=\"v\">28</sup> crying out, “Men of Israel, help! This is the man who teaches all men everywhere against the people, and the law, and this place. Moreover, he also brought Greeks into the temple and has defiled this holy place!”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> For they had seen Trophimus the Ephesian with him in the city, and they supposed that Paul had brought him into the temple.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 6:38–49",
+   "appointed_label": null,
+   "excerpt": "Luke 6:43–46",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">43</sup> “For there is no good tree that produces rotten fruit, nor again a rotten tree that produces good fruit.</p>\n<p class=\"p\"><sup class=\"v\">44</sup> For each tree is known by its own fruit. For people don’t gather figs from thorns, nor do they gather grapes from a bramble bush.</p>\n<p class=\"p\"><sup class=\"v\">45</sup> The good man out of the good treasure of his heart brings out that which is good, and the evil man out of the evil treasure of his heart brings out that which is evil, for out of the abundance of the heart, his mouth speaks.</p>\n<p class=\"p\"><sup class=\"v\">46</sup> “Why do you call me, ‘Lord, Lord,’ and don’t do the things which I say?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 80",
+   "appointed_label": null,
+   "excerpt": "Psalm 80:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> Before Ephraim, Benjamin, and Manasseh, stir up your might!</p>\n<p class=\"q2\">Come to save us!</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Turn us again, God.</p>\n<p class=\"q2\">Cause your face to shine,</p>\n<p class=\"q2\">and we will be saved.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> LORD God of Armies,</p>\n<p class=\"q2\">how long will you be angry against the prayer of your people?</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> You have fed them with the bread of tears,</p>\n<p class=\"q2\">and given them tears to drink in large measure.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:24–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> Like a muddied spring and a polluted well,</p>\n<p class=\"q2\">so is a righteous man who gives way before the wicked.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

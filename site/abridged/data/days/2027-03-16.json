@@ -1,0 +1,149 @@
+{
+ "date": "2027-03-16",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 25,
+ "title": "Tuesday in the week of Lent 5",
+ "feast": null,
+ "orientation": "Reflecting on Lent 5 — Be Holy; Love: the Answering Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 14:19–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 139:14–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 26:55–64",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 7:13–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 27",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:3–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 62:6–63:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 89:20–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 14:5–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 14:5–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 74:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:3–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 14:19–31",
+   "appointed_label": null,
+   "excerpt": "Leviticus 14:23–27",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> “On the eighth day he shall bring them for his cleansing to the priest, to the door of the Tent of Meeting, before the LORD.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> The priest shall take the lamb of the trespass offering, and the log of oil, and the priest shall wave them for a wave offering before the LORD.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> He shall kill the lamb of the trespass offering. The priest shall take some of the blood of the trespass offering and put it on the tip of the right ear of him who is to be cleansed, and on the thumb of his right hand, and on the big toe of his right foot.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> The priest shall pour some of the oil into the palm of his own left hand;</p>\n<p class=\"p\"><sup class=\"v\">27</sup> and the priest shall sprinkle with his right finger some of the oil that is in his left hand seven times before the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 14:5–12",
+   "appointed_label": null,
+   "excerpt": "Romans 14:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> For if we live, we live to the Lord. Or if we die, we die to the Lord. If therefore we live or die, we are the Lord’s.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> For to this end Christ died, rose, and lived again, that he might be Lord of both the dead and the living.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> But you, why do you judge your brother? Or you again, why do you despise your brother? For we will all stand before the judgment seat of Christ.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> For it is written,</p>\n<p class=\"q1\">“‘As I live,’ says the Lord, ‘to me every knee will bow.</p>\n<p class=\"q2\">Every tongue will confess to God.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 26:55–64",
+   "appointed_label": null,
+   "excerpt": "Matthew 26:61–64",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">61</sup> and said, “This man said, ‘I am able to destroy the temple of God, and to build it in three days.’”</p>\n<p class=\"p\"><sup class=\"v\">62</sup> The high priest stood up and said to him, “Have you no answer? What is this that these testify against you?”</p>\n<p class=\"p\"><sup class=\"v\">63</sup> But Jesus stayed silent. The high priest answered him, “I adjure you by the living God that you tell us whether you are the Christ, the Son of God.”</p>\n<p class=\"p\"><sup class=\"v\">64</sup> Jesus said to him, “You have said so. Nevertheless, I tell you, after this you will see the Son of Man sitting at the right hand of Power, and coming on the clouds of the sky.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 139:14–24",
+   "appointed_label": null,
+   "excerpt": "Psalm 139:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> How precious to me are your thoughts, God!</p>\n<p class=\"q2\">How vast is their sum!</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> If I would count them, they are more in number than the sand.</p>\n<p class=\"q2\">When I wake up, I am still with you.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> If only you, God, would kill the wicked.</p>\n<p class=\"q2\">Get away from me, you bloodthirsty men!</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> For they speak against you wickedly.</p>\n<p class=\"q2\">Your enemies take your name in vain.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> LORD, don’t I hate those who hate you?</p>\n<p class=\"q2\">Am I not grieved with those who rise up against you?</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:3–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:3",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> The refining pot is for silver, and the furnace for gold,</p>\n<p class=\"q2\">but the LORD tests the hearts.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

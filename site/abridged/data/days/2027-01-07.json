@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-07",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 15,
+ "title": "Thursday in the week of The Epiphany",
+ "feast": null,
+ "orientation": "Preparing for Baptism of the Lord — Beloved Son",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 32:17–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 80",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 12:11–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 81",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:3–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 38:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 69:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Galatians 1:11–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Acts 1:2–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 6",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:3–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 32:17–30",
+   "appointed_label": null,
+   "excerpt": "Exodus 32:26–30",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> then Moses stood in the gate of the camp, and said, “Whoever is on the LORD’s side, come to me!”</p>\n<p class=\"p\">All the sons of Levi gathered themselves together to him.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> He said to them, “The LORD, the God of Israel, says, ‘Every man put his sword on his thigh, and go back and forth from gate to gate throughout the camp, and every man kill his brother, and every man his companion, and every man his neighbor.’”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> The sons of Levi did according to the word of Moses. About three thousand men fell of the people that day.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Moses said, “Consecrate yourselves today to the LORD, for every man was against his son and against his brother, that he may give you a blessing today.”</p>\n<p class=\"p\"><sup class=\"v\">30</sup> On the next day, Moses said to the people, “You have sinned a great sin. Now I will go up to the LORD. Perhaps I shall make atonement for your sin.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Galatians 1:11–24",
+   "appointed_label": null,
+   "excerpt": "Galatians 1:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> to reveal his Son in me, that I might preach him among the Gentiles, I didn’t immediately confer with flesh and blood,</p>\n<p class=\"p\"><sup class=\"v\">17</sup> nor did I go up to Jerusalem to those who were apostles before me, but I went away into Arabia. Then I returned to Damascus.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Then after three years I went up to Jerusalem to visit Peter, and stayed with him fifteen days.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> But of the other apostles I saw no one except James, the Lord’s brother.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 12:11–24",
+   "appointed_label": null,
+   "excerpt": "Matthew 12:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> Jesus, perceiving that, withdrew from there. Great multitudes followed him; and he healed them all,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> and commanded them that they should not make him known,</p>\n<p class=\"p\"><sup class=\"v\">17</sup> that it might be fulfilled which was spoken through Isaiah the prophet, saying,</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> “Behold, my servant whom I have chosen,</p>\n<p class=\"q2\">my beloved in whom my soul is well pleased.</p>\n<p class=\"q1\">I will put my Spirit on him.</p>\n<p class=\"q2\">He will proclaim justice to the nations.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 80",
+   "appointed_label": null,
+   "excerpt": "Psalm 80:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> It’s burned with fire.</p>\n<p class=\"q2\">It’s cut down.</p>\n<p class=\"q2\">They perish at your rebuke.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> Let your hand be on the man of your right hand,</p>\n<p class=\"q2\">on the son of man whom you made strong for yourself.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> So we will not turn away from you.</p>\n<p class=\"q2\">Revive us, and we will call on your name.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> Turn us again, LORD God of Armies.</p>\n<p class=\"q2\">Cause your face to shine, and we will be saved.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 12:3–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 12:4",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> A worthy woman is the crown of her husband,</p>\n<p class=\"q2\">but a disgraceful wife is as rottenness in his bones.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

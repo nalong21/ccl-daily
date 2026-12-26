@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-19",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 21,
+ "title": "Friday in the week of Lent 1",
+ "feast": null,
+ "orientation": "Preparing for Lent 2 — The Sin Offering: Sin's Reach",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 7:35–8:13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 110",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 21:41–22:7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 93",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:13–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 52:7–53:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 80:11–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 8:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Psalm 51 (Lent Fridays)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:13–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 7:35–8:13",
+   "appointed_label": null,
+   "excerpt": "Leviticus 7:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> This is the consecrated portion of Aaron, and the consecrated portion of his sons, out of the offerings of the LORD made by fire, in the day when he presented them to minister to the LORD in the priest’s office;</p>\n<p class=\"p\"><sup class=\"v\">36</sup> which the LORD commanded to be given them of the children of Israel, in the day that he anointed them. It is their portion forever throughout their generations.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> This is the law of the burnt offering, the meal offering, the sin offering, the trespass offering, the consecration, and the sacrifice of peace offerings</p>\n<p class=\"p\"><sup class=\"v\">38</sup> which the LORD commanded Moses in Mount Sinai in the day that he commanded the children of Israel to offer their offerings to the LORD, in the wilderness of Sinai.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 8:1–11",
+   "appointed_label": null,
+   "excerpt": "Romans 8:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> There is therefore now no condemnation to those who are in Christ Jesus, who don’t walk according to the flesh, but according to the Spirit.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> For the law of the Spirit of life in Christ Jesus made me free from the law of sin and of death.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For what the law couldn’t do, in that it was weak through the flesh, God did, sending his own Son in the likeness of sinful flesh and for sin, he condemned sin in the flesh,</p>\n<p class=\"p\"><sup class=\"v\">4</sup> that the ordinance of the law might be fulfilled in us who don’t walk according to the flesh, but according to the Spirit.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> For those who live according to the flesh set their minds on the things of the flesh, but those who live according to the Spirit, the things of the Spirit.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 21:41–22:7",
+   "appointed_label": null,
+   "excerpt": "Matthew 21:41–44",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">41</sup> They told him, “He will miserably destroy those miserable men, and will lease out the vineyard to other farmers who will give him the fruit in its season.”</p>\n<p class=\"p\"><sup class=\"v\">42</sup> Jesus said to them, “Did you never read in the Scriptures,</p>\n<p class=\"q1\">‘The stone which the builders rejected</p>\n<p class=\"q2\">was made the head of the corner.</p>\n<p class=\"q1\">This was from the Lord.</p>\n<p class=\"q2\">It is marvelous in our eyes’?</p>\n<p class=\"p\"><sup class=\"v\">43</sup> “Therefore I tell you, God’s Kingdom will be taken away from you and will be given to a nation producing its fruit.</p>\n<p class=\"p\"><sup class=\"v\">44</sup> He who falls on this stone will be broken to pieces, but on whomever it will fall, it will scatter him as dust.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 110",
+   "appointed_label": null,
+   "excerpt": "Psalm 110:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> The LORD says to my Lord, “Sit at my right hand,</p>\n<p class=\"q2\">until I make your enemies your footstool for your feet.”</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The LORD will send out the rod of your strength out of Zion.</p>\n<p class=\"q2\">Rule among your enemies.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Your people offer themselves willingly in the day of your power, in holy array.</p>\n<p class=\"q2\">Out of the womb of the morning, you have the dew of your youth.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> The LORD has sworn, and will not change his mind:</p>\n<p class=\"q2\">“You are a priest forever in the order of Melchizedek.”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:13–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:13",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> A glad heart makes a cheerful face,</p>\n<p class=\"q2\">but an aching heart breaks the spirit.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

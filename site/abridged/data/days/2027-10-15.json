@@ -1,0 +1,149 @@
+{
+ "date": "2027-10-15",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 3,
+ "title": "Friday in the week of The Feast of Tabernacles",
+ "feast": null,
+ "orientation": "Preparing for Blind Bartimaeus",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 21:1–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 4:12–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 18:39–41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:129–144",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:11–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Zephaniah 2:12–3:5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 36",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "2 Peter 2:17–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Matthew 9:27–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:145–160",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:11–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 21:1–17",
+   "appointed_label": null,
+   "excerpt": "Genesis 21:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> Abraham circumcised his son, Isaac, when he was eight days old, as God had commanded him.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Abraham was one hundred years old when his son, Isaac, was born to him.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Sarah said, “God has made me laugh. Everyone who hears will laugh with me.”</p>\n<p class=\"p\"><sup class=\"v\">7</sup> She said, “Who would have said to Abraham that Sarah would nurse children? For I have borne him a son in his old age.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> The child grew and was weaned. Abraham made a great feast on the day that Isaac was weaned.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "2 Peter 2:17–22",
+   "appointed_label": null,
+   "excerpt": "2 Peter 2:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> These are wells without water, clouds driven by a storm, for whom the blackness of darkness has been reserved forever.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For, uttering great swelling words of emptiness, they entice in the lusts of the flesh, by licentiousness, those who are indeed escaping from those who live in error;</p>\n<p class=\"p\"><sup class=\"v\">19</sup> promising them liberty, while they themselves are bondservants of corruption; for a man is brought into bondage by whoever overcomes him.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> For if, after they have escaped the defilement of the world through the knowledge of the Lord and Savior Jesus Christ, they are again entangled in it and overcome, the last state has become worse for them than the first.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 4:12–22",
+   "appointed_label": null,
+   "excerpt": "Luke 4:14–18",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> Jesus returned in the power of the Spirit into Galilee, and news about him spread through all the surrounding area.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> He taught in their synagogues, being glorified by all.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> He came to Nazareth, where he had been brought up. He entered, as was his custom, into the synagogue on the Sabbath day, and stood up to read.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> The book of the prophet Isaiah was handed to him. He opened the book, and found the place where it was written,</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> “The Spirit of the Lord is on me,</p>\n<p class=\"q2\">because he has anointed me to preach good news to the poor.</p>\n<p class=\"q1\">He has sent me to heal the broken hearted,</p>\n<p class=\"q2\">to proclaim release to the captives,</p>\n<p class=\"q2\">recovering of sight to the blind,</p>\n<p class=\"q2\">to deliver those who are crushed,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 19",
+   "appointed_label": null,
+   "excerpt": "Psalm 19:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> His going out is from the end of the heavens,</p>\n<p class=\"q2\">his circuit to its ends.</p>\n<p class=\"q2\">There is nothing hidden from its heat.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> The LORD’s law is perfect, restoring the soul.</p>\n<p class=\"q2\">The LORD’s covenant is sure, making wise the simple.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> The LORD’s precepts are right, rejoicing the heart.</p>\n<p class=\"q2\">The LORD’s commandment is pure, enlightening the eyes.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> The fear of the LORD is clean, enduring forever.</p>\n<p class=\"q2\">The LORD’s ordinances are true, and righteous altogether.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 3:11–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 3:12",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> for whom the LORD loves, he corrects,</p>\n<p class=\"q2\">even as a father reproves the son in whom he delights.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

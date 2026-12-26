@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-10",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 24,
+ "title": "Wednesday in the week of Lent 4",
+ "feast": null,
+ "orientation": "Preparing for Lent 5 — Be Holy; Love: the Answering Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 13:24–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 135",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 25:45–26:16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 37:11–20",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:23–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 60:15–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 88:11–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 12:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 19",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:23–25",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 13:24–37",
+   "appointed_label": null,
+   "excerpt": "Leviticus 13:24–27",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> “Or when the body has a burn from fire on its skin, and the raw flesh of the burn becomes a bright spot, reddish-white, or white,</p>\n<p class=\"p\"><sup class=\"v\">25</sup> then the priest shall examine it; and behold, if the hair in the bright spot has turned white, and its appearance is deeper than the skin, it is leprosy. It has broken out in the burning, and the priest shall pronounce him unclean. It is the plague of leprosy.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> But if the priest examines it, and behold, there is no white hair in the bright spot, and it isn’t deeper than the skin, but has faded, then the priest shall isolate him seven days.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> The priest shall examine him on the seventh day. If it has spread in the skin, then the priest shall pronounce him unclean. It is the plague of leprosy.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 12:1–8",
+   "appointed_label": null,
+   "excerpt": "Romans 12:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Therefore I urge you, brothers, by the mercies of God, to present your bodies a living sacrifice, holy, acceptable to God, which is your spiritual service.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Don’t be conformed to this world, but be transformed by the renewing of your mind, so that you may prove what is the good, well-pleasing, and perfect will of God.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> For I say through the grace that was given me, to everyone who is among you, not to think of yourself more highly than you ought to think; but to think reasonably, as God has apportioned to each person a measure of faith.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> For even as we have many members in one body, and all the members don’t have the same function,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 25:45–26:16",
+   "appointed_label": null,
+   "excerpt": "Matthew 25:45–46",
+   "verse_count": 2,
+   "html": "<p class=\"p\"><sup class=\"v\">45</sup> “Then he will answer them, saying, ‘Most certainly I tell you, because you didn’t do it to one of the least of these, you didn’t do it to me.’</p>\n<p class=\"p\"><sup class=\"v\">46</sup> These will go away into eternal punishment, but the righteous into eternal life.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 135",
+   "appointed_label": null,
+   "excerpt": "Psalm 135:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD!</p>\n<p class=\"q2\">Praise the LORD’s name!</p>\n<p class=\"q2\">Praise him, you servants of the LORD,</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> you who stand in the LORD’s house,</p>\n<p class=\"q2\">in the courts of our God’s house.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Praise the LORD, for the LORD is good.</p>\n<p class=\"q2\">Sing praises to his name, for that is pleasant.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For the LORD has chosen Jacob for himself,</p>\n<p class=\"q2\">Israel for his own possession.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> For I know that the LORD is great,</p>\n<p class=\"q2\">that our Lord is above all gods.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:23–25",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:25",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> There is a way which seems right to a man,</p>\n<p class=\"q2\">but in the end it leads to death.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

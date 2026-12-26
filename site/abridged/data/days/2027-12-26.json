@@ -1,0 +1,118 @@
+{
+ "date": "2027-12-26",
+ "weekday": "Sunday",
+ "year": 2,
+ "week": 14,
+ "title": "First Sunday after Christmas — A Light for the Nations",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 61:10–62:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 148",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "1 John 2:7–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Luke 2:22–40",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 14:9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 61:10–62:3",
+   "appointed_label": null,
+   "excerpt": "Isaiah 61:10–11, 62:1–3",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> I will greatly rejoice in the LORD!</p>\n<p class=\"q2\">My soul will be joyful in my God,</p>\n<p class=\"q1\">for he has clothed me with the garments of salvation.</p>\n<p class=\"q2\">He has covered me with the robe of righteousness,</p>\n<p class=\"q2\">as a bridegroom decks himself with a garland</p>\n<p class=\"q2\">and as a bride adorns herself with her jewels.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> For as the earth produces its bud,</p>\n<p class=\"q2\">and as the garden causes the things that are sown in it to spring up,</p>\n<p class=\"q2\">so the Lord GOD will cause righteousness and praise to spring up before all the nations.</p>\n<p class=\"q1\"><sup class=\"v\">1</sup> For Zion’s sake I will not hold my peace,</p>\n<p class=\"q2\">and for Jerusalem’s sake I will not rest,</p>\n<p class=\"q1\">until her righteousness shines out like the dawn,</p>\n<p class=\"q2\">and her salvation like a burning lamp.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The nations will see your righteousness,</p>\n<p class=\"q2\">and all kings your glory.</p>\n<p class=\"q1\">You will be called by a new name,</p>\n<p class=\"q2\">which the LORD’s mouth will name.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> You will also be a crown of beauty in the LORD’s hand,</p>\n<p class=\"q2\">and a royal diadem in your God’s hand.</p>",
+   "notes": [],
+   "gloss": "the nations shall see your vindication"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "1 John 2:7–11",
+   "appointed_label": null,
+   "excerpt": "1 John 2:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> Brothers, I write no new commandment to you, but an old commandment which you had from the beginning. The old commandment is the word which you heard from the beginning.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Again, I write a new commandment to you, which is true in him and in you, because the darkness is passing away and the true light already shines.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> He who says he is in the light and hates his brother is in the darkness even until now.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> He who loves his brother remains in the light, and there is no occasion for stumbling in him.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> But he who hates his brother is in the darkness, and walks in the darkness, and doesn’t know where he is going, because the darkness has blinded his eyes.</p>",
+   "notes": [],
+   "gloss": "the true light already shining"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Luke 2:22–40",
+   "appointed_label": null,
+   "excerpt": "Luke 2:31–34",
+   "verse_count": 4,
+   "html": "<p class=\"q2\"><sup class=\"v\">31</sup> which you have prepared before the face of all peoples;</p>\n<p class=\"q1\"><sup class=\"v\">32</sup> a light for revelation to the nations,</p>\n<p class=\"q2\">and the glory of your people Israel.”</p>\n<p class=\"p\"><sup class=\"v\">33</sup> Joseph and his mother were marveling at the things which were spoken concerning him.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> Simeon blessed them, and said to Mary, his mother, “Behold, this child is appointed for the falling and the rising of many in Israel, and for a sign which is spoken against.</p>",
+   "notes": [],
+   "gloss": "Simeon: a light for the Gentiles, glory for Israel"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 148",
+   "appointed_label": null,
+   "excerpt": "Psalm 148:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> Praise him, you heavens of heavens,</p>\n<p class=\"q2\">you waters that are above the heavens.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Let them praise the LORD’s name,</p>\n<p class=\"q2\">for he commanded, and they were created.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> He has also established them forever and ever.</p>\n<p class=\"q2\">He has made a decree which will not pass away.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Praise the LORD from the earth,</p>\n<p class=\"q2\">you great sea creatures, and all depths,</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

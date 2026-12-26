@@ -1,0 +1,144 @@
+{
+ "date": "2027-09-01",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 49,
+ "title": "Wednesday in the week of Elul 1",
+ "feast": null,
+ "orientation": "Preparing for Elul 2 — Two Sons; Turn and Live",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 12:1–13:1",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 124; 125",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 19:8–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 3:6–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 99",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 5:13–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 18:17–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "2 Peter 2:17–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 13",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:8–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 12:1–13:1",
+   "appointed_label": null,
+   "excerpt": "Joshua 12:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> and the Arabah to the sea of Chinneroth, eastward, and to the sea of the Arabah, even the Salt Sea, eastward, the way to Beth Jeshimoth; and on the south, under the slopes of Pisgah:</p>\n<p class=\"p\"><sup class=\"v\">4</sup> and the border of Og king of Bashan, of the remnant of the Rephaim, who lived at Ashtaroth and at Edrei,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> and ruled in Mount Hermon, and in Salecah, and in all Bashan, to the border of the Geshurites and the Maacathites, and half Gilead, the border of Sihon king of Heshbon.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Moses the servant of the LORD and the children of Israel struck them. Moses the servant of the LORD gave it for a possession to the Reubenites, and the Gadites, and the half-tribe of Manasseh.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "2 Peter 2:17–22",
+   "appointed_label": null,
+   "excerpt": "2 Peter 2:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> For, uttering great swelling words of emptiness, they entice in the lusts of the flesh, by licentiousness, those who are indeed escaping from those who live in error;</p>\n<p class=\"p\"><sup class=\"v\">19</sup> promising them liberty, while they themselves are bondservants of corruption; for a man is brought into bondage by whoever overcomes him.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> For if, after they have escaped the defilement of the world through the knowledge of the Lord and Savior Jesus Christ, they are again entangled in it and overcome, the last state has become worse for them than the first.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> For it would be better for them not to have known the way of righteousness, than after knowing it, to turn back from the holy commandment delivered to them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 19:8–24",
+   "appointed_label": null,
+   "excerpt": "Luke 19:8–12",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Zacchaeus stood and said to the Lord, “Behold, Lord, half of my goods I give to the poor. If I have wrongfully exacted anything of anyone, I restore four times as much.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Jesus said to him, “Today, salvation has come to this house, because he also is a son of Abraham.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> For the Son of Man came to seek and to save that which was lost.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> As they heard these things, he went on and told a parable, because he was near Jerusalem, and they supposed that God’s Kingdom would be revealed immediately.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> He said therefore, “A certain nobleman went into a far country to receive for himself a kingdom and to return.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 124; 125",
+   "appointed_label": null,
+   "excerpt": "Psalm 124:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> If it had not been the LORD who was on our side,</p>\n<p class=\"q2\">let Israel now say,</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> if it had not been the LORD who was on our side,</p>\n<p class=\"q2\">when men rose up against us,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> then they would have swallowed us up alive,</p>\n<p class=\"q2\">when their wrath was kindled against us,</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> then the waters would have overwhelmed us,</p>\n<p class=\"q2\">the stream would have gone over our soul.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 124; 125); kept Psalm 124 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 30:8–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 30:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> lest I be full, deny you, and say, ‘Who is the LORD?’</p>\n<p class=\"q2\">or lest I be poor, and steal,</p>\n<p class=\"q2\">and so dishonor the name of my God.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

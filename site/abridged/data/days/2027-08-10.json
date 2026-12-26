@@ -1,0 +1,149 @@
+{
+ "date": "2027-08-10",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 46,
+ "title": "Tuesday in the week of After Pentecost 11",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 11 — Take Up Your Cross",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 4:4–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 105:23–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 12:35–48",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 17:22–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:1–10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:15–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Micah 6:9–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 28:7–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Titus 2:12–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 5",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:15–16",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 4:4–16",
+   "appointed_label": null,
+   "excerpt": "Joshua 4:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> Joshua said to them, “Cross before the ark of the LORD your God into the middle of the Jordan, and each of you pick up a stone and put it on your shoulder, according to the number of the tribes of the children of Israel;</p>\n<p class=\"p\"><sup class=\"v\">6</sup> that this may be a sign among you, that when your children ask in the future, saying, ‘What do you mean by these stones?’</p>\n<p class=\"p\"><sup class=\"v\">7</sup> then you shall tell them, ‘Because the waters of the Jordan were cut off before the ark of the LORD’s covenant. When it crossed over the Jordan, the waters of the Jordan were cut off. These stones shall be for a memorial to the children of Israel forever.’”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> The children of Israel did as Joshua commanded, and took up twelve stones out of the middle of the Jordan, as the LORD spoke to Joshua, according to the number of the tribes of the children of Israel. They carried them over with them to the place where they camped, and laid them down there.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Joshua set up twelve stones in the middle of the Jordan, in the place where the feet of the priests who bore the ark of the covenant stood; and they are there to this day.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 28:7–16",
+   "appointed_label": null,
+   "excerpt": "Acts 28:11–15",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> After three months, we set sail in a ship of Alexandria which had wintered in the island, whose figurehead was “The Twin Brothers.”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Touching at Syracuse, we stayed there three days.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> From there we circled around and arrived at Rhegium. After one day, a south wind sprang up, and on the second day we came to Puteoli,</p>\n<p class=\"p\"><sup class=\"v\">14</sup> where we found brothers, and were entreated to stay with them for seven days. So we came to Rome.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> From there the brothers, when they heard of us, came to meet us as far as The Market of Appius and The Three Taverns. When Paul saw them, he thanked God and took courage.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 12:35–48",
+   "appointed_label": null,
+   "excerpt": "Luke 12:40–43",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">40</sup> Therefore be ready also, for the Son of Man is coming in an hour that you don’t expect him.”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Peter said to him, “Lord, are you telling this parable to us, or to everybody?”</p>\n<p class=\"p\"><sup class=\"v\">42</sup> The Lord said, “Who then is the faithful and wise steward, whom his lord will set over his household, to give them their portion of food at the right times?</p>\n<p class=\"p\"><sup class=\"v\">43</sup> Blessed is that servant whom his lord will find doing so when he comes.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 105:23–45",
+   "appointed_label": null,
+   "excerpt": "Psalm 105:42–45",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">42</sup> For he remembered his holy word,</p>\n<p class=\"q2\">and Abraham, his servant.</p>\n<p class=\"q1\"><sup class=\"v\">43</sup> He brought his people out with joy,</p>\n<p class=\"q2\">his chosen with singing.</p>\n<p class=\"q1\"><sup class=\"v\">44</sup> He gave them the lands of the nations.</p>\n<p class=\"q2\">They took the labor of the peoples in possession,</p>\n<p class=\"q1\"><sup class=\"v\">45</sup> that they might keep his statutes,</p>\n<p class=\"q2\">and observe his laws.</p>\n<p class=\"q2\">Praise the LORD!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 28:15–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 28:16",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> A tyrannical ruler lacks judgment.</p>\n<p class=\"q2\">One who hates ill-gotten gain will have long days.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

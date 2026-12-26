@@ -1,0 +1,143 @@
+{
+ "date": "2027-02-12",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 20,
+ "title": "Friday in the week of First Sunday before Lent",
+ "feast": null,
+ "orientation": "Preparing for Lent 1 — The Burnt Offering: Wholly Given",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 5:17–6:13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 106:33–48",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 20:20–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 75",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:32–33",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 49:24–50:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 78:45–53",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 5:15–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Hebrews 2:11–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Psalm 51 (Lent Fridays)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:32–33",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 5:17–6:13",
+   "appointed_label": null,
+   "excerpt": "Leviticus 6:6–10",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> He shall bring his trespass offering to the LORD: a ram without defect from the flock, according to your estimation, for a trespass offering, to the priest.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> The priest shall make atonement for him before the LORD, and he will be forgiven concerning whatever he does to become guilty.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">9</sup> “Command Aaron and his sons, saying, ‘This is the law of the burnt offering: the burnt offering shall be on the hearth on the altar all night until the morning; and the fire of the altar shall be kept burning on it.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The priest shall put on his linen garment, and he shall put on his linen trousers upon his body; and he shall remove the ashes from where the fire has consumed the burnt offering on the altar, and he shall put them beside the altar.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 5:15–21",
+   "appointed_label": null,
+   "excerpt": "Romans 5:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> But the free gift isn’t like the trespass. For if by the trespass of the one the many died, much more did the grace of God and the gift by the grace of the one man, Jesus Christ, abound to the many.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The gift is not as through one who sinned; for the judgment came by one to condemnation, but the free gift followed many trespasses to justification.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For if by the trespass of the one, death reigned through the one; so much more will those who receive the abundance of grace and of the gift of righteousness reign in life through the one, Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> So then as through one trespass, all men were condemned; even so through one act of righteousness, all men were justified to life.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 20:20–28",
+   "appointed_label": null,
+   "excerpt": "Matthew 20:24–27",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> When the ten heard it, they were indignant with the two brothers.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> But Jesus summoned them, and said, “You know that the rulers of the nations lord it over them, and their great ones exercise authority over them.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> It shall not be so among you; but whoever desires to become great among you shall be your servant.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Whoever desires to be first among you shall be your bondservant,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 106:33–48",
+   "appointed_label": null,
+   "excerpt": "Psalm 106:45–48",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">45</sup> He remembered for them his covenant,</p>\n<p class=\"q2\">and repented according to the multitude of his loving kindnesses.</p>\n<p class=\"q1\"><sup class=\"v\">46</sup> He made them also to be pitied</p>\n<p class=\"q2\">by all those who carried them captive.</p>\n<p class=\"q1\"><sup class=\"v\">47</sup> Save us, LORD, our God,</p>\n<p class=\"q2\">gather us from among the nations,</p>\n<p class=\"q2\">to give thanks to your holy name,</p>\n<p class=\"q2\">to triumph in your praise!</p>\n<p class=\"q1\"><sup class=\"v\">48</sup> Blessed be the LORD, the God of Israel,</p>\n<p class=\"q2\">from everlasting even to everlasting!</p>\n<p class=\"q1\">Let all the people say, “Amen.”</p>\n<p class=\"q2\">Praise the LORD!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 14:32–33",
+   "appointed_label": null,
+   "excerpt": "Proverbs 14:33",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">33</sup> Wisdom rests in the heart of one who has understanding,</p>\n<p class=\"q2\">and is even made known in the inward part of fools.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}
