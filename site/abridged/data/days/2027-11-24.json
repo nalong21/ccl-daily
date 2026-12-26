@@ -1,0 +1,138 @@
+{
+ "date": "2027-11-24",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 9,
+ "title": "Wednesday in the week of Christ the King",
+ "feast": null,
+ "orientation": "Preparing for Advent I — Keep Awake",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 32:21–33:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 49:14–20; 50:1–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 11:9–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 94",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:6–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 9:12–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 5:15–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 25:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:6–9",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 32:21–33:5",
+   "appointed_label": null,
+   "excerpt": "Genesis 32:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> He said to him, “What is your name?”</p>\n<p class=\"p\">He said, “Jacob”.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> He said, “Your name will no longer be called Jacob, but Israel; for you have fought with God and with men, and have prevailed.”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Jacob asked him, “Please tell me your name.”</p>\n<p class=\"p\">He said, “Why is it that you ask what my name is?” So he blessed him there.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Jacob called the name of the place Peniel; for he said, “I have seen God face to face, and my life is preserved.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 5:15–21",
+   "appointed_label": null,
+   "excerpt": "Romans 5:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> But the free gift isn’t like the trespass. For if by the trespass of the one the many died, much more did the grace of God and the gift by the grace of the one man, Jesus Christ, abound to the many.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The gift is not as through one who sinned; for the judgment came by one to condemnation, but the free gift followed many trespasses to justification.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For if by the trespass of the one, death reigned through the one; so much more will those who receive the abundance of grace and of the gift of righteousness reign in life through the one, Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> So then as through one trespass, all men were condemned; even so through one act of righteousness, all men were justified to life.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 11:9–22",
+   "appointed_label": null,
+   "excerpt": "Luke 11:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> “I tell you, keep asking, and it will be given you. Keep seeking, and you will find. Keep knocking, and it will be opened to you.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> For everyone who asks receives. He who seeks finds. To him who knocks it will be opened.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> “Which of you fathers, if your son asks for bread, will give him a stone? Or if he asks for a fish, he won’t give him a snake instead of a fish, will he?</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Or if he asks for an egg, he won’t give him a scorpion, will he?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 49:14–20; 50:1–6",
+   "appointed_label": null,
+   "excerpt": "Psalm 49:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> They are appointed as a flock for Sheol.</p>\n<p class=\"q2\">Death shall be their shepherd.</p>\n<p class=\"q1\">The upright shall have dominion over them in the morning.</p>\n<p class=\"q2\">Their beauty shall decay in Sheol,</p>\n<p class=\"q2\">far from their mansion.</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> But God will redeem my soul from the power of Sheol,</p>\n<p class=\"q2\">for he will receive me. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">16</sup> Don’t be afraid when a man is made rich,</p>\n<p class=\"q2\">when the glory of his house is increased;</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> for when he dies he will carry nothing away.</p>\n<p class=\"q2\">His glory won’t descend after him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 49:14–20; 50:1–6); kept Psalm 49 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 8:6–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 8:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> They are all plain to him who understands,</p>\n<p class=\"q2\">right to those who find knowledge.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

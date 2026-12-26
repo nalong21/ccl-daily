@@ -1,0 +1,138 @@
+{
+ "date": "2027-09-04",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 49,
+ "title": "Saturday in the week of Elul 1",
+ "feast": null,
+ "orientation": "Preparing for Elul 2 — Two Sons; Turn and Live",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Ezekiel 18:1–4, 25–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 130; 131",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "James 5:13–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 3",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:15–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ezekiel 18:1–4, 25–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 25:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "James 5:13–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 26:1–9",
+   "label": "Second Song of Isaiah (Quaerite Dominum)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 21:23–32",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Ezekiel 18:1–4, 25–32",
+   "appointed_label": null,
+   "excerpt": "Ezekiel 18:28–32",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> Because he considers, and turns away from all his transgressions that he has committed, he shall surely live. He shall not die.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Yet the house of Israel says, ‘The way of the Lord is not fair.’ House of Israel, aren’t my ways fair? Aren’t your ways unfair?</p>\n<p class=\"p\"><sup class=\"v\">30</sup> “Therefore I will judge you, house of Israel, everyone according to his ways,” says the Lord GOD. “Return, and turn yourselves from all your transgressions, so iniquity will not be your ruin.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> Cast away from you all your transgressions in which you have transgressed; and make yourself a new heart and a new spirit. For why will you die, house of Israel?</p>\n<p class=\"p\"><sup class=\"v\">32</sup> For I have no pleasure in the death of him who dies,” says the Lord GOD. “Therefore turn yourselves, and live!</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "James 5:13–20",
+   "appointed_label": null,
+   "excerpt": "James 5:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Is any among you suffering? Let him pray. Is any cheerful? Let him sing praises.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Is any among you sick? Let him call for the elders of the assembly, and let them pray over him, anointing him with oil in the name of the Lord;</p>\n<p class=\"p\"><sup class=\"v\">15</sup> and the prayer of faith will heal him who is sick, and the Lord will raise him up. If he has committed sins, he will be forgiven.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Confess your sins to one another and pray for one another, that you may be healed. The insistent prayer of a righteous person is powerfully effective.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 21:23–32",
+   "appointed_label": null,
+   "excerpt": "Matthew 21:27–31",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> They answered Jesus, and said, “We don’t know.”</p>\n<p class=\"p\">He also said to them, “Neither will I tell you by what authority I do these things.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> But what do you think? A man had two sons, and he came to the first, and said, ‘Son, go work today in my vineyard.’</p>\n<p class=\"p\"><sup class=\"v\">29</sup> He answered, ‘I will not,’ but afterward he changed his mind, and went.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> He came to the second, and said the same thing. He answered, ‘I’m going, sir,’ but he didn’t go.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> Which of the two did the will of his father?”</p>\n<p class=\"p\">They said to him, “The first.”</p>\n<p class=\"p\">Jesus said to them, “Most certainly I tell you that the tax collectors and the prostitutes are entering into God’s Kingdom before you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 130; 131",
+   "appointed_label": null,
+   "excerpt": "Psalm 130:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Out of the depths I have cried to you, LORD.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Lord, hear my voice.</p>\n<p class=\"q2\">Let your ears be attentive to the voice of my petitions.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> If you, LORD, kept a record of sins,</p>\n<p class=\"q2\">Lord, who could stand?</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> But there is forgiveness with you,</p>\n<p class=\"q2\">therefore you are feared.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 130; 131); kept Psalm 130 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 30:15–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 30:15",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">15</sup> “The leech has two daughters:</p>\n<p class=\"q2\">‘Give, give.’</p>\n<p class=\"q1\">“There are three things that are never satisfied;</p>\n<p class=\"q2\">four that don’t say, ‘Enough!’:</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

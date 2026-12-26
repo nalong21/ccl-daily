@@ -1,0 +1,149 @@
+{
+ "date": "2027-07-06",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 41,
+ "title": "Tuesday in the week of After Pentecost 6",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 6 — The Mustard Seed; the Treasure",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 24:12–25:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:54–72",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 6:6–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "2 Corinthians 4:6–7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 106:20–28",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:19–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 9:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 139:10–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 21:7–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 13:18–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 68:18–26",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:19–20",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 24:12–25:5",
+   "appointed_label": null,
+   "excerpt": "Numbers 24:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> ‘If Balak would give me his house full of silver and gold, I can’t go beyond the LORD’s word, to do either good or bad from my own mind. I will say what the LORD says’?</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Now, behold, I go to my people. Come, I will inform you what this people shall do to your people in the latter days.”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> He took up his parable, and said,</p>\n<p class=\"q1\">“Balaam the son of Beor says,</p>\n<p class=\"q2\">the man whose eyes are open says;</p>\n<p class=\"q2\"><sup class=\"v\">16</sup> he says, who hears the words of God,</p>\n<p class=\"q2\">knows the knowledge of the Most High,</p>\n<p class=\"q2\">and who sees the vision of the Almighty,</p>\n<p class=\"q2\">falling down, and having his eyes open:</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 21:7–16",
+   "appointed_label": null,
+   "excerpt": "Acts 21:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> When we heard these things, both we and the people of that place begged him not to go up to Jerusalem.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Then Paul answered, “What are you doing, weeping and breaking my heart? For I am ready not only to be bound, but also to die at Jerusalem for the name of the Lord Jesus.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> When he would not be persuaded, we ceased, saying, “The Lord’s will be done.”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> After these days we took up our baggage and went up to Jerusalem.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 6:6–19",
+   "appointed_label": null,
+   "excerpt": "Luke 6:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> Then Jesus said to them, “I will ask you something: Is it lawful on the Sabbath to do good, or to do harm? To save a life, or to kill?”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> He looked around at them all, and said to the man, “Stretch out your hand.” He did, and his hand was restored as sound as the other.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> But they were filled with rage, and talked with one another about what they might do to Jesus.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> In these days, he went out to the mountain to pray, and he continued all night in prayer to God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 78:54–72",
+   "appointed_label": null,
+   "excerpt": "Psalm 78:56–59",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">56</sup> Yet they tempted and rebelled against the Most High God,</p>\n<p class=\"q2\">and didn’t keep his testimonies,</p>\n<p class=\"q1\"><sup class=\"v\">57</sup> but turned back, and dealt treacherously like their fathers.</p>\n<p class=\"q2\">They were twisted like a deceitful bow.</p>\n<p class=\"q1\"><sup class=\"v\">58</sup> For they provoked him to anger with their high places,</p>\n<p class=\"q2\">and moved him to jealousy with their engraved images.</p>\n<p class=\"q1\"><sup class=\"v\">59</sup> When God heard this, he was angry,</p>\n<p class=\"q2\">and greatly abhorred Israel,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:19–20",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:20",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">20</sup> As one who takes away a garment in cold weather,</p>\n<p class=\"q2\">or vinegar on soda,</p>\n<p class=\"q2\">so is one who sings songs to a heavy heart.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

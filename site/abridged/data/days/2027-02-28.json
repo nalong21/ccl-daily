@@ -1,0 +1,118 @@
+{
+ "date": "2027-02-28",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 23,
+ "title": "Lent 3 — The Fire Never Out: Holy Insufficiency",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 6:8–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 50:7–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 9:6–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Isaiah 26:1–9",
+   "label": "Second Song of Isaiah (Quaerite Dominum)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 4:5–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Hebrews 13:20–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 6:8–13",
+   "appointed_label": null,
+   "excerpt": "Leviticus 6:9–13",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> “Command Aaron and his sons, saying, ‘This is the law of the burnt offering: the burnt offering shall be on the hearth on the altar all night until the morning; and the fire of the altar shall be kept burning on it.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The priest shall put on his linen garment, and he shall put on his linen trousers upon his body; and he shall remove the ashes from where the fire has consumed the burnt offering on the altar, and he shall put them beside the altar.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> He shall take off his garments, and put on other garments, and carry the ashes outside the camp to a clean place.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> The fire on the altar shall be kept burning on it, it shall not go out; and the priest shall burn wood on it every morning. He shall lay the burnt offering in order upon it, and shall burn on it the fat of the peace offerings.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Fire shall be kept burning on the altar continually; it shall not go out.</p>",
+   "notes": [],
+   "gloss": "the fire on the altar shall not go out"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 9:6–10",
+   "appointed_label": null,
+   "excerpt": "Hebrews 9:6–10",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> Now these things having been thus prepared, the priests go in continually into the first tabernacle, accomplishing the services,</p>\n<p class=\"p\"><sup class=\"v\">7</sup> but into the second the high priest alone, once in the year, not without blood, which he offers for himself and for the errors of the people.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> The Holy Spirit is indicating this, that the way into the Holy Place wasn’t yet revealed while the first tabernacle was still standing.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> This is a symbol of the present age, where gifts and sacrifices are offered that are incapable, concerning the conscience, of making the worshiper perfect,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> being only (with foods and drinks and various washings) fleshly ordinances, imposed until a time of reformation.</p>",
+   "notes": [],
+   "gloss": "gifts that cannot perfect the conscience"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 4:5–26",
+   "appointed_label": null,
+   "excerpt": "John 4:10–14",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> Jesus answered her, “If you knew the gift of God, and who it is who says to you, ‘Give me a drink,’ you would have asked him, and he would have given you living water.”</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The woman said to him, “Sir, you have nothing to draw with, and the well is deep. So where do you get that living water?</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Are you greater than our father Jacob, who gave us the well and drank from it himself, as did his children and his livestock?”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Jesus answered her, “Everyone who drinks of this water will thirst again,</p>\n<p class=\"p\"><sup class=\"v\">14</sup> but whoever drinks of the water that I will give him will never thirst again; but the water that I will give him will become in him a well of water springing up to eternal life.”</p>",
+   "notes": [],
+   "gloss": "the living water the well cannot give"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 50:7–15",
+   "appointed_label": null,
+   "excerpt": "Psalm 50:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> “Hear, my people, and I will speak.</p>\n<p class=\"q2\">Israel, I will testify against you.</p>\n<p class=\"q1\">I am God, your God.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> I don’t rebuke you for your sacrifices.</p>\n<p class=\"q2\">Your burnt offerings are continually before me.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> I have no need for a bull from your stall,</p>\n<p class=\"q2\">nor male goats from your pens.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> For every animal of the forest is mine,</p>\n<p class=\"q2\">and the livestock on a thousand hills.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

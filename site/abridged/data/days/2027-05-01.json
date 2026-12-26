@@ -1,0 +1,137 @@
+{
+ "date": "2027-05-01",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 31,
+ "title": "Saturday in the week of Easter 5",
+ "feast": null,
+ "orientation": "Preparing for Easter 6 — I Will Not Leave You Comfortless",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 41:17–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 31:13–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 17:22–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 96",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:30–21:1",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 41:17–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 66:8–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Acts 17:22–31",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 14:15–21",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 41:17–20",
+   "appointed_label": null,
+   "excerpt": "Isaiah 41:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> The poor and needy seek water, and there is none.</p>\n<p class=\"q2\">Their tongue fails for thirst.</p>\n<p class=\"q1\">I, the LORD, will answer them.</p>\n<p class=\"q2\">I, the God of Israel, will not forsake them.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> I will open rivers on the bare heights,</p>\n<p class=\"q2\">and springs in the middle of the valleys.</p>\n<p class=\"q2\">I will make the wilderness a pool of water,</p>\n<p class=\"q2\">and the dry land springs of water.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> I will put cedar, acacia, myrtle, and oil trees in the wilderness.</p>\n<p class=\"q2\">I will set cypress trees, pine, and box trees together in the desert;</p>\n<p class=\"q2\"><sup class=\"v\">20</sup> that they may see, know, consider, and understand together,</p>\n<p class=\"q2\">that the LORD’s hand has done this,</p>\n<p class=\"q2\">and the Holy One of Israel has created it.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 17:22–31",
+   "appointed_label": null,
+   "excerpt": "Acts 17:22–25",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> Paul stood in the middle of the Areopagus and said, “You men of Athens, I perceive that you are very religious in all things.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> For as I passed along and observed the objects of your worship, I also found an altar with this inscription: ‘TO AN UNKNOWN GOD.’ What therefore you worship in ignorance, I announce to you.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> The God who made the world and all things in it, he, being Lord of heaven and earth, doesn’t dwell in temples made with hands.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> He isn’t served by men’s hands, as though he needed anything, seeing he himself gives to all life and breath and all things.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 14:15–21",
+   "appointed_label": null,
+   "excerpt": "John 14:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> If you love me, keep my commandments.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> I will pray to the Father, and he will give you another Counselor, that he may be with you forever:</p>\n<p class=\"p\"><sup class=\"v\">17</sup> the Spirit of truth, whom the world can’t receive, for it doesn’t see him and doesn’t know him. You know him, for he lives with you and will be in you.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> I will not leave you orphans. I will come to you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 31:13–24",
+   "appointed_label": null,
+   "excerpt": "Psalm 31:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> But I trust in you, LORD.</p>\n<p class=\"q2\">I said, “You are my God.”</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> My times are in your hand.</p>\n<p class=\"q2\">Deliver me from the hand of my enemies, and from those who persecute me.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> Make your face to shine on your servant.</p>\n<p class=\"q2\">Save me in your loving kindness.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> Let me not be disappointed, LORD, for I have called on you.</p>\n<p class=\"q2\">Let the wicked be disappointed.</p>\n<p class=\"q2\">Let them be silent in Sheol.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:30–21:1",
+   "appointed_label": null,
+   "excerpt": "Proverbs 21:1",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> The king’s heart is in the LORD’s hand like the watercourses.</p>\n<p class=\"q2\">He turns it wherever he desires.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

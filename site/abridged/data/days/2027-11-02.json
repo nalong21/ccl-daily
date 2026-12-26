@@ -1,0 +1,137 @@
+{
+ "date": "2027-11-02",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 6,
+ "title": "Tuesday in the week of All Saints",
+ "feast": null,
+ "orientation": "Reflecting on All Saints — Before Abraham Was, I Am",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 26:12–27",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 33",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 7:21–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 112",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:11–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 4:11–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 42",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 3:13–4:10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:11–15",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 26:12–27",
+   "appointed_label": null,
+   "excerpt": "Genesis 26:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> Now all the wells which his father’s servants had dug in the days of Abraham his father, the Philistines had stopped, and filled with earth.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Abimelech said to Isaac, “Go away from us, for you are much mightier than we.”</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Isaac departed from there, encamped in the valley of Gerar, and lived there.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Isaac dug again the wells of water, which they had dug in the days of Abraham his father, for the Philistines had stopped them after the death of Abraham. He called their names after the names by which his father had called them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 3:13–4:10",
+   "appointed_label": null,
+   "excerpt": "James 4:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> You adulterers and adulteresses, don’t you know that friendship with the world is hostility toward God? Whoever therefore wants to be a friend of the world makes himself an enemy of God.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Or do you think that the Scripture says in vain, “The Spirit who lives in us yearns jealously”?</p>\n<p class=\"p\"><sup class=\"v\">6</sup> But he gives more grace. Therefore it says, “God resists the proud, but gives grace to the humble.”</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Be subject therefore to God. Resist the devil, and he will flee from you.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Draw near to God, and he will draw near to you. Cleanse your hands, you sinners. Purify your hearts, you double-minded.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 7:21–35",
+   "appointed_label": null,
+   "excerpt": "Luke 7:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> This is he of whom it is written,</p>\n<p class=\"q1\">‘Behold, I send my messenger before your face,</p>\n<p class=\"q2\">who will prepare your way before you.’</p>\n<p class=\"p\"><sup class=\"v\">28</sup> “For I tell you, among those who are born of women there is not a greater prophet than John the Baptizer; yet he who is least in God’s Kingdom is greater than he.”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> When all the people and the tax collectors heard this, they declared God to be just, having been baptized with John’s baptism.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> But the Pharisees and the lawyers rejected the counsel of God, not being baptized by him themselves.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 33",
+   "appointed_label": null,
+   "excerpt": "Psalm 33:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> The LORD brings the counsel of the nations to nothing.</p>\n<p class=\"q2\">He makes the thoughts of the peoples to be of no effect.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> The counsel of the LORD stands fast forever,</p>\n<p class=\"q2\">the thoughts of his heart to all generations.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> Blessed is the nation whose God is the LORD,</p>\n<p class=\"q2\">the people whom he has chosen for his own inheritance.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> The LORD looks from heaven.</p>\n<p class=\"q2\">He sees all the sons of men.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 5:11–15",
+   "appointed_label": null,
+   "excerpt": "Proverbs 5:15",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">15</sup> Drink water out of your own cistern,</p>\n<p class=\"q2\">running water out of your own well.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

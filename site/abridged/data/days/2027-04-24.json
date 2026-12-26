@@ -1,0 +1,137 @@
+{
+ "date": "2027-04-24",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 30,
+ "title": "Saturday in the week of Easter 4",
+ "feast": null,
+ "orientation": "Preparing for Easter 5 — The Way, the Truth, the Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Deuteronomy 30:1–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 7:55–60",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 25:12–22",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:12–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Deuteronomy 30:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 31:1–5, 15–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Acts 7:55–60",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 14:1–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Deuteronomy 30:1–6",
+   "appointed_label": null,
+   "excerpt": "Deuteronomy 30:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> It shall happen, when all these things have come on you, the blessing and the curse, which I have set before you, and you shall call them to mind among all the nations where the LORD your God has driven you,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> and return to the LORD your God and obey his voice according to all that I command you today, you and your children, with all your heart and with all your soul,</p>\n<p class=\"p\"><sup class=\"v\">3</sup> that then the LORD your God will release you from captivity, have compassion on you, and will return and gather you from all the peoples where the LORD your God has scattered you.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> If your outcasts are in the uttermost parts of the heavens, from there the LORD your God will gather you, and from there he will bring you back.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> The LORD your God will bring you into the land which your fathers possessed, and you will possess it. He will do you good, and increase your numbers more than your fathers.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 7:55–60",
+   "appointed_label": null,
+   "excerpt": "Acts 7:55–59",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">55</sup> But he, being full of the Holy Spirit, looked up steadfastly into heaven and saw the glory of God, and Jesus standing on the right hand of God,</p>\n<p class=\"p\"><sup class=\"v\">56</sup> and said, “Behold, I see the heavens opened and the Son of Man standing at the right hand of God!”</p>\n<p class=\"p\"><sup class=\"v\">57</sup> But they cried out with a loud voice and stopped their ears, then rushed at him with one accord.</p>\n<p class=\"p\"><sup class=\"v\">58</sup> They threw him out of the city and stoned him. The witnesses placed their garments at the feet of a young man named Saul.</p>\n<p class=\"p\"><sup class=\"v\">59</sup> They stoned Stephen as he called out, saying, “Lord Jesus, receive my spirit!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 14:1–14",
+   "appointed_label": null,
+   "excerpt": "John 14:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> You know where I go, and you know the way.”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Thomas said to him, “Lord, we don’t know where you are going. How can we know the way?”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Jesus said to him, “I am the way, the truth, and the life. No one comes to the Father, except through me.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> If you had known me, you would have known my Father also. From now on, you know him and have seen him.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Philip said to him, “Lord, show us the Father, and that will be enough for us.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 26",
+   "appointed_label": null,
+   "excerpt": "Psalm 26:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Judge me, LORD, for I have walked in my integrity.</p>\n<p class=\"q2\">I have trusted also in the LORD without wavering.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Examine me, LORD, and prove me.</p>\n<p class=\"q2\">Try my heart and my mind.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For your loving kindness is before my eyes.</p>\n<p class=\"q2\">I have walked in your truth.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> I have not sat with deceitful men,</p>\n<p class=\"q2\">neither will I go in with hypocrites.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:12–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 20:14",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> “It’s no good, it’s no good,” says the buyer;</p>\n<p class=\"q2\">but when he is gone his way, then he boasts.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

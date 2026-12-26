@@ -1,0 +1,143 @@
+{
+ "date": "2027-11-11",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 7,
+ "title": "Thursday in the week of The Temple Thrown Down",
+ "feast": null,
+ "orientation": "Preparing for Thanksgiving — Your Sorrow Shall Be Turned into Joy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 29:13–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 39",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 9:1–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 20:19–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 78:11–20",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:25–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 6:21–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 45:9–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 2:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 6:25–27",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 29:13–30",
+   "appointed_label": null,
+   "excerpt": "Genesis 29:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> In the morning, behold, it was Leah! He said to Laban, “What is this you have done to me? Didn’t I serve with you for Rachel? Why then have you deceived me?”</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Laban said, “It is not done so in our place, to give the younger before the firstborn.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Fulfill the week of this one, and we will give you the other also for the service which you will serve with me for seven more years.”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Jacob did so, and fulfilled her week. He gave him Rachel his daughter as wife.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 2:1–9",
+   "appointed_label": null,
+   "excerpt": "Romans 2:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> We know that the judgment of God is according to truth against those who practice such things.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Do you think this, O man who judges those who practice such things, and do the same, that you will escape the judgment of God?</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Or do you despise the riches of his goodness, forbearance, and patience, not knowing that the goodness of God leads you to repentance?</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But according to your hardness and unrepentant heart you are treasuring up for yourself wrath in the day of wrath, revelation, and of the righteous judgment of God,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 9:1–12",
+   "appointed_label": null,
+   "excerpt": "Luke 9:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> He called the twelve together and gave them power and authority over all demons, and to cure diseases.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> He sent them out to preach God’s Kingdom and to heal the sick.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> He said to them, “Take nothing for your journey—no staffs, nor wallet, nor bread, nor money. Don’t have two tunics each.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Into whatever house you enter, stay there, and depart from there.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 39",
+   "appointed_label": null,
+   "excerpt": "Psalm 39:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> I said, “I will watch my ways, so that I don’t sin with my tongue.</p>\n<p class=\"q2\">I will keep my mouth with a bridle while the wicked is before me.”</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> I was mute with silence.</p>\n<p class=\"q2\">I held my peace, even from good.</p>\n<p class=\"q2\">My sorrow was stirred.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> My heart was hot within me.</p>\n<p class=\"q2\">While I meditated, the fire burned.</p>\n<p class=\"q1\">I spoke with my tongue:</p>\n<p class=\"q2\"><sup class=\"v\">4</sup> “LORD, show me my end,</p>\n<p class=\"q2\">what is the measure of my days.</p>\n<p class=\"q2\">Let me know how frail I am.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 6:25–27",
+   "appointed_label": null,
+   "excerpt": "Proverbs 6:27",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">27</sup> Can a man scoop fire into his lap,</p>\n<p class=\"q2\">and his clothes not be burned?</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,137 @@
+{
+ "date": "2027-06-26",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 39,
+ "title": "Saturday in the week of After Pentecost 4",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 5 — Wheat and Tares",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 44:6–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 74:1–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "James 3:13–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 92",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 25:1–2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 44:6–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 139:1–12, 23–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "James 3:13–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Colossians 1:15–20",
+   "label": "Song of Christ (Colossians)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 13:24–30, 36–43",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 44:6–8",
+   "appointed_label": null,
+   "excerpt": "Isaiah 44:6–8",
+   "verse_count": 3,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> This is what the LORD, the King of Israel,</p>\n<p class=\"q2\">and his Redeemer, the LORD of Armies, says:</p>\n<p class=\"q1\">“I am the first, and I am the last;</p>\n<p class=\"q2\">and besides me there is no God.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Who is like me?</p>\n<p class=\"q2\">Who will call,</p>\n<p class=\"q2\">and will declare it,</p>\n<p class=\"q2\">and set it in order for me,</p>\n<p class=\"q2\">since I established the ancient people?</p>\n<p class=\"q1\">Let them declare the things that are coming,</p>\n<p class=\"q2\">and that will happen.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Don’t fear,</p>\n<p class=\"q2\">neither be afraid.</p>\n<p class=\"q1\">Haven’t I declared it to you long ago,</p>\n<p class=\"q2\">and shown it?</p>\n<p class=\"q1\">You are my witnesses.</p>\n<p class=\"q2\">Is there a God besides me?</p>\n<p class=\"q1\">Indeed, there is not.</p>\n<p class=\"q2\">I don’t know any other Rock.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "James 3:13–18",
+   "appointed_label": null,
+   "excerpt": "James 3:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Who is wise and understanding among you? Let him show by his good conduct that his deeds are done in gentleness of wisdom.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But if you have bitter jealousy and selfish ambition in your heart, don’t boast and don’t lie against the truth.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> This wisdom is not that which comes down from above, but is earthly, sensual, and demonic.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> For where jealousy and selfish ambition are, there is confusion and every evil deed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 13:24–30, 36–43",
+   "appointed_label": null,
+   "excerpt": "Matthew 13:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> The servants of the householder came and said to him, ‘Sir, didn’t you sow good seed in your field? Where did these darnel weeds come from?’</p>\n<p class=\"p\"><sup class=\"v\">28</sup> “He said to them, ‘An enemy has done this.’</p>\n<p class=\"p\">“The servants asked him, ‘Do you want us to go and gather them up?’</p>\n<p class=\"p\"><sup class=\"v\">29</sup> “But he said, ‘No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Let both grow together until the harvest, and in the harvest time I will tell the reapers, “First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.”’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 74:1–11",
+   "appointed_label": null,
+   "excerpt": "Psalm 74:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q2\"><sup class=\"v\">7</sup> They have burned your sanctuary to the ground.</p>\n<p class=\"q2\">They have profaned the dwelling place of your Name.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> They said in their heart, “We will crush them completely.”</p>\n<p class=\"q2\">They have burned up all the places in the land where God was worshiped.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> We see no miraculous signs.</p>\n<p class=\"q2\">There is no longer any prophet,</p>\n<p class=\"q2\">neither is there among us anyone who knows how long.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> How long, God, shall the adversary reproach?</p>\n<p class=\"q2\">Shall the enemy blaspheme your name forever?</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 25:1–2",
+   "appointed_label": null,
+   "excerpt": "Proverbs 25:2",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> It is the glory of God to conceal a thing,</p>\n<p class=\"q2\">but the glory of kings is to search out a matter.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

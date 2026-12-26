@@ -1,0 +1,118 @@
+{
+ "date": "2027-12-12",
+ "weekday": "Sunday",
+ "year": 2,
+ "week": 12,
+ "title": "Advent III — A Witness to the Light",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 61:1–4, 8–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 126",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "1 John 1:5–2:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 1:6–8, 19–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Matthew 11:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 134",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 61:1–4, 8–11",
+   "appointed_label": null,
+   "excerpt": "Isaiah 61:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> The Lord GOD’s Spirit is on me,</p>\n<p class=\"q2\">because the LORD has anointed me to preach good news to the humble.</p>\n<p class=\"q1\">He has sent me to bind up the broken hearted,</p>\n<p class=\"q2\">to proclaim liberty to the captives</p>\n<p class=\"q2\">and release to those who are bound,</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> to proclaim the year of the LORD’s favor</p>\n<p class=\"q2\">and the day of vengeance of our God,</p>\n<p class=\"q2\">to comfort all who mourn,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> to provide for those who mourn in Zion,</p>\n<p class=\"q2\">to give to them a garland for ashes,</p>\n<p class=\"q2\">the oil of joy for mourning,</p>\n<p class=\"q2\">the garment of praise for the spirit of heaviness,</p>\n<p class=\"q1\">that they may be called trees of righteousness,</p>\n<p class=\"q2\">the planting of the LORD,</p>\n<p class=\"q2\">that he may be glorified.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> They will rebuild the old ruins.</p>\n<p class=\"q2\">They will raise up the former devastated places.</p>\n<p class=\"q1\">They will repair the ruined cities</p>\n<p class=\"q2\">that have been devastated for many generations.</p>",
+   "notes": [],
+   "gloss": "the Spirit upon me; the ancient ruins rebuilt"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "1 John 1:5–2:2",
+   "appointed_label": null,
+   "excerpt": "1 John 1:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> This is the message which we have heard from him and announce to you, that God is light, and in him is no darkness at all.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> If we say that we have fellowship with him and walk in the darkness, we lie and don’t tell the truth.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> But if we walk in the light as he is in the light, we have fellowship with one another, and the blood of Jesus Christ his Son cleanses us from all sin.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> If we say that we have no sin, we deceive ourselves, and the truth is not in us.</p>",
+   "notes": [],
+   "gloss": "God is light; an advocate with the Father"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 1:6–8, 19–28",
+   "appointed_label": null,
+   "excerpt": "John 1:6–8",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> There came a man sent from God, whose name was John.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> The same came as a witness, that he might testify about the light, that all might believe through him.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He was not the light, but was sent that he might testify about the light.</p>",
+   "notes": [],
+   "gloss": "John, a witness to the light"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 126",
+   "appointed_label": null,
+   "excerpt": "Psalm 126:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> When the LORD brought back those who returned to Zion,</p>\n<p class=\"q2\">we were like those who dream.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Then our mouth was filled with laughter,</p>\n<p class=\"q2\">and our tongue with singing.</p>\n<p class=\"q1\">Then they said among the nations,</p>\n<p class=\"q2\">“The LORD has done great things for them.”</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> The LORD has done great things for us,</p>\n<p class=\"q2\">and we are glad.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Restore our fortunes again, LORD,</p>\n<p class=\"q2\">like the streams in the Negev.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": "when the LORD restored the fortunes of Zion"
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

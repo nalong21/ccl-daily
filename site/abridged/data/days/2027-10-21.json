@@ -1,0 +1,150 @@
+{
+ "date": "2027-10-21",
+ "weekday": "Thursday",
+ "year": 2,
+ "week": 4,
+ "title": "Thursday in the week of Blind Bartimaeus",
+ "feast": null,
+ "orientation": "Preparing for The Widow's Offering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 23:10–24:4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 23; 24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 5:15–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Peter 1:7–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 103:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:31–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 1:14–2:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 37:25–33",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Jude 5–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Luke 21:1–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 73:1–9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:31–35",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 23:10–24:4",
+   "appointed_label": null,
+   "excerpt": "Genesis 24:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Abraham was old, and well advanced in age. The LORD had blessed Abraham in all things.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Abraham said to his servant, the elder of his house, who ruled over all that he had, “Please put your hand under my thigh.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> I will make you swear by the LORD, the God of heaven and the God of the earth, that you shall not take a wife for my son of the daughters of the Canaanites, among whom I live.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But you shall go to my country, and to my relatives, and take a wife for my son Isaac.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Jude 5–16",
+   "appointed_label": null,
+   "excerpt": "Jude 5:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> Now I desire to remind you, though you already know this, that the Lord, having saved a people out of the land of Egypt, afterward destroyed those who didn’t believe.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Angels who didn’t keep their first domain, but deserted their own dwelling place, he has kept in everlasting bonds under darkness for the judgment of the great day.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Even as Sodom and Gomorrah and the cities around them, having in the same way as these given themselves over to sexual immorality and gone after strange flesh, are shown as an example, suffering the punishment of eternal fire.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Yet in the same way, these also in their dreaming defile the flesh, despise authority, and slander celestial beings.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> But Michael, the archangel, when contending with the devil and arguing about the body of Moses, dared not bring against him an abusive condemnation, but said, “May the Lord rebuke you!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 5:15–26",
+   "appointed_label": null,
+   "excerpt": "Luke 5:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> But he withdrew himself into the desert and prayed.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> On one of those days, he was teaching; and there were Pharisees and teachers of the law sitting by who had come out of every village of Galilee, Judea, and Jerusalem. The power of the Lord was with him to heal them.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Behold, men brought a paralyzed man on a cot, and they sought to bring him in to lay before Jesus.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Not finding a way to bring him in because of the multitude, they went up to the housetop and let him down through the tiles with his cot into the middle before Jesus.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 23; 24",
+   "appointed_label": null,
+   "excerpt": "Psalm 23:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> The LORD is my shepherd;</p>\n<p class=\"q2\">I shall lack nothing.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> He makes me lie down in green pastures.</p>\n<p class=\"q2\">He leads me beside still waters.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> He restores my soul.</p>\n<p class=\"q2\">He guides me in the paths of righteousness for his name’s sake.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Even though I walk through the valley of the shadow of death,</p>\n<p class=\"q2\">I will fear no evil, for you are with me.</p>\n<p class=\"q1\">Your rod and your staff,</p>\n<p class=\"q2\">they comfort me.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 23; 24); kept Psalm 23 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 3:31–35",
+   "appointed_label": null,
+   "excerpt": "Proverbs 3:33",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">33</sup> The LORD’s curse is in the house of the wicked,</p>\n<p class=\"q2\">but he blesses the habitation of the righteous.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

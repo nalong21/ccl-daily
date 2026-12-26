@@ -1,0 +1,149 @@
+{
+ "date": "2027-07-13",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 42,
+ "title": "Tuesday in the week of After Pentecost 7",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 7 — The Bread in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 28:9–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 84",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 7:29–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Corinthians 10:3–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:6–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Obadiah 15–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 143",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 22:12–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "2 Peter 3:14–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:6–7",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 28:9–25",
+   "appointed_label": null,
+   "excerpt": "Numbers 28:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> and one tenth part of fine flour mixed with oil for a meal offering to every lamb, as a burnt offering of a pleasant aroma, an offering made by fire to the LORD.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Their drink offerings shall be half a hin of wine for a bull, the third part of a hin for the ram, and the fourth part of a hin for a lamb. This is the burnt offering of every month throughout the months of the year.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Also, one male goat for a sin offering to the LORD shall be offered in addition to the continual burnt offering and its drink offering.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> “‘In the first month, on the fourteenth day of the month, is the LORD’s Passover.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> On the fifteenth day of this month shall be a feast. Unleavened bread shall be eaten for seven days.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 22:12–22",
+   "appointed_label": null,
+   "excerpt": "Acts 22:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> came to me, and standing by me said to me, ‘Brother Saul, receive your sight!’ In that very hour I looked up at him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> He said, ‘The God of our fathers has appointed you to know his will, and to see the Righteous One, and to hear a voice from his mouth.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For you will be a witness for him to all men of what you have seen and heard.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Now why do you wait? Arise, be baptized, and wash away your sins, calling on the name of the Lord.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 7:29–43",
+   "appointed_label": null,
+   "excerpt": "Luke 7:29–33",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> When all the people and the tax collectors heard this, they declared God to be just, having been baptized with John’s baptism.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> But the Pharisees and the lawyers rejected the counsel of God, not being baptized by him themselves.</p>\n<p class=\"p\"><sup class=\"v\">31</sup> “To what then should I compare the people of this generation? What are they like?</p>\n<p class=\"p\"><sup class=\"v\">32</sup> They are like children who sit in the marketplace and call to one another, saying, ‘We piped to you, and you didn’t dance. We mourned, and you didn’t weep.’</p>\n<p class=\"p\"><sup class=\"v\">33</sup> For John the Baptizer came neither eating bread nor drinking wine, and you say, ‘He has a demon.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 84",
+   "appointed_label": null,
+   "excerpt": "Psalm 84:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> LORD, God of Armies, hear my prayer.</p>\n<p class=\"q2\">Listen, God of Jacob. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Behold, God our shield,</p>\n<p class=\"q2\">look at the face of your anointed.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> For a day in your courts is better than a thousand.</p>\n<p class=\"q2\">I would rather be a doorkeeper in the house of my God,</p>\n<p class=\"q2\">than to dwell in the tents of wickedness.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> For the LORD God is a sun and a shield.</p>\n<p class=\"q2\">The LORD will give grace and glory.</p>\n<p class=\"q2\">He withholds no good thing from those who walk blamelessly.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 26:6–7",
+   "appointed_label": null,
+   "excerpt": "Proverbs 26:7",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> Like the legs of the lame that hang loose,</p>\n<p class=\"q2\">so is a parable in the mouth of fools.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,149 @@
+{
+ "date": "2027-07-12",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 42,
+ "title": "Monday in the week of After Pentecost 7",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 7 — The Bread in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 27:18–28:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 83:9–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 7:16–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 15:33–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 65",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:3–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Obadiah 8–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 142",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 22:3–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Mark 6:34–38",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 137",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:3–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 27:18–28:8",
+   "appointed_label": null,
+   "excerpt": "Numbers 27:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> The LORD said to Moses, “Take Joshua the son of Nun, a man in whom is the Spirit, and lay your hand on him.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Set him before Eleazar the priest, and before all the congregation; and commission him in their sight.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> You shall give authority to him, that all the congregation of the children of Israel may obey.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> He shall stand before Eleazar the priest, who shall inquire for him by the judgment of the Urim before the LORD. At his word they shall go out, and at his word they shall come in, both he and all the children of Israel with him, even all the congregation.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 22:3–11",
+   "appointed_label": null,
+   "excerpt": "Acts 22:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> I fell to the ground and heard a voice saying to me, ‘Saul, Saul, why are you persecuting me?’</p>\n<p class=\"p\"><sup class=\"v\">8</sup> I answered, ‘Who are you, Lord?’ He said to me, ‘I am Jesus of Nazareth, whom you persecute.’</p>\n<p class=\"p\"><sup class=\"v\">9</sup> “Those who were with me indeed saw the light and were afraid, but they didn’t understand the voice of him who spoke to me.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> I said, ‘What shall I do, Lord?’ The Lord said to me, ‘Arise, and go into Damascus. There you will be told about all things which are appointed for you to do.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 7:16–28",
+   "appointed_label": null,
+   "excerpt": "Luke 7:24–28",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">24</sup> When John’s messengers had departed, he began to tell the multitudes about John, “What did you go out into the wilderness to see? A reed shaken by the wind?</p>\n<p class=\"p\"><sup class=\"v\">25</sup> But what did you go out to see? A man clothed in soft clothing? Behold, those who are gorgeously dressed and live delicately are in kings’ courts.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> But what did you go out to see? A prophet? Yes, I tell you, and much more than a prophet.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> This is he of whom it is written,</p>\n<p class=\"q1\">‘Behold, I send my messenger before your face,</p>\n<p class=\"q2\">who will prepare your way before you.’</p>\n<p class=\"p\"><sup class=\"v\">28</sup> “For I tell you, among those who are born of women there is not a greater prophet than John the Baptizer; yet he who is least in God’s Kingdom is greater than he.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 83:9–18",
+   "appointed_label": null,
+   "excerpt": "Psalm 83:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"q2\"><sup class=\"v\">12</sup> who said, “Let’s take possession of God’s pasture lands.”</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> My God, make them like tumbleweed,</p>\n<p class=\"q2\">like chaff before the wind.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> As the fire that burns the forest,</p>\n<p class=\"q2\">as the flame that sets the mountains on fire,</p>\n<p class=\"q2\"><sup class=\"v\">15</sup> so pursue them with your tempest,</p>\n<p class=\"q2\">and terrify them with your storm.</p>\n<p class=\"q1\"><sup class=\"v\">16</sup> Fill their faces with confusion,</p>\n<p class=\"q2\">that they may seek your name, LORD.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 26:3–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 26:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Answer a fool according to his folly,</p>\n<p class=\"q2\">lest he be wise in his own eyes.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,149 @@
+{
+ "date": "2027-10-29",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 5,
+ "title": "Friday in the week of The Widow's Offering",
+ "feast": null,
+ "orientation": "Preparing for All Saints — Before Abraham Was, I Am",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 25:19–33",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 6:46–7:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 10:30–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 50:12–23",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:25–5:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 3:19–4:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 40:6–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 2:19–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Revelation 1:10–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 62",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:25–5:2",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 25:19–33",
+   "appointed_label": null,
+   "excerpt": "Genesis 25:19–23",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> This is the history of the generations of Isaac, Abraham’s son. Abraham became the father of Isaac.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Isaac was forty years old when he took Rebekah, the daughter of Bethuel the Syrian of Paddan Aram, the sister of Laban the Syrian, to be his wife.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Isaac entreated the LORD for his wife, because she was barren. The LORD was entreated by him, and Rebekah his wife conceived.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> The children struggled together within her. She said, “If it is like this, why do I live?” She went to inquire of the LORD.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> The LORD said to her,</p>\n<p class=\"q1\">“Two nations are in your womb.</p>\n<p class=\"q1\">Two peoples will be separated from your body.</p>\n<p class=\"q1\">The one people will be stronger than the other people.</p>\n<p class=\"q1\">The elder will serve the younger.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 2:19–26",
+   "appointed_label": null,
+   "excerpt": "James 2:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> But do you want to know, vain man, that faith apart from works is dead?</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Wasn’t Abraham our father justified by works, in that he offered up Isaac his son on the altar?</p>\n<p class=\"p\"><sup class=\"v\">22</sup> You see that faith worked with his works, and by works faith was perfected.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> So the Scripture was fulfilled which says, “Abraham believed God, and it was accounted to him as righteousness,” and he was called the friend of God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 6:46–7:8",
+   "appointed_label": null,
+   "excerpt": "Luke 7:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> When he heard about Jesus, he sent to him elders of the Jews, asking him to come and save his servant.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> When they came to Jesus, they begged him earnestly, saying, “He is worthy for you to do this for him,</p>\n<p class=\"p\"><sup class=\"v\">5</sup> for he loves our nation, and he built our synagogue for us.”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Jesus went with them. When he was now not far from the house, the centurion sent friends to him, saying to him, “Lord, don’t trouble yourself, for I am not worthy for you to come under my roof.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 31:1–12",
+   "appointed_label": null,
+   "excerpt": "Psalm 31:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Into your hand I commend my spirit.</p>\n<p class=\"q2\">You redeem me, LORD, God of truth.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> I hate those who regard lying vanities,</p>\n<p class=\"q2\">but I trust in the LORD.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> I will be glad and rejoice in your loving kindness,</p>\n<p class=\"q2\">for you have seen my affliction.</p>\n<p class=\"q2\">You have known my soul in adversities.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> You have not shut me up into the hand of the enemy.</p>\n<p class=\"q2\">You have set my feet in a large place.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Have mercy on me, LORD, for I am in distress.</p>\n<p class=\"q2\">My eye, my soul, and my body waste away with grief.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 4:25–5:2",
+   "appointed_label": null,
+   "excerpt": "Proverbs 4:25",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> Let your eyes look straight ahead.</p>\n<p class=\"q2\">Fix your gaze directly before you.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

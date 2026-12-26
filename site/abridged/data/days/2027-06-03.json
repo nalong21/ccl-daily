@@ -1,0 +1,149 @@
+{
+ "date": "2027-06-03",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 36,
+ "title": "Thursday in the week of After Pentecost 1",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 2 — Do Not Fear",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 13:21–14:4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 57",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 18:40–19:15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 12:2–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 62",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:12–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Joel 2:28–3:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 118:20–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 14:8–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Peter 2:19–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 147",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 23:12–13",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 13:21–14:4",
+   "appointed_label": null,
+   "excerpt": "Numbers 14:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> All the congregation lifted up their voice, and cried; and the people wept that night.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> All the children of Israel murmured against Moses and against Aaron. The whole congregation said to them, “We wish that we had died in the land of Egypt, or that we had died in this wilderness!</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Why does the LORD bring us to this land, to fall by the sword? Our wives and our little ones will be captured or killed! Wouldn’t it be better for us to return into Egypt?”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> They said to one another, “Let’s choose a leader, and let’s return into Egypt.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 14:8–17",
+   "appointed_label": null,
+   "excerpt": "Acts 14:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> They called Barnabas “Jupiter”, and Paul “Mercury”, because he was the chief speaker.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> The priest of Jupiter, whose temple was in front of their city, brought oxen and garlands to the gates, and would have made a sacrifice along with the multitudes.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But when the apostles, Barnabas and Paul, heard of it, they tore their clothes and sprang into the multitude, crying out,</p>\n<p class=\"p\"><sup class=\"v\">15</sup> “Men, why are you doing these things? We also are men of the same nature as you, and bring you good news, that you should turn from these vain things to the living God, who made the sky, the earth, the sea, and all that is in them;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 18:40–19:15",
+   "appointed_label": null,
+   "excerpt": "John 19:5–9",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> Jesus therefore came out, wearing the crown of thorns and the purple garment. Pilate said to them, “Behold, the man!”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> When therefore the chief priests and the officers saw him, they shouted, saying, “Crucify! Crucify!”</p>\n<p class=\"p\">Pilate said to them, “Take him yourselves and crucify him, for I find no basis for a charge against him.”</p>\n<p class=\"p\"><sup class=\"v\">7</sup> The Jews answered him, “We have a law, and by our law he ought to die, because he made himself the Son of God.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> When therefore Pilate heard this saying, he was more afraid.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> He entered into the Praetorium again, and said to Jesus, “Where are you from?” But Jesus gave him no answer.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 57",
+   "appointed_label": null,
+   "excerpt": "Psalm 57:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Be merciful to me, God, be merciful to me,</p>\n<p class=\"q2\">for my soul takes refuge in you.</p>\n<p class=\"q1\">Yes, in the shadow of your wings, I will take refuge,</p>\n<p class=\"q2\">until disaster has passed.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> I cry out to God Most High,</p>\n<p class=\"q1\">to God who accomplishes my requests for me.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> He will send from heaven, and save me,</p>\n<p class=\"q2\">he rebukes the one who is pursuing me. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\">God will send out his loving kindness and his truth.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> My soul is among lions.</p>\n<p class=\"q2\">I lie among those who are set on fire,</p>\n<p class=\"q2\">even the sons of men, whose teeth are spears and arrows,</p>\n<p class=\"q2\">and their tongue a sharp sword.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 23:12–13",
+   "appointed_label": null,
+   "excerpt": "Proverbs 23:13",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> Don’t withhold correction from a child.</p>\n<p class=\"q2\">If you punish him with the rod, he will not die.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

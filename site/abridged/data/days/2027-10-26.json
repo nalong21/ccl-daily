@@ -1,0 +1,149 @@
+{
+ "date": "2027-10-26",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 5,
+ "title": "Tuesday in the week of The Widow's Offering",
+ "feast": null,
+ "orientation": "Reflecting on The Widow's Offering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 24:34–49",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 6:12–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 20:45–47",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 16",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:13–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 2:26–37",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 38:12–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "James 1:13–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Acts 7:2–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:13–16",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 24:34–49",
+   "appointed_label": null,
+   "excerpt": "Genesis 24:39–42",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> I asked my master, ‘What if the woman will not follow me?’</p>\n<p class=\"p\"><sup class=\"v\">40</sup> He said to me, ‘The LORD, before whom I walk, will send his angel with you, and prosper your way. You shall take a wife for my son from my relatives, and of my father’s house.</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Then you will be clear from my oath, when you come to my relatives. If they don’t give her to you, you shall be clear from my oath.’</p>\n<p class=\"p\"><sup class=\"v\">42</sup> I came today to the spring, and said, ‘The LORD, the God of my master Abraham, if now you do prosper my way which I go—</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "James 1:13–25",
+   "appointed_label": null,
+   "excerpt": "James 1:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Let no man say when he is tempted, “I am tempted by God,” for God can’t be tempted by evil, and he himself tempts no one.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> But each one is tempted when he is drawn away by his own lust and enticed.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Then the lust, when it has conceived, bears sin. The sin, when it is full grown, produces death.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Don’t be deceived, my beloved brothers.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 6:12–23",
+   "appointed_label": null,
+   "excerpt": "Luke 6:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> He came down with them and stood on a level place, with a crowd of his disciples and a great number of the people from all Judea and Jerusalem and the sea coast of Tyre and Sidon, who came to hear him and to be healed of their diseases,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> as well as those who were troubled by unclean spirits; and they were being healed.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> All the multitude sought to touch him, for power came out of him and healed them all.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> He lifted up his eyes to his disciples, and said:</p>\n<p class=\"q1\">“Blessed are you who are poor,</p>\n<p class=\"q2\">for God’s Kingdom is yours.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 30",
+   "appointed_label": null,
+   "excerpt": "Psalm 30:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> I will extol you, LORD, for you have raised me up,</p>\n<p class=\"q2\">and have not made my foes to rejoice over me.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> LORD my God, I cried to you,</p>\n<p class=\"q2\">and you have healed me.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> LORD, you have brought up my soul from Sheol.</p>\n<p class=\"q2\">You have kept me alive, that I should not go down to the pit.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Sing praise to the LORD, you saints of his.</p>\n<p class=\"q2\">Give thanks to his holy name.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 4:13–16",
+   "appointed_label": null,
+   "excerpt": "Proverbs 4:16",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> For they don’t sleep unless they do evil.</p>\n<p class=\"q2\">Their sleep is taken away, unless they make someone fall.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

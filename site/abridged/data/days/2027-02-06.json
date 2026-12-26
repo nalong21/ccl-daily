@@ -1,0 +1,139 @@
+{
+ "date": "2027-02-06",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 19,
+ "title": "Saturday in the week of Second Sunday before Lent",
+ "feast": null,
+ "orientation": "Preparing for First Sunday before Lent — God Will Provide the Lamb",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 22:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 104:18–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 11:17–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:19–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Genesis 22:1–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 130",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 11:17–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "1 Peter 2:21–25",
+   "label": "Song of the Servant (1 Peter)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 1:29",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 22:1–14",
+   "appointed_label": null,
+   "excerpt": "Genesis 22:8–12",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Abraham said, “God will provide himself the lamb for a burnt offering, my son.” So they both went together.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> They came to the place which God had told him of. Abraham built the altar there, and laid the wood in order, bound Isaac his son, and laid him on the altar, on the wood.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Abraham stretched out his hand, and took the knife to kill his son.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The LORD’s angel called to him out of the sky, and said, “Abraham, Abraham!”</p>\n<p class=\"p\">He said, “Here I am.”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> He said, “Don’t lay your hand on the boy or do anything to him. For now I know that you fear God, since you have not withheld your son, your only son, from me.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 11:17–19",
+   "appointed_label": null,
+   "excerpt": "Hebrews 11:17–19",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> By faith, Abraham, being tested, offered up Isaac. Yes, he who had gladly received the promises was offering up his only born son,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> to whom it was said, “Your offspring will be accounted as from Isaac,”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> concluding that God is able to raise up even from the dead. Figuratively speaking, he also did receive him back from the dead.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 1:29",
+   "appointed_label": null,
+   "excerpt": "John 1:29",
+   "verse_count": 1,
+   "html": "<p class=\"p\"><sup class=\"v\">29</sup> The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!</p>",
+   "notes": [
+    "appointed reading is shorter than 2 verses; kept the whole appointed reading"
+   ],
+   "gloss": "behold, the Lamb of God"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 104:18–35",
+   "appointed_label": null,
+   "excerpt": "Psalm 104:30–34",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">30</sup> You send out your Spirit and they are created.</p>\n<p class=\"q2\">You renew the face of the ground.</p>\n<p class=\"q1\"><sup class=\"v\">31</sup> Let the LORD’s glory endure forever.</p>\n<p class=\"q2\">Let the LORD rejoice in his works.</p>\n<p class=\"q1\"><sup class=\"v\">32</sup> He looks at the earth, and it trembles.</p>\n<p class=\"q2\">He touches the mountains, and they smoke.</p>\n<p class=\"q1\"><sup class=\"v\">33</sup> I will sing to the LORD as long as I live.</p>\n<p class=\"q2\">I will sing praise to my God while I have any being.</p>\n<p class=\"q1\"><sup class=\"v\">34</sup> Let my meditation be sweet to him.</p>\n<p class=\"q2\">I will rejoice in the LORD.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 14:19–21",
+   "appointed_label": null,
+   "excerpt": "Proverbs 14:19",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> The evil bow down before the good,</p>\n<p class=\"q2\">and the wicked at the gates of the righteous.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

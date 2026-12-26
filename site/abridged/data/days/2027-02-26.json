@@ -1,0 +1,144 @@
+{
+ "date": "2027-02-26",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 22,
+ "title": "Friday in the week of Lent 2",
+ "feast": null,
+ "orientation": "Preparing for Lent 3 — The Fire Never Out: Holy Insufficiency",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 10:3–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 117; 118:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 23:25–36",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 4:27–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 9",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:27–29",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 56:3–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 83:9–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 9:19–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Psalm 51 (Lent Fridays)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 15:27–29",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 10:3–18",
+   "appointed_label": null,
+   "excerpt": "Leviticus 10:11–15",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> You are to teach the children of Israel all the statutes which the LORD has spoken to them by Moses.”</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Moses spoke to Aaron, and to Eleazar and to Ithamar, his sons who were left, “Take the meal offering that remains of the offerings of the LORD made by fire, and eat it without yeast beside the altar; for it is most holy;</p>\n<p class=\"p\"><sup class=\"v\">13</sup> and you shall eat it in a holy place, because it is your portion, and your sons’ portion, of the offerings of the LORD made by fire; for so I am commanded.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> The waved breast and the heaved thigh you shall eat in a clean place, you, and your sons, and your daughters with you: for they are given as your portion, and your sons’ portion, out of the sacrifices of the peace offerings of the children of Israel.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> They shall bring the heaved thigh and the waved breast with the offerings made by fire of the fat, to wave it for a wave offering before the LORD. It shall be yours, and your sons’ with you, as a portion forever, as the LORD has commanded.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 9:19–26",
+   "appointed_label": null,
+   "excerpt": "Romans 9:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> You will say then to me, “Why does he still find fault? For who withstands his will?”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> But indeed, O man, who are you to reply against God? Will the thing formed ask him who formed it, “Why did you make me like this?”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Or hasn’t the potter a right over the clay, from the same lump to make one part a vessel for honor, and another for dishonor?</p>\n<p class=\"p\"><sup class=\"v\">22</sup> What if God, willing to show his wrath and to make his power known, endured with much patience vessels of wrath prepared for destruction,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 23:25–36",
+   "appointed_label": null,
+   "excerpt": "Matthew 23:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> “Woe to you, scribes and Pharisees, hypocrites! For you clean the outside of the cup and of the platter, but within they are full of extortion and unrighteousness.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> You blind Pharisee, first clean the inside of the cup and of the platter, that its outside may become clean also.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> “Woe to you, scribes and Pharisees, hypocrites! For you are like whitened tombs, which outwardly appear beautiful, but inwardly are full of dead men’s bones and of all uncleanness.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Even so you also outwardly appear righteous to men, but inwardly you are full of hypocrisy and iniquity.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 117; 118:1–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 117:1–2",
+   "verse_count": 2,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise the LORD, all you nations!</p>\n<p class=\"q2\">Extol him, all you peoples!</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> For his loving kindness is great toward us.</p>\n<p class=\"q2\">The LORD’s faithfulness endures forever.</p>\n<p class=\"q1\">Praise the LORD!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 117; 118:1–13); kept Psalm 117 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 15:27–29",
+   "appointed_label": null,
+   "excerpt": "Proverbs 15:29",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">29</sup> The LORD is far from the wicked,</p>\n<p class=\"q2\">but he hears the prayer of the righteous.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

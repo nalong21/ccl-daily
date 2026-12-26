@@ -1,0 +1,137 @@
+{
+ "date": "2027-09-11",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 50,
+ "title": "Saturday in the week of Elul 2",
+ "feast": null,
+ "orientation": "Preparing for Elul 3 — The Song of the Vineyard",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 5:1–7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 138",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "James 5:1–6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 80",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:29–31",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 5:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 80:7–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "James 5:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 26:1–9",
+   "label": "Second Song of Isaiah (Quaerite Dominum)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 21:33–46",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 5:1–7",
+   "appointed_label": null,
+   "excerpt": "Isaiah 5:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Let me sing for my well beloved a song of my beloved about his vineyard.</p>\n<p class=\"q2\">My beloved had a vineyard on a very fruitful hill.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> He dug it up,</p>\n<p class=\"q2\">gathered out its stones,</p>\n<p class=\"q2\">planted it with the choicest vine,</p>\n<p class=\"q2\">built a tower in the middle of it,</p>\n<p class=\"q2\">and also cut out a wine press in it.</p>\n<p class=\"q1\">He looked for it to yield grapes,</p>\n<p class=\"q2\">but it yielded wild grapes.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> “Now, inhabitants of Jerusalem and men of Judah,</p>\n<p class=\"q2\">please judge between me and my vineyard.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> What could have been done more to my vineyard, that I have not done in it?</p>\n<p class=\"q2\">Why, when I looked for it to yield grapes, did it yield wild grapes?</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Now I will tell you what I will do to my vineyard.</p>\n<p class=\"q2\">I will take away its hedge, and it will be eaten up.</p>\n<p class=\"q2\">I will break down its wall, and it will be trampled down.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "James 5:1–6",
+   "appointed_label": null,
+   "excerpt": "James 5:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Come now, you rich, weep and howl for your miseries that are coming on you.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Your riches are corrupted and your garments are moth-eaten.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Your gold and your silver are corroded, and their corrosion will be for a testimony against you and will eat your flesh like fire. You have laid up your treasure in the last days.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Behold, the wages of the laborers who mowed your fields, which you have kept back by fraud, cry out; and the cries of those who reaped have entered into the ears of the Lord of Armies.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 21:33–46",
+   "appointed_label": null,
+   "excerpt": "Matthew 21:39–43",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> So they took him and threw him out of the vineyard, then killed him.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> When therefore the lord of the vineyard comes, what will he do to those farmers?”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> They told him, “He will miserably destroy those miserable men, and will lease out the vineyard to other farmers who will give him the fruit in its season.”</p>\n<p class=\"p\"><sup class=\"v\">42</sup> Jesus said to them, “Did you never read in the Scriptures,</p>\n<p class=\"q1\">‘The stone which the builders rejected</p>\n<p class=\"q2\">was made the head of the corner.</p>\n<p class=\"q1\">This was from the Lord.</p>\n<p class=\"q2\">It is marvelous in our eyes’?</p>\n<p class=\"p\"><sup class=\"v\">43</sup> “Therefore I tell you, God’s Kingdom will be taken away from you and will be given to a nation producing its fruit.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 138",
+   "appointed_label": null,
+   "excerpt": "Psalm 138:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> In the day that I called, you answered me.</p>\n<p class=\"q2\">You encouraged me with strength in my soul.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> All the kings of the earth will give you thanks, LORD,</p>\n<p class=\"q2\">for they have heard the words of your mouth.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Yes, they will sing of the ways of the LORD,</p>\n<p class=\"q2\">for the LORD’s glory is great!</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> For though the LORD is high, yet he looks after the lowly;</p>\n<p class=\"q2\">but he knows the proud from afar.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 30:29–31",
+   "appointed_label": null,
+   "excerpt": "Proverbs 30:31",
+   "verse_count": 1,
+   "html": "<p class=\"q2\"><sup class=\"v\">31</sup> the greyhound;</p>\n<p class=\"q2\">the male goat;</p>\n<p class=\"q2\">and the king against whom there is no rising up.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

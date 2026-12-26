@@ -1,0 +1,137 @@
+{
+ "date": "2027-12-04",
+ "weekday": "Saturday",
+ "year": 2,
+ "week": 10,
+ "title": "Saturday in the week of Advent I",
+ "feast": null,
+ "orientation": "Preparing for Advent II — Comfort in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 40:1–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 59:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "2 Peter 3:8–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 102:10–18",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 9:6–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 40:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 85:1–2, 8–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "2 Peter 3:8–15a",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Mark 1:1–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 40:1–11",
+   "appointed_label": null,
+   "excerpt": "Isaiah 40:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> “Comfort, comfort my people,” says your God.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “Speak comfortably to Jerusalem, and call out to her that her warfare is accomplished, that her iniquity is pardoned, that she has received of the LORD’s hand double for all her sins.”</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> The voice of one who calls out,</p>\n<p class=\"q2\">“Prepare the way of the LORD in the wilderness!</p>\n<p class=\"q2\">Make a level highway in the desert for our God.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Every valley shall be exalted,</p>\n<p class=\"q2\">and every mountain and hill shall be made low.</p>\n<p class=\"q2\">The uneven shall be made level,</p>\n<p class=\"q2\">and the rough places a plain.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> The LORD’s glory shall be revealed,</p>\n<p class=\"q2\">and all flesh shall see it together;</p>\n<p class=\"q2\">for the mouth of the LORD has spoken it.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "2 Peter 3:8–15",
+   "appointed_label": null,
+   "excerpt": "2 Peter 3:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> But don’t forget this one thing, beloved, that one day is with the Lord as a thousand years, and a thousand years as one day.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> The Lord is not slow concerning his promise, as some count slowness; but he is patient with us, not wishing that anyone should perish, but that all should come to repentance.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> But the day of the Lord will come as a thief in the night, in which the heavens will pass away with a great noise, and the elements will be dissolved with fervent heat; and the earth and the works that are in it will be burned up.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Therefore, since all these things will be destroyed like this, what kind of people ought you to be in holy living and godliness,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Mark 1:1–8",
+   "appointed_label": null,
+   "excerpt": "Mark 1:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">3</sup> the voice of one crying in the wilderness,</p>\n<p class=\"q2\">‘Make ready the way of the Lord!</p>\n<p class=\"q2\">Make his paths straight!’”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> John came baptizing in the wilderness and preaching the baptism of repentance for forgiveness of sins.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> All the country of Judea and all those of Jerusalem went out to him. They were baptized by him in the Jordan river, confessing their sins.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> John was clothed with camel’s hair and a leather belt around his waist. He ate locusts and wild honey.</p>",
+   "notes": [],
+   "gloss": "John, quoting Isaiah 40"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 59:1–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 59:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> But you, LORD, laugh at them.</p>\n<p class=\"q2\">You scoff at all the nations.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Oh, my Strength, I watch for you,</p>\n<p class=\"q2\">for God is my high tower.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> My God will go before me with his loving kindness.</p>\n<p class=\"q2\">God will let me look at my enemies in triumph.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Don’t kill them, or my people may forget.</p>\n<p class=\"q2\">Scatter them by your power, and bring them down, Lord our shield.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 9:6–9",
+   "appointed_label": null,
+   "excerpt": "Proverbs 9:9",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Instruct a wise person, and he will be still wiser.</p>\n<p class=\"q2\">Teach a righteous person, and he will increase in learning.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

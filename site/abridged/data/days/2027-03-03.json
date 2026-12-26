@@ -1,0 +1,144 @@
+{
+ "date": "2027-03-03",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 23,
+ "title": "Wednesday in the week of Lent 3",
+ "feast": null,
+ "orientation": "Preparing for Lent 4 — The Blood Is the Life: Once for All",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 11:20–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 124; 125",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 24:25–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 9:11–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 22:21–31",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:6–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 58:4–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 86:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 10:12–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 112",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:6–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 11:20–38",
+   "appointed_label": null,
+   "excerpt": "Leviticus 11:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> “‘All flying insects that walk on all fours are an abomination to you.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Yet you may eat these: of all winged creeping things that go on all fours, which have long, jointed legs for hopping on the earth.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Even of these you may eat: any kind of locust, any kind of katydid, any kind of cricket, and any kind of grasshopper.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> But all winged creeping things which have four feet are an abomination to you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 10:12–19",
+   "appointed_label": null,
+   "excerpt": "Romans 10:12–16",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> For there is no distinction between Jew and Greek; for the same Lord is Lord of all, and is rich to all who call on him.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> For, “Whoever will call on the name of the Lord will be saved.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> How then will they call on him in whom they have not believed? How will they believe in him whom they have not heard? How will they hear without a preacher?</p>\n<p class=\"p\"><sup class=\"v\">15</sup> And how will they preach unless they are sent? As it is written:</p>\n<p class=\"q1\">“How beautiful are the feet of those who preach the Good News of peace,</p>\n<p class=\"q2\">who bring glad tidings of good things!”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> But they didn’t all listen to the glad news. For Isaiah says, “Lord, who has believed our report?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 24:25–35",
+   "appointed_label": null,
+   "excerpt": "Matthew 24:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> “Behold, I have told you beforehand.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> “If therefore they tell you, ‘Behold, he is in the wilderness,’ don’t go out; or ‘Behold, he is in the inner rooms,’ don’t believe it.</p>\n<p class=\"p\"><sup class=\"v\">27</sup> For as the lightning flashes from the east, and is seen even to the west, so will the coming of the Son of Man be.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> For wherever the carcass is, that is where the vultures gather together.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 124; 125",
+   "appointed_label": null,
+   "excerpt": "Psalm 124:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> If it had not been the LORD who was on our side,</p>\n<p class=\"q2\">let Israel now say,</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> if it had not been the LORD who was on our side,</p>\n<p class=\"q2\">when men rose up against us,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> then they would have swallowed us up alive,</p>\n<p class=\"q2\">when their wrath was kindled against us,</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> then the waters would have overwhelmed us,</p>\n<p class=\"q2\">the stream would have gone over our soul.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 124; 125); kept Psalm 124 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:6–8",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:7",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> When a man’s ways please the LORD,</p>\n<p class=\"q2\">he makes even his enemies to be at peace with him.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

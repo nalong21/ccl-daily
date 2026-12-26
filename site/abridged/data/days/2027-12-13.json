@@ -1,0 +1,143 @@
+{
+ "date": "2027-12-13",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 12,
+ "title": "Monday in the week of Advent III",
+ "feast": null,
+ "orientation": "Reflecting on Advent III — A Witness to the Light",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 39:8–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 66",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 14:12–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 Peter 3:18–19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:12–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 14:17–15:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 59:6–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 10:16–11:6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 10:12–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 39:8–23",
+   "appointed_label": null,
+   "excerpt": "Genesis 39:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> Joseph’s master took him, and put him into the prison, the place where the king’s prisoners were bound, and he was there in custody.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> But the LORD was with Joseph, and showed kindness to him, and gave him favor in the sight of the keeper of the prison.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> The keeper of the prison committed to Joseph’s hand all the prisoners who were in the prison. Whatever they did there, he was responsible for it.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> The keeper of the prison didn’t look after anything that was under his hand, because the LORD was with him; and that which he did, the LORD made it prosper.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 10:16–11:6",
+   "appointed_label": null,
+   "excerpt": "Romans 11:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> I ask then, did God reject his people? May it never be! For I also am an Israelite, a descendant of Abraham, of the tribe of Benjamin.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> God didn’t reject his people, whom he foreknew. Or don’t you know what the Scripture says about Elijah? How he pleads with God against Israel:</p>\n<p class=\"p\"><sup class=\"v\">3</sup> “Lord, they have killed your prophets. They have broken down your altars. I am left alone, and they seek my life.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But how does God answer him? “I have reserved for myself seven thousand men who have not bowed the knee to Baal.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 14:12–21",
+   "appointed_label": null,
+   "excerpt": "Luke 14:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> He also said to the one who had invited him, “When you make a dinner or a supper, don’t call your friends, nor your brothers, nor your kinsmen, nor rich neighbors, or perhaps they might also return the favor, and pay you back.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> But when you make a feast, ask the poor, the maimed, the lame, or the blind;</p>\n<p class=\"p\"><sup class=\"v\">14</sup> and you will be blessed, because they don’t have the resources to repay you. For you will be repaid in the resurrection of the righteous.”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> When one of those who sat at the table with him heard these things, he said to him, “Blessed is he who will feast in God’s Kingdom!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 66",
+   "appointed_label": null,
+   "excerpt": "Psalm 66:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> Come and hear, all you who fear God.</p>\n<p class=\"q2\">I will declare what he has done for my soul.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> I cried to him with my mouth.</p>\n<p class=\"q2\">He was extolled with my tongue.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> If I cherished sin in my heart,</p>\n<p class=\"q2\">the Lord wouldn’t have listened.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> But most certainly, God has listened.</p>\n<p class=\"q2\">He has heard the voice of my prayer.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 10:12–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 10:14",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> Wise men lay up knowledge,</p>\n<p class=\"q2\">but the mouth of the foolish is near ruin.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,137 @@
+{
+ "date": "2027-10-30",
+ "weekday": "Saturday",
+ "year": 2,
+ "week": 5,
+ "title": "Saturday in the week of The Widow's Offering",
+ "feast": null,
+ "orientation": "Preparing for All Saints — Before Abraham Was, I Am",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 23:1–4, 17–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 31:13–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Revelation 14:1–5, 13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 34:12–22",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 5:3–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Genesis 23:1–4, 17–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 39:4–7, 12–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Revelation 14:1–5, 13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Revelation 19:1–8",
+   "label": "Song of the Great Multitude (Revelation 19)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "John 8:51–59",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 23:1–4, 17–20",
+   "appointed_label": null,
+   "excerpt": "Genesis 23:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> So the field of Ephron, which was in Machpelah, which was before Mamre, the field, the cave which was in it, and all the trees that were in the field, that were in all of its borders, were deeded</p>\n<p class=\"p\"><sup class=\"v\">18</sup> to Abraham for a possession in the presence of the children of Heth, before all who went in at the gate of his city.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> After this, Abraham buried Sarah his wife in the cave of the field of Machpelah before Mamre (that is, Hebron), in the land of Canaan.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> The field, and the cave that is in it, were deeded to Abraham by the children of Heth as a possession for a burial place.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Revelation 14:1–5, 13",
+   "appointed_label": null,
+   "excerpt": "Revelation 14:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> I saw, and behold, the Lamb standing on Mount Zion, and with him a number, one hundred forty-four thousand, having his name and the name of his Father written on their foreheads.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> I heard a sound from heaven like the sound of many waters and like the sound of a great thunder. The sound which I heard was like that of harpists playing on their harps.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> They sing a new song before the throne and before the four living creatures and the elders. No one could learn the song except the one hundred forty-four thousand, those who had been redeemed out of the earth.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> These are those who were not defiled with women, for they are virgins. These are those who follow the Lamb wherever he goes. These were redeemed by Jesus from among men, the first fruits to God and to the Lamb.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "John 8:51–59",
+   "appointed_label": null,
+   "excerpt": "John 8:54–58",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">54</sup> Jesus answered, “If I glorify myself, my glory is nothing. It is my Father who glorifies me, of whom you say that he is our God.</p>\n<p class=\"p\"><sup class=\"v\">55</sup> You have not known him, but I know him. If I said, ‘I don’t know him,’ I would be like you, a liar. But I know him and keep his word.</p>\n<p class=\"p\"><sup class=\"v\">56</sup> Your father Abraham rejoiced to see my day. He saw it and was glad.”</p>\n<p class=\"p\"><sup class=\"v\">57</sup> The Jews therefore said to him, “You are not yet fifty years old! Have you seen Abraham?”</p>\n<p class=\"p\"><sup class=\"v\">58</sup> Jesus said to them, “Most certainly, I tell you, before Abraham came into existence, I AM. ”</p>",
+   "notes": [],
+   "gloss": "your father Abraham rejoiced to see my day… before Abraham was, I am"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 31:13–24",
+   "appointed_label": null,
+   "excerpt": "Psalm 31:19–23",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> Oh how great is your goodness,</p>\n<p class=\"q2\">which you have laid up for those who fear you,</p>\n<p class=\"q2\">which you have worked for those who take refuge in you,</p>\n<p class=\"q2\">before the sons of men!</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> In the shelter of your presence you will hide them from the plotting of man.</p>\n<p class=\"q2\">You will keep them secretly in a dwelling away from the strife of tongues.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> Praise be to the LORD,</p>\n<p class=\"q2\">for he has shown me his marvelous loving kindness in a strong city.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> As for me, I said in my haste, “I am cut off from before your eyes.”</p>\n<p class=\"q2\">Nevertheless you heard the voice of my petitions when I cried to you.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> Oh love the LORD, all you his saints!</p>\n<p class=\"q2\">The LORD preserves the faithful,</p>\n<p class=\"q1\">and fully recompenses him who behaves arrogantly.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 5:3–6",
+   "appointed_label": null,
+   "excerpt": "Proverbs 5:6",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> She gives no thought to the way of life.</p>\n<p class=\"q2\">Her ways are crooked, and she doesn’t know it.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

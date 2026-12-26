@@ -1,0 +1,137 @@
+{
+ "date": "2027-02-09",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 20,
+ "title": "Tuesday in the week of First Sunday before Lent",
+ "feast": null,
+ "orientation": "Reflecting on First Sunday before Lent — God Will Provide the Lamb",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 4:27–5:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 105:23–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 19:25–20:6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 62",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:25–27",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 48:16–49:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 78:17–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 4:16–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 36",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:25–27",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 4:27–5:3",
+   "appointed_label": null,
+   "excerpt": "Leviticus 4:32–35",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> “‘If he brings a lamb as his offering for a sin offering, he shall bring a female without defect.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> He shall lay his hand on the head of the sin offering, and kill it for a sin offering in the place where they kill the burnt offering.</p>\n<p class=\"p\"><sup class=\"v\">34</sup> The priest shall take some of the blood of the sin offering with his finger, and put it on the horns of the altar of burnt offering; and all the rest of its blood he shall pour out at the base of the altar.</p>\n<p class=\"p\"><sup class=\"v\">35</sup> He shall remove all its fat, like the fat of the lamb is removed from the sacrifice of peace offerings. The priest shall burn them on the altar, on the offerings of the LORD made by fire. The priest shall make atonement for him concerning his sin that he has sinned, and he will be forgiven.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 4:16–25",
+   "appointed_label": null,
+   "excerpt": "Romans 4:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> As it is written, “I have made you a father of many nations.” This is in the presence of him whom he believed: God, who gives life to the dead, and calls the things that are not, as though they were.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Against hope, Abraham in hope believed, to the end that he might become a father of many nations, according to that which had been spoken, “So will your offspring be.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Without being weakened in faith, he didn’t consider his own body, already having been worn out, (he being about a hundred years old), and the deadness of Sarah’s womb.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Yet, looking to the promise of God, he didn’t waver through unbelief, but grew strong through faith, giving glory to God,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 19:25–20:6",
+   "appointed_label": null,
+   "excerpt": "Matthew 19:26–30",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">26</sup> Looking at them, Jesus said, “With men this is impossible, but with God all things are possible.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Then Peter answered, “Behold, we have left everything and followed you. What then will we have?”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Jesus said to them, “Most certainly I tell you that you who have followed me, in the regeneration when the Son of Man will sit on the throne of his glory, you also will sit on twelve thrones, judging the twelve tribes of Israel.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Everyone who has left houses, or brothers, or sisters, or father, or mother, or wife, or children, or lands, for my name’s sake, will receive one hundred times, and will inherit eternal life.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> But many will be last who are first, and first who are last.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 105:23–45",
+   "appointed_label": null,
+   "excerpt": "Psalm 105:33–36",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">33</sup> He struck their vines and also their fig trees,</p>\n<p class=\"q2\">and shattered the trees of their country.</p>\n<p class=\"q1\"><sup class=\"v\">34</sup> He spoke, and the locusts came</p>\n<p class=\"q2\">with the grasshoppers, without number.</p>\n<p class=\"q1\"><sup class=\"v\">35</sup> They ate up every plant in their land,</p>\n<p class=\"q2\">and ate up the fruit of their ground.</p>\n<p class=\"q1\"><sup class=\"v\">36</sup> He struck also all the firstborn in their land,</p>\n<p class=\"q2\">the first fruits of all their manhood.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 14:25–27",
+   "appointed_label": null,
+   "excerpt": "Proverbs 14:27",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">27</sup> The fear of the LORD is a fountain of life,</p>\n<p class=\"q2\">turning people from the snares of death.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,150 @@
+{
+ "date": "2027-11-29",
+ "weekday": "Monday",
+ "year": 2,
+ "week": 10,
+ "title": "Monday in the week of Advent I",
+ "feast": null,
+ "orientation": "Reflecting on Advent I — Keep Awake",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 34:18–35:1",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 54; 55:1–7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 11:46–12:3",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "James 1:11–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:23–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 10:11–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 53",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 7:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Revelation 3:2–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:23–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 34:18–35:1",
+   "appointed_label": null,
+   "excerpt": "Genesis 34:18–21",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> Their words pleased Hamor and Shechem, Hamor’s son.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> The young man didn’t wait to do this thing, because he had delight in Jacob’s daughter, and he was honored above all the house of his father.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Hamor and Shechem, his son, came to the gate of their city, and talked with the men of their city, saying,</p>\n<p class=\"p\"><sup class=\"v\">21</sup> “These men are peaceful with us. Therefore let them live in the land and trade in it. For behold, the land is large enough for them. Let’s take their daughters to us for wives, and let’s give them our daughters.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 7:1–12",
+   "appointed_label": null,
+   "excerpt": "Romans 7:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> So then if, while the husband lives, she is joined to another man, she would be called an adulteress. But if the husband dies, she is free from the law, so that she is no adulteress, though she is joined to another man.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Therefore, my brothers, you also were made dead to the law through the body of Christ, that you would be joined to another, to him who was raised from the dead, that we might produce fruit to God.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> For when we were in the flesh, the sinful passions which were through the law worked in our members to bring out fruit to death.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> But now we have been discharged from the law, having died to that in which we were held; so that we serve in newness of the spirit, and not in oldness of the letter.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 11:46–12:3",
+   "appointed_label": null,
+   "excerpt": "Luke 11:46–49",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">46</sup> He said, “Woe to you lawyers also! For you load men with burdens that are difficult to carry, and you yourselves won’t even lift one finger to help carry those burdens.</p>\n<p class=\"p\"><sup class=\"v\">47</sup> Woe to you! For you build the tombs of the prophets, and your fathers killed them.</p>\n<p class=\"p\"><sup class=\"v\">48</sup> So you testify and consent to the works of your fathers. For they killed them, and you build their tombs.</p>\n<p class=\"p\"><sup class=\"v\">49</sup> Therefore also the wisdom of God said, ‘I will send to them prophets and apostles; and some of them they will kill and persecute,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 54; 55:1–7",
+   "appointed_label": null,
+   "excerpt": "Psalm 54:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Save me, God, by your name.</p>\n<p class=\"q2\">Vindicate me in your might.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Hear my prayer, God.</p>\n<p class=\"q2\">Listen to the words of my mouth.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> For strangers have risen up against me.</p>\n<p class=\"q2\">Violent men have sought after my soul.</p>\n<p class=\"q2\">They haven’t set God before them. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Behold, God is my helper.</p>\n<p class=\"q2\">The Lord is the one who sustains my soul.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 54; 55:1–7); kept Psalm 54 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 8:23–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 8:26",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">26</sup> while as yet he had not made the earth, nor the fields,</p>\n<p class=\"q2\">nor the beginning of the dust of the world.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

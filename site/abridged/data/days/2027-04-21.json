@@ -1,0 +1,137 @@
+{
+ "date": "2027-04-21",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 30,
+ "title": "Wednesday in the week of Easter 4",
+ "feast": null,
+ "orientation": "Preparing for Easter 5 — The Way, the Truth, the Life",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 25:44–26:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 22:17–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 6:60–7:8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–12",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:4–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Hosea 2:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 104:10–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 5:40–6:6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": "Psalm 4 (evening)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 20:4–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 25:44–26:2",
+   "appointed_label": null,
+   "excerpt": "Leviticus 25:52–55",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">52</sup> If there remain but a few years to the year of jubilee, then he shall reckon with him; according to his years of service he shall give back the price of his redemption.</p>\n<p class=\"p\"><sup class=\"v\">53</sup> As a servant hired year by year shall he be with him. He shall not rule with harshness over him in your sight.</p>\n<p class=\"p\"><sup class=\"v\">54</sup> If he isn’t redeemed by these means, then he shall be released in the Year of Jubilee: he and his children with him.</p>\n<p class=\"p\"><sup class=\"v\">55</sup> For to me the children of Israel are servants; they are my servants whom I brought out of the land of Egypt. I am the LORD your God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 5:40–6:6",
+   "appointed_label": null,
+   "excerpt": "Acts 6:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> The twelve summoned the multitude of the disciples and said, “It is not appropriate for us to forsake the word of God and serve tables.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Therefore, select from among you, brothers, seven men of good report, full of the Holy Spirit and of wisdom, whom we may appoint over this business.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> But we will continue steadfastly in prayer and in the ministry of the word.”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> These words pleased the whole multitude. They chose Stephen, a man full of faith and of the Holy Spirit, Philip, Prochorus, Nicanor, Timon, Parmenas, and Nicolaus, a proselyte of Antioch,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 6:60–7:8",
+   "appointed_label": null,
+   "excerpt": "John 6:67–70",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">67</sup> Jesus said therefore to the twelve, “You don’t also want to go away, do you?”</p>\n<p class=\"p\"><sup class=\"v\">68</sup> Simon Peter answered him, “Lord, to whom would we go? You have the words of eternal life.</p>\n<p class=\"p\"><sup class=\"v\">69</sup> We have come to believe and know that you are the Christ, the Son of the living God.”</p>\n<p class=\"p\"><sup class=\"v\">70</sup> Jesus answered them, “Didn’t I choose you, the twelve, and one of you is a devil?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 22:17–31",
+   "appointed_label": null,
+   "excerpt": "Psalm 22:19–23",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> But don’t be far off, LORD.</p>\n<p class=\"q2\">You are my help. Hurry to help me!</p>\n<p class=\"q1\"><sup class=\"v\">20</sup> Deliver my soul from the sword,</p>\n<p class=\"q2\">my precious life from the power of the dog.</p>\n<p class=\"q1\"><sup class=\"v\">21</sup> Save me from the lion’s mouth!</p>\n<p class=\"q2\">Yes, you have rescued me from the horns of the wild oxen.</p>\n<p class=\"q1\"><sup class=\"v\">22</sup> I will declare your name to my brothers.</p>\n<p class=\"q2\">Among the assembly, I will praise you.</p>\n<p class=\"q1\"><sup class=\"v\">23</sup> You who fear the LORD, praise him!</p>\n<p class=\"q2\">All you descendants of Jacob, glorify him!</p>\n<p class=\"q2\">Stand in awe of him, all you descendants of Israel!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 20:4–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 20:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Counsel in the heart of man is like deep water,</p>\n<p class=\"q2\">but a man of understanding will draw it out.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

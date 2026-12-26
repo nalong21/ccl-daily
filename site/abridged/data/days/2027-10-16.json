@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-16",
+ "weekday": "Saturday",
+ "year": 2,
+ "week": 3,
+ "title": "Saturday in the week of The Feast of Tabernacles",
+ "feast": null,
+ "orientation": "Preparing for Blind Bartimaeus",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Jeremiah 31:7–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Hebrews 7:23–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:161–168",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:15–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 31:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 119:169–176",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 34:1–8, 19–22",
+   "label": "Alternative"
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Hebrews 7:23–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "1 Chronicles 29:10–13",
+   "label": "Song of Praise (1 Chronicles 29)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Mark 10:46–52",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Jeremiah 31:7–9",
+   "appointed_label": null,
+   "excerpt": "Jeremiah 31:7–9",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> For the LORD says,</p>\n<p class=\"q1\">“Sing with gladness for Jacob,</p>\n<p class=\"q2\">and shout for the chief of the nations.</p>\n<p class=\"q1\">Publish, praise, and say,</p>\n<p class=\"q2\">‘LORD, save your people,</p>\n<p class=\"q2\">the remnant of Israel!’</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Behold, I will bring them from the north country,</p>\n<p class=\"q2\">and gather them from the uttermost parts of the earth,</p>\n<p class=\"q1\">along with the blind and the lame,</p>\n<p class=\"q2\">the woman with child and her who travails with child together.</p>\n<p class=\"q2\">They will return as a great company.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> They will come with weeping.</p>\n<p class=\"q2\">I will lead them with petitions.</p>\n<p class=\"q1\">I will cause them to walk by rivers of waters,</p>\n<p class=\"q2\">in a straight way in which they won’t stumble;</p>\n<p class=\"q1\">for I am a father to Israel.</p>\n<p class=\"q2\">Ephraim is my firstborn.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Hebrews 7:23–28",
+   "appointed_label": null,
+   "excerpt": "Hebrews 7:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> Many, indeed, have been made priests, because they are hindered from continuing by death.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> But he, because he lives forever, has his priesthood unchangeable.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> Therefore he is also able to save to the uttermost those who draw near to God through him, seeing that he lives forever to make intercession for them.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> For such a high priest was fitting for us: holy, guiltless, undefiled, separated from sinners, and made higher than the heavens;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Mark 10:46–52",
+   "appointed_label": null,
+   "excerpt": "Mark 10:46–49",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">46</sup> They came to Jericho. As he went out from Jericho with his disciples and a great multitude, the son of Timaeus, Bartimaeus, a blind beggar, was sitting by the road.</p>\n<p class=\"p\"><sup class=\"v\">47</sup> When he heard that it was Jesus the Nazarene, he began to cry out and say, “Jesus, you son of David, have mercy on me!”</p>\n<p class=\"p\"><sup class=\"v\">48</sup> Many rebuked him, that he should be quiet, but he cried out much more, “You son of David, have mercy on me!”</p>\n<p class=\"p\"><sup class=\"v\">49</sup> Jesus stood still and said, “Call him.”</p>\n<p class=\"p\">They called the blind man, saying to him, “Cheer up! Get up. He is calling you!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 21",
+   "appointed_label": null,
+   "excerpt": "Psalm 21:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> For you make him most blessed forever.</p>\n<p class=\"q2\">You make him glad with joy in your presence.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For the king trusts in the LORD.</p>\n<p class=\"q2\">Through the loving kindness of the Most High, he shall not be moved.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Your hand will find out all of your enemies.</p>\n<p class=\"q2\">Your right hand will find out those who hate you.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> You will make them as a fiery furnace in the time of your anger.</p>\n<p class=\"q2\">The LORD will swallow them up in his wrath.</p>\n<p class=\"q2\">The fire shall devour them.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 3:15–18",
+   "appointed_label": null,
+   "excerpt": "Proverbs 3:18",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> She is a tree of life to those who lay hold of her.</p>\n<p class=\"q2\">Happy is everyone who retains her.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

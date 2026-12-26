@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-20",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 17,
+ "title": "Wednesday in the week of Epiphany 2",
+ "feast": null,
+ "orientation": "Preparing for The Transfiguration",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 36:35–37:16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 89:38–52",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 14:16–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 3",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:3–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 42:8–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 72:12–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Galatians 5:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 25:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:3–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 36:35–37:16",
+   "appointed_label": null,
+   "excerpt": "Exodus 36:35–38",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">35</sup> He made the veil of blue, purple, scarlet, and fine twined linen, with cherubim. He made it the work of a skillful workman.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> He made four pillars of acacia for it, and overlaid them with gold. Their hooks were of gold. He cast four sockets of silver for them.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> He made a screen for the door of the tent, of blue, purple, scarlet, and fine twined linen, the work of an embroiderer;</p>\n<p class=\"p\"><sup class=\"v\">38</sup> and the five pillars of it with their hooks. He overlaid their capitals and their fillets with gold, and their five sockets were of bronze.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Galatians 5:1–12",
+   "appointed_label": null,
+   "excerpt": "Galatians 5:2–6",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> Behold, I, Paul, tell you that if you receive circumcision, Christ will profit you nothing.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Yes, I testify again to every man who receives circumcision that he is a debtor to do the whole law.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> You are alienated from Christ, you who desire to be justified by the law. You have fallen away from grace.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> For we through the Spirit, by faith wait for the hope of righteousness.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> For in Christ Jesus neither circumcision nor uncircumcision amounts to anything, but faith working through love.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 14:16–30",
+   "appointed_label": null,
+   "excerpt": "Matthew 14:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> But immediately Jesus spoke to them, saying, “Cheer up! It is I! Don’t be afraid.”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Peter answered him and said, “Lord, if it is you, command me to come to you on the waters.”</p>\n<p class=\"p\"><sup class=\"v\">29</sup> He said, “Come!”</p>\n<p class=\"p\">Peter stepped down from the boat and walked on the waters to come to Jesus.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> But when he saw that the wind was strong, he was afraid, and beginning to sink, he cried out, saying, “Lord, save me!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 89:38–52",
+   "appointed_label": null,
+   "excerpt": "Psalm 89:49–52",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">49</sup> Lord, where are your former loving kindnesses,</p>\n<p class=\"q2\">which you swore to David in your faithfulness?</p>\n<p class=\"q1\"><sup class=\"v\">50</sup> Remember, Lord, the reproach of your servants,</p>\n<p class=\"q2\">how I bear in my heart the taunts of all the mighty peoples,</p>\n<p class=\"q1\"><sup class=\"v\">51</sup> With which your enemies have mocked, LORD,</p>\n<p class=\"q2\">with which they have mocked the footsteps of your anointed one.</p>\n<p class=\"q1\"><sup class=\"v\">52</sup> Blessed be the LORD forever more.</p>\n<p class=\"q1\">Amen, and Amen.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 13:3–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 13:4",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> The soul of the sluggard desires, and has nothing,</p>\n<p class=\"q2\">but the desire of the diligent shall be fully satisfied.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

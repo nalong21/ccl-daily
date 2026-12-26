@@ -1,0 +1,137 @@
+{
+ "date": "2027-03-17",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 25,
+ "title": "Wednesday in the week of Lent 5",
+ "feast": null,
+ "orientation": "Preparing for Palm / Passion Sunday — Hosanna; the Passion",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 14:32–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 140",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 26:65–27:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 36",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:6–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 63:3–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 89:29–37",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 14:13–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 73:10–18",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:6–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 14:32–45",
+   "appointed_label": null,
+   "excerpt": "Leviticus 14:32–35",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> This is the law for him in whom is the plague of leprosy, who is not able to afford the sacrifice for his cleansing.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> The LORD spoke to Moses and to Aaron, saying,</p>\n<p class=\"p\"><sup class=\"v\">34</sup> “When you have come into the land of Canaan, which I give to you for a possession, and I put a spreading mildew in a house in the land of your possession,</p>\n<p class=\"p\"><sup class=\"v\">35</sup> then he who owns the house shall come and tell the priest, saying, ‘There seems to me to be some sort of plague in the house.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 14:13–23",
+   "appointed_label": null,
+   "excerpt": "Romans 14:14–18",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> I know and am persuaded in the Lord Jesus that nothing is unclean of itself; except that to him who considers anything to be unclean, to him it is unclean.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Yet if because of food your brother is grieved, you walk no longer in love. Don’t destroy with your food him for whom Christ died.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Then don’t let your good be slandered,</p>\n<p class=\"p\"><sup class=\"v\">17</sup> for God’s Kingdom is not eating and drinking, but righteousness, peace, and joy in the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For he who serves Christ in these things is acceptable to God and approved by men.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 26:65–27:2",
+   "appointed_label": null,
+   "excerpt": "Matthew 26:68–71",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">68</sup> saying, “Prophesy to us, you Christ! Who hit you?”</p>\n<p class=\"p\"><sup class=\"v\">69</sup> Now Peter was sitting outside in the court, and a maid came to him, saying, “You were also with Jesus, the Galilean!”</p>\n<p class=\"p\"><sup class=\"v\">70</sup> But he denied it before them all, saying, “I don’t know what you are talking about.”</p>\n<p class=\"p\"><sup class=\"v\">71</sup> When he had gone out onto the porch, someone else saw him and said to those who were there, “This man also was with Jesus of Nazareth.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 140",
+   "appointed_label": null,
+   "excerpt": "Psalm 140:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> LORD, keep me from the hands of the wicked.</p>\n<p class=\"q2\">Preserve me from the violent men who have determined to trip my feet.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> The proud have hidden a snare for me,</p>\n<p class=\"q2\">they have spread the cords of a net by the path.</p>\n<p class=\"q2\">They have set traps for me. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">6</sup> I said to the LORD, “You are my God.”</p>\n<p class=\"q2\">Listen to the cry of my petitions, LORD.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> LORD, the Lord, the strength of my salvation,</p>\n<p class=\"q2\">you have covered my head in the day of battle.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> LORD, don’t grant the desires of the wicked.</p>\n<p class=\"q2\">Don’t let their evil plans succeed, or they will become proud. <i class=\"selah\">Selah.</i></p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:6–8",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:8",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> A bribe is a precious stone in the eyes of him who gives it;</p>\n<p class=\"q2\">wherever he turns, he prospers.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

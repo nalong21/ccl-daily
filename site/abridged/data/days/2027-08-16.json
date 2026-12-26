@@ -1,0 +1,137 @@
+{
+ "date": "2027-08-16",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 47,
+ "title": "Monday in the week of After Pentecost 12",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 12 — Where Two or Three Gather",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 6:20–7:2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 107:22–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 13:34–14:11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 17",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:25–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 1:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 10:1–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 1:10–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 39",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 28:25–26",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 6:20–7:2",
+   "appointed_label": null,
+   "excerpt": "Joshua 6:22–26",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">22</sup> Joshua said to the two men who had spied out the land, “Go into the prostitute’s house, and bring the woman and all that she has out from there, as you swore to her.”</p>\n<p class=\"p\"><sup class=\"v\">23</sup> The young men who were spies went in, and brought out Rahab with her father, her mother, her brothers, and all that she had. They also brought out all of her relatives, and they set them outside of the camp of Israel.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> They burned the city with fire, and all that was in it. Only they put the silver, the gold, and the vessels of bronze and of iron into the treasury of the LORD’s house.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> But Rahab the prostitute, her father’s household, and all that she had, Joshua saved alive. She lives in the middle of Israel to this day, because she hid the messengers whom Joshua sent to spy out Jericho.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Joshua commanded them with an oath at that time, saying, “Cursed is the man before the LORD who rises up and builds this city Jericho. With the loss of his firstborn he will lay its foundation, and with the loss of his youngest son he will set up its gates.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 1:10–21",
+   "appointed_label": null,
+   "excerpt": "1 Peter 1:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> Concerning this salvation, the prophets sought and searched diligently. They prophesied of the grace that would come to you,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> searching for who or what kind of time the Spirit of Christ which was in them pointed to when he predicted the sufferings of Christ and the glories that would follow them.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> To them it was revealed that they served not themselves, but you, in these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Therefore prepare your minds for action. Be sober, and set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ—</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 13:34–14:11",
+   "appointed_label": null,
+   "excerpt": "Luke 13:34–35",
+   "verse_count": 2,
+   "html": "<p class=\"p\"><sup class=\"v\">34</sup> “Jerusalem, Jerusalem, the city that kills the prophets and stones those who are sent to her! How often I wanted to gather your children together, like a hen gathers her own brood under her wings, and you refused!</p>\n<p class=\"p\"><sup class=\"v\">35</sup> Behold, your house is left to you desolate. I tell you, you will not see me until you say, ‘Blessed is he who comes in the name of the Lord!’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 107:22–43",
+   "appointed_label": null,
+   "excerpt": "Psalm 107:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> Then they cry to the LORD in their trouble,</p>\n<p class=\"q2\">and he brings them out of their distress.</p>\n<p class=\"q1\"><sup class=\"v\">29</sup> He makes the storm a calm,</p>\n<p class=\"q2\">so that its waves are still.</p>\n<p class=\"q1\"><sup class=\"v\">30</sup> Then they are glad because it is calm,</p>\n<p class=\"q2\">so he brings them to their desired haven.</p>\n<p class=\"q1\"><sup class=\"v\">31</sup> Let them praise the LORD for his loving kindness,</p>\n<p class=\"q2\">for his wonderful deeds for the children of men!</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 28:25–26",
+   "appointed_label": null,
+   "excerpt": "Proverbs 28:25",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> One who is greedy stirs up strife;</p>\n<p class=\"q2\">but one who trusts in the LORD will prosper.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

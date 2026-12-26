@@ -1,0 +1,143 @@
+{
+ "date": "2027-01-13",
+ "weekday": "Wednesday",
+ "year": 1,
+ "week": 16,
+ "title": "Wednesday in the week of Baptism of the Lord",
+ "feast": null,
+ "orientation": "Preparing for Epiphany 2 — Come and See",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 34:19–35",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 84",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 13:11–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 3:16–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:65–80",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:15–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 40:12–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 70",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Galatians 3:13–20",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:81–96",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 12:15–17",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 34:19–35",
+   "appointed_label": null,
+   "excerpt": "Exodus 34:23–27",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> Three times in the year all your males shall appear before the Lord GOD, the God of Israel.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> For I will drive out nations before you and enlarge your borders; neither shall any man desire your land when you go up to appear before the LORD, your God, three times in the year.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> “You shall not offer the blood of my sacrifice with leavened bread. The sacrifice of the feast of the Passover shall not be left to the morning.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> “You shall bring the first of the first fruits of your ground to the house of the LORD your God.</p>\n<p class=\"p\">“You shall not boil a young goat in its mother’s milk.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> The LORD said to Moses, “Write these words; for in accordance with these words I have made a covenant with you and with Israel.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Galatians 3:13–20",
+   "appointed_label": null,
+   "excerpt": "Galatians 3:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> that the blessing of Abraham might come on the Gentiles through Christ Jesus, that we might receive the promise of the Spirit through faith.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Brothers, speaking of human terms, though it is only a man’s covenant, yet when it has been confirmed, no one makes it void or adds to it.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> Now the promises were spoken to Abraham and to his offspring. He doesn’t say, “To descendants”, as of many, but as of one, “To your offspring”, which is Christ.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Now I say this: A covenant confirmed beforehand by God in Christ, the law, which came four hundred thirty years after, does not annul, so as to make the promise of no effect.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 13:11–23",
+   "appointed_label": null,
+   "excerpt": "Matthew 13:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Therefore I speak to them in parables, because seeing they don’t see, and hearing, they don’t hear, neither do they understand.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> In them the prophecy of Isaiah is fulfilled, which says,</p>\n<p class=\"q1\">‘By hearing you will hear,</p>\n<p class=\"q2\">and will in no way understand;</p>\n<p class=\"q1\">Seeing you will see,</p>\n<p class=\"q2\">and will in no way perceive;</p>\n<p class=\"q1\"><sup class=\"v\">15</sup> for this people’s heart has grown callous,</p>\n<p class=\"q2\">their ears are dull of hearing,</p>\n<p class=\"q2\">and they have closed their eyes;</p>\n<p class=\"q1\">or else perhaps they might perceive with their eyes,</p>\n<p class=\"q2\">hear with their ears,</p>\n<p class=\"q2\">understand with their heart,</p>\n<p class=\"q1\">and would turn again,</p>\n<p class=\"q2\">and I would heal them.’</p>\n<p class=\"p\"><sup class=\"v\">16</sup> “But blessed are your eyes, for they see; and your ears, for they hear.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> For most certainly I tell you that many prophets and righteous men desired to see the things which you see, and didn’t see them; and to hear the things which you hear, and didn’t hear them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 84",
+   "appointed_label": null,
+   "excerpt": "Psalm 84:8–12",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> LORD, God of Armies, hear my prayer.</p>\n<p class=\"q2\">Listen, God of Jacob. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Behold, God our shield,</p>\n<p class=\"q2\">look at the face of your anointed.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> For a day in your courts is better than a thousand.</p>\n<p class=\"q2\">I would rather be a doorkeeper in the house of my God,</p>\n<p class=\"q2\">than to dwell in the tents of wickedness.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> For the LORD God is a sun and a shield.</p>\n<p class=\"q2\">The LORD will give grace and glory.</p>\n<p class=\"q2\">He withholds no good thing from those who walk blamelessly.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> LORD of Armies,</p>\n<p class=\"q2\">blessed is the man who trusts in you.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 12:15–17",
+   "appointed_label": null,
+   "excerpt": "Proverbs 12:17",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> He who is truthful testifies honestly,</p>\n<p class=\"q2\">but a false witness lies.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

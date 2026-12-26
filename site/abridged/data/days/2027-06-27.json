@@ -1,0 +1,118 @@
+{
+ "date": "2027-06-27",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 40,
+ "title": "After Pentecost 5 — Wheat and Tares",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 44:6–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 139:1–12, 23–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "James 3:13–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Colossians 1:15–20",
+   "label": "Song of Christ (Colossians)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 13:24–30, 36–43",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 5:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 134",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 44:6–8",
+   "appointed_label": null,
+   "excerpt": "Isaiah 44:6–8",
+   "verse_count": 3,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> This is what the LORD, the King of Israel,</p>\n<p class=\"q2\">and his Redeemer, the LORD of Armies, says:</p>\n<p class=\"q1\">“I am the first, and I am the last;</p>\n<p class=\"q2\">and besides me there is no God.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> Who is like me?</p>\n<p class=\"q2\">Who will call,</p>\n<p class=\"q2\">and will declare it,</p>\n<p class=\"q2\">and set it in order for me,</p>\n<p class=\"q2\">since I established the ancient people?</p>\n<p class=\"q1\">Let them declare the things that are coming,</p>\n<p class=\"q2\">and that will happen.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Don’t fear,</p>\n<p class=\"q2\">neither be afraid.</p>\n<p class=\"q1\">Haven’t I declared it to you long ago,</p>\n<p class=\"q2\">and shown it?</p>\n<p class=\"q1\">You are my witnesses.</p>\n<p class=\"q2\">Is there a God besides me?</p>\n<p class=\"q1\">Indeed, there is not.</p>\n<p class=\"q2\">I don’t know any other Rock.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "James 3:13–18",
+   "appointed_label": null,
+   "excerpt": "James 3:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> This wisdom is not that which comes down from above, but is earthly, sensual, and demonic.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> For where jealousy and selfish ambition are, there is confusion and every evil deed.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> But the wisdom that is from above is first pure, then peaceful, gentle, reasonable, full of mercy and good fruits, without partiality, and without hypocrisy.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Now the fruit of righteousness is sown in peace by those who make peace.</p>",
+   "notes": [],
+   "gloss": "the fruit of righteousness is sown in peace"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 13:24–30, 36–43",
+   "appointed_label": null,
+   "excerpt": "Matthew 13:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> The servants of the householder came and said to him, ‘Sir, didn’t you sow good seed in your field? Where did these darnel weeds come from?’</p>\n<p class=\"p\"><sup class=\"v\">28</sup> “He said to them, ‘An enemy has done this.’</p>\n<p class=\"p\">“The servants asked him, ‘Do you want us to go and gather them up?’</p>\n<p class=\"p\"><sup class=\"v\">29</sup> “But he said, ‘No, lest perhaps while you gather up the darnel weeds, you root up the wheat with them.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Let both grow together until the harvest, and in the harvest time I will tell the reapers, “First, gather up the darnel weeds, and bind them in bundles to burn them; but gather the wheat into my barn.”’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 139:1–12, 23–24",
+   "appointed_label": null,
+   "excerpt": "Psalm 139:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> LORD, you have searched me,</p>\n<p class=\"q2\">and you know me.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> You know my sitting down and my rising up.</p>\n<p class=\"q2\">You perceive my thoughts from afar.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> You search out my path and my lying down,</p>\n<p class=\"q2\">and are acquainted with all my ways.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For there is not a word on my tongue,</p>\n<p class=\"q2\">but behold, LORD, you know it altogether.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

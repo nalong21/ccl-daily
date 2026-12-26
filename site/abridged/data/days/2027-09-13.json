@@ -1,0 +1,149 @@
+{
+ "date": "2027-09-13",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 51,
+ "title": "Monday in the week of Elul 3",
+ "feast": null,
+ "orientation": "Reflecting on Elul 3 — The Song of the Vineyard",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 18:8–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 139:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 22:3–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Mark 12:6–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 48",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:32–33",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 8:9–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 22:9–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 John 3:16–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Thessalonians 2:15–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:32–33",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 18:8–20",
+   "appointed_label": null,
+   "excerpt": "Joshua 18:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> The men arose and went. Joshua commanded those who went to survey the land, saying, “Go walk through the land, survey it, and come again to me. I will cast lots for you here before the LORD in Shiloh.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> The men went and passed through the land, and surveyed it by cities into seven portions in a book. They came to Joshua to the camp at Shiloh.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> Joshua cast lots for them in Shiloh before the LORD. There Joshua divided the land to the children of Israel according to their divisions.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> The lot of the tribe of the children of Benjamin came up according to their families. The border of their lot went out between the children of Judah and the children of Joseph.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 John 3:16–24",
+   "appointed_label": null,
+   "excerpt": "1 John 3:20–24",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> because if our heart condemns us, God is greater than our heart, and knows all things.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Beloved, if our hearts don’t condemn us, we have boldness toward God;</p>\n<p class=\"p\"><sup class=\"v\">22</sup> so whatever we ask, we receive from him, because we keep his commandments and do the things that are pleasing in his sight.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> This is his commandment, that we should believe in the name of his Son, Jesus Christ, and love one another, even as he commanded.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> He who keeps his commandments remains in him, and he in him. By this we know that he remains in us, by the Spirit which he gave us.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 22:3–22",
+   "appointed_label": null,
+   "excerpt": "Luke 22:16–20",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> for I tell you, I will no longer by any means eat of it until it is fulfilled in God’s Kingdom.”</p>\n<p class=\"p\"><sup class=\"v\">17</sup> He received a cup, and when he had given thanks, he said, “Take this and share it among yourselves,</p>\n<p class=\"p\"><sup class=\"v\">18</sup> for I tell you, I will not drink at all again from the fruit of the vine, until God’s Kingdom comes.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> He took bread, and when he had given thanks, he broke and gave it to them, saying, “This is my body which is given for you. Do this in memory of me.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Likewise, he took the cup after supper, saying, “This cup is the new covenant in my blood, which is poured out for you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 139:1–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 139:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> LORD, you have searched me,</p>\n<p class=\"q2\">and you know me.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> You know my sitting down and my rising up.</p>\n<p class=\"q2\">You perceive my thoughts from afar.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> You search out my path and my lying down,</p>\n<p class=\"q2\">and are acquainted with all my ways.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> For there is not a word on my tongue,</p>\n<p class=\"q2\">but behold, LORD, you know it altogether.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 30:32–33",
+   "appointed_label": null,
+   "excerpt": "Proverbs 30:33",
+   "verse_count": 1,
+   "html": "<p class=\"q2\"><sup class=\"v\">33</sup> For as the churning of milk produces butter,</p>\n<p class=\"q2\">and the wringing of the nose produces blood,</p>\n<p class=\"q2\">so the forcing of wrath produces strife.”</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

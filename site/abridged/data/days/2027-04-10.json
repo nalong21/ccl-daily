@@ -1,0 +1,149 @@
+{
+ "date": "2027-04-10",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 28,
+ "title": "Saturday in the week of Easter 2",
+ "feast": null,
+ "orientation": "Preparing for Easter 3 — The Ransomed Return with Singing",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 15:1–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:9–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 2:14, 36–41",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 77",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:12–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 51:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Exodus 15:1–18",
+   "label": "Alternative"
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 116:1–4, 12–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Acts 2:14a, 36–41",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Luke 24:13–35",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 15:1–18",
+   "appointed_label": null,
+   "excerpt": "Exodus 15:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Then Moses and the children of Israel sang this song to the LORD, and said,</p>\n<p class=\"q1\">“I will sing to the LORD, for he has triumphed gloriously.</p>\n<p class=\"q2\">He has thrown the horse and his rider into the sea.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The LORD is my strength and song.</p>\n<p class=\"q2\">He has become my salvation.</p>\n<p class=\"q1\">This is my God, and I will praise him;</p>\n<p class=\"q2\">my father’s God, and I will exalt him.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> The LORD is a man of war.</p>\n<p class=\"q2\">The LORD is his name.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> He has cast Pharaoh’s chariots and his army into the sea.</p>\n<p class=\"q2\">His chosen captains are sunk in the Red Sea.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 2:14, 36–41",
+   "appointed_label": null,
+   "excerpt": "Acts 2:36–39",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">36</sup> “Let all the house of Israel therefore know certainly that God has made him both Lord and Christ, this Jesus whom you crucified.”</p>\n<p class=\"p\"><sup class=\"v\">37</sup> Now when they heard this, they were cut to the heart, and said to Peter and the rest of the apostles, “Brothers, what shall we do?”</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Peter said to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of sins, and you will receive the gift of the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">39</sup> For the promise is to you and to your children, and to all who are far off, even as many as the Lord our God will call to himself.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Luke 24:13–35",
+   "appointed_label": null,
+   "excerpt": "Luke 24:15–19",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> While they talked and questioned together, Jesus himself came near, and went with them.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> But their eyes were kept from recognizing him.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> He said to them, “What are you talking about as you walk, and are sad?”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> One of them, named Cleopas, answered him, “Are you the only stranger in Jerusalem who doesn’t know the things which have happened there in these days?”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> He said to them, “What things?”</p>\n<p class=\"p\">They said to him, “The things concerning Jesus the Nazarene, who was a prophet mighty in deed and word before God and all the people;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 17",
+   "appointed_label": null,
+   "excerpt": "Psalm 17:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> They have now surrounded us in our steps.</p>\n<p class=\"q2\">They set their eyes to cast us down to the earth.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> He is like a lion that is greedy of his prey,</p>\n<p class=\"q2\">as it were a young lion lurking in secret places.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> Arise, LORD, confront him.</p>\n<p class=\"q2\">Cast him down.</p>\n<p class=\"q1\">Deliver my soul from the wicked by your sword,</p>\n<p class=\"q2\"><sup class=\"v\">14</sup> from men by your hand, LORD,</p>\n<p class=\"q2\">from men of the world, whose portion is in this life.</p>\n<p class=\"q1\">You fill the belly of your cherished ones.</p>\n<p class=\"q2\">Your sons have plenty,</p>\n<p class=\"q2\">and they store up wealth for their children.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 19:12–13",
+   "appointed_label": null,
+   "excerpt": "Proverbs 19:13",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">13</sup> A foolish son is the calamity of his father.</p>\n<p class=\"q2\">A wife’s quarrels are a continual dripping.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

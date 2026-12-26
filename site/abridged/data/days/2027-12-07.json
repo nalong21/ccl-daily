@@ -1,0 +1,143 @@
+{
+ "date": "2027-12-07",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 11,
+ "title": "Tuesday in the week of Advent II",
+ "feast": null,
+ "orientation": "Reflecting on Advent II — Comfort in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 37:14–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 61",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 13:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 9:14–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 13:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 56",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 9:6–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Hebrews 10:25–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 9:14–18",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 37:14–28",
+   "appointed_label": null,
+   "excerpt": "Genesis 37:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> They said to one another, “Behold, this dreamer comes.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Come now therefore, and let’s kill him, and cast him into one of the pits, and we will say, ‘An evil animal has devoured him.’ We will see what will become of his dreams.”</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Reuben heard it, and delivered him out of their hand, and said, “Let’s not take his life.”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> Reuben said to them, “Shed no blood. Throw him into this pit that is in the wilderness, but lay no hand on him”—that he might deliver him out of their hand, to restore him to his father.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 9:6–18",
+   "appointed_label": null,
+   "excerpt": "Romans 9:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> But it is not as though the word of God has come to nothing. For they are not all Israel that are of Israel.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> Neither, because they are Abraham’s offspring, are they all children. But, “your offspring will be accounted as from Isaac.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> That is, it is not the children of the flesh who are children of God, but the children of the promise are counted as heirs.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> For this is a word of promise: “At the appointed time I will come, and Sarah will have a son.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 13:1–13",
+   "appointed_label": null,
+   "excerpt": "Luke 13:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> He was teaching in one of the synagogues on the Sabbath day.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> Behold, there was a woman who had a spirit of infirmity eighteen years. She was bent over and could in no way straighten herself up.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> When Jesus saw her, he called her and said to her, “Woman, you are freed from your infirmity.”</p>\n<p class=\"p\"><sup class=\"v\">13</sup> He laid his hands on her, and immediately she stood up straight and glorified God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 61",
+   "appointed_label": null,
+   "excerpt": "Psalm 61:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> I will dwell in your tent forever.</p>\n<p class=\"q2\">I will take refuge in the shelter of your wings. <i class=\"selah\">Selah.</i></p>\n<p class=\"q1\"><sup class=\"v\">5</sup> For you, God, have heard my vows.</p>\n<p class=\"q2\">You have given me the heritage of those who fear your name.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> You will prolong the king’s life.</p>\n<p class=\"q2\">His years will be for generations.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> He shall be enthroned in God’s presence forever.</p>\n<p class=\"q2\">Appoint your loving kindness and truth, that they may preserve him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 9:14–18",
+   "appointed_label": null,
+   "excerpt": "Proverbs 9:18",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> But he doesn’t know that the departed spirits are there,</p>\n<p class=\"q2\">that her guests are in the depths of Sheol.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,144 @@
+{
+ "date": "2027-11-16",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 8,
+ "title": "Tuesday in the week of Thanksgiving",
+ "feast": null,
+ "orientation": "Reflecting on Thanksgiving — Your Sorrow Shall Be Turned into Joy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 30:32–43",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 43; 44:1–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 9:34–45",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 103",
+   "label": "Psalm 103 (Thanksgiving week)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:6–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 7:20–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 48",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 3:1–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "John 13:33–36",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 14",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 7:6–8",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 30:32–43",
+   "appointed_label": null,
+   "excerpt": "Genesis 30:32–35",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">32</sup> I will pass through all your flock today, removing from there every speckled and spotted one, and every black one among the sheep, and the spotted and speckled among the goats. This will be my hire.</p>\n<p class=\"p\"><sup class=\"v\">33</sup> So my righteousness will answer for me hereafter, when you come concerning my hire that is before you. Every one that is not speckled and spotted among the goats, and black among the sheep, that might be with me, will be considered stolen.”</p>\n<p class=\"p\"><sup class=\"v\">34</sup> Laban said, “Behold, let it be according to your word.”</p>\n<p class=\"p\"><sup class=\"v\">35</sup> That day, he removed the male goats that were streaked and spotted, and all the female goats that were speckled and spotted, every one that had white in it, and all the black ones among the sheep, and gave them into the hand of his sons.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 3:1–18",
+   "appointed_label": null,
+   "excerpt": "Romans 3:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> What then? Are we better than they? No, in no way. For we previously warned both Jews and Greeks that they are all under sin.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> As it is written,</p>\n<p class=\"q1\">“There is no one righteous;</p>\n<p class=\"q2\">no, not one.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> There is no one who understands.</p>\n<p class=\"q2\">There is no one who seeks after God.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> They have all turned away.</p>\n<p class=\"q2\">They have together become unprofitable.</p>\n<p class=\"q1\">There is no one who does good,</p>\n<p class=\"q2\">no, not so much as one.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 9:34–45",
+   "appointed_label": null,
+   "excerpt": "Luke 9:39–43",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">39</sup> Behold, a spirit takes him, he suddenly cries out, and it convulses him so that he foams; and it hardly departs from him, bruising him severely.</p>\n<p class=\"p\"><sup class=\"v\">40</sup> I begged your disciples to cast it out, and they couldn’t.”</p>\n<p class=\"p\"><sup class=\"v\">41</sup> Jesus answered, “Faithless and perverse generation, how long shall I be with you and bear with you? Bring your son here.”</p>\n<p class=\"p\"><sup class=\"v\">42</sup> While he was still coming, the demon threw him down and convulsed him violently. But Jesus rebuked the unclean spirit, healed the boy, and gave him back to his father.</p>\n<p class=\"p\"><sup class=\"v\">43</sup> They were all astonished at the majesty of God.</p>\n<p class=\"p\">But while all were marveling at all the things which Jesus did, he said to his disciples,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 43; 44:1–8",
+   "appointed_label": null,
+   "excerpt": "Psalm 43:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Vindicate me, God, and plead my cause against an ungodly nation.</p>\n<p class=\"q2\">Oh, deliver me from deceitful and wicked men.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> For you are the God of my strength. Why have you rejected me?</p>\n<p class=\"q2\">Why do I go mourning because of the oppression of the enemy?</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Oh, send out your light and your truth.</p>\n<p class=\"q2\">Let them lead me.</p>\n<p class=\"q2\">Let them bring me to your holy hill,</p>\n<p class=\"q2\">to your tents.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Then I will go to the altar of God,</p>\n<p class=\"q2\">to God, my exceeding joy.</p>\n<p class=\"q1\">I will praise you on the harp, God, my God.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> Why are you in despair, my soul?</p>\n<p class=\"q2\">Why are you disturbed within me?</p>\n<p class=\"q1\">Hope in God!</p>\n<p class=\"q2\">For I shall still praise him:</p>\n<p class=\"q2\">my Savior, my helper, and my God.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 43; 44:1–8); kept Psalm 43 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 7:6–8",
+   "appointed_label": null,
+   "excerpt": "Proverbs 7:8",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">8</sup> passing through the street near her corner,</p>\n<p class=\"q2\">he went the way to her house,</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

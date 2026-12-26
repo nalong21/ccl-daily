@@ -1,0 +1,149 @@
+{
+ "date": "2027-02-08",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 20,
+ "title": "Monday in the week of First Sunday before Lent",
+ "feast": null,
+ "orientation": "Reflecting on First Sunday before Lent — God Will Provide the Lamb",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 4:13–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 105:1–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 19:13–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "1 John 4:9–10",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 17",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:22–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 48:7–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 78:8–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 4:9–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Revelation 5:8–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 14:22–24",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 4:13–26",
+   "appointed_label": null,
+   "excerpt": "Leviticus 4:14–18",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> when the sin in which they have sinned is known, then the assembly shall offer a young bull for a sin offering, and bring it before the Tent of Meeting.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> The elders of the congregation shall lay their hands on the head of the bull before the LORD; and the bull shall be killed before the LORD.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> The anointed priest shall bring some of the blood of the bull to the Tent of Meeting.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> The priest shall dip his finger in the blood and sprinkle it seven times before the LORD, before the veil.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> He shall put some of the blood on the horns of the altar which is before the LORD, that is in the Tent of Meeting; and the rest of the blood he shall pour out at the base of the altar of burnt offering, which is at the door of the Tent of Meeting.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 4:9–15",
+   "appointed_label": null,
+   "excerpt": "Romans 4:9–12",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">9</sup> Is this blessing then pronounced only on the circumcised, or on the uncircumcised also? For we say that faith was accounted to Abraham for righteousness.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> How then was it counted? When he was in circumcision, or in uncircumcision? Not in circumcision, but in uncircumcision.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> He received the sign of circumcision, a seal of the righteousness of the faith which he had while he was in uncircumcision, that he might be the father of all those who believe, though they might be in uncircumcision, that righteousness might also be accounted to them.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> He is the father of circumcision to those who not only are of the circumcision, but who also walk in the steps of that faith of our father Abraham, which he had in uncircumcision.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 19:13–24",
+   "appointed_label": null,
+   "excerpt": "Matthew 19:21–24",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">21</sup> Jesus said to him, “If you want to be perfect, go, sell what you have, and give to the poor, and you will have treasure in heaven; and come, follow me.”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> But when the young man heard this, he went away sad, for he was one who had great possessions.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Jesus said to his disciples, “Most certainly I say to you, a rich man will enter into the Kingdom of Heaven with difficulty.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Again I tell you, it is easier for a camel to go through a needle’s eye than for a rich man to enter into God’s Kingdom.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 105:1–22",
+   "appointed_label": null,
+   "excerpt": "Psalm 105:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> He is the LORD, our God.</p>\n<p class=\"q2\">His judgments are in all the earth.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> He has remembered his covenant forever,</p>\n<p class=\"q2\">the word which he commanded to a thousand generations,</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> the covenant which he made with Abraham,</p>\n<p class=\"q2\">his oath to Isaac,</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> and confirmed it to Jacob for a statute;</p>\n<p class=\"q2\">to Israel for an everlasting covenant,</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 14:22–24",
+   "appointed_label": null,
+   "excerpt": "Proverbs 14:24",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> The crown of the wise is their riches,</p>\n<p class=\"q2\">but the folly of fools crowns them with folly.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

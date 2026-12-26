@@ -1,0 +1,151 @@
+{
+ "date": "2027-03-20",
+ "weekday": "Saturday",
+ "year": 1,
+ "week": 25,
+ "title": "Saturday in the week of Lent 5",
+ "feast": null,
+ "orientation": "Preparing for Palm / Passion Sunday — Hosanna; the Passion",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 50:4–9",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 143",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Philippians 2:5–11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 40",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:15–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 50:4–9a",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 118:1–2, 19–29",
+   "label": "Palms"
+  },
+  {
+   "office": "evening",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 31:9–16",
+   "label": "Passion"
+  },
+  {
+   "office": "evening",
+   "heading": "Epistle",
+   "cite": "Philippians 2:5–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "1 Peter 2:21–25",
+   "label": "Song of the Servant (1 Peter)"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 21:1–11",
+   "label": "Palms"
+  },
+  {
+   "office": "evening",
+   "heading": "Gospel",
+   "cite": "Matthew 26:14–27:66",
+   "label": "Passion"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 50:4–9",
+   "appointed_label": null,
+   "excerpt": "Isaiah 50:4–7",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> The Lord GOD has given me the tongue of those who are taught,</p>\n<p class=\"q2\">that I may know how to sustain with words him who is weary.</p>\n<p class=\"q1\">He awakens morning by morning,</p>\n<p class=\"q2\">he awakens my ear to hear as those who are taught.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> The Lord GOD has opened my ear.</p>\n<p class=\"q2\">I was not rebellious.</p>\n<p class=\"q2\">I have not turned back.</p>\n<p class=\"q1\"><sup class=\"v\">6</sup> I gave my back to those who beat me,</p>\n<p class=\"q2\">and my cheeks to those who plucked off the hair.</p>\n<p class=\"q2\">I didn’t hide my face from shame and spitting.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> For the Lord GOD will help me.</p>\n<p class=\"q2\">Therefore I have not been confounded.</p>\n<p class=\"q1\">Therefore I have set my face like a flint,</p>\n<p class=\"q2\">and I know that I won’t be disappointed.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Philippians 2:5–11",
+   "appointed_label": null,
+   "excerpt": "Philippians 2:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> And being found in human form, he humbled himself, becoming obedient to the point of death, yes, the death of the cross.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Therefore God also highly exalted him, and gave to him the name which is above every name,</p>\n<p class=\"p\"><sup class=\"v\">10</sup> that at the name of Jesus every knee should bow, of those in heaven, those on earth, and those under the earth,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> and that every tongue should confess that Jesus Christ is Lord, to the glory of God the Father.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "evening",
+   "heading": "Gospel",
+   "appointed": "Matthew 21:1–11",
+   "appointed_label": "Palms",
+   "excerpt": "Matthew 21:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> The disciples went and did just as Jesus commanded them,</p>\n<p class=\"p\"><sup class=\"v\">7</sup> and brought the donkey and the colt and laid their clothes on them; and he sat on them.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> A very great multitude spread their clothes on the road. Others cut branches from the trees and spread them on the road.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> The multitudes who went in front of him, and those who followed, kept shouting, “Hosanna to the son of David! Blessed is he who comes in the name of the Lord! Hosanna in the highest!”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 143",
+   "appointed_label": null,
+   "excerpt": "Psalm 143:7–11",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> Hurry to answer me, LORD.</p>\n<p class=\"q2\">My spirit fails.</p>\n<p class=\"q1\">Don’t hide your face from me,</p>\n<p class=\"q2\">so that I don’t become like those who go down into the pit.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Cause me to hear your loving kindness in the morning,</p>\n<p class=\"q2\">for I trust in you.</p>\n<p class=\"q1\">Cause me to know the way in which I should walk,</p>\n<p class=\"q2\">for I lift up my soul to you.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> Deliver me, LORD, from my enemies.</p>\n<p class=\"q2\">I flee to you to hide me.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> Teach me to do your will,</p>\n<p class=\"q2\">for you are my God.</p>\n<p class=\"q1\">Your Spirit is good.</p>\n<p class=\"q2\">Lead me in the land of uprightness.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> Revive me, LORD, for your name’s sake.</p>\n<p class=\"q2\">In your righteousness, bring my soul out of trouble.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:15–17",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:15",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">15</sup> He who justifies the wicked, and he who condemns the righteous,</p>\n<p class=\"q2\">both of them alike are an abomination to the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": [
+  "Gospel excerpt is the Palms reading; the Passion Gospel is also appointed and is listed in the review."
+ ]
+}

@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-13",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 3,
+ "title": "Wednesday in the week of The Feast of Tabernacles",
+ "feast": null,
+ "orientation": "Preparing for Blind Bartimaeus",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 19:30–20:5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 18:17–34",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 3:23–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 4:14–15",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 119:65–80",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:1–5",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Zephaniah 1:10–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 35:15–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "2 Peter 1:19–2:3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 119:81–96",
+   "label": "Psalm 119 week"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 3:1–5",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 19:30–20:5",
+   "appointed_label": null,
+   "excerpt": "Genesis 20:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> Abraham traveled from there toward the land of the South, and lived between Kadesh and Shur. He lived as a foreigner in Gerar.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Abraham said about Sarah his wife, “She is my sister.” Abimelech king of Gerar sent, and took Sarah.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> But God came to Abimelech in a dream of the night, and said to him, “Behold, you are a dead man, because of the woman whom you have taken; for she is a man’s wife.”</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Now Abimelech had not come near her. He said, “Lord, will you kill even a righteous nation?</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "2 Peter 1:19–2:3",
+   "appointed_label": null,
+   "excerpt": "2 Peter 1:19–21",
+   "verse_count": 3,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> We have the more sure word of prophecy; and you do well that you heed it as to a lamp shining in a dark place, until the day dawns and the morning star arises in your hearts,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> knowing this first, that no prophecy of Scripture is of private interpretation.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> For no prophecy ever came by the will of man, but holy men of God spoke, being moved by the Holy Spirit.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 3:23–38",
+   "appointed_label": null,
+   "excerpt": "Luke 3:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> Jesus himself, when he began to teach, was about thirty years old, being the son (as was supposed) of Joseph, the son of Heli,</p>\n<p class=\"p\"><sup class=\"v\">24</sup> the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph,</p>\n<p class=\"p\"><sup class=\"v\">25</sup> the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai,</p>\n<p class=\"p\"><sup class=\"v\">26</sup> the son of Maath, the son of Mattathias, the son of Semein, the son of Joseph, the son of Judah,</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 18:17–34",
+   "appointed_label": null,
+   "excerpt": "Psalm 18:28–32",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">28</sup> For you will light my lamp, LORD.</p>\n<p class=\"q2\">My God will light up my darkness.</p>\n<p class=\"q1\"><sup class=\"v\">29</sup> For by you, I advance through a troop.</p>\n<p class=\"q2\">By my God, I leap over a wall.</p>\n<p class=\"q1\"><sup class=\"v\">30</sup> As for God, his way is perfect.</p>\n<p class=\"q2\">The LORD’s word is tried.</p>\n<p class=\"q2\">He is a shield to all those who take refuge in him.</p>\n<p class=\"q1\"><sup class=\"v\">31</sup> For who is God, except the LORD?</p>\n<p class=\"q2\">Who is a rock, besides our God,</p>\n<p class=\"q2\"><sup class=\"v\">32</sup> the God who arms me with strength, and makes my way perfect?</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 3:1–5",
+   "appointed_label": null,
+   "excerpt": "Proverbs 3:5",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">5</sup> Trust in the LORD with all your heart,</p>\n<p class=\"q2\">and don’t lean on your own understanding.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

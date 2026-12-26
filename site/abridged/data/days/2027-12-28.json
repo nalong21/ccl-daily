@@ -1,0 +1,149 @@
+{
+ "date": "2027-12-28",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 14,
+ "title": "Tuesday in the week of First Sunday after Christmas",
+ "feast": null,
+ "orientation": "Reflecting on First Sunday after Christmas — A Light for the Nations",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 44:1–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 75",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 18:15–27",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Luke 2:10–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 7",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:16–18",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 18:18–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 67",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 15:13–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Peter 2:7–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 11:16–18",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 44:1–17",
+   "appointed_label": null,
+   "excerpt": "Genesis 44:2–5",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">2</sup> Put my cup, the silver cup, in the sack’s mouth of the youngest, with his grain money.” He did according to the word that Joseph had spoken.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> As soon as the morning was light, the men were sent away, they and their donkeys.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> When they had gone out of the city, and were not yet far off, Joseph said to his steward, “Up, follow after the men. When you overtake them, ask them, ‘Why have you rewarded evil for good?</p>\n<p class=\"p\"><sup class=\"v\">5</sup> Isn’t this that from which my lord drinks, and by which he indeed divines? You have done evil in so doing.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 15:13–21",
+   "appointed_label": null,
+   "excerpt": "Romans 15:15–19",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> But I write the more boldly to you in part as reminding you, because of the grace that was given to me by God,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> that I should be a servant of Christ Jesus to the Gentiles, serving as a priest of the Good News of God, that the offering up of the Gentiles might be made acceptable, sanctified by the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> I have therefore my boasting in Christ Jesus in things pertaining to God.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For I will not dare to speak of any things except those which Christ worked through me for the obedience of the Gentiles, by word and deed,</p>\n<p class=\"p\"><sup class=\"v\">19</sup> in the power of signs and wonders, in the power of God’s Spirit; so that from Jerusalem and around as far as to Illyricum, I have fully preached the Good News of Christ;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 18:15–27",
+   "appointed_label": null,
+   "excerpt": "Luke 18:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">16</sup> Jesus summoned them, saying, “Allow the little children to come to me, and don’t hinder them, for God’s Kingdom belongs to such as these.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> Most certainly, I tell you, whoever doesn’t receive God’s Kingdom like a little child, he will in no way enter into it.”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> A certain ruler asked him, saying, “Good Teacher, what shall I do to inherit eternal life?”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> Jesus asked him, “Why do you call me good? No one is good, except one: God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 75",
+   "appointed_label": null,
+   "excerpt": "Psalm 75:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> For neither from the east, nor from the west,</p>\n<p class=\"q2\">nor yet from the south, comes exaltation.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> But God is the judge.</p>\n<p class=\"q2\">He puts down one, and lifts up another.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> For in the LORD’s hand there is a cup,</p>\n<p class=\"q2\">full of foaming wine mixed with spices.</p>\n<p class=\"q1\">He pours it out.</p>\n<p class=\"q2\">Indeed the wicked of the earth drink and drink it to its very dregs.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> But I will declare this forever:</p>\n<p class=\"q2\">I will sing praises to the God of Jacob.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 11:16–18",
+   "appointed_label": null,
+   "excerpt": "Proverbs 11:18",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">18</sup> Wicked people earn deceitful wages,</p>\n<p class=\"q2\">but one who sows righteousness reaps a sure reward.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

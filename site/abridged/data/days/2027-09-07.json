@@ -1,0 +1,144 @@
+{
+ "date": "2027-09-07",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 50,
+ "title": "Tuesday in the week of Elul 2",
+ "feast": null,
+ "orientation": "Reflecting on Elul 2 — Two Sons; Turn and Live",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Joshua 15:1–12",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 133; 134",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 20:23–38",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 3:1–2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 91",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:18–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Ecclesiastes 7:9–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 John 2:1–13",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 82",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 30:18–19",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Joshua 15:1–12",
+   "appointed_label": null,
+   "excerpt": "Joshua 15:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The lot for the tribe of the children of Judah according to their families was to the border of Edom, even to the wilderness of Zin southward, at the uttermost part of the south.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> Their south border was from the uttermost part of the Salt Sea, from the bay that looks southward;</p>\n<p class=\"p\"><sup class=\"v\">3</sup> and it went out southward of the ascent of Akrabbim, and passed along to Zin, and went up by the south of Kadesh Barnea, and passed along by Hezron, went up to Addar, and turned toward Karka;</p>\n<p class=\"p\"><sup class=\"v\">4</sup> and it passed along to Azmon, went out at the brook of Egypt; and the border ended at the sea. This shall be your south border.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 John 2:1–13",
+   "appointed_label": null,
+   "excerpt": "1 John 2:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> My little children, I write these things to you so that you may not sin. If anyone sins, we have a Counselor with the Father, Jesus Christ, the righteous.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> And he is the atoning sacrifice for our sins, and not for ours only, but also for the whole world.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> This is how we know that we know him: if we keep his commandments.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> One who says, “I know him,” and doesn’t keep his commandments, is a liar, and the truth isn’t in him.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> But God’s love has most certainly been perfected in whoever keeps his word. This is how we know that we are in him:</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 20:23–38",
+   "appointed_label": null,
+   "excerpt": "Luke 20:34–38",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">34</sup> Jesus said to them, “The children of this age marry and are given in marriage.</p>\n<p class=\"p\"><sup class=\"v\">35</sup> But those who are considered worthy to attain to that age and the resurrection from the dead neither marry nor are given in marriage.</p>\n<p class=\"p\"><sup class=\"v\">36</sup> For they can’t die any more, for they are like the angels and are children of God, being children of the resurrection.</p>\n<p class=\"p\"><sup class=\"v\">37</sup> But that the dead are raised, even Moses showed at the bush, when he called the Lord ‘The God of Abraham, the God of Isaac, and the God of Jacob.’</p>\n<p class=\"p\"><sup class=\"v\">38</sup> Now he is not the God of the dead, but of the living, for all are alive to him.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 133; 134",
+   "appointed_label": null,
+   "excerpt": "Psalm 133:1–3",
+   "verse_count": 3,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> See how good and how pleasant it is</p>\n<p class=\"q2\">for brothers to live together in unity!</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> It is like the precious oil on the head,</p>\n<p class=\"q2\">that ran down on the beard,</p>\n<p class=\"q2\">even Aaron’s beard,</p>\n<p class=\"q2\">that came down on the edge of his robes,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> like the dew of Hermon,</p>\n<p class=\"q2\">that comes down on the hills of Zion;</p>\n<p class=\"q2\">for there the LORD gives the blessing,</p>\n<p class=\"q2\">even life forever more.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 133; 134); kept Psalm 133 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 30:18–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 30:19",
+   "verse_count": 1,
+   "html": "<p class=\"q2\"><sup class=\"v\">19</sup> The way of an eagle in the air,</p>\n<p class=\"q2\">the way of a serpent on a rock,</p>\n<p class=\"q2\">the way of a ship in the middle of the sea,</p>\n<p class=\"q2\">and the way of a man with a maiden.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

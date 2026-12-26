@@ -1,0 +1,143 @@
+{
+ "date": "2027-06-22",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 39,
+ "title": "Tuesday in the week of After Pentecost 4",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 4 — The Sower",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 19:11–22",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 71:11–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 2:33–48",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Mark 4:13–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 82",
+   "label": "Temple psalm of the day"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:21–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 5:1–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 132:1–10",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 18:7–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 105:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:21–23",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 19:11–22",
+   "appointed_label": null,
+   "excerpt": "Numbers 19:11–14",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">11</sup> “He who touches the dead body of any man shall be unclean seven days.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> He shall purify himself with water on the third day, and on the seventh day he shall be clean; but if he doesn’t purify himself the third day, then the seventh day he shall not be clean.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Whoever touches a dead person, the body of a man who has died, and doesn’t purify himself, defiles the LORD’s tabernacle; and that soul shall be cut off from Israel; because the water for impurity was not sprinkled on him, he shall be unclean. His uncleanness is yet on him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> “This is the law when a man dies in a tent: everyone who comes into the tent, and everyone who is in the tent, shall be unclean seven days.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 18:7–16",
+   "appointed_label": null,
+   "excerpt": "Acts 18:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">7</sup> He departed there and went into the house of a certain man named Justus, one who worshiped God, whose house was next door to the synagogue.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Crispus, the ruler of the synagogue, believed in the Lord with all his house. Many of the Corinthians, when they heard, believed and were baptized.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> The Lord said to Paul in the night by a vision, “Don’t be afraid, but speak and don’t be silent;</p>\n<p class=\"p\"><sup class=\"v\">10</sup> for I am with you, and no one will attack you to harm you, for I have many people in this city.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 2:33–48",
+   "appointed_label": null,
+   "excerpt": "Luke 2:43–46",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">43</sup> and when they had fulfilled the days, as they were returning, the boy Jesus stayed behind in Jerusalem. Joseph and his mother didn’t know it,</p>\n<p class=\"p\"><sup class=\"v\">44</sup> but supposing him to be in the company, they went a day’s journey; and they looked for him among their relatives and acquaintances.</p>\n<p class=\"p\"><sup class=\"v\">45</sup> When they didn’t find him, they returned to Jerusalem, looking for him.</p>\n<p class=\"p\"><sup class=\"v\">46</sup> After three days they found him in the temple, sitting in the middle of the teachers, both listening to them and asking them questions.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 71:11–24",
+   "appointed_label": null,
+   "excerpt": "Psalm 71:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> I will come with the mighty acts of the Lord GOD.</p>\n<p class=\"q2\">I will make mention of your righteousness, even of yours alone.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> God, you have taught me from my youth.</p>\n<p class=\"q2\">Until now, I have declared your wondrous works.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> Yes, even when I am old and gray-haired, God, don’t forsake me,</p>\n<p class=\"q2\">until I have declared your strength to the next generation,</p>\n<p class=\"q2\">your might to everyone who is to come.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> God, your righteousness also reaches to the heavens.</p>\n<p class=\"q2\">You have done great things.</p>\n<p class=\"q2\">God, who is like you?</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 24:21–23",
+   "appointed_label": null,
+   "excerpt": "Proverbs 24:21",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">21</sup> My son, fear the LORD and the king.</p>\n<p class=\"q2\">Don’t join those who are rebellious,</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

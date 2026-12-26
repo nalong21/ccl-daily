@@ -1,0 +1,143 @@
+{
+ "date": "2027-03-19",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 25,
+ "title": "Friday in the week of Lent 5",
+ "feast": null,
+ "orientation": "Preparing for Palm / Passion Sunday — Hosanna; the Passion",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 15:4–18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 142",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 27:15–26",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 83",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:12–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 64",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 89:46–52",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 15:13–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Hebrews 12:2–3",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 51",
+   "label": "Psalm 51 (Lent Fridays)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 17:12–14",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 15:4–18",
+   "appointed_label": null,
+   "excerpt": "Leviticus 15:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> “‘The earthen vessel, which he who has the discharge touches, shall be broken; and every vessel of wood shall be rinsed in water.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> “‘When he who has a discharge is cleansed of his discharge, then he shall count to himself seven days for his cleansing, and wash his clothes; and he shall bathe his flesh in running water, and shall be clean.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> “‘On the eighth day he shall take two turtledoves, or two young pigeons, and come before the LORD to the door of the Tent of Meeting, and give them to the priest.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> The priest shall offer them, the one for a sin offering, and the other for a burnt offering. The priest shall make atonement for him before the LORD for his discharge.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 15:13–21",
+   "appointed_label": null,
+   "excerpt": "Romans 15:15–19",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> But I write the more boldly to you in part as reminding you, because of the grace that was given to me by God,</p>\n<p class=\"p\"><sup class=\"v\">16</sup> that I should be a servant of Christ Jesus to the Gentiles, serving as a priest of the Good News of God, that the offering up of the Gentiles might be made acceptable, sanctified by the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> I have therefore my boasting in Christ Jesus in things pertaining to God.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For I will not dare to speak of any things except those which Christ worked through me for the obedience of the Gentiles, by word and deed,</p>\n<p class=\"p\"><sup class=\"v\">19</sup> in the power of signs and wonders, in the power of God’s Spirit; so that from Jerusalem and around as far as to Illyricum, I have fully preached the Good News of Christ;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 27:15–26",
+   "appointed_label": null,
+   "excerpt": "Matthew 27:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> When therefore they were gathered together, Pilate said to them, “Whom do you want me to release to you? Barabbas, or Jesus who is called Christ?”</p>\n<p class=\"p\"><sup class=\"v\">18</sup> For he knew that because of envy they had delivered him up.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> While he was sitting on the judgment seat, his wife sent to him, saying, “Have nothing to do with that righteous man, for I have suffered many things today in a dream because of him.”</p>\n<p class=\"p\"><sup class=\"v\">20</sup> Now the chief priests and the elders persuaded the multitudes to ask for Barabbas and destroy Jesus.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 142",
+   "appointed_label": null,
+   "excerpt": "Psalm 142:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> I cry with my voice to the LORD.</p>\n<p class=\"q2\">With my voice, I ask the LORD for mercy.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> I pour out my complaint before him.</p>\n<p class=\"q2\">I tell him my troubles.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> When my spirit was overwhelmed within me,</p>\n<p class=\"q2\">you knew my route.</p>\n<p class=\"q1\">On the path in which I walk,</p>\n<p class=\"q2\">they have hidden a snare for me.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Look on my right, and see;</p>\n<p class=\"q2\">for there is no one who is concerned for me.</p>\n<p class=\"q2\">Refuge has fled from me.</p>\n<p class=\"q2\">No one cares for my soul.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> I cried to you, LORD.</p>\n<p class=\"q2\">I said, “You are my refuge,</p>\n<p class=\"q2\">my portion in the land of the living.”</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 17:12–14",
+   "appointed_label": null,
+   "excerpt": "Proverbs 17:14",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">14</sup> The beginning of strife is like breaching a dam,</p>\n<p class=\"q2\">therefore stop contention before quarreling breaks out.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

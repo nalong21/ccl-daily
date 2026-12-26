@@ -1,0 +1,143 @@
+{
+ "date": "2027-10-22",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 4,
+ "title": "Friday in the week of Blind Bartimaeus",
+ "feast": null,
+ "orientation": "Preparing for The Widow's Offering",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 24:5–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 5:27–39",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 45",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:1–4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 2:4–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 37:34–40",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Jude 17–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Romans 8:23–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 115",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 4:1–4",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 24:5–17",
+   "appointed_label": null,
+   "excerpt": "Genesis 24:5–8",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">5</sup> The servant said to him, “What if the woman isn’t willing to follow me to this land? Must I bring your son again to the land you came from?”</p>\n<p class=\"p\"><sup class=\"v\">6</sup> Abraham said to him, “Beware that you don’t bring my son there again.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> The LORD, the God of heaven—who took me from my father’s house, and from the land of my birth, who spoke to me, and who swore to me, saying, ‘I will give this land to your offspring’—he will send his angel before you, and you shall take a wife for my son from there.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> If the woman isn’t willing to follow you, then you shall be clear from this oath to me. Only you shall not bring my son there again.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Jude 17–25",
+   "appointed_label": null,
+   "excerpt": "Jude 17:17–21",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> But you, beloved, remember the words which have been spoken before by the apostles of our Lord Jesus Christ.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> They said to you, “In the last time there will be mockers, walking after their own ungodly lusts.”</p>\n<p class=\"p\"><sup class=\"v\">19</sup> These are those who cause divisions and are sensual, not having the Spirit.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> But you, beloved, keep building up yourselves on your most holy faith, praying in the Holy Spirit.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> Keep yourselves in God’s love, looking for the mercy of our Lord Jesus Christ to eternal life.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 5:27–39",
+   "appointed_label": null,
+   "excerpt": "Luke 5:28–31",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">28</sup> He left everything, and rose up and followed him.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> Levi made a great feast for him in his house. There was a great crowd of tax collectors and others who were reclining with them.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> Their scribes and the Pharisees murmured against his disciples, saying, “Why do you eat and drink with the tax collectors and sinners?”</p>\n<p class=\"p\"><sup class=\"v\">31</sup> Jesus answered them, “Those who are healthy have no need for a physician, but those who are sick do.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 25",
+   "appointed_label": null,
+   "excerpt": "Psalm 25:10–14",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> All the paths of the LORD are loving kindness and truth</p>\n<p class=\"q2\">to such as keep his covenant and his testimonies.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> For your name’s sake, LORD,</p>\n<p class=\"q2\">pardon my iniquity, for it is great.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> What man is he who fears the LORD?</p>\n<p class=\"q2\">He shall instruct him in the way that he shall choose.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> His soul will dwell at ease.</p>\n<p class=\"q2\">His offspring will inherit the land.</p>\n<p class=\"q1\"><sup class=\"v\">14</sup> The friendship of the LORD is with those who fear him.</p>\n<p class=\"q2\">He will show them his covenant.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 4:1–4",
+   "appointed_label": null,
+   "excerpt": "Proverbs 4:4",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">4</sup> He taught me, and said to me:</p>\n<p class=\"q2\">“Let your heart retain my words.</p>\n<p class=\"q2\">Keep my commandments, and live.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

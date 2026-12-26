@@ -1,0 +1,118 @@
+{
+ "date": "2027-08-29",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 49,
+ "title": "Elul 1 — The Labourers in the Vineyard",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Jonah 3:10–4:11",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 145:1–8",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "James 4:13–17",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Ephesians 1:3–10",
+   "label": "Song of Blessing (Ephesians)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "Matthew 20:1–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 5:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Jonah 3:10–4:11",
+   "appointed_label": null,
+   "excerpt": "Jonah 4:6–10",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> The LORD God prepared a vine and made it to come up over Jonah, that it might be a shade over his head to deliver him from his discomfort. So Jonah was exceedingly glad because of the vine.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> But God prepared a worm at dawn the next day, and it chewed on the vine so that it withered.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> When the sun arose, God prepared a sultry east wind; and the sun beat on Jonah’s head, so that he was faint and requested for himself that he might die. He said, “It is better for me to die than to live.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> God said to Jonah, “Is it right for you to be angry about the vine?”</p>\n<p class=\"p\">He said, “I am right to be angry, even to death.”</p>\n<p class=\"p\"><sup class=\"v\">10</sup> The LORD said, “You have been concerned for the vine, for which you have not labored, neither made it grow; which came up in a night and perished in a night.</p>",
+   "notes": [],
+   "gloss": "God repented of the evil; should not I spare Nineveh?"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "James 4:13–17",
+   "appointed_label": null,
+   "excerpt": "James 4:13–17",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> Come now, you who say, “Today or tomorrow let’s go into this city and spend a year there, trade, and make a profit.”</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Yet you don’t know what your life will be like tomorrow. For what is your life? For you are a vapor that appears for a little time and then vanishes away.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For you ought to say, “If the Lord wills, we will both live, and do this or that.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> But now you glory in your boasting. All such boasting is evil.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> To him therefore who knows to do good and doesn’t do it, to him it is sin.</p>",
+   "notes": [],
+   "gloss": "ye know not what shall be on the morrow"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "Matthew 20:1–16",
+   "appointed_label": null,
+   "excerpt": "Matthew 20:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> “For the Kingdom of Heaven is like a man who was the master of a household, who went out early in the morning to hire laborers for his vineyard.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> When he had agreed with the laborers for a denarius a day, he sent them into his vineyard.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> He went out about the third hour, and saw others standing idle in the marketplace.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> He said to them, ‘You also go into the vineyard, and whatever is right I will give you.’ So they went their way.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 145:1–8",
+   "appointed_label": null,
+   "excerpt": "Psalm 145:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> I will exalt you, my God, the King.</p>\n<p class=\"q2\">I will praise your name forever and ever.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Every day I will praise you.</p>\n<p class=\"q2\">I will extol your name forever and ever.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Great is the LORD, and greatly to be praised!</p>\n<p class=\"q2\">His greatness is unsearchable.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> One generation will commend your works to another,</p>\n<p class=\"q2\">and will declare your mighty acts.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

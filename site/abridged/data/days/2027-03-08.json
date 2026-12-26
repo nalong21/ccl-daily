@@ -1,0 +1,143 @@
+{
+ "date": "2027-03-08",
+ "weekday": "Monday",
+ "year": 1,
+ "week": 24,
+ "title": "Monday in the week of Lent 4",
+ "feast": null,
+ "orientation": "Reflecting on Lent 4 — The Blood Is the Life: Once for All",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "1 Samuel 16:1–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 132",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 25:19–30",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 12:40–42",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 89:11–20",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:17–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 59:21–60:7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 88:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 11:16–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 72",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 16:17–19",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "1 Samuel 16:1–13",
+   "appointed_label": null,
+   "excerpt": "1 Samuel 16:4–8",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">4</sup> Samuel did that which the LORD spoke, and came to Bethlehem. The elders of the city came to meet him trembling, and said, “Do you come peaceably?”</p>\n<p class=\"p\"><sup class=\"v\">5</sup> He said, “Peaceably; I have come to sacrifice to the LORD. Sanctify yourselves, and come with me to the sacrifice.” He sanctified Jesse and his sons, and called them to the sacrifice.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> When they had come, he looked at Eliab, and said, “Surely the LORD’s anointed is before him.”</p>\n<p class=\"p\"><sup class=\"v\">7</sup> But the LORD said to Samuel, “Don’t look on his face, or on the height of his stature, because I have rejected him; for I don’t see as man sees. For man looks at the outward appearance, but the LORD looks at the heart.”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Then Jesse called Abinadab, and made him pass before Samuel. He said, “The LORD has not chosen this one, either.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 11:16–24",
+   "appointed_label": null,
+   "excerpt": "Romans 11:20–23",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> True; by their unbelief they were broken off, and you stand by your faith. Don’t be conceited, but fear;</p>\n<p class=\"p\"><sup class=\"v\">21</sup> for if God didn’t spare the natural branches, neither will he spare you.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> See then the goodness and severity of God. Toward those who fell, severity; but toward you, goodness, if you continue in his goodness; otherwise you also will be cut off.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> They also, if they don’t continue in their unbelief, will be grafted in, for God is able to graft them in again.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 25:19–30",
+   "appointed_label": null,
+   "excerpt": "Matthew 25:19–23",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> “Now after a long time the lord of those servants came, and settled accounts with them.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> He who received the five talents came and brought another five talents, saying, ‘Lord, you delivered to me five talents. Behold, I have gained another five talents in addition to them.’</p>\n<p class=\"p\"><sup class=\"v\">21</sup> “His lord said to him, ‘Well done, good and faithful servant. You have been faithful over a few things, I will set you over many things. Enter into the joy of your lord.’</p>\n<p class=\"p\"><sup class=\"v\">22</sup> “He also who got the two talents came and said, ‘Lord, you delivered to me two talents. Behold, I have gained another two talents in addition to them.’</p>\n<p class=\"p\"><sup class=\"v\">23</sup> “His lord said to him, ‘Well done, good and faithful servant. You have been faithful over a few things. I will set you over many things. Enter into the joy of your lord.’</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 132",
+   "appointed_label": null,
+   "excerpt": "Psalm 132:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">10</sup> For your servant David’s sake,</p>\n<p class=\"q2\">don’t turn away the face of your anointed one.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> The LORD has sworn to David in truth.</p>\n<p class=\"q2\">He will not turn from it:</p>\n<p class=\"q2\">“I will set the fruit of your body on your throne.</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> If your children will keep my covenant,</p>\n<p class=\"q2\">my testimony that I will teach them,</p>\n<p class=\"q2\">their children also will sit on your throne forever more.”</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> For the LORD has chosen Zion.</p>\n<p class=\"q2\">He has desired it for his habitation.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 16:17–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 16:19",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> It is better to be of a lowly spirit with the poor,</p>\n<p class=\"q2\">than to divide the plunder with the proud.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

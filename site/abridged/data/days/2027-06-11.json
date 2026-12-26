@@ -1,0 +1,149 @@
+{
+ "date": "2027-06-11",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 37,
+ "title": "Friday in the week of After Pentecost 2",
+ "feast": null,
+ "orientation": "Preparing for After Pentecost 3 — My Yoke Is Easy",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 16:1–14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 65",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 21:13–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "John 5:21–23",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 40",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:1–2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Amos 1:11–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 125",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 16:6–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Ephesians 1:4–8",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 17",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 24:1–2",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 16:1–14",
+   "appointed_label": null,
+   "excerpt": "Numbers 16:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> Do this: have Korah and all his company take censers,</p>\n<p class=\"p\"><sup class=\"v\">7</sup> put fire in them, and put incense on them before the LORD tomorrow. It shall be that the man whom the LORD chooses, he shall be holy. You have gone too far, you sons of Levi!”</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Moses said to Korah, “Hear now, you sons of Levi!</p>\n<p class=\"p\"><sup class=\"v\">9</sup> Is it a small thing to you that the God of Israel has separated you from the congregation of Israel, to bring you near to himself, to do the service of the LORD’s tabernacle, and to stand before the congregation to minister to them;</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 16:6–15",
+   "appointed_label": null,
+   "excerpt": "Acts 16:12–15",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">12</sup> and from there to Philippi, which is a city of Macedonia, the foremost of the district, a Roman colony. We were staying some days in this city.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> On the Sabbath day we went outside of the city by a riverside, where we supposed there was a place of prayer, and we sat down and spoke to the women who had come together.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> A certain woman named Lydia, a seller of purple, of the city of Thyatira, one who worshiped God, heard us. The Lord opened her heart to listen to the things which were spoken by Paul.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> When she and her household were baptized, she begged us, saying, “If you have judged me to be faithful to the Lord, come into my house and stay.” So she persuaded us.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 21:13–25",
+   "appointed_label": null,
+   "excerpt": "John 21:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> This is now the third time that Jesus was revealed to his disciples after he had risen from the dead.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> So when they had eaten their breakfast, Jesus said to Simon Peter, “Simon, son of Jonah, do you love me more than these?”</p>\n<p class=\"p\">He said to him, “Yes, Lord; you know that I have affection for you.”</p>\n<p class=\"p\">He said to him, “Feed my lambs.”</p>\n<p class=\"p\"><sup class=\"v\">16</sup> He said to him again a second time, “Simon, son of Jonah, do you love me?”</p>\n<p class=\"p\">He said to him, “Yes, Lord; you know that I have affection for you.”</p>\n<p class=\"p\">He said to him, “Tend my sheep.”</p>\n<p class=\"p\"><sup class=\"v\">17</sup> He said to him the third time, “Simon, son of Jonah, do you have affection for me?”</p>\n<p class=\"p\">Peter was grieved because he asked him the third time, “Do you have affection for me?” He said to him, “Lord, you know everything. You know that I have affection for you.”</p>\n<p class=\"p\">Jesus said to him, “Feed my sheep.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 65",
+   "appointed_label": null,
+   "excerpt": "Psalm 65:1–5",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Praise waits for you, God, in Zion.</p>\n<p class=\"q2\">Vows shall be performed to you.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> You who hear prayer,</p>\n<p class=\"q2\">all men will come to you.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Sins overwhelmed me,</p>\n<p class=\"q2\">but you atoned for our transgressions.</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Blessed is the one whom you choose and cause to come near,</p>\n<p class=\"q2\">that he may live in your courts.</p>\n<p class=\"q2\">We will be filled with the goodness of your house,</p>\n<p class=\"q2\">your holy temple.</p>\n<p class=\"q1\"><sup class=\"v\">5</sup> By awesome deeds of righteousness, you answer us,</p>\n<p class=\"q2\">God of our salvation.</p>\n<p class=\"q1\">You who are the hope of all the ends of the earth,</p>\n<p class=\"q2\">of those who are far away on the sea.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 24:1–2",
+   "appointed_label": null,
+   "excerpt": "Proverbs 24:2",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">2</sup> for their hearts plot violence</p>\n<p class=\"q2\">and their lips talk about mischief.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

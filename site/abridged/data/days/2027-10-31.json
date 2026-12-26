@@ -1,0 +1,118 @@
+{
+ "date": "2027-10-31",
+ "weekday": "Sunday",
+ "year": 2,
+ "week": 6,
+ "title": "All Saints — Before Abraham Was, I Am",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 23:1–4, 17–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 39:4–7, 12–13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Revelation 14:1–5, 13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Revelation 19:1–8",
+   "label": "Song of the Great Multitude (Revelation 19)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 8:51–59",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 5:8–9",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:1–6",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 23:1–4, 17–20",
+   "appointed_label": null,
+   "excerpt": "Genesis 23:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> So the field of Ephron, which was in Machpelah, which was before Mamre, the field, the cave which was in it, and all the trees that were in the field, that were in all of its borders, were deeded</p>\n<p class=\"p\"><sup class=\"v\">18</sup> to Abraham for a possession in the presence of the children of Heth, before all who went in at the gate of his city.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> After this, Abraham buried Sarah his wife in the cave of the field of Machpelah before Mamre (that is, Hebron), in the land of Canaan.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> The field, and the cave that is in it, were deeded to Abraham by the children of Heth as a possession for a burial place.</p>",
+   "notes": [],
+   "gloss": "I am a stranger and a sojourner with you: give me a possession of a buryingplace"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Revelation 14:1–5, 13",
+   "appointed_label": null,
+   "excerpt": "Revelation 14:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> I saw, and behold, the Lamb standing on Mount Zion, and with him a number, one hundred forty-four thousand, having his name and the name of his Father written on their foreheads.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> I heard a sound from heaven like the sound of many waters and like the sound of a great thunder. The sound which I heard was like that of harpists playing on their harps.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> They sing a new song before the throne and before the four living creatures and the elders. No one could learn the song except the one hundred forty-four thousand, those who had been redeemed out of the earth.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> These are those who were not defiled with women, for they are virgins. These are those who follow the Lamb wherever he goes. These were redeemed by Jesus from among men, the first fruits to God and to the Lamb.</p>",
+   "notes": [],
+   "gloss": "blessed are the dead which die in the Lord from henceforth"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 8:51–59",
+   "appointed_label": null,
+   "excerpt": "John 8:54–58",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">54</sup> Jesus answered, “If I glorify myself, my glory is nothing. It is my Father who glorifies me, of whom you say that he is our God.</p>\n<p class=\"p\"><sup class=\"v\">55</sup> You have not known him, but I know him. If I said, ‘I don’t know him,’ I would be like you, a liar. But I know him and keep his word.</p>\n<p class=\"p\"><sup class=\"v\">56</sup> Your father Abraham rejoiced to see my day. He saw it and was glad.”</p>\n<p class=\"p\"><sup class=\"v\">57</sup> The Jews therefore said to him, “You are not yet fifty years old! Have you seen Abraham?”</p>\n<p class=\"p\"><sup class=\"v\">58</sup> Jesus said to them, “Most certainly, I tell you, before Abraham came into existence, I AM. ”</p>",
+   "notes": [],
+   "gloss": "your father Abraham rejoiced to see my day… before Abraham was, I am"
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 39:4–7, 12–13",
+   "appointed_label": null,
+   "excerpt": "Psalm 39:12–13",
+   "verse_count": 2,
+   "html": "<p class=\"q1\"><sup class=\"v\">12</sup> “Hear my prayer, LORD, and give ear to my cry.</p>\n<p class=\"q2\">Don’t be silent at my tears.</p>\n<p class=\"q1\">For I am a stranger with you,</p>\n<p class=\"q2\">a foreigner, as all my fathers were.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> Oh spare me, that I may recover strength,</p>\n<p class=\"q2\">before I go away and exist no more.”</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": "I am a stranger with thee, and a sojourner, as all my fathers were"
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

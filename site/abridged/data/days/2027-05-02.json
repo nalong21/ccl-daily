@@ -1,0 +1,118 @@
+{
+ "date": "2027-05-02",
+ "weekday": "Sunday",
+ "year": 1,
+ "week": 32,
+ "title": "Easter 6 — I Will Not Leave You Comfortless",
+ "feast": null,
+ "orientation": null,
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Isaiah 41:17–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "cite": "Psalm 66:8–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Epistle",
+   "cite": "Acts 17:22–31",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Isaiah 12:2–6",
+   "label": "First Song of Isaiah (Ecce, Deus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Gospel",
+   "cite": "John 14:15–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Matthew 11:28–30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 134",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 2:29–32",
+   "label": "Song of Simeon (Nunc Dimittis)"
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Isaiah 41:17–20",
+   "appointed_label": null,
+   "excerpt": "Isaiah 41:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">17</sup> The poor and needy seek water, and there is none.</p>\n<p class=\"q2\">Their tongue fails for thirst.</p>\n<p class=\"q1\">I, the LORD, will answer them.</p>\n<p class=\"q2\">I, the God of Israel, will not forsake them.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> I will open rivers on the bare heights,</p>\n<p class=\"q2\">and springs in the middle of the valleys.</p>\n<p class=\"q2\">I will make the wilderness a pool of water,</p>\n<p class=\"q2\">and the dry land springs of water.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> I will put cedar, acacia, myrtle, and oil trees in the wilderness.</p>\n<p class=\"q2\">I will set cypress trees, pine, and box trees together in the desert;</p>\n<p class=\"q2\"><sup class=\"v\">20</sup> that they may see, know, consider, and understand together,</p>\n<p class=\"q2\">that the LORD’s hand has done this,</p>\n<p class=\"q2\">and the Holy One of Israel has created it.</p>",
+   "notes": [],
+   "gloss": "I will open rivers in high places"
+  },
+  {
+   "section": "Epistle",
+   "office": "morning",
+   "heading": "Epistle",
+   "appointed": "Acts 17:22–31",
+   "appointed_label": null,
+   "excerpt": "Acts 17:23–27",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> For as I passed along and observed the objects of your worship, I also found an altar with this inscription: ‘TO AN UNKNOWN GOD.’ What therefore you worship in ignorance, I announce to you.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> The God who made the world and all things in it, he, being Lord of heaven and earth, doesn’t dwell in temples made with hands.</p>\n<p class=\"p\"><sup class=\"v\">25</sup> He isn’t served by men’s hands, as though he needed anything, seeing he himself gives to all life and breath and all things.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> He made from one blood every nation of men to dwell on all the surface of the earth, having determined appointed seasons and the boundaries of their dwellings,</p>\n<p class=\"p\"><sup class=\"v\">27</sup> that they should seek the Lord, if perhaps they might reach out for him and find him, though he is not far from each one of us.</p>",
+   "notes": [],
+   "gloss": "he hath made of one blood all nations"
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "Gospel",
+   "appointed": "John 14:15–21",
+   "appointed_label": null,
+   "excerpt": "John 14:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> If you love me, keep my commandments.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> I will pray to the Father, and he will give you another Counselor, that he may be with you forever:</p>\n<p class=\"p\"><sup class=\"v\">17</sup> the Spirit of truth, whom the world can’t receive, for it doesn’t see him and doesn’t know him. You know him, for he lives with you and will be in you.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> I will not leave you orphans. I will come to you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Proper Psalm",
+   "appointed": "Psalm 66:8–20",
+   "appointed_label": null,
+   "excerpt": "Psalm 66:16–19",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">16</sup> Come and hear, all you who fear God.</p>\n<p class=\"q2\">I will declare what he has done for my soul.</p>\n<p class=\"q1\"><sup class=\"v\">17</sup> I cried to him with my mouth.</p>\n<p class=\"q2\">He was extolled with my tongue.</p>\n<p class=\"q1\"><sup class=\"v\">18</sup> If I cherished sin in my heart,</p>\n<p class=\"q2\">the Lord wouldn’t have listened.</p>\n<p class=\"q1\"><sup class=\"v\">19</sup> But most certainly, God has listened.</p>\n<p class=\"q2\">He has heard the voice of my prayer.</p>",
+   "notes": [
+    "Sunday Proper Psalm of the Principal Service."
+   ],
+   "gloss": null
+  }
+ ],
+ "gaps": [
+  {
+   "section": "Proverbs",
+   "reason": "No Proverbs reading is appointed this day."
+  }
+ ],
+ "notes": []
+}

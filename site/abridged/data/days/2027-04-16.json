@@ -1,0 +1,137 @@
+{
+ "date": "2027-04-16",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 29,
+ "title": "Friday in the week of Easter 3",
+ "feast": null,
+ "orientation": "Preparing for Easter 4 — Good Shepherd Sunday",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 24:10–25:7",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 19",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 6:10–25",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 107:22–32",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:24–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Song of Songs 8:9–14",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 103:1–12",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 5:5–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 78:11–20",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:24–25",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 24:10–25:7",
+   "appointed_label": null,
+   "excerpt": "Leviticus 24:18–22",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">18</sup> He who strikes an animal mortally shall make it good, life for life.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> If anyone injures his neighbor, it shall be done to him as he has done:</p>\n<p class=\"p\"><sup class=\"v\">20</sup> fracture for fracture, eye for eye, tooth for tooth. It shall be done to him as he has injured someone.</p>\n<p class=\"p\"><sup class=\"v\">21</sup> He who kills an animal shall make it good; and he who kills a man shall be put to death.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> You shall have one kind of law for the foreigner as well as the native-born; for I am the LORD your God.’”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 5:5–16",
+   "appointed_label": null,
+   "excerpt": "Acts 5:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> The young men arose and wrapped him up, and they carried him out and buried him.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> About three hours later, his wife, not knowing what had happened, came in.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> Peter answered her, “Tell me whether you sold the land for so much.”</p>\n<p class=\"p\">She said, “Yes, for so much.”</p>\n<p class=\"p\"><sup class=\"v\">9</sup> But Peter asked her, “How is it that you have agreed together to tempt the Spirit of the Lord? Behold, the feet of those who have buried your husband are at the door, and they will carry you out.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 6:10–25",
+   "appointed_label": null,
+   "excerpt": "John 6:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> When therefore the people saw the sign which Jesus did, they said, “This is truly the prophet who comes into the world.”</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Jesus therefore, perceiving that they were about to come and take him by force to make him king, withdrew again to the mountain by himself.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> When evening came, his disciples went down to the sea.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> They entered into the boat, and were going over the sea to Capernaum. It was now dark, and Jesus had not come to them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 19",
+   "appointed_label": null,
+   "excerpt": "Psalm 19:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">6</sup> His going out is from the end of the heavens,</p>\n<p class=\"q2\">his circuit to its ends.</p>\n<p class=\"q2\">There is nothing hidden from its heat.</p>\n<p class=\"q1\"><sup class=\"v\">7</sup> The LORD’s law is perfect, restoring the soul.</p>\n<p class=\"q2\">The LORD’s covenant is sure, making wise the simple.</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> The LORD’s precepts are right, rejoicing the heart.</p>\n<p class=\"q2\">The LORD’s commandment is pure, enlightening the eyes.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> The fear of the LORD is clean, enduring forever.</p>\n<p class=\"q2\">The LORD’s ordinances are true, and righteous altogether.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 19:24–25",
+   "appointed_label": null,
+   "excerpt": "Proverbs 19:25",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> Flog a scoffer, and the simple will learn prudence;</p>\n<p class=\"q2\">rebuke one who has understanding, and he will gain knowledge.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

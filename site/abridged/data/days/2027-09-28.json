@@ -1,0 +1,149 @@
+{
+ "date": "2027-09-28",
+ "weekday": "Tuesday",
+ "year": 2,
+ "week": 1,
+ "title": "Tuesday in the week of The Feast of Trumpets",
+ "feast": null,
+ "orientation": "Reflecting on The Feast of Trumpets",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 12:14–13:13",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 2",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 1:11–20",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Matthew 24:29–32",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 116",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:5–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Nahum 1:12–2:2",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 30",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 1:10–21",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "1 Thessalonians 4:14–17",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 39",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:5–7",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 12:14–13:13",
+   "appointed_label": null,
+   "excerpt": "Genesis 13:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> Lot lifted up his eyes, and saw all the plain of the Jordan, that it was well-watered everywhere, before the LORD destroyed Sodom and Gomorrah, like the garden of the LORD, like the land of Egypt, as you go to Zoar.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> So Lot chose the Plain of the Jordan for himself. Lot traveled east, and they separated themselves from one another.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> Abram lived in the land of Canaan, and Lot lived in the cities of the plain, and moved his tent as far as Sodom.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Now the men of Sodom were exceedingly wicked and sinners against the LORD.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 1:10–21",
+   "appointed_label": null,
+   "excerpt": "1 Peter 1:10–13",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">10</sup> Concerning this salvation, the prophets sought and searched diligently. They prophesied of the grace that would come to you,</p>\n<p class=\"p\"><sup class=\"v\">11</sup> searching for who or what kind of time the Spirit of Christ which was in them pointed to when he predicted the sufferings of Christ and the glories that would follow them.</p>\n<p class=\"p\"><sup class=\"v\">12</sup> To them it was revealed that they served not themselves, but you, in these things, which now have been announced to you through those who preached the Good News to you by the Holy Spirit sent out from heaven; which things angels desire to look into.</p>\n<p class=\"p\"><sup class=\"v\">13</sup> Therefore prepare your minds for action. Be sober, and set your hope fully on the grace that will be brought to you at the revelation of Jesus Christ—</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 1:11–20",
+   "appointed_label": null,
+   "excerpt": "Luke 1:14–17",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">14</sup> You will have joy and gladness, and many will rejoice at his birth.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> For he will be great in the sight of the Lord, and he will drink no wine nor strong drink. He will be filled with the Holy Spirit, even from his mother’s womb.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> He will turn many of the children of Israel to the Lord their God.</p>\n<p class=\"p\"><sup class=\"v\">17</sup> He will go before him in the spirit and power of Elijah, ‘to turn the hearts of the fathers to the children,’ and the disobedient to the wisdom of the just; to prepare a people prepared for the Lord.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 2",
+   "appointed_label": null,
+   "excerpt": "Psalm 2:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> Why do the nations rage,</p>\n<p class=\"q2\">and the peoples plot a vain thing?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> The kings of the earth take a stand,</p>\n<p class=\"q2\">and the rulers take counsel together,</p>\n<p class=\"q2\">against the LORD, and against his Anointed, saying,</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> “Let’s break their bonds apart,</p>\n<p class=\"q2\">and cast their cords from us.”</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> He who sits in the heavens will laugh.</p>\n<p class=\"q2\">The Lord will have them in derision.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 1:5–7",
+   "appointed_label": null,
+   "excerpt": "Proverbs 1:7",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> The fear of the LORD is the beginning of knowledge,</p>\n<p class=\"q2\">but the foolish despise wisdom and instruction.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

@@ -1,0 +1,137 @@
+{
+ "date": "2027-01-28",
+ "weekday": "Thursday",
+ "year": 1,
+ "week": 18,
+ "title": "Thursday in the week of The Transfiguration",
+ "feast": null,
+ "orientation": "Preparing for Second Sunday before Lent — Descended, Then Exalted; the Forgiving Savior",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Exodus 40:1–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 97",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Matthew 16:22–17:4",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 49",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:23–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Isaiah 44:18–28",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 74:16–23",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 1:22–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 33:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 13:23–24",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Exodus 40:1–16",
+   "appointed_label": null,
+   "excerpt": "Exodus 40:3–6",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">3</sup> You shall put the ark of the covenant in it, and you shall screen the ark with the veil.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> You shall bring in the table, and set in order the things that are on it. You shall bring in the lamp stand, and light its lamps.</p>\n<p class=\"p\"><sup class=\"v\">5</sup> You shall set the golden altar for incense before the ark of the covenant, and put the screen of the door to the tabernacle.</p>\n<p class=\"p\"><sup class=\"v\">6</sup> “You shall set the altar of burnt offering before the door of the tabernacle of the Tent of Meeting.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 1:22–32",
+   "appointed_label": null,
+   "excerpt": "Romans 1:23–26",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">23</sup> and traded the glory of the incorruptible God for the likeness of an image of corruptible man, and of birds, four-footed animals, and creeping things.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Therefore God also gave them up in the lusts of their hearts to uncleanness, that their bodies should be dishonored among themselves;</p>\n<p class=\"p\"><sup class=\"v\">25</sup> who exchanged the truth of God for a lie, and worshiped and served the creature rather than the Creator, who is blessed forever. Amen.</p>\n<p class=\"p\"><sup class=\"v\">26</sup> For this reason, God gave them up to vile passions. For their women changed the natural function into that which is against nature.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Matthew 16:22–17:4",
+   "appointed_label": null,
+   "excerpt": "Matthew 17:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> After six days, Jesus took with him Peter, James, and John his brother, and brought them up into a high mountain by themselves.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> He was changed before them. His face shone like the sun, and his garments became as white as the light.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Behold, Moses and Elijah appeared to them talking with him.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Peter answered and said to Jesus, “Lord, it is good for us to be here. If you want, let’s make three tents here: one for you, one for Moses, and one for Elijah.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 97",
+   "appointed_label": null,
+   "excerpt": "Psalm 97:7–10",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">7</sup> Let all them be shamed who serve engraved images,</p>\n<p class=\"q2\">who boast in their idols.</p>\n<p class=\"q2\">Worship him, all you gods!</p>\n<p class=\"q1\"><sup class=\"v\">8</sup> Zion heard and was glad.</p>\n<p class=\"q2\">The daughters of Judah rejoiced</p>\n<p class=\"q2\">because of your judgments, LORD.</p>\n<p class=\"q1\"><sup class=\"v\">9</sup> For you, LORD, are most high above all the earth.</p>\n<p class=\"q2\">You are exalted far above all gods.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> You who love the LORD, hate evil!</p>\n<p class=\"q2\">He preserves the souls of his saints.</p>\n<p class=\"q2\">He delivers them out of the hand of the wicked.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 13:23–24",
+   "appointed_label": null,
+   "excerpt": "Proverbs 13:24",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">24</sup> One who spares the rod hates his son,</p>\n<p class=\"q2\">but one who loves him is careful to discipline him.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

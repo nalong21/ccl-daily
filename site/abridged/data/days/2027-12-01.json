@@ -1,0 +1,137 @@
+{
+ "date": "2027-12-01",
+ "weekday": "Wednesday",
+ "year": 2,
+ "week": 10,
+ "title": "Wednesday in the week of Advent I",
+ "feast": null,
+ "orientation": "Preparing for Advent II — Comfort in the Wilderness",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 35:13–29",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 56",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 12:16–28",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Canticle",
+   "cite": "Luke 1:68–79",
+   "label": "Song of Zechariah (Benedictus)"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:30–32",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jeremiah 11:9–15",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 55:1–7",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Romans 8:1–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Canticle",
+   "cite": "Luke 1:46–55",
+   "label": "Song of Mary (Magnificat)"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 8:30–32",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 35:13–29",
+   "appointed_label": null,
+   "excerpt": "Genesis 35:13–16",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">13</sup> God went up from him in the place where he spoke with him.</p>\n<p class=\"p\"><sup class=\"v\">14</sup> Jacob set up a pillar in the place where he spoke with him, a pillar of stone. He poured out a drink offering on it, and poured oil on it.</p>\n<p class=\"p\"><sup class=\"v\">15</sup> Jacob called the name of the place where God spoke with him “Bethel”.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> They traveled from Bethel. There was still some distance to come to Ephrath, and Rachel travailed. She had hard labor.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Romans 8:1–11",
+   "appointed_label": null,
+   "excerpt": "Romans 8:8–11",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">8</sup> Those who are in the flesh can’t please God.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> But you are not in the flesh but in the Spirit, if it is so that the Spirit of God dwells in you. But if any man doesn’t have the Spirit of Christ, he is not his.</p>\n<p class=\"p\"><sup class=\"v\">10</sup> If Christ is in you, the body is dead because of sin, but the spirit is alive because of righteousness.</p>\n<p class=\"p\"><sup class=\"v\">11</sup> But if the Spirit of him who raised up Jesus from the dead dwells in you, he who raised up Christ Jesus from the dead will also give life to your mortal bodies through his Spirit who dwells in you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 12:16–28",
+   "appointed_label": null,
+   "excerpt": "Luke 12:20–24",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">20</sup> “But God said to him, ‘You foolish one, tonight your soul is required of you. The things which you have prepared—whose will they be?’</p>\n<p class=\"p\"><sup class=\"v\">21</sup> So is he who lays up treasure for himself, and is not rich toward God.”</p>\n<p class=\"p\"><sup class=\"v\">22</sup> He said to his disciples, “Therefore I tell you, don’t be anxious for your life, what you will eat, nor yet for your body, what you will wear.</p>\n<p class=\"p\"><sup class=\"v\">23</sup> Life is more than food, and the body is more than clothing.</p>\n<p class=\"p\"><sup class=\"v\">24</sup> Consider the ravens: they don’t sow, they don’t reap, they have no warehouse or barn, and God feeds them. How much more valuable are you than birds!</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 56",
+   "appointed_label": null,
+   "excerpt": "Psalm 56:9–13",
+   "verse_count": 5,
+   "html": "<p class=\"q1\"><sup class=\"v\">9</sup> Then my enemies shall turn back in the day that I call.</p>\n<p class=\"q2\">I know this: that God is for me.</p>\n<p class=\"q1\"><sup class=\"v\">10</sup> In God, I will praise his word.</p>\n<p class=\"q2\">In the LORD, I will praise his word.</p>\n<p class=\"q1\"><sup class=\"v\">11</sup> I have put my trust in God.</p>\n<p class=\"q2\">I will not be afraid.</p>\n<p class=\"q2\">What can man do to me?</p>\n<p class=\"q1\"><sup class=\"v\">12</sup> Your vows are on me, God.</p>\n<p class=\"q2\">I will give thank offerings to you.</p>\n<p class=\"q1\"><sup class=\"v\">13</sup> For you have delivered my soul from death,</p>\n<p class=\"q2\">and prevented my feet from falling,</p>\n<p class=\"q2\">that I may walk before God in the light of the living.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 8:30–32",
+   "appointed_label": null,
+   "excerpt": "Proverbs 8:32",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">32</sup> “Now therefore, my sons, listen to me,</p>\n<p class=\"q2\">for blessed are those who keep my ways.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

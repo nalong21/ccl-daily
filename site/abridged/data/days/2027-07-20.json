@@ -1,0 +1,149 @@
+{
+ "date": "2027-07-20",
+ "weekday": "Tuesday",
+ "year": 1,
+ "week": 43,
+ "title": "Tuesday in the week of After Pentecost 8",
+ "feast": null,
+ "orientation": "Reflecting on After Pentecost 8 — I AM: The Burning Bush and the Sea",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Numbers 30:16–31:18",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 89:20–37",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 8:46–9:6",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Acts 7:20–24",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 22:1–10",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:21–22",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Jonah 2:7–3:4",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 146",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 23:27–35",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Echo",
+   "cite": "Romans 4:18–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 42",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 26:21–22",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Numbers 30:16–31:18",
+   "appointed_label": null,
+   "excerpt": "Numbers 31:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> The LORD spoke to Moses, saying,</p>\n<p class=\"p\"><sup class=\"v\">2</sup> “Avenge the children of Israel on the Midianites. Afterward you shall be gathered to your people.”</p>\n<p class=\"p\"><sup class=\"v\">3</sup> Moses spoke to the people, saying, “Arm men from among you for war, that they may go against Midian, to execute the LORD’s vengeance on Midian.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> You shall send one thousand out of every tribe, throughout all the tribes of Israel, to the war.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 23:27–35",
+   "appointed_label": null,
+   "excerpt": "Acts 23:27–30",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">27</sup> “This man was seized by the Jews, and was about to be killed by them when I came with the soldiers and rescued him, having learned that he was a Roman.</p>\n<p class=\"p\"><sup class=\"v\">28</sup> Desiring to know the cause why they accused him, I brought him down to their council.</p>\n<p class=\"p\"><sup class=\"v\">29</sup> I found him to be accused about questions of their law, but not to be charged with anything worthy of death or of imprisonment.</p>\n<p class=\"p\"><sup class=\"v\">30</sup> When I was told that the Jews lay in wait for the man, I sent him to you immediately, charging his accusers also to bring their accusations against him before you. Farewell.”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 8:46–9:6",
+   "appointed_label": null,
+   "excerpt": "Luke 9:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">1</sup> He called the twelve together and gave them power and authority over all demons, and to cure diseases.</p>\n<p class=\"p\"><sup class=\"v\">2</sup> He sent them out to preach God’s Kingdom and to heal the sick.</p>\n<p class=\"p\"><sup class=\"v\">3</sup> He said to them, “Take nothing for your journey—no staffs, nor wallet, nor bread, nor money. Don’t have two tunics each.</p>\n<p class=\"p\"><sup class=\"v\">4</sup> Into whatever house you enter, stay there, and depart from there.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 89:20–37",
+   "appointed_label": null,
+   "excerpt": "Psalm 89:25–28",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">25</sup> I will set his hand also on the sea,</p>\n<p class=\"q2\">and his right hand on the rivers.</p>\n<p class=\"q1\"><sup class=\"v\">26</sup> He will call to me, ‘You are my Father,</p>\n<p class=\"q2\">my God, and the rock of my salvation!’</p>\n<p class=\"q1\"><sup class=\"v\">27</sup> I will also appoint him my firstborn,</p>\n<p class=\"q2\">the highest of the kings of the earth.</p>\n<p class=\"q1\"><sup class=\"v\">28</sup> I will keep my loving kindness for him forever more.</p>\n<p class=\"q2\">My covenant will stand firm with him.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 26:21–22",
+   "appointed_label": null,
+   "excerpt": "Proverbs 26:22",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">22</sup> The words of a whisperer are as dainty morsels,</p>\n<p class=\"q2\">they go down into the innermost parts.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

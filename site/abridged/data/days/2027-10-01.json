@@ -1,0 +1,144 @@
+{
+ "date": "2027-10-01",
+ "weekday": "Friday",
+ "year": 2,
+ "week": 1,
+ "title": "Friday in the week of The Feast of Trumpets",
+ "feast": null,
+ "orientation": "Preparing for The Day of Atonement",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Genesis 15:4–21",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 6; 7:1–5",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "Luke 1:46–63",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Echo",
+   "cite": "Hebrews 7:25–27",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 34:1–11",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:17–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Nahum 3:8–19",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 31:18–24",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "1 Peter 2:17–25",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 38:12–22",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 1:17–19",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Genesis 15:4–21",
+   "appointed_label": null,
+   "excerpt": "Genesis 15:15–18",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">15</sup> but you will go to your fathers in peace. You will be buried at a good old age.</p>\n<p class=\"p\"><sup class=\"v\">16</sup> In the fourth generation they will come here again, for the iniquity of the Amorite is not yet full.”</p>\n<p class=\"p\"><sup class=\"v\">17</sup> It came to pass that, when the sun went down, and it was dark, behold, a smoking furnace and a flaming torch passed between these pieces.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> In that day the LORD made a covenant with Abram, saying, “I have given this land to your offspring, from the river of Egypt to the great river, the river Euphrates:</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Epistle",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "1 Peter 2:17–25",
+   "appointed_label": null,
+   "excerpt": "1 Peter 2:17–20",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">17</sup> Honor all men. Love the brotherhood. Fear God. Honor the king.</p>\n<p class=\"p\"><sup class=\"v\">18</sup> Servants, be in subjection to your masters with all respect, not only to the good and gentle, but also to the wicked.</p>\n<p class=\"p\"><sup class=\"v\">19</sup> For it is commendable if someone endures pain, suffering unjustly, because of conscience toward God.</p>\n<p class=\"p\"><sup class=\"v\">20</sup> For what glory is it if, when you sin, you patiently endure beating? But if when you do well, you patiently endure suffering, this is commendable with God.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "Luke 1:46–63",
+   "appointed_label": null,
+   "excerpt": "Luke 1:56–59",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">56</sup> Mary stayed with her about three months, and then returned to her house.</p>\n<p class=\"p\"><sup class=\"v\">57</sup> Now the time that Elizabeth should give birth was fulfilled, and she gave birth to a son.</p>\n<p class=\"p\"><sup class=\"v\">58</sup> Her neighbors and her relatives heard that the Lord had magnified his mercy toward her, and they rejoiced with her.</p>\n<p class=\"p\"><sup class=\"v\">59</sup> On the eighth day, they came to circumcise the child; and they would have called him Zacharias, after the name of his father.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 6; 7:1–5",
+   "appointed_label": null,
+   "excerpt": "Psalm 6:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> LORD, don’t rebuke me in your anger,</p>\n<p class=\"q2\">neither discipline me in your wrath.</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> Have mercy on me, LORD, for I am faint.</p>\n<p class=\"q2\">LORD, heal me, for my bones are troubled.</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> My soul is also in great anguish.</p>\n<p class=\"q2\">But you, LORD—how long?</p>\n<p class=\"q1\"><sup class=\"v\">4</sup> Return, LORD. Deliver my soul,</p>\n<p class=\"q2\">and save me for your loving kindness’ sake.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 6; 7:1–5); kept Psalm 6 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 1:17–19",
+   "appointed_label": null,
+   "excerpt": "Proverbs 1:19",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">19</sup> So are the ways of everyone who is greedy for gain.</p>\n<p class=\"q2\">It takes away the life of its owners.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}

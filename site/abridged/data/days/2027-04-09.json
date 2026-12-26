@@ -1,0 +1,138 @@
+{
+ "date": "2027-04-09",
+ "weekday": "Friday",
+ "year": 1,
+ "week": 28,
+ "title": "Friday in the week of Easter 2",
+ "feast": null,
+ "orientation": "Preparing for Easter 3 — The Ransomed Return with Singing",
+ "appointed": [
+  {
+   "office": "morning",
+   "heading": "First Testament",
+   "cite": "Leviticus 22:3–16",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 13; 14",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "New Testament",
+   "cite": "John 4:25–42",
+   "label": null
+  },
+  {
+   "office": "morning",
+   "heading": "Psalm",
+   "cite": "Psalm 63",
+   "label": "Related psalm"
+  },
+  {
+   "office": "morning",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:9–11",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "First Testament",
+   "cite": "Song of Songs 5:8–16",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 100",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "New Testament",
+   "cite": "Acts 3:19–26",
+   "label": null
+  },
+  {
+   "office": "evening",
+   "heading": "Psalm",
+   "cite": "Psalm 72",
+   "label": "Related psalm"
+  },
+  {
+   "office": "evening",
+   "heading": "Proverbs",
+   "cite": "Proverbs 19:9–11",
+   "label": null
+  }
+ ],
+ "excerpts": [
+  {
+   "section": "First Testament",
+   "office": "morning",
+   "heading": "First Testament",
+   "appointed": "Leviticus 22:3–16",
+   "appointed_label": null,
+   "excerpt": "Leviticus 22:6–9",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">6</sup> the person that touches any such shall be unclean until the evening, and shall not eat of the holy things unless he bathes his body in water.</p>\n<p class=\"p\"><sup class=\"v\">7</sup> When the sun is down, he shall be clean; and afterward he shall eat of the holy things, because it is his bread.</p>\n<p class=\"p\"><sup class=\"v\">8</sup> He shall not eat that which dies of itself or is torn by animals, defiling himself by it. I am the LORD.</p>\n<p class=\"p\"><sup class=\"v\">9</sup> “‘They shall therefore follow my commandment, lest they bear sin for it and die in it, if they profane it. I am the LORD who sanctifies them.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Acts",
+   "office": "evening",
+   "heading": "New Testament",
+   "appointed": "Acts 3:19–26",
+   "appointed_label": null,
+   "excerpt": "Acts 3:19–22",
+   "verse_count": 4,
+   "html": "<p class=\"p\"><sup class=\"v\">19</sup> “Repent therefore, and turn again, that your sins may be blotted out, so that there may come times of refreshing from the presence of the Lord,</p>\n<p class=\"p\"><sup class=\"v\">20</sup> and that he may send Christ Jesus, who was ordained for you before,</p>\n<p class=\"p\"><sup class=\"v\">21</sup> whom heaven must receive until the times of restoration of all things, which God spoke long ago by the mouth of his holy prophets.</p>\n<p class=\"p\"><sup class=\"v\">22</sup> For Moses indeed said to the fathers, ‘The Lord God will raise up a prophet for you from among your brothers, like me. You shall listen to him in all things whatever he says to you.</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Gospel",
+   "office": "morning",
+   "heading": "New Testament",
+   "appointed": "John 4:25–42",
+   "appointed_label": null,
+   "excerpt": "John 4:25–29",
+   "verse_count": 5,
+   "html": "<p class=\"p\"><sup class=\"v\">25</sup> The woman said to him, “I know that Messiah is coming, he who is called Christ. When he has come, he will declare to us all things.”</p>\n<p class=\"p\"><sup class=\"v\">26</sup> Jesus said to her, “I am he, the one who speaks to you.”</p>\n<p class=\"p\"><sup class=\"v\">27</sup> Just then, his disciples came. They marveled that he was speaking with a woman; yet no one said, “What are you looking for?” or, “Why do you speak with her?”</p>\n<p class=\"p\"><sup class=\"v\">28</sup> So the woman left her water pot, went away into the city, and said to the people,</p>\n<p class=\"p\"><sup class=\"v\">29</sup> “Come, see a man who told me everything that I have done. Can this be the Christ?”</p>",
+   "notes": [],
+   "gloss": null
+  },
+  {
+   "section": "Psalm",
+   "office": "morning",
+   "heading": "Psalm",
+   "appointed": "Psalm 13; 14",
+   "appointed_label": null,
+   "excerpt": "Psalm 13:1–4",
+   "verse_count": 4,
+   "html": "<p class=\"q1\"><sup class=\"v\">1</sup> How long, LORD?</p>\n<p class=\"q2\">Will you forget me forever?</p>\n<p class=\"q2\">How long will you hide your face from me?</p>\n<p class=\"q1\"><sup class=\"v\">2</sup> How long shall I take counsel in my soul,</p>\n<p class=\"q2\">having sorrow in my heart every day?</p>\n<p class=\"q2\">How long shall my enemy triumph over me?</p>\n<p class=\"q1\"><sup class=\"v\">3</sup> Behold, and answer me, LORD, my God.</p>\n<p class=\"q2\">Give light to my eyes, lest I sleep in death;</p>\n<p class=\"q2\"><sup class=\"v\">4</sup> lest my enemy say, “I have prevailed against him;”</p>\n<p class=\"q2\">lest my adversaries rejoice when I fall.</p>",
+   "notes": [
+    "Morning Psalm belonging with the day's readings.",
+    "Appointed reading names more than one psalm (Psalm 13; 14); kept Psalm 13 only, the first psalm of that morning reading."
+   ],
+   "gloss": null
+  },
+  {
+   "section": "Proverbs",
+   "office": "morning",
+   "heading": "Proverbs",
+   "appointed": "Proverbs 19:9–11",
+   "appointed_label": null,
+   "excerpt": "Proverbs 19:11",
+   "verse_count": 1,
+   "html": "<p class=\"q1\"><sup class=\"v\">11</sup> The discretion of a man makes him slow to anger.</p>\n<p class=\"q2\">It is his glory to overlook an offense.</p>",
+   "notes": [],
+   "gloss": null
+  }
+ ],
+ "gaps": [],
+ "notes": []
+}
