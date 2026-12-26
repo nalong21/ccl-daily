@@ -207,14 +207,18 @@
     if (draft.paragraphs && draft.paragraphs.length) return draft.paragraphs;
     return null;
   }
+  function quotedPhrase(text) {
+    var phrase = String(text || '');
+    var open = /^[“"]/.test(phrase) ? '' : '“';
+    var close = /[”"]$/.test(phrase) ? '' : '”';
+    return open + phrase + close;
+  }
   function renderKeyPhrase(day) {
     var choice = ((keyPhrases[day.date] || {})[state.office]) || null;
     var h = '<section class="keyphrase">';
     if (choice && choice.text) {
-      h += '<blockquote><p>“' + esc(choice.text) + '”</p></blockquote>';
+      h += '<blockquote><p>' + esc(quotedPhrase(choice.text)) + '</p></blockquote>';
       h += '<p class="keycite">' + esc(choice.cite) + '</p>';
-    } else {
-      h += '<p class="placeholder">No abridged excerpt is appointed for this office.</p>';
     }
     return h + '</section>';
   }
