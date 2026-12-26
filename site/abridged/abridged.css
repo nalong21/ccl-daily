@@ -21,3 +21,16 @@ main.review{max-width:var(--measure);margin:0 auto;padding:0 1.25rem 2rem}
 .review-day ul{margin:.2rem 0 .6rem;padding-left:1.2rem}
 .review-day .from{color:var(--muted);font-style:italic}
 .review-day .orient{margin:.2rem 0 .6rem;font-style:italic;color:var(--muted)}
+.passagelist,.reflection{margin:1.4rem 0}
+.passagelist h2,.reflection h2{font-variant:small-caps;letter-spacing:.08em;font-weight:normal;font-size:1rem;color:var(--muted);text-align:center;margin:0 0 .5rem}
+.passages{margin:.35rem 0;line-height:1.55}
+.passlabel{font-variant:small-caps;letter-spacing:.04em;color:var(--muted)}
+.reflection p{margin:0 0 .9rem}
+.reflection .placeholder{text-align:center;color:var(--muted);font-style:italic}
+details.dig{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);margin:1.6rem 0;padding:.4rem 0}
+details.dig summary{display:block;cursor:pointer;list-style:none;text-align:center;font-variant:small-caps;letter-spacing:.06em;color:var(--muted);padding:.45rem .6rem;min-height:2.4rem}
+details.dig summary::-webkit-details-marker{display:none}
+details.dig summary::before{content:"+\2002"}
+details.dig[open] summary::before{content:"\2013\2002"}
+details.dig[open] summary{color:var(--accent)}
+.fulllink{text-align:center;margin:1.4rem 0 0}

@@ -2,6 +2,7 @@
   'use strict';
   var $ = function (id) { return document.getElementById(id); };
   var idx = null;
+  var reflections = {};
   var state = { date: null };
   var MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
 
@@ -285,8 +286,14 @@
       return;
     }
     $('read-day').onclick = function () {
+      var dig = document.getElementById('dig');
+      var note = $('voice-note');
+      if (!dig || !dig.open) {
+        if (note) note.textContent = 'Open Dig deeper to hear the abridged scripture.';
+        return;
+      }
       var lines = [];
-      document.querySelectorAll('main section.part').forEach(function (section) {
+      dig.querySelectorAll('section.part').forEach(function (section) {
         var line = portionSpeech(section);
         if (line) lines.push(line);
       });
@@ -295,11 +302,37 @@
     $('stop-read').onclick = stopSpeech;
   }
 
-  function render(day) {
-    var h = '<div class="dayhead"><p class="date">' + longDate(day.date) + '</p><h1>' + esc(day.title) + '</h1>';
-    if (day.feast) h += '<p class="feast">' + esc(day.feast) + '</p>';
-    if (day.orientation) h += '<p class="orient">' + esc(day.orientation) + '</p>';
-    h += '<p class="orient">Lectionary Year ' + day.year + (day.week ? ' · Week ' + day.week : '') + '</p></div>';
+  function passageLine(office, cites) {
+    if (!cites.length) return '';
+    return '<p class="passages"><span class="passlabel">' + esc(office) + ':</span> ' + esc(cites.join(' · ')) + '</p>';
+  }
+  function listsFromAppointed(day) {
+    var morning = [], evening = [];
+    (day.appointed || []).forEach(function (item) {
+      var cite = item.cite;
+      if (item.label) cite += ' (' + item.label + ')';
+      if (item.office === 'evening') evening.push(cite);
+      else morning.push(cite);
+    });
+    return { morning: morning, evening: evening };
+  }
+  function renderPassages(day, draft) {
+    if (draft && draft.morning) {
+      return passageLine('Morning', [draft.morning]) + passageLine('Evening', [draft.evening || '']);
+    }
+    var lists = listsFromAppointed(day);
+    return passageLine('Morning', lists.morning) + passageLine('Evening', lists.evening);
+  }
+  function renderReflection(draft) {
+    var h = '<section class="reflection"><h2>Reflection</h2>';
+    if (draft && draft.paragraphs && draft.paragraphs.length) {
+      draft.paragraphs.forEach(function (p) { h += '<p>' + esc(p) + '</p>'; });
+    } else {
+      h += '<p class="placeholder">Reflection coming soon.</p>';
+    }
+    return h + '</section>';
+  }
+  function renderDig(day) {
     var gaps = {};
     (day.gaps || []).forEach(function (g) { gaps[g.section] = g.reason; });
     var by = {};
@@ -311,11 +344,25 @@
       ['Psalm', by['Psalm']],
       ['Proverbs', by['Proverbs']]
     ];
+    var h = '<details class="dig" id="dig"><summary>Dig deeper</summary><div class="digbody">';
     slots.forEach(function (slot, i) {
       if (i) h += '<hr class="rule">';
       if (slot[1]) h += renderExcerpt(slot[1]);
       else h += '<section class="part"><h2>' + esc(slot[0]) + '</h2><p class="gap">' + esc(gaps[slot[0]] || 'No reading is appointed for this section.') + '</p></section>';
     });
+    return h + '</div></details>';
+  }
+
+  function render(day) {
+    var draft = reflections[day.date] || null;
+    var h = '<div class="dayhead"><p class="date">' + longDate(day.date) + '</p><h1>' + esc(day.title) + '</h1>';
+    if (day.feast) h += '<p class="feast">' + esc(day.feast) + '</p>';
+    if (day.orientation) h += '<p class="orient">' + esc(day.orientation) + '</p>';
+    h += '<p class="orient">Lectionary Year ' + day.year + (day.week ? ' · Week ' + day.week : '') + '</p></div>';
+    h += '<section class="passagelist"><h2>Passages</h2>' + renderPassages(day, draft) + '</section>';
+    h += renderReflection(draft);
+    h += renderDig(day);
+    h += '<p class="fulllink"><a href="https://nalong21.github.io/ccl-daily/?date=' + esc(day.date) + '">Read the full readings</a></p>';
     $('main').innerHTML = h;
     document.title = 'Inhabit Readings for 2027';
     stopSpeech();
@@ -360,8 +407,12 @@
 
   setupReader();
   readState();
-  fetch('data/index.json').then(function (r) { return r.json(); }).then(function (j) {
-    idx = j;
+  Promise.all([
+    fetch('data/index.json').then(function (r) { return r.json(); }),
+    fetch('data/reflections.json').then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; })
+  ]).then(function (res) {
+    idx = res[0];
+    reflections = res[1] || {};
     if (state.date < idx.first || state.date > idx.last) state.date = clamp(localToday());
     show();
   }).catch(function () { $('main').innerHTML = '<p class="quiet">The readings could not be loaded.</p>'; });
