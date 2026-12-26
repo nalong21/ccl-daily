@@ -5,7 +5,9 @@
 # Principal pages come from principal-service (site/principal/).
 # Inhabit Readings for 2027 come from this branch (site/inhabit-2027/).
 # The old /abridged/ address redirects to /inhabit-2027/.
-# A push to this branch rebuilds the combined preview.
+# A push to inhabit-2027 rebuilds the combined preview.
+# cursor/abridged-year-1-0c40 is also a trigger because the github-pages
+# environment currently allows that branch and does not yet allow inhabit-2027.
 
 name: Preview on GitHub Pages
 
@@ -13,6 +15,7 @@ on:
   push:
     branches:
       - inhabit-2027
+      - cursor/abridged-year-1-0c40
   workflow_dispatch:
 
 permissions:
